@@ -1,0 +1,212 @@
+{
+ "files": [
+  {
+   "game": "seks",
+   "category": "Geografi",
+   "file": "questions/seks/geografi.txt",
+   "count": 1272,
+   "sha256": "33c9ac008b1c11517d8665eaf631f9b273ea52208e79e0f54ba61434a4c6fa88",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "seks",
+   "category": "Underholdning",
+   "file": "questions/seks/underholdning.txt",
+   "count": 4589,
+   "sha256": "5006f6a532ad2f7b31aac7667bdfe56403e7d7583f50ebf19d6a1de3d8b50a4c",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "seks",
+   "category": "Historie",
+   "file": "questions/seks/historie.txt",
+   "count": 1208,
+   "sha256": "c087bd2e55c573ed577555bcd42ce33b6113674aaf1baa98f6b5ced0d458d34b",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "seks",
+   "category": "Kunst og litteratur",
+   "file": "questions/seks/kunst-og-litteratur.txt",
+   "count": 2395,
+   "sha256": "436ce75b8629c888e9b02f20c8ee4d0caaf5866c2762862489a0e989333f2e79",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "seks",
+   "category": "Natur og videnskab",
+   "file": "questions/seks/natur-og-videnskab.txt",
+   "count": 3319,
+   "sha256": "2a606e0649e73af787d5383f915b414b118cd23d9698a2e39477028207793456",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "seks",
+   "category": "Sport og fritid",
+   "file": "questions/seks/sport-og-fritid.txt",
+   "count": 2209,
+   "sha256": "dfb2e751028fc1c118a90354d955bee3dae557502e4312fe290caf5b11a7acea",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Design og mode",
+   "file": "questions/fire/design-og-mode.txt",
+   "count": 1123,
+   "sha256": "b27ca281899cc4fa4a24207249a586c914d990a29b5058a41ed9da1ef3b28daa",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Økonomi",
+   "file": "questions/fire/oekonomi.txt",
+   "count": 1068,
+   "sha256": "3de66723d3da69db44dcd2cbca9400234674efcf3d10ea0ddf4933f5dcb31d5c",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Film",
+   "file": "questions/fire/film.txt",
+   "count": 1145,
+   "sha256": "c30640e1c8257c084d1a7735e2039f484b77154ca811ea7051f91ef66d2a02fa",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Geografi",
+   "file": "questions/fire/geografi.txt",
+   "count": 1126,
+   "sha256": "d1beb704d22a3490cd6b2a8ef61f9e3782d117313db178d99515d60633fa30ac",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Historie",
+   "file": "questions/fire/historie.txt",
+   "count": 1033,
+   "sha256": "7e10942d2b444beefc57a6c5b089810b457fba383c0b69159b391b2982cedfdc",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Kunst",
+   "file": "questions/fire/kunst.txt",
+   "count": 1148,
+   "sha256": "01920d0949325e40ffd5651d3302cda9817032449a9167e98bd60f7148270b5a",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Litteratur",
+   "file": "questions/fire/litteratur.txt",
+   "count": 1131,
+   "sha256": "dfe32408aba6896dbdd814e2e2cd33ffd92b4d194e3a56d58f735566f6dea7f3",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Mad og drikke",
+   "file": "questions/fire/mad-og-drikke.txt",
+   "count": 1096,
+   "sha256": "fa8c6ffb332ce2e863bd54223d9334b9f7277f1a116ef730f3de44b2977ba5dc",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Krop og sundhed",
+   "file": "questions/fire/krop-og-sundhed.txt",
+   "count": 1061,
+   "sha256": "14891055f53bb47e01b1e4dce49093c9ae09e55f05f9b8d12ab75c6fd0c75bcb",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Musik",
+   "file": "questions/fire/musik.txt",
+   "count": 1130,
+   "sha256": "21aac1329702330d582e9671d66d8c3df845919d4747cd56c3ff239fbca43ceb",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Natur",
+   "file": "questions/fire/natur.txt",
+   "count": 1041,
+   "sha256": "6aa2fba3746d7f4bfdde3a63d966ca20ad8fda0cfb2e7bb369ee1c5fd4826f71",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Videnskab",
+   "file": "questions/fire/videnskab.txt",
+   "count": 1088,
+   "sha256": "cf0a88361b30e63eb5c93d8aca60c9ee4f56c97881ece7659da837062d412210",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Politik",
+   "file": "questions/fire/politik.txt",
+   "count": 901,
+   "sha256": "4bbc9cc4c9e252fe27ffbaf517826018a3a4f88f52e15dd925b5a14e53de0bc6",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Samfund",
+   "file": "questions/fire/samfund.txt",
+   "count": 979,
+   "sha256": "e45741400effa39ae941c3d5274809b433c940f1ef337fb7174956fc4d6cdccd",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "TV-serier",
+   "file": "questions/fire/tv-serier.txt",
+   "count": 1074,
+   "sha256": "02479e563c67372fc24f8d72182c5d8d145dbb164bf71d2e658748bec7f3b8f6",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Sport",
+   "file": "questions/fire/sport.txt",
+   "count": 1039,
+   "sha256": "e072cb478a878da06b06936cf9fac1e54cc2fc52a8e9f9800ca5fe966adff671",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Sprog",
+   "file": "questions/fire/sprog.txt",
+   "count": 988,
+   "sha256": "6261f448a4daaedbe1af2e411fc07933fe619710b655aa186121c7beb17dce93",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Spil",
+   "file": "questions/fire/spil.txt",
+   "count": 1035,
+   "sha256": "782e50948bf0906fc5626b29f746d8669fe40e0da3337c87e76fc69eaacff008",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Traditioner",
+   "file": "questions/fire/traditioner.txt",
+   "count": 995,
+   "sha256": "a68378280179c86c674e4c4de40b5e77552207bc2d5b31a382f14d9b1a06d315",
+   "updated": "2026-12-29T14:06:10Z"
+  },
+  {
+   "game": "fire",
+   "category": "Underholdning",
+   "file": "questions/fire/underholdning.txt",
+   "count": 1104,
+   "sha256": "4775072213850287e16591c0a468efc45eacd12ba024616230cb935df28af435",
+   "updated": "2026-12-29T14:06:10Z"
+  }
+ ]
+}
