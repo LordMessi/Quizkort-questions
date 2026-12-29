@@ -850,6 +850,58 @@ Den russiske satellit 'Sputnik' gav os et låneord. Hvad betyder det?|Ledsager
 Ordet 'restaurant' kommer fra fransk. Hvad betegnede det oprindeligt?|En styrkende ret (kraftsuppe)
 Ordet 'kanel' går på grund af barkens form tilbage til et ord for hvad?|Et lille rør
 Et instruments navn er en kortform af et italiensk udtryk for 'svagt-stærkt'. Hvilket instrument?|Klaveret
+Hvad kaldes et spørgsmål, man stiller uden at forvente et svar?|Retorisk spørgsmål
+Hvad kaldes den stilfigur, hvor flere sætninger begynder ens, som i Martin Luther Kings 'I have a dream'-tale?|Anafor
+Hvilken stilfigur bruger man, når man siger 'at læse Blixen' om at læse hendes bøger?|Metonymi
+Hvad kaldes faget, der handler om at lave ordbøger?|Leksikografi
+Hvad kaldes to ord, der staves ens, men betyder noget forskelligt?|Homografer
+Hvad kaldes et ord med den modsatte betydning af et andet, som 'kold' over for 'varm'?|Antonym
+Hvad kaldes i sprogvidenskaben et overbegreb som 'dyr' i forhold til 'hund'?|Hyperonym
+Hvad hedder på latin den ordklasse, der på dansk kaldes biord?|Adverbium
+Hvilken ordklasse bruges til at beskrive navneord, som 'smuk' og 'grøn'?|Adjektiver (tillægsord)
+Hvilken verbalform, et slags tillægsord dannet af et udsagnsord, har navn efter latin for 'deltageform'?|Participium (tillægsform)
+Hvilken kasus, på dansk kaldet genstandsfald, markerer typisk det direkte objekt på tysk og latin?|Akkusativ
+Hvad kaldes den latinske kasus, man bruger, når man tiltaler nogen?|Vokativ
+Hvad kaldes den underdrivende stilfigur, hvor man siger 'ikke dårligt' om noget godt?|Litotes
+Hvad kaldes et fælles sprog, som folk med forskellige modersmål bruger til at tale sammen?|Lingua franca
+Hvad kalder man det sprog, et barn vokser op med og lærer først?|Modersmål
+Hvad hedder Portugals nationaldigter, der skrev eposet 'Os Lusíadas'?|Luís de Camões
+Hvilken form for arabisk er Koranens sprog knyttet til?|Klassisk arabisk
+Hvad kaldes et opdigtet navn, som en forfatter udgiver under?|Pseudonym
+Hvilken endelse får en islandsk kvindes efternavn, når det dannes af en forælders fornavn?|-dóttir
+Hvilket islandsk nævn skal godkende nye fornavne?|Mannanafnanefnd (navnenævnet)
+Hvad står forkortelsen IPA for, når den handler om lydskrift?|International Phonetic Alphabet (det internationale fonetiske alfabet)
+Hvad hedder den danske lydskrift til dialekter, som Otto Jespersen var med til at få udgivet?|Dania
+Hvad hedder symbolet #, som også kaldes havelåge?|Nummertegn
+Hvad kaldes tegnet @ på dansk?|Snabel-a
+Hvad hedder tegnet, der består af et punktum over et komma?|Semikolon
+Hvad hedder de to prikker, der viser, at to vokaler skal udtales hver for sig, som i 'naïve'?|Trema
+Hvad hedder det tegn, der bl.a. kan markere, at bogstaver er udeladt, som i 'ta'r'?|Apostrof
+Hvilken undervisningsminister stod bag retskrivningsreformen i 1948?|Hartvig Frisch
+Hvilket selskab udgav Ordbog over det danske Sprog (ODS)?|Det Danske Sprog- og Litteraturselskab
+Hvilken islandsk høvding og forfatter fra 1200-tallet har skrevet den Edda, der er opkaldt efter ham?|Snorri Sturluson
+Hvad kaldes skjaldedigtningens poetiske omskrivninger, hvor fx et skib kaldes noget med hav og hest?|Kenninger
+Hvilket sprog talte man i Romerriget, og hvorfra stammer de romanske sprog?|Latin
+Hvad kaldes den form for fransk, der blev brugt ved hoffet og domstolene i England efter normannernes erobring?|Anglonormannisk (normannisk fransk)
+Hvilken florentinsk digter skrev 'Den guddommelige komedie' på folkesproget i stedet for latin?|Dante Alighieri
+Hvad kaldes den engelske bibeloversættelse fra 1611, opkaldt efter en konge?|King James-bibelen
+Hvilken institution, oprettet af kardinal Richelieu i 1635, vogter over det franske sprog?|Académie française
+Hvad kaldes fejlen, når man skriver et sammensat ord med mellemrum?|Særskrivning
+Hvad kaldes forkortelser som DR og DSB, der er dannet af begyndelsesbogstaver?|Initialord
+Hvad kaldes det sprog, der på sit eget sprog hedder magyar?|Ungarsk
+Hvilket sydslavisk sprog hedder på sit eget sprog 'hrvatski'?|Kroatisk
+Hvilket gammelt indisk sprog er de ældste skrifter i theravada-buddhismen knyttet til?|Pali
+Hvad kaldes det naturlige sprog med hænder og mimik, som forkortes DTS?|Dansk tegnsprog
+Hvad kaldes det, når en hørehæmmet aflæser en andens tale ud fra læbernes bevægelser?|Mundaflæsning
+Hvilket nødsignal skrives i morse med tre prikker, tre streger og tre prikker?|SOS
+Hvad hedder det system, hvor bogstaver staves Alfa, Bravo, Charlie?|NATO-alfabetet
+Hvad kalder sprogforskere det, når 'automobil' bliver til det kortere 'bil'?|Klipning (afkortning)
+Hvad kaldes et ord, et sprog har hentet fra et andet sprog og optaget i sit eget?|Låneord
+Hvad kaldes en ordforbindelse med overflødig gentagelse af betydningen, som 'en rund cirkel'?|Pleonasme
+Hvilken stilfigur med strukturen a-b-b-a er opkaldt efter det græske bogstav chi?|Kiasme
+Hvad kaldes et lyrisk digt på 14 linjer med rim, som Shakespeare skrev mange af?|Sonet
+Hvilken digtform på fem linjer, ofte humoristisk, deler navn med en irsk by?|Limerick
+Hvad kaldes det, når et ords betydning med tiden bliver mere positiv?|Ameliorisering (betydningsforbedring)
 Vores bogstav Å blev officielt indført ved en retskrivningsreform. I hvilket år?|1948
 Før 1948 skrev man navneord på en særlig måde i dansk, som man stadig gør på tysk. Hvordan?|Med stort begyndelsesbogstav
 En dansk sprogforsker har lagt navn til loven, der forklarer undtagelserne i den germanske lydforskydning. Hvad hed han til efternavn?|Verner

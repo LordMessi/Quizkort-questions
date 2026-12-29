@@ -22,7 +22,7 @@
    "file": "questions/seks/historie.txt",
    "count": 1196,
    "sha256": "b6c519cda463757db7e45ed265e3d445cabed8fa0a91755628b3dfe97d23d0ac",
-   "updated": "2026-12-29T14:10:19Z"
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "seks",
@@ -30,7 +30,7 @@
    "file": "questions/seks/kunst-og-litteratur.txt",
    "count": 2395,
    "sha256": "436ce75b8629c888e9b02f20c8ee4d0caaf5866c2762862489a0e989333f2e79",
-   "updated": "2026-12-29T14:06:10Z"
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "seks",
@@ -86,7 +86,7 @@
    "file": "questions/fire/historie.txt",
    "count": 1021,
    "sha256": "504fc78f4f73ffea6e59a24436f1eb5418720bbecced46a84e27cb55d65d7bf9",
-   "updated": "2026-12-29T14:10:19Z"
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "fire",
@@ -102,7 +102,7 @@
    "file": "questions/fire/litteratur.txt",
    "count": 1131,
    "sha256": "dfe32408aba6896dbdd814e2e2cd33ffd92b4d194e3a56d58f735566f6dea7f3",
-   "updated": "2026-12-29T14:06:10Z"
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "fire",
@@ -150,15 +150,15 @@
    "file": "questions/fire/politik.txt",
    "count": 1120,
    "sha256": "d4f2fd779560091a57f0b5a2a4981dc7df975dd8690a47464fdc48b344b8f4a0",
-   "updated": "2026-12-29T14:10:19Z"
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "fire",
    "category": "Samfund",
    "file": "questions/fire/samfund.txt",
-   "count": 972,
-   "sha256": "40029b6e0ce6197cedf7d5a4ebc9f84b708c60ff741adcc34100088ca15908d0",
-   "updated": "2026-12-29T14:10:19Z"
+   "count": 1073,
+   "sha256": "23ccd18f93d070f788df9eca342b257613851e65911414b8b8770c9646dabaf8",
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "fire",
@@ -180,9 +180,9 @@
    "game": "fire",
    "category": "Sprog",
    "file": "questions/fire/sprog.txt",
-   "count": 988,
-   "sha256": "6261f448a4daaedbe1af2e411fc07933fe619710b655aa186121c7beb17dce93",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 1040,
+   "sha256": "61ac95c17c729e26b808bfca0dd4e72175d94c7f95e9095670887b7f997deff5",
+   "updated": "2026-12-29T14:16:55Z"
   },
   {
    "game": "fire",
@@ -196,9 +196,9 @@
    "game": "fire",
    "category": "Traditioner",
    "file": "questions/fire/traditioner.txt",
-   "count": 995,
-   "sha256": "a68378280179c86c674e4c4de40b5e77552207bc2d5b31a382f14d9b1a06d315",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 1034,
+   "sha256": "18398b9e74cbc5ffbc0a6adaca7f15a00d8bfbd2e9fe3243df4c71c49155c0be",
+   "updated": "2026-12-29T14:17:17Z"
   },
   {
    "game": "fire",
