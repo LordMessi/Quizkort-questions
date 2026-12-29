@@ -74,16 +74,12 @@ Hvilken kendt advokat forsvarede læreren John Scopes i 1925?|Clarence Darrow
 Hvilken tysk indvandrer blev henrettet for bortførelsen af Lindbergh-barnet?|Bruno Hauptmann
 Hvilken nazitopfigur tog gift få timer før sin planlagte henrettelse i 1946?|Hermann Göring
 Hvilken britisk dommer var formand for domstolen, der dømte nazitopfolkene efter krigen?|Geoffrey Lawrence
-Hvilken serbisk eks-præsident døde i 2006 i varetægt i Haag, før der faldt dom?|Slobodan Milošević
 Hvilken bosnisk-serbisk general blev i 2017 dømt for blandt andet folkedrab i Srebrenica?|Ratko Mladić
 Hvilket år fandt indbruddet i Watergate-bygningen sted?|1972
-Hvilken amerikansk højesteretsdom fra 1954 forbød raceadskillelse i offentlige skoler?|Brown v. Board of Education
-Hvilken amerikansk højesteretsdom gav i 1973 ret til abort, men blev omstødt i 2022?|Roe v. Wade
 Hvilken dom fra 1966 er grunden til, at amerikansk politi oplæser den anholdtes rettigheder?|Miranda v. Arizona
 Hvilken tidligere stjerne i amerikansk fodbold blev i 1995 frikendt for drabet på sin ekskone?|O.J. Simpson
 Hvilken amerikansk dom fra 1857 fastslog, at sorte slaver og deres efterkommere ikke var borgere?|Dred Scott-dommen
 Hvilken dom fra 1803 slog fast, at USA's højesteret kan tilsidesætte forfatningsstridige love?|Marbury v. Madison
-Hvem blev i 1981 USA's første kvindelige højesteretsdommer?|Sandra Day O'Connor
 Hvilken amerikansk højesteretsdommer blev et popikon med tilnavnet "Notorious RBG"?|Ruth Bader Ginsburg
 Hvad kaldes den amerikanske jury, der afgør, om der er grundlag for at rejse tiltale?|Grand jury
 Hvilken latinsk vending betegner, at tvivlen skal komme den anklagede til gode?|In dubio pro reo
@@ -263,7 +259,6 @@ Hvem blev grebet med krudttønderne under det engelske parlament i 1605?|Guy Faw
 Hvilken engelsk konge blev dømt for højforræderi og halshugget i 1649?|Karl 1.
 I hvilken by i Massachusetts fandt de berygtede hekseprocesser sted i 1692?|Salem
 Hvilket forlag blev i 1960 frikendt for usædelighed efter at have udgivet "Lady Chatterleys elsker"?|Penguin Books
-Hvilket ægtepar blev henrettet i USA i 1953 for atomspionage?|Julius og Ethel Rosenberg
 Hvilken kvinde blev i 1917 henrettet i Frankrig som spion?|Mata Hari
 Hvilken australsk bandit i hjemmelavet rustning blev hængt i Melbourne i 1880?|Ned Kelly
 Hvad hedder den danske statslige portal, hvor man kan slå gældende love op?|Retsinformation
@@ -489,7 +484,6 @@ Hvad kaldes den faste artikel, der udtrykker avisens egen holdning?|Lederen
 Hvilken dansk lov fra 1991 fastlægger blandt andet reglerne om Pressenævnet og god presseskik?|Medieansvarsloven
 Hvem udgav i 1600-tallet "Den Danske Mercurius", en månedlig avis skrevet på vers?|Anders Bording
 I hvilken tysk by trykte Gutenberg sin berømte bibel?|Mainz
-Hvem lækkede i 1971 de såkaldte Pentagon Papers til pressen?|Daniel Ellsberg
 Hvilken livlæge og reelle magthaver indførte i 1770 trykkefrihed i Danmark?|Struensee
 Hvilken forkortelse har Sveriges public service-tv?|SVT (Sveriges Television)
 Hvilken forkortelse har Norges public service-station for radio og tv?|NRK
@@ -760,7 +754,6 @@ Hvilken bar i New York blev i 1969 udgangspunktet for opstanden, der regnes som 
 Hvilken amerikansk forfatter udgav i 1963 "The Feminine Mystique", der satte gang i anden bølge-feminismen?|Betty Friedan
 Hvilken argentinsk gruppe af mødre demonstrerede på en plads mod de forsvundne under militærdiktaturet?|Mødrene fra Plaza de Mayo
 Hvad hed de baltiske landes menneskekæde i 1989 fra Tallinn til Vilnius?|Den Baltiske Vej
-Hvilken diktator sagde chilenerne nej til at give en ny periode ved en folkeafstemning i 1988?|Augusto Pinochet
 Hvilken liberiansk kvinde ledede kvindernes fredsbevægelse mod borgerkrigen og fik Nobels fredspris i 2011?|Leymah Gbowee
 Hvad kaldes politisk pres ved at nægte at købe en virksomheds varer, opkaldt efter en irsk godsforvalter?|Boykot
 I hvilket land arbejder bevægelsen MST for jordløse landarbejdere?|Brasilien

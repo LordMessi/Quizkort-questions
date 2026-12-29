@@ -312,13 +312,10 @@ Hvad var kodenavnet for Tysklands angreb på Sovjetunionen i 1941?|Operation Bar
 Ved hvilken by blev den tyske 6. armé omringet og overgav sig i 1943?|Stalingrad
 På hvilken fransk kyst gik de allierede i land på D-dagen?|Normandiet
 Ved hvilken retssag blev nazitoppen dømt efter krigen?|Nürnbergprocessen
-Hvem udråbte Folkerepublikken Kina i 1949?|Mao Zedong
 Hvad hed den indiske leder, der gik saltmarchen i 1930?|Mahatma Gandhi
-Hvad hed den egyptiske præsident, der nationaliserede Suezkanalen i 1956?|Gamal Abdel Nasser
 I hvilket land blev oprøret i 1956 slået ned af sovjetiske tanks under Imre Nagys regering?|Ungarn
 Hvad kaldes reformperioden i Tjekkoslovakiet i 1968, som blev knust af Warszawapagten?|Foråret i Prag
 Hvad kaldes skandalen, der fik Richard Nixon til at gå af i 1974?|Watergate
-Hvad hed Irans sidste shah, der måtte forlade landet i 1979?|Mohammad Reza Pahlavi
 Hvilken polsk fagforening opstod på værftet i Gdansk i 1980?|Solidaritet
 Hvem blev Sydafrikas første sorte præsident i 1994?|Nelson Mandela
 Hvilken gammel by blev begravet i aske, da Vesuv gik i udbrud i år 79?|Pompeji
@@ -896,7 +893,6 @@ Hvilken valakisk fyrste fra 1400-tallet, kendt for at spidde sine fjender, har l
 På hvilken kongres i 1878 fik Serbien og Rumænien anerkendt deres selvstændighed?|Berlinkongressen
 Hvilken ukrainsk kosakhøvding rejste sig i 1648 mod det polske styre?|Bogdan Khmelnytskij
 Hvilket kinesisk dynasti fulgte efter Qin og gav navn til landets største folkegruppe?|Han-dynastiet
-Hvem udråbte Indonesiens uafhængighed i august 1945 og blev landets første præsident?|Sukarno
 Den første blivende engelske koloni i Nordamerika blev grundlagt i Virginia i 1607. Hvad hed bosættelsen?|Jamestown
 Hvilken kvæker grundlagde i 1680'erne den koloni, hvor Philadelphia blev anlagt?|William Penn
 Nederlænderne grundlagde en by på Manhattans sydspids, som englænderne overtog i 1664. Hvad hed den?|Ny Amsterdam
@@ -979,7 +975,6 @@ Hvilket folk grundlagde Kinas sidste kejserdynasti, Qing, i 1644?|Manchuerne
 Hvilken traktat afsluttede den første opiumskrig i 1842?|Nankingtraktaten
 Hong Xiuquan, der mente, at han var Jesu lillebror, ledte et enormt oprør. Hvad kaldes det?|Taipingoprøret
 Hvilken enkekejserinde styrede reelt Kina i slutningen af 1800-tallet?|Cixi
-Hvilken kinesisk læge og revolutionær blev republikkens første midlertidige præsident i 1912?|Sun Yat-sen
 Hvad hed det nationalistiske parti, som Chiang Kai-shek ledte?|Kuomintang
 Hvad kaldes de kinesiske kommunisters tilbagetog på tusindvis af kilometer i 1934-35?|Den Lange March
 Hvad hed Maos kampagne fra 1966, hvor rødgardister angreb "det gamle"?|Kulturrevolutionen
@@ -1012,7 +1007,6 @@ Hvilken strenge mogulkejser genindførte i 1679 skatten på ikke-muslimer?|Auran
 Robert Clive sejrede i 1757 i et slag, der åbnede Bengalen for briterne. Hvilket?|Slaget ved Plassey
 Indiske soldaters oprør i 1857 udløstes blandt andet af rygter om fedt på patronerne. Hvad kaldte man disse soldater?|Sepoyer
 I hvilken by skød britiske soldater i 1919 ind i en ubevæbnet folkemængde i haven Jallianwala Bagh?|Amritsar
-Hvem blev Pakistans første generalguvernør og kaldes "den store leder"?|Muhammad Ali Jinnah
 Hvilken indisk premierminister blev myrdet af sine sikhlivvagter i 1984?|Indira Gandhi
 Hvad hed den danske handelsstation på Indiens sydøstkyst, der blev oprettet i 1620?|Trankebar
 Ved hvilken befæstet dal led franskmændene i 1954 et afgørende nederlag?|Dien Bien Phu
@@ -1044,8 +1038,6 @@ Hvilket folk i Tysk Sydvestafrika blev sammen med namaerne udsat for folkedrab f
 Hvilken algerisk bevægelse ledte krigen mod Frankrig fra 1954 til 1962?|FLN (Den Nationale Befrielsesfront)
 Hvilket land, tidligere Guldkysten, blev i 1957 uafhængigt under Kwame Nkrumah?|Ghana
 Hvad kaldte man det væbnede oprør mod briterne i Kenya i 1950'erne?|Mau Mau
-Hvem blev Kenyas første præsident?|Jomo Kenyatta
-Hvem var Congos første premierminister, der blev myrdet i 1961?|Patrice Lumumba
 Republikken Biafra blev udråbt i 1967 og udløste en blodig borgerkrig. Hvilket land ville den løsrive sig fra?|Nigeria
 Hvilken ugandisk diktator udviste i 1972 landets asiatiske befolkning?|Idi Amin
 I hvilken sydafrikansk bydel blev skoleelever skudt under protester i juni 1976?|Soweto
@@ -1089,7 +1081,6 @@ Hitler forsøgte i november 1923 at tage magten ved et kup. I hvilken by skete d
 Hvilken amerikansk plan fra 1924 omlagde Tysklands betaling af krigsskadeerstatningerne?|Dawes-planen
 I hvilken schweizisk by indgik man i 1925 aftaler, der garanterede Tysklands vestgrænse?|Locarno
 En pagt fra 1928, der fordømte krig som politisk middel, bærer en amerikansk og en fransk udenrigsministers navne. Hvilken?|Briand-Kellogg-pagten
-Den polske leder, der slog Den Røde Hær tilbage ved Warszawa i 1920, tog magten ved et kup i 1926. Hvem var han?|Józef Piłsudski
 Hvilken aftale fra 1929 mellem Italien og paven gjorde Vatikanstaten selvstændig?|Lateranaftalen
 Under hvilket navn kendes Franklin D. Roosevelts reformprogram mod den økonomiske krise i 1930'erne?|New Deal
 Kinesiske kommunister slap i 1934-35 ud af en omringning ved en strabadserende vandring. Hvad kaldes den?|Den Lange March
@@ -1137,13 +1128,11 @@ Hvad hed den jugoslaviske partisanleder, der siden styrede landet til 1980?|Josi
 Hvilken by led en tysk belejring i næsten 900 dage fra 1941 til 1944?|Leningrad (Sankt Petersborg)
 Hvad var kodenavnet for den store sovjetiske offensiv i 1944, der knuste den tyske Armégruppe Midte?|Operation Bagration
 Hvilken tysk ørkengeneral blev i 1944 tvunget til at tage gift, mistænkt for at kende til attentatet?|Erwin Rommel
-Hvad kaldes det amerikanske program, der fra 1941 lod allierede få våben uden at betale kontant?|Lend-lease (låne- og lejeloven)
 I 1943 afslørede tyskerne massegrave med polske officerer, myrdet af sovjetisk politi. Hvad hedder skoven?|Katyn
 Hvem var den italienske diktators elskerinde, der blev henrettet sammen med ham i 1945?|Clara Petacci
 Hvilken amerikansk præsident gav navn til doktrinen fra 1947 om at støtte lande truet af kommunisme?|Harry S. Truman
 Hvilken amerikansk udenrigsminister lagde navn til det store hjælpeprogram til Europas genopbygning?|George C. Marshall
 Ved hvilken breddegrad var Korea delt, da krigen brød ud i 1950?|Den 38. breddegrad
-Hvilken amerikansk general blev afskediget som øverstbefalende i Koreakrigen i 1951?|Douglas MacArthur
 Hvilket amerikansk spionfly blev skudt ned over Sovjet i 1960 med piloten Gary Powers?|U-2
 Hvad hed den amerikanske overgang i Berlin mellem øst og vest, hvor kampvogne stod over for hinanden i 1961?|Checkpoint Charlie
 Hvilken Vietnam-bugt gav i 1964 USA anledning til at trappe krigen op efter påståede angreb på flådefartøjer?|Tonkinbugten
@@ -1153,7 +1142,6 @@ Hvad kaldes den vesttyske afspændingspolitik over for Østblokken omkring 1970?
 I hvilken by blev slutakten om sikkerhed og samarbejde i Europa underskrevet i 1975?|Helsingfors (Helsinki)
 Hvilken østtysk spionafsløring i 1974 fik Willy Brandt til at gå af?|Guillaume-sagen (Günter Guillaume)
 Hvilket land invaderede Sovjetunionen i december 1979, hvorefter mange lande boykottede OL i Moskva?|Afghanistan
-Hvem var Sovjetunionens leder fra 1964 til 1982?|Leonid Bresjnev
 Hvilket øgenavn fik Reagans rumbaserede missilforsvar, officielt kaldet SDI?|Star Wars (Stjernekrigsprogrammet)
 Hvad betyder ordet 'perestrojka', som Gorbatjov gjorde kendt?|Omstrukturering (omorganisering)
 Hvem efterfulgte Erich Honecker som Østtysklands partileder i oktober 1989?|Egon Krenz
@@ -1171,11 +1159,11 @@ Hvilken sovjetisk forfatter af 'Gulag-øhavet' blev udvist af sit land i 1974?|A
 Hvad kaldes den britiske premierminister Harold Macmillans tale i Sydafrika i 1960 om kontinentets nye strømninger?|'Wind of change'-talen
 Hvilke aftaler fra 1962 afsluttede Algierkrigen?|Evian-aftalerne
 Hvilken kenyansk uafhængighedsleder blev landets første premierminister og siden præsident?|Jomo Kenyatta
+Hvad hed Congos første premierminister, der blev henrettet i 1961?|Patrice Lumumba
 Hvilken region forsøgte i 1967 at løsrive sig fra Nigeria og førte til en blodig borgerkrig?|Biafra
 I hvilken indonesisk by mødtes asiatiske og afrikanske lande til konference i 1955?|Bandung
 Soldater med blomster i geværløbene væltede i 1974 Portugals diktatur. Hvad kaldes omvæltningen?|Nellikerevolutionen
 I hvilken by blev ni sorte elever i 1957 eskorteret ind i en skole af føderale tropper?|Little Rock
-Hvem blev den første sorte dommer i USA's højesteret, udnævnt i 1967?|Thurgood Marshall
 I hvilken by holdt Martin Luther King 'I have a dream'-talen?|Washington D.C.
 I hvilken by blev Martin Luther King myrdet i 1968?|Memphis
 I hvilken sydafrikansk township skød politiet i 1960 mod demonstranter og dræbte 69 mennesker?|Sharpeville

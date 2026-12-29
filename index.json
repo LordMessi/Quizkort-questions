@@ -20,9 +20,9 @@
    "game": "seks",
    "category": "Historie",
    "file": "questions/seks/historie.txt",
-   "count": 1208,
-   "sha256": "c087bd2e55c573ed577555bcd42ce33b6113674aaf1baa98f6b5ced0d458d34b",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 1196,
+   "sha256": "b6c519cda463757db7e45ed265e3d445cabed8fa0a91755628b3dfe97d23d0ac",
+   "updated": "2026-12-29T14:10:19Z"
   },
   {
    "game": "seks",
@@ -53,8 +53,8 @@
    "category": "Design og mode",
    "file": "questions/fire/design-og-mode.txt",
    "count": 1123,
-   "sha256": "b27ca281899cc4fa4a24207249a586c914d990a29b5058a41ed9da1ef3b28daa",
-   "updated": "2026-12-29T14:06:10Z"
+   "sha256": "32abb680b1c5bc67f20ae583fc0e760c42ea9fbaf351c17267da4a210a193e48",
+   "updated": "2026-12-29T14:10:19Z"
   },
   {
    "game": "fire",
@@ -84,9 +84,9 @@
    "game": "fire",
    "category": "Historie",
    "file": "questions/fire/historie.txt",
-   "count": 1033,
-   "sha256": "7e10942d2b444beefc57a6c5b089810b457fba383c0b69159b391b2982cedfdc",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 1021,
+   "sha256": "504fc78f4f73ffea6e59a24436f1eb5418720bbecced46a84e27cb55d65d7bf9",
+   "updated": "2026-12-29T14:10:19Z"
   },
   {
    "game": "fire",
@@ -148,17 +148,17 @@
    "game": "fire",
    "category": "Politik",
    "file": "questions/fire/politik.txt",
-   "count": 901,
-   "sha256": "4bbc9cc4c9e252fe27ffbaf517826018a3a4f88f52e15dd925b5a14e53de0bc6",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 1120,
+   "sha256": "d4f2fd779560091a57f0b5a2a4981dc7df975dd8690a47464fdc48b344b8f4a0",
+   "updated": "2026-12-29T14:10:19Z"
   },
   {
    "game": "fire",
    "category": "Samfund",
    "file": "questions/fire/samfund.txt",
-   "count": 979,
-   "sha256": "e45741400effa39ae941c3d5274809b433c940f1ef337fb7174956fc4d6cdccd",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 972,
+   "sha256": "40029b6e0ce6197cedf7d5a4ebc9f84b708c60ff741adcc34100088ca15908d0",
+   "updated": "2026-12-29T14:10:19Z"
   },
   {
    "game": "fire",
