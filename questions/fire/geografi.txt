@@ -3830,3 +3830,1315 @@ Hvilken hovedø i Cookøerne i det sydlige Stillehav har byen Avarua?|Rarotonga
 Hvilken ø nord for Vanua Levu i Fiji er kendt for sine regnskove og vandfald?|Taveuni
 Hvilket atol i Tuvalu har hovedstaden Vaiaku, ligger i det centrale Stillehav og er landets største atol?|Funafuti
 Hvilket atol i Marshalløerne vest for Majuro er kendt for sit missilforsvar?|Kwajalein
+Hvilken by er hovedstad i New Jersey i USA - den delstat mellem New York og Pennsylvania, der ligger ved Delawarefloden?|Trenton
+Hvilken by er hovedstad i Pennsylvania i USA - den østlige delstat ved Appalacherne, der grænser til New York og Maryland?|Harrisburg
+Hvilken by er hovedstad i Indiana i USA - den midtvestlige delstat mellem Ohio og Illinois, ved Wabashfloden?|Indianapolis
+Hvilken by er hovedstad i Michigan i USA - den midtvestlige delstat delt af Lake Michigan og Lake Huron, med øen Isle Royale?|Lansing
+Hvilken by er hovedstad i Wisconsin i USA - den midtvestlige delstat ved Lake Michigan, der grænser til Minnesota og Illinois?|Madison
+Hvilken by er hovedstad i Minnesota i USA - den nordlige midtvestlige delstat ved Mississippifloden, der grænser til Canada og Iowa?|Saint Paul
+Hvilken by er hovedstad i Iowa i USA - den midtvestlige delstat på sletterne mellem Minnesota og Missouri?|Des Moines
+Hvilken by er hovedstad i North Dakota i USA - den nordlige slette-delstat ved Missouri, der grænser til Canada og South Dakota?|Bismarck
+Hvilken by er hovedstad i South Dakota i USA - den nordlige slette-delstat ved Missouri, der grænser til Montana og Nebraska?|Pierre
+Hvilken by er hovedstad i Montana i USA - den nordvestlige bjerg-delstat ved Rocky Mountains, der grænser til Canada og Idaho?|Helena
+Hvilken by er hovedstad i Idaho i USA - den nordvestlige delstat mellem Montana og Oregon, ved Snake River?|Boise
+Hvilken by er hovedstad i Wyoming i USA - den vestlige delstat i Rocky Mountains, der grænser til South Dakota og Colorado?|Cheyenne
+Hvilken by er hovedstad i Utah i USA - den vestlige delstat ved Store Saltsø, der grænser til Nevada og Colorado?|Salt Lake City
+Hvilken by er hovedstad i New Mexico i USA - den sydvestlige delstat ved Rio Grande, der grænser til Texas og Arizona?|Santa Fe
+Hvilken by er hovedstad i Nevada i USA - den vestlige ørken-delstat mellem Californien og Utah, ved Sierra Nevada?|Carson City
+Hvilken by er hovedstad i Washington i USA - den nordvestlige vestkyst-delstat mellem Canada og Oregon, ved Puget Sound?|Olympia
+Hvilken by er hovedstad i Alaska i USA - den nordligste delstat ved Alaska Range, med kyst mod Stillehavet og Beringhavet?|Juneau
+Hvilken by er hovedstad i Arkansas i USA - den sydlige delstat mellem Oklahoma og Tennessee, ved Arkansasfloden?|Little Rock
+Hvilken by er hovedstad i Kentucky i USA - den østlige delstat mellem Ohiofloden og Tennessee, i Appalacherne?|Frankfort
+Hvilken by er hovedstad i North Carolina i USA - den sydøstlige delstat ved Atlanterhavet, der grænser til Virginia og Georgia?|Raleigh
+Hvilken by er hovedstad i Saskatchewan i Canada - den centrale slette-provins mellem Alberta og Manitoba, på Prairierne?|Regina
+Hvilken by er hovedstad i New Brunswick i Canada - den østlige provins mellem Nova Scotia og Maine, ved St. John-floden?|Fredericton
+Hvilken by er hovedstad i Prince Edward Island i Canada - den østlige ø-provins i Gulf of St. Lawrence, mellem Nova Scotia og New Brunswick?|Charlottetown
+Hvilken by er hovedstad i Newfoundland and Labrador i Canada - den østligste provins med øen Newfoundland og Labrador-halvøen?|St. John's
+Hvilken by er hovedstad i Northwest Territories i Canada - det nordlige territorium mellem Yukon og Nunavut, ved Great Slave Lake?|Yellowknife
+Hvilken by er hovedstad i Yukon i Canada - det nordvestlige territorium ved Yukonfloden, der grænser til Alaska?|Whitehorse
+Hvilken by er hovedstad i Nunavut i Canada - det nordøstlige territorium i Arktis, på Baffin Island?|Iqaluit
+Hvilken by er hovedstad i Thüringen i Tyskland - den centrale delstat mellem Sachsen og Hessen, i Thüringer Skov?|Erfurt
+Hvilken by er hovedstad i Brandenburg i Tyskland - den nordøstlige delstat omkring Berlin, der grænser til Polen og Sachsen?|Potsdam
+Hvilken by er hovedstad i Hessen i Tyskland - den vestcentrale delstat ved Rhinen, der grænser til Nordrhein-Westfalen og Bayern?|Wiesbaden
+Hvilken by er hovedstad i Rheinland-Pfalz i Tyskland - den vestlige delstat ved Rhinen, der grænser til Frankrig og Luxembourg?|Mainz
+Hvilken by er hovedstad i Saarland i Tyskland - den sydvestlige delstat ved Saar, der grænser til Frankrig og Luxembourg?|Saarbrücken
+Hvilken by er hovedstad i Sachsen-Anhalt i Tyskland - den østcentrale delstat ved Elben, der grænser til Niedersachsen og Sachsen?|Magdeburg
+Hvilken by er hovedstad i Schleswig-Holstein i Tyskland - den nordlige delstat mellem Nordsøen og Østersøen, der grænser til Danmark?|Kiel
+Hvilken by er hovedstad i Kanton Vaud i Schweiz - det vestlige kanton ved Genèvesøen, der grænser til Fribourg og Valais?|Lausanne
+Hvilken by er hovedstad i det vestlige kanton i Schweiz ved Jura og Genèvesøen, der grænser til Frankrig og Bern?|Neuchâtel
+Hvilken by er hovedstad i Kanton Obwalden i Schweiz - det centrale kanton ved Sarnersøen, der grænser til Nidwalden og Uri?|Sarnen
+Hvilken by er hovedstad i Kanton Uri i Schweiz - det centrale kanton ved Urnersøen, der grænser til Italien og Schwyz?|Altdorf
+Hvilken by er hovedstad i Kanton Aargau i Schweiz - det nordvestlige kanton ved Aare, der grænser til Zürich og Solothurn?|Aarau
+Hvilken by er hovedstad i Kanton Valais i Schweiz - det sydvestlige kanton ved Rhone og Alperne, der grænser til Italien og Vaud?|Sion
+Hvilken by er hovedstad i Kanton Graubünden i Schweiz - det østlige kanton ved Alperne, der grænser til Italien og Østrig?|Chur
+Hvilken by er hovedstad i Kanton Ticino i Schweiz - det sydlige kanton ved Maggia, der grænser til Italien og Uri?|Bellinzona
+Hvilken by er hovedstad i Kanton Appenzell Ausserrhoden i Schweiz - det østlige kanton i Appenzeller Alperne, der grænser til St. Gallen og Thurgau?|Herisau
+Hvilken by er hovedstad i Liechtenstein i Liechtenstein - det lille land mellem Schweiz og Østrig, ved Rhinen?|Vaduz
+Hvilken by er hovedstad i Vorarlberg i Østrig - det vestligste forbundsland ved Bodensee, der grænser til Schweiz og Liechtenstein?|Bregenz
+Hvilken by er hovedstad i Kärnten i Østrig - den sydlige delstat ved Wörthersee, der grænser til Slovenien og Italien?|Klagenfurt
+Hvilken by er hovedstad i Niederösterreich i Østrig - den nordøstlige delstat omkring Wien, der grænser til Slovakiet og Tjekkiet?|St. Pölten
+Hvilken by er hovedstad i Burgenland i Østrig - det østligste forbundsland ved Neusiedlersøen, der grænser til Ungarn og Slovakiet?|Eisenstadt
+Hvilken by er hovedstad i Sydtyrol i Italien - den nordlige provins ved Eisack og Alperne, der grænser til Østrig og Schweiz?|Bolzano
+Hvilken by er hovedstad i Basilicata i Italien - den sydlige region ved Bradano, der grænser til Apulien og Calabrien?|Potenza
+Hvilken by er hovedstad i Calabrien i Italien - den sydlige region ved Tyrrhenerhavet, der grænser til Basilicata og Sicilien?|Catanzaro
+Hvilken by er hovedstad i Molise i Italien - den centrale region ved Biferno, der grænser til Abruzzo og Apulien?|Campobasso
+Hvilken by er hovedstad i Abruzzo i Italien - den centrale region ved Aterno, der grænser til Marche og Lazio?|L'Aquila
+Hvilken by er hovedstad i De Baleariske Øer i Spanien - ø-gruppen i Middelhavet mellem Spanien og Algeriet, med Mallorca som største ø?|Palma de Mallorca
+Hvilken by er hovedstad i Det Baskiske Land i Spanien - den nordlige autonomi-region ved Cantabriske Hav, der grænser til Navarra og La Rioja?|Vitoria-Gasteiz
+Hvilken by er hovedstad i La Rioja i Spanien - den nordlige autonomi-region ved Ebro, der grænser til Navarra og Castilla y León?|Logroño
+Hvilken by er hovedstad i Galicien i Spanien - den nordvestlige autonomi-region ved Atlanterhavet, der grænser til Portugal og Asturien?|Santiago de Compostela
+Hvilken by er hovedstad i Extremadura i Spanien - den vestlige autonomi-region ved Guadiana, der grænser til Portugal og Andalusien?|Mérida
+Hvilken by er hovedstad i Navarra i Spanien - den nordlige autonomi-region ved Arga, der grænser til Baskerlandet og Frankrig?|Pamplona
+Hvilken by er hovedstad i Bretagne i Frankrig - den nordvestlige halvø-region ved Atlanterhavet, der grænser til Normandiet og Pays de la Loire?|Rennes
+Hvilken by er hovedby i Isère-afdelingen i Frankrig - den østlige afdeling ved Isère og Alperne, der grænser til Schweiz og Italien?|Grenoble
+Hvilken by er hovedby i Puy-de-Dôme-afdelingen i Frankrig - den centrale afdeling i Massif Central, der grænser til Allier mod øst og Cantal mod syd?|Clermont-Ferrand
+Hvilken by er hovedstad i Korsika i Frankrig - ø-regionen i Middelhavet mellem Frankrig og Italien, med Korsika som ø?|Ajaccio
+Hvilken by er hovedstad i Normandie i Frankrig - den nordvestlige region ved Seine, der grænser til Bretagne og Île-de-France?|Rouen
+Hvilken by er hovedstad i Podlasie i Polen - den nordøstlige voivodskab ved Narew, der grænser til Belarus og Litauen?|Białystok
+Hvilken by er hovedstad i Warmia-Masuria i Polen - den nordøstlige voivodskab ved Łyna, der grænser til Masovien og Preussen?|Olsztyn
+Hvilken by er hovedstad i Subcarpathia i Polen - den sydøstlige voivodskab ved Wisłok, der grænser til Slovakiet og Ukraine?|Rzeszów
+Hvilken by er hovedstad i Lubusz i Polen - den vestlige voivodskab ved Oder, der grænser til Tyskland og Greater Poland?|Zielona Góra
+Hvilken by er hovedstad i Prag i Tjekkiet - den nordlige hovedstad ved Vltava, der grænser til Central Bohemia og Tyskland?|Praha
+Hvilken by er hovedstad i South Moravia i Tjekkiet - den sydøstlige region ved Svratka, der grænser til Østrig og Olomouc?|Brno
+Hvilken by er hovedstad i Moravian-Silesian i Tjekkiet - den østlige region ved Oder, der grænser til Slovakiet og Polen?|Ostrava
+Hvilken by er hovedstad i South Bohemia i Tjekkiet - den sydlige region ved Vltava, der grænser til Østrig og Plzeň?|České Budějovice
+Hvilken by er hovedstad i Gelderland i Nederlandene - den østlige provins ved Rhinen, der grænser til Overijssel og North Brabant?|Arnhem
+Hvilken by er hovedstad i South Holland i Nederlandene - den vestlige provins ved Nordsøen, der grænser til North Holland og Utrecht?|Den Haag
+Hvilken by er hovedstad i Overijssel i Nederlandene - den nordøstlige provins ved IJssel, der grænser til Drenthe og Gelderland?|Zwolle
+Hvilken by er hovedstad i Drenthe i Nederlandene - den nordlige provins mellem Groningen og Overijssel, ved Drents Diep?|Assen
+Hvilken by er hovedstad i North Holland i Nederlandene - den vestlige provins ved IJsselmeer, der grænser til South Holland og Flevoland?|Haarlem
+Hvilken by er hovedstad i Zeeland i Nederlandene - den sydvestlige provins ved Nordsøen, der grænser til South Holland og Belgien?|Middelburg
+Hvilken by er hovedstad i Friesland i Nederlandene - den nordlige provins ved IJsselmeer, der grænser til Groningen og Drenthe?|Leeuwarden
+Hvilken by er hovedstad i North Brabant i Nederlandene - den sydlige provins ved Dommel, der grænser til Limburg og Gelderland?|Eindhoven
+Hvilken by er hovedstad i Bryssel i Belgien - den centrale region mellem Flandern og Vallonien, ved Senne?|Bruxelles
+Hvilken by er hovedstad i Vlaams-Brabant i Belgien - den nordlige provins ved Dyle, der grænser til Antwerpen og Brussel?|Leuven
+Hvilken by er hovedstad i Limburg i Belgien - den østlige provins ved Maas, der grænser til Nederlandene og Liège?|Hasselt
+Hvilken by er hovedstad i Hainaut i Belgien - den vestlige provins ved Schelde, der grænser til Frankrig og West-Vlaanderen?|Mons
+Hvilken by er hovedstad i Luxembourg i Belgien - den sydøstlige provins ved Chiers, der grænser til Luxembourg og Frankrig?|Arlon
+Hvilken by er hovedstad i Troms og Finnmark i Norge - den nordlige region ved Ishavet, der grænser til Finnmark og Nordland?|Tromsø
+Hvilken by er hovedstad i Agder i Norge - den sydlige region ved Nordsøen, der grænser til Vestland og Rogaland?|Kristiansand
+Hvilken by er hovedstad i Innlandet i Norge - den indre region ved Mjøsa, der grænser til Trøndelag og Oslo?|Hamar
+Hvilken by er hovedstad i Rio Grande do Sul i Brasilien - den sydlige delstat ved Lagoa dos Patos, der grænser til Uruguay og Santa Catarina?|Porto Alegre
+Hvilken by er hovedstad i Minas Gerais i Brasilien - den sydøstlige delstat ved São Francisco, der grænser til Bahia og Espírito Santo?|Belo Horizonte
+Hvilken by er hovedstad i Amazonas i Brasilien - den nordvestlige delstat ved Amazonfloden, der grænser til Colombia og Peru?|Manaus
+Hvilken by er hovedstad i Goiás i Brasilien - den centrale delstat ved São Francisco, der grænser til Mato Grosso og Minas Gerais?|Goiânia
+Hvilken by er hovedstad i Paraná i Brasilien - den sydlige delstat ved Iguaçu, der grænser til Santa Catarina og São Paulo?|Curitiba
+Hvilken by er hovedstad i Alagoas i Brasilien - den nordøstlige kystdelstat ved Atlanterhavet, der grænser til Pernambuco og Sergipe?|Maceió
+Hvilken by er hovedstad i Rio Grande do Norte i Brasilien - den nordøstlige kystdelstat ved Atlanterhavet, der grænser til Paraíba og Ceará?|Natal
+Hvilken by er hovedstad i Paraíba i Brasilien - den nordøstlige kystdelstat ved Atlanterhavet, der grænser til Pernambuco og Ceará?|João Pessoa
+Hvilken by er hovedstad i Maranhão i Brasilien - den nordøstlige delstat ved Atlanterhavet, der grænser til Piauí og Pará?|São Luís
+Hvilken by er hovedstad i Piauí i Brasilien - den nordøstlige delstat ved Parnaíba, der grænser til Ceará og Maranhão?|Teresina
+Hvilken by er hovedstad i Mato Grosso i Brasilien - den centrale vestlige delstat ved São Lourenço, der grænser til Amazonas og Goiás?|Cuiabá
+Hvilken by er hovedstad i Rondônia i Brasilien - den nordvestlige delstat ved Madeira, der grænser til Amazonas og Bolivia?|Porto Velho
+Hvilken by er hovedstad i Acre i Brasilien - den vestlige delstat ved Acre-floden, der grænser til Bolivia og Peru?|Rio Branco
+Hvilken by er hovedstad i Amapá i Brasilien - den nordlige delstat ved Amazonfloden, der grænser til Pará og Fransk Guyana?|Macapá
+Hvilken by er hovedstad i Roraima i Brasilien - den nordlige delstat ved Rio Branco, der grænser til Venezuela og Guyana?|Boa Vista
+Hvilken by er hovedstad i Tocantins i Brasilien - den centrale delstat ved Tocantins, der grænser til Bahia og Goiás?|Palmas
+Hvilken by er hovedstad i Espírito Santo i Brasilien - den sydøstlige kystdelstat ved Atlanterhavet, der grænser til Bahia og Rio de Janeiro?|Vitória
+Hvilken by er hovedstad i Santa Catarina i Brasilien - den sydlige delstat ved Atlanterhavet, der grænser til Paraná og Rio Grande do Sul?|Florianópolis
+Hvilken by er hovedstad i Mato Grosso do Sul i Brasilien - den centrale vestlige delstat ved Paraná, der grænser til Paraguai og São Paulo?|Campo Grande
+Hvilken by er hovedstad i Mexico City i Mexico - den centrale hovedstad ved Mexico-bækkenet, der grænser til Hidalgo og Puebla?|Ciudad de México
+Hvilken by er hovedstad i Baja California i Mexico - den nordvestlige halvø-delstat, der grænser til USA mod nord og Baja California Sur mod syd?|Mexicali
+Hvilken by er hovedstad i Michoacán i Mexico - den vestlige delstat ved Pacific, der grænser til Jalisco og Guerrero?|Morelia
+Hvilken by er hovedstad i Sonora i Mexico - den nordvestlige delstat ved Pacific, der grænser til Arizona og Chihuahua?|Hermosillo
+Hvilken by er hovedstad i Coahuila i Mexico - den nordøstlige delstat ved Rio Grande, der grænser til Texas og Nuevo León?|Saltillo
+Hvilken by er hovedstad i Durango i Mexico - den nordlige delstat ved Durango, der grænser til Chihuahua og Coahuila?|Victoria de Durango
+Hvilken by er hovedstad i Chiapas i Mexico - den sydøstlige delstat ved Stillehavet, der grænser til Guatemala og Tabasco?|Tuxtla Gutiérrez
+Hvilken by er hovedstad i Tabasco i Mexico - den sydøstlige delstat ved Usumacinta, der grænser til Chiapas og Campeche?|Villahermosa
+Hvilken by er hovedstad i Yucatán i Mexico - den nordøstlige halvø-delstat ved Golfen af Mexico, der grænser til Campeche og Quintana Roo?|Mérida
+Hvilken by er hovedstad i Quintana Roo i Mexico - den østlige halvø-delstat ved Det Caribiske Hav, der grænser til Belize og Yucatán?|Chetumal
+Hvilken by er hovedstad i Oaxaca i Mexico - den sydlige delstat ved Pacific, der grænser til Puebla og Guerrero?|Oaxaca de Juárez
+Hvilken by er hovedstad i Tamaulipas i Mexico - den nordøstlige delstat ved Golfen af Mexico, der grænser til Texas og Nuevo León?|Ciudad Victoria
+Hvilken by er hovedstad i Nayarit i Mexico - den vestlige delstat ved Pacific, der grænser til Jalisco og Durango?|Tepic
+Hvilken by er hovedstad i Rajasthan i Indien - den nordvestlige delstat ved Thar, der grænser til Pakistan og Gujarat?|Jaipur
+Hvilken by er hovedstad i Madhya Pradesh i Indien - den centrale delstat ved Narmada, der grænser til Uttar Pradesh og Maharashtra?|Bhopal
+Hvilken by er hovedstad i Uttar Pradesh i Indien - den nordlige delstat ved Ganges, der grænser til Bihar og Nepal?|Lucknow
+Hvilken by er hovedstad i Bihar i Indien - den østlige delstat ved Ganges, der grænser til Nepal og Vestbengalen?|Patna
+Hvilken by er hovedstad i Assam i Indien - den nordøstlige delstat ved Brahmaputra, der grænser til Bhutan og Myanmar?|Guwahati
+Hvilken by er hovedstad i Odisha i Indien - den østlige delstat ved Bengalbugten, der grænser til Chhattisgarh og Vestbengalen?|Bhubaneswar
+Hvilken by er hovedstad i Chhattisgarh i Indien - den centrale delstat ved Indravati, der grænser til Madhya Pradesh og Odisha?|Raipur
+Hvilken by er hovedstad i Jharkhand i Indien - den østlige delstat ved Subarnarekha, der grænser til Vestbengalen og Bihar?|Ranchi
+Hvilken by er hovedstad i Karnataka i Indien - den sydvestlige delstat ved Kaveri, der grænser til Tamil Nadu og Andhra Pradesh?|Bengaluru
+Hvilken by er hovedstad i Kerala i Indien - den sydvestlige kystdelstat ved Det Arabiske Hav, der grænser til Tamil Nadu og Karnataka?|Thiruvananthapuram
+Hvilken by er hovedstad i Andhra Pradesh i Indien - den sydøstlige delstat ved Krishna, der grænser til Tamil Nadu og Telangana?|Amaravati
+Hvilken by er hovedstad i Goa i Indien - den vestlige kystdelstat ved Det Arabiske Hav, der grænser til Maharashtra og Karnataka?|Panaji
+Hvilken by er hovedstad i Uttarakhand i Indien - den nordlige delstat ved Himalaya, der grænser til Himachal Pradesh og Nepal?|Dehradun
+Hvilken by er hovedstad i Gujarat i Indien - den vestlige kystdelstat ved Det Arabiske Hav, der grænser til Rajasthan og Madhya Pradesh?|Gandhinagar
+Hvilken by er hovedstad i Jammu og Kashmir i Indien - den nordlige unionsterritorium ved Himalaya, der grænser til Pakistan og Kina?|Srinagar
+Hvilken by er hovedstad i Manipur i Indien - den nordøstlige delstat ved Barak, der grænser til Myanmar og Assam?|Imphal
+Hvilken by er hovedstad i Arunachal Pradesh i Indien - den nordøstlige delstat ved Himalaya, der grænser til Kina og Bhutan?|Itanagar
+Hvilken by er hovedstad i Meghalaya i Indien - den nordøstlige delstat ved Meghalaya-plateauet, der grænser til Assam og Bangladesh?|Shillong
+Hvilken by er hovedstad i Mizoram i Indien - den nordøstlige delstat ved Tlawng, der grænser til Myanmar og Bangladesh?|Aizawl
+Hvilken by er hovedstad i Tripura i Indien - den nordøstlige delstat ved Gomti, der grænser til Bangladesh og Mizoram?|Agartala
+Hvilken by er hovedstad i Sikkim i Indien - den nordøstlige delstat ved Himalaya, der grænser til Kina og Nepal?|Gangtok
+Hvilken by er hovedstad i Chaco i Argentina - den nordøstlige provins ved Paraná, der grænser til Paraguay og Formosa?|Resistencia
+Hvilken by er hovedstad i Misiones i Argentina - den nordøstlige provins ved Paraná, der grænser til Paraguay og Brasilien?|Posadas
+Hvilken by er hovedstad i Jujuy i Argentina - den nordvestlige provins ved Jujuy, der grænser til Bolivia og Salta?|San Salvador de Jujuy
+Hvilken by er hovedstad i La Pampa i Argentina - den centrale provins ved Colorado, der grænser til Buenos Aires og Córdoba?|Santa Rosa
+Hvilken by er hovedstad i Tierra del Fuego i Argentina - den sydlige ø-provins ved Magellanstrædet, der grænser til Chile og Atlanterhavet?|Ushuaia
+Hvilken by er hovedstad i Santa Cruz i Argentina - den sydlige provins ved Santa Cruz, der grænser til Chile og Tierra del Fuego?|Río Gallegos
+Hvilken by er hovedstad i Río Negro i Argentina - den sydlige provins ved Negro, der grænser til Buenos Aires og Neuquén?|Viedma
+Hvilken by er hovedstad i Catamarca i Argentina - den nordvestlige provins ved Catamarca, der grænser til Chile og Tucumán?|San Fernando del Valle de Catamarca
+Hvilken by er hovedstad i Entre Ríos i Argentina - den østlige provins ved Uruguay, der grænser til Córdoba og Santa Fe?|Paraná
+Hvilken by er hovedstad i Atlántico i Colombia - den nordøstlige departement ved Caribien, der grænser til Magdalena og Bolívar?|Barranquilla
+Hvilken by er hovedstad i Santander i Colombia - den nordøstlige departement ved Chicamocha, der grænser til Norte de Santander og Boyacá?|Bucaramanga
+Hvilken by er hovedstad i Risaralda i Colombia - den vestlige departement ved Risaralda, der grænser til Caldas og Valle del Cauca?|Pereira
+Hvilken by er hovedstad i Tolima i Colombia - den centrale departement ved Tolima, der grænser til Huila og Cundinamarca?|Ibagué
+Hvilken by er hovedstad i Norte de Santander i Colombia - den nordøstlige departement ved Zulia, der grænser til Venezuela og Santander?|Cúcuta
+Hvilken by er hovedstad i Cauca i Colombia - den sydvestlige departement ved Cauca, der grænser til Valle del Cauca og Nariño?|Popayán
+Hvilken by er hovedstad i Meta i Colombia - den centrale departement ved Meta, der grænser til Guaviare og Cundinamarca?|Villavicencio
+Hvilken by er hovedstad i La Guajira i Colombia - den nordlige departement ved Caribien, der grænser til Venezuela og Magdalena?|Riohacha
+Hvilken by er hovedstad i Chocó i Colombia - den vestlige departement ved Atrato, der grænser til Panamá og Antioquia?|Quibdó
+Hvilken by er hovedstad i Guaviare i Colombia - den sydlige departement ved Guaviare, der grænser til Meta og Caquetá?|San José del Guaviare
+Hvilken by er hovedstad i Guainía i Colombia - den sydøstlige departement ved Guainía, der grænser til Venezuela og Vaupés?|Inírida
+Hvilken by er hovedstad i Amazonas i Colombia - den sydlige departement ved Amazonfloden, der grænser til Brasilien og Peru?|Leticia
+Hvilken by er hovedstad i Vichada i Colombia - den østlige departement ved Meta, der grænser til Venezuela og Guainía?|Puerto Carreño
+Hvilken by er hovedstad i Putumayo i Colombia - den sydlige departement ved Putumayo, der grænser til Ecuador og Caquetá?|Mocoa
+Hvilken by er hovedstad i Casanare i Colombia - den nordøstlige departement ved Cravo Norte, der grænser til Arauca og Meta?|Yopal
+Hvilken by er hovedstad i Córdoba i Colombia - den nordlige departement ved Sinú, der grænser til Bolívar og Sucre?|Montería
+Hvilken by er hovedstad i Boyacá i Colombia - den centrale departement ved Boyacá, der grænser til Santander og Cundinamarca?|Tunja
+Hvilken by er hovedstad i Guerrero i Mexico - den sydvestlige delstat ved Pacific, der grænser til Michoacán og Oaxaca?|Chilpancingo
+Hvilken by er hovedstad i Sinaloa i Mexico - den nordvestlige delstat ved Pacific, der grænser til Chihuahua og Durango?|Culiacán
+Hvilken by er hovedstad i Vest-Java i Indonesien - provinsen på øen Java, mellem Sumatra og Bali?|Bandung
+Hvilken by er hovedstad i Nord-Sumatra i Indonesien - provinsen på øen Sumatra, mellem Malaysia og Indonesien?|Medan
+Hvilken by er hovedstad i Syd-Sulawesi i Indonesien - provinsen på øen Sulawesi, mellem Borneo og Papua?|Makassar
+Hvilken by er hovedstad i Central-Papua i Indonesien - provinsen på øen Ny Guinea, mellem Indonesien og Papua Ny Guinea?|Nabire
+Hvilken by er hovedstad i Bali i Indonesien - øen Bali, mellem Java og Lombok?|Denpasar
+Hvilken by er hovedstad i Vest-Nusa Tenggara i Indonesien - provinsen på øen Lombok, mellem Bali og Sumbawa?|Mataram
+Hvilken by er hovedstad i Øst-Nusa Tenggara i Indonesien - provinsen på øen Timor, mellem Flores og Australien?|Kupang
+Hvilken by er hovedstad i Vest-Kalimantan i Indonesien - provinsen på øen Borneo, mellem Malaysia og Indonesien?|Pontianak
+Hvilken by er hovedstad i Edo i Nigeria - staten i det sydlige Nigeria, nær grænsen til Benin?|Benin City
+Hvilken by er hovedstad i Borno i Nigeria - staten i det nordøstlige Nigeria, nær grænsen til Cameroun?|Maiduguri
+Hvilken by er hovedstad i Plateau i Nigeria - staten i det centrale Nigeria, nær grænsen til Bauchi?|Jos
+Hvilken by er hovedstad i Kwara i Nigeria - staten i det centrale Nigeria, nær grænsen til Osun?|Ilorin
+Hvilken by er hovedstad i Ogun i Nigeria - staten i det sydvestlige Nigeria, nær grænsen til Benin?|Abeokuta
+Hvilken by er hovedstad i Ondo i Nigeria - staten i det sydvestlige Nigeria, nær grænsen til Ekiti?|Akure
+Hvilken by er hovedstad i Cross River i Nigeria - staten i det sydøstlige Nigeria, ved Atlanterhavet nær grænsen til Cameroun?|Calabar
+Hvilken by er hovedstad i Anambra i Nigeria - staten i det sydøstlige Nigeria, nær grænsen til Enugu?|Awka
+Hvilken by er hovedstad i Kogi i Nigeria - staten i det centrale Nigeria, nær grænsen til Benue?|Lokoja
+Hvilken by er hovedstad i Osun i Nigeria - staten i det sydvestlige Nigeria, nær grænsen til Oyo?|Osogbo
+Hvilken by er hovedstad i Cebu i Filippinerne - provinsen på øen Cebu, mellem Negros og Leyte?|Cebu City
+Hvilken by er hovedstad i Davao i Filippinerne - regionen på øen Mindanao, mellem Cotabato og Davao Gulf?|Davao City
+Hvilken by er hovedstad i Iloilo i Filippinerne - provinsen på øen Panay, mellem Negros og Cebu?|Iloilo City
+Hvilken by er hovedstad i Misamis Oriental i Filippinerne - provinsen på øen Mindanao, mellem Camiguin og Bukidnon?|Cagayan de Oro
+Hvilken by er hovedstad i Agusan del Norte i Filippinerne - provinsen på øen Mindanao, mellem Surigao og Agusan?|Butuan
+Hvilken by er hovedstad i Albay i Filippinerne - provinsen på øen Luzon, mellem Camarines Sur og Sorsogon?|Legazpi
+Hvilken by er hovedstad i Ilocos Norte i Filippinerne - provinsen på øen Luzon, mellem Ilocos Sur og Vigan?|Laoag
+Hvilken by er hovedstad i Zamboanga del Sur i Filippinerne - provinsen på øen Mindanao, mellem Zamboanga og Dipolog?|Pagadian
+Hvilken by er hovedstad i Negros Oriental i Filippinerne - provinsen på øen Negros, mellem Negros Occidental og Cebu?|Dumaguete
+Hvilken by er hovedstad i Zamboanga del Norte i Filippinerne - provinsen på øen Mindanao, mellem Zamboanga og Pagadian?|Dipolog
+Hvilken by er hovedstad i Palawan i Filippinerne - provinsen på øen Palawan, mellem Mindoro og Borneo?|Puerto Princesa
+Hvilken by er hovedstad i provinsen i det sydlige Thailand, ved Golfen af Thailand, nær grænsen til Malaysia?|Songkhla
+Hvilken by er hovedstad i Tigray i Etiopien - regionen i det nordlige Etiopien, nær grænsen til Eritrea?|Mekelle
+Hvilken by er hovedstad i Somali i Etiopien - regionen i det østlige Etiopien, nær grænsen til Somalia?|Jijiga
+Hvilken by er hovedstad i Benishangul-Gumuz i Etiopien - regionen i det vestlige Etiopien, nær grænsen til Sudan?|Assosa
+Hvilken by er hovedstad i Sidama i Etiopien - regionen i det sydlige Etiopien, nær grænsen til Oromia og Gedeo?|Hawassa
+Hvilken by er hovedstad i Guadeloupe i Frankrig - afdelingen i Det Caribiske Hav, nord for Martinique og øst for Puerto Rico?|Pointe-à-Pitre
+Hvilken by er hovedstad i Martinique i Frankrig - afdelingen i Det Caribiske Hav, syd for Dominica og nord for Saint Lucia?|Fort-de-France
+Hvilken by er hovedstad i Mayotte i Frankrig - afdelingen i Det Indiske Ocean, nord for Madagaskar og vest for Komorerne?|Mamoudzou
+Hvilken by er hovedstad i Wallis og Futuna i Frankrig - territoriet i Oceanien, øst for Samoa og syd for Fiji?|Mata-Utu
+Hvilken nationalpark i Maine i USA er kendt for granitskåler og skove ved Atlanterhavet i det nordøstlige Maine?|Acadia National Park
+Hvilken nationalpark i Utah i USA er kendt for røde sandstensbuer og klipper i det østlige Utah ved Colorado Plateau?|Arches National Park
+Hvilken nationalpark i South Dakota i USA er kendt for erosionsprægede bakker og græsstepper i det vestlige South Dakota?|Badlands National Park
+Hvilken nationalpark i Texas i USA er kendt for Rio Grande-kløfter og bjergland ved grænsen til Mexico i det vestlige Texas?|Big Bend National Park
+Hvilken nationalpark i Florida i USA er kendt for koralrev og øer i Biscayne Bay nord for Miami?|Biscayne National Park
+Hvilken nationalpark i Colorado i USA er kendt for dybe kløfter i Gunnisonfloden i det vestlige Colorado?|Black Canyon of the Gunnison National Park
+Hvilken nationalpark i Utah i USA er kendt for hoodoo-klippeformationer af rødlig sandsten i det sydlige Utah?|Bryce Canyon National Park
+Hvilken nationalpark i Utah i USA er kendt for kløfter og floder ved Colorado og Green Rivers i det østlige Utah?|Canyonlands National Park
+Hvilken nationalpark i New Mexico i USA er kendt for store kalkstenshuler i det sydøstlige New Mexico?|Carlsbad Caverns National Park
+Hvilken nationalpark i Californien i USA er kendt for øer i Stillehavet ud for det sydlige Californien?|Channel Islands National Park
+Hvilken nationalpark i South Carolina i USA er kendt for gamle skove og sumpe ved Congaree-floden i det centrale South Carolina?|Congaree National Park
+Hvilken nationalpark i Oregon i USA er kendt for en dyb vulkansk caldera-sø i det sydlige Oregon?|Crater Lake National Park
+Hvilken nationalpark i Ohio i USA er kendt for kløfter og skove ved Cuyahoga-floden mellem Cleveland og Akron?|Cuyahoga Valley National Park
+Hvilken nationalpark i Californien i USA er kendt for en varmt ørken-dal med Badwater Basin i bjergene ved Nevada-grænsen?|Death Valley National Park
+Hvilken nationalpark i Alaska i USA er kendt for en stor bjergpark med Denali-toppen i det indre Alaska?|Denali National Park
+Hvilken nationalpark i Florida i USA er kendt for koraløer og Fort Jefferson i Det Mexicanske Golf vest for Key West?|Dry Tortugas National Park
+Hvilken nationalpark i Florida i USA er kendt for fladvandede sumpe og mangrover i det sydlige Florida?|Everglades National Park
+Hvilken nationalpark i Alaska i USA er kendt for arktisk tundra og bjergkløfter i det nordlige Alaska?|Gates of the Arctic National Park
+Hvilken nationalpark i Montana i USA er kendt for gletsjere og bjergsøer ved grænsen til Canada i det nordlige Montana?|Glacier National Park
+Hvilken nationalpark i Alaska i USA er kendt for gletsjere og fjorde ved Alaska-bugten i det sydøstlige Alaska?|Glacier Bay National Park
+Hvilken nationalpark i Arizona i USA er kendt for en lang, dyb kløft i Colorado-floden i det nordlige Arizona?|Grand Canyon National Park
+Hvilken nationalpark i Wyoming i USA er kendt for høje granittoppe og Snake River-sletter i det nordvestlige Wyoming?|Grand Teton National Park
+Hvilken nationalpark i Nevada i USA er kendt for gamle fyrretræer og Wheeler Peak i det østlige Nevada?|Great Basin National Park
+Hvilken nationalpark i Colorado i USA er kendt for store sanddyner ved Sangre de Cristo-bjergene i det sydlige Colorado?|Great Sand Dunes National Park
+Hvilken nationalpark i Tennessee i USA er kendt for tågede Appalacher-bjerge på grænsen mellem Tennessee og North Carolina?|Great Smoky Mountains National Park
+Hvilken nationalpark i Texas i USA er kendt for ørkenbjergland i det vestlige Texas ved New Mexico-grænsen?|Guadalupe Mountains National Park
+Hvilken nationalpark i Hawaii i USA er kendt for en stor vulkansk caldera på øen Maui i Stillehavet?|Haleakalā National Park
+Hvilken nationalpark i Hawaii i USA er kendt for aktive vulkaner på Hawaiis store ø i Stillehavet?|Hawaii Volcanoes National Park
+Hvilken nationalpark i Arkansas i USA er kendt for varme kilder og bjergland i det vestlige Arkansas?|Hot Springs National Park
+Hvilken nationalpark i Michigan i USA er kendt for en stor ø i Lake Superior med ulve og elge?|Isle Royale National Park
+Hvilken nationalpark i Californien i USA er kendt for Joshua-træer og granitklipper i Mojave-ørkenen i det sydøstlige Californien?|Joshua Tree National Park
+Hvilken nationalpark i Alaska i USA er kendt for vulkaner og bjørne ved Brooks River i det sydvestlige Alaska?|Katmai National Park
+Hvilken nationalpark i Alaska i USA er kendt for fjorde og gletsjere ved Kenai-halvøen i det sydlige Alaska?|Kenai Fjords National Park
+Hvilken nationalpark i Californien i USA er kendt for høje granittoppe og Kings River-kløfter i det østlige Californien?|Kings Canyon National Park
+Hvilken nationalpark i Californien i USA er kendt for vulkaner og varme kilder i det nordøstlige Californien?|Lassen Volcanic National Park
+Hvilken nationalpark i Kentucky i USA er kendt for store kalkstenshuler i det nordlige Kentucky?|Mammoth Cave National Park
+Hvilken nationalpark i Colorado i USA er kendt for klippeboliger fra anasazi-kulturen i det sydvestlige Colorado?|Mesa Verde National Park
+Hvilken nationalpark i Washington i USA er kendt for en stor stratovulkan i det centrale Washington?|Mount Rainier National Park
+Hvilken nationalpark i West Virginia i USA er kendt for kløfter og rapids i New River i det sydlige West Virginia?|New River Gorge National Park
+Hvilken nationalpark i Washington i USA er kendt for regnskove og isfelter ved Stillehavskysten i det nordvestlige Washington?|Olympic National Park
+Hvilken nationalpark i Arizona i USA er kendt for forstenet træ og Painted Desert i det nordøstlige Arizona?|Petrified Forest National Park
+Hvilken nationalpark i Californien i USA er kendt for klippesøjler og huler i det centrale Californien?|Pinnacles National Park
+Hvilken nationalpark i Californien i USA er kendt for høje kyst-redwoods i det nordvestlige Californien?|Redwood National Park
+Hvilken nationalpark i Colorado i USA er kendt for høje bjergtoppe og alpine søer i det nordlige Colorado?|Rocky Mountain National Park
+Hvilken nationalpark i Arizona i USA er kendt for store saguaro-kaktusser i ørkenen ved Tucson?|Saguaro National Park
+Hvilken nationalpark i Californien i USA er kendt for store giant sequoia-træer i det østlige Californien?|Sequoia National Park
+Hvilken nationalpark i Virginia i USA er kendt for bjergskove og Blue Ridge ved Skyline Drive i det nordvestlige Virginia?|Shenandoah National Park
+Hvilken nationalpark i North Dakota i USA er kendt for badlands og Little Missouri River i det vestlige North Dakota?|Theodore Roosevelt National Park
+Hvilken nationalpark i De Amerikanske Jomfruøer i USA er kendt for koralrev og strande på øen St. John i Det Caribiske Hav?|Virgin Islands National Park
+Hvilken nationalpark i Minnesota i USA er kendt for søer og skove ved Canada-grænsen i det nordlige Minnesota?|Voyageurs National Park
+Hvilken nationalpark i South Dakota i USA er kendt for kalkstenshuler og prærie i det centrale South Dakota?|Wind Cave National Park
+Hvilken nationalpark i Alaska i USA er kendt for store isfelter og bjergtinder i det sydøstlige Alaska?|Wrangell-St. Elias National Park
+Hvilken nationalpark i Californien i USA er kendt for granittoppe, vandfald og sequoia-skove i det centrale Californien?|Yosemite National Park
+Hvilken nationalpark i Utah i USA er kendt for røde klippekløfter og vandløb i det sydvestlige Utah?|Zion National Park
+Hvilken nationalpark i Wales i Storbritannien er kendt for bjergkamme og vandfald i det centrale Wales?|Brecon Beacons National Park
+Hvilken nationalpark i Skotland i Storbritannien er kendt for høje bjergland og vidder i det nordøstlige Skotland?|Cairngorms National Park
+Hvilken nationalpark i Devon i Storbritannien er kendt for granite hede og floder i det sydvestlige England?|Dartmoor National Park
+Hvilken nationalpark i Devon i Storbritannien er kendt for klippeagtige hede og floder i det nordvestlige Devon?|Exmoor National Park
+Hvilken nationalpark i Cumbria i Storbritannien er kendt for søer og fjelde i det nordvestlige England?|Lake District National Park
+Hvilken nationalpark i Hampshire i Storbritannien er kendt for skove og hede ved Hampshire-kysten i det sydlige England?|New Forest National Park
+Hvilken nationalpark i North Yorkshire i Storbritannien er kendt for moorland og klipper i det nordøstlige England?|North York Moors National Park
+Hvilken nationalpark i Northumberland i Storbritannien er kendt for moorland og Hadrians mur i det nordlige England?|Northumberland National Park
+Hvilken nationalpark i Wales i Storbritannien er kendt for klippekyster og strande i det vestlige Wales?|Pembrokeshire Coast National Park
+Hvilken nationalpark i Derbyshire i Storbritannien er kendt for bjergtinder og dale i det centrale England?|Peak District National Park
+Hvilken nationalpark i North Yorkshire i Storbritannien er kendt for stenede dale og vandfald i det nordlige England?|Yorkshire Dales National Park
+Hvilken nationalpark i Skotland i Storbritannien er kendt for Loch Lomond og skove i det centrale Skotland?|Loch Lomond and the Trossachs National Park
+Hvilken nationalpark i Pyrenæerne i Frankrig er kendt for høje bjergtoppe på grænsen mellem Frankrig og Spanien?|Pyrenees National Park
+Hvilken nationalpark i Savoyen i Frankrig er kendt for gletsjere og alpine søer i de franske Alper i Savoyen?|Vanoise National Park
+Hvilken nationalpark i Hautes-Alpes i Frankrig er kendt for gletsjere og bjergtoppe i de franske Alper?|Ecrins National Park
+Hvilken nationalpark i Provence i Frankrig er kendt for bjergland og ulve i de franske Alper ved Italien-grænsen?|Mercantour National Park
+Hvilken nationalpark i Provence i Frankrig er kendt for øer og Middelhavskyster syd for Toulon?|Port-Cros National Park
+Hvilken nationalpark i Occitanie i Frankrig er kendt for bjergland og skove i Massif Central i det sydlige Frankrig?|Cevennes National Park
+Hvilken nationalpark i Guadeloupe i Frankrig er kendt for vulkanske skove og kyster på øen Guadeloupe i Det Caribiske Hav?|Guadeloupe National Park
+Hvilken nationalpark i Réunion i Frankrig er kendt for vulkaner og regnskove på øen Réunion i Det Indiske Ocean?|Réunion National Park
+Hvilken nationalpark i Asturien i Spanien er kendt for stejle kalkstensbjerg og huler i det nordlige Spanien?|Picos de Europa National Park
+Hvilken nationalpark i Andalusien i Spanien er kendt for marskområder og kyster ved Guadalquivir-mundingen i Andalusien?|Doñana National Park
+Hvilken nationalpark i Andalusien i Spanien er kendt for høje bjergtoppe i det sydlige Spanien ved Granada?|Sierra Nevada National Park
+Hvilken nationalpark i Katalonien i Spanien er kendt for bjergsøer og stenede daler i de Pyrenæer i Katalonien?|Aiguestortes National Park
+Hvilken nationalpark i Andalusien i Spanien er kendt for bjergskove og floder i det nordlige Andalusien?|Cazorla National Park
+Hvilken nationalpark i Tenerife i Spanien er kendt for en stor vulkan på øen Tenerife i Kanarerne?|Teide National Park
+Hvilken nationalpark i La Gomera i Spanien er kendt for laurbærskove og klipper på øen La Gomera i Kanarerne?|Garajonay National Park
+Hvilken nationalpark i Lanzarote i Spanien er kendt for lavafelter og vulkaner på øen Lanzarote i Kanarerne?|Timanfaya National Park
+Hvilken nationalpark i Madrid i Spanien er kendt for bjergland ved Madrid i det centrale Spanien?|Sierra de Guadarrama National Park
+Hvilken nationalpark i Veneto i Italien er kendt for klippebjerg og alpine søer i Dolomitterne i det nordøstlige Italien?|Dolomiti Bellunesi National Park
+Hvilken nationalpark i Aosta i Italien er kendt for høje bjergtoppe og isfelter i de italienske Alper?|Gran Paradiso National Park
+Hvilken nationalpark i Lombardiet i Italien er kendt for gletsjere og bjergtoppe i de italienske Alper ved Schweiz?|Stelvio National Park
+Hvilken nationalpark i Abruzzo i Italien er kendt for bjergskove og ulve i Apenninerne i det centrale Italien?|Abruzzo National Park
+Hvilken nationalpark i Sicilien i Italien er kendt for en stor vulkan på øen Sicilien i Middelhavet?|Etna National Park
+Hvilken nationalpark i Campania i Italien er kendt for en vulkan ved Napoli i det sydlige Italien?|Vesuvius National Park
+Hvilken nationalpark i Campania i Italien er kendt for bjergland og Middelhavskyster i det sydlige Italien?|Cilento National Park
+Hvilken nationalpark i Calabrien i Italien er kendt for bjergskove og søer i det centrale Calabrien?|Sila National Park
+Hvilken nationalpark i Calabrien i Italien er kendt for bjergland ved den sydlige spids af Calabrien?|Aspromonte National Park
+Hvilken nationalpark i Abruzzo i Italien er kendt for bjergtoppe og kløfter i Apenninerne i det centrale Italien?|Majella National Park
+Hvilken nationalpark i Bayern i Tyskland er kendt for skove og floder i det sydøstlige Bayern ved Tjekkiet?|Bayerischer Wald National Park
+Hvilken nationalpark i Bayern i Tyskland er kendt for bjergsøer og Kong Ludwigspitze i det sydøstlige Bayern?|Berchtesgaden National Park
+Hvilken nationalpark i Nordrhein-Westfalen i Tyskland er kendt for skove og vulkanske formationer i Eifel i det vestlige Tyskland?|Eifel National Park
+Hvilken nationalpark i Hessen i Tyskland er kendt for skove og Edersøen i det nordlige Hessen?|Kellerwald-Edersee National Park
+Hvilken nationalpark i Mecklenburg-Vorpommern i Tyskland er kendt for kridtklinter og skove på øen Rügen i Østersøen?|Jasmund National Park
+Hvilken nationalpark i Mecklenburg-Vorpommern i Tyskland er kendt for søer og skove i det nordøstlige Tyskland?|Müritz National Park
+Hvilken nationalpark i Schleswig-Holstein i Tyskland er kendt for vadehav og øer mellem Nordsøen og det danske land?|Wattenmeer National Park
+Hvilken nationalpark i Mecklenburg-Vorpommern i Tyskland er kendt for laguner og øer ved Østersøen i det nordøstlige Tyskland?|Vorpommersche Boddenlandschaft National Park
+Hvilken nationalpark i Sachsen i Tyskland er kendt for sandstensklipper og floder i det nordøstlige Sachsen?|Sächsische Schweiz National Park
+Hvilken nationalpark i Hamburg i Tyskland er kendt for vadehav og øer ved Elben-mundingen i Nordsøen?|Hamburgisches Wattenmeer National Park
+Hvilken nationalpark i Alberta i Canada er kendt for isfelter og bjergsøer i Rocky Mountains i det vestlige Alberta?|Banff National Park
+Hvilken nationalpark i British Columbia i Canada er kendt for vandfald og isfelter i Rocky Mountains i det østlige British Columbia?|Yoho National Park
+Hvilken nationalpark i British Columbia i Canada er kendt for varme kilder og floder i Rocky Mountains i det østlige British Columbia?|Kootenay National Park
+Hvilken nationalpark i Alberta i Canada er kendt for søer og bjergland ved grænsen til USA i det sydlige Alberta?|Waterton Lakes National Park
+Hvilken nationalpark i Alberta i Canada er kendt for søer og floder i det nordlige Alberta ved Saskatchewan?|Wood Buffalo National Park
+Hvilken nationalpark i Northwest Territories i Canada er kendt for kløfter og vandfald i Mackenzie-bjergene i det nordvestlige territorium?|Nahanni National Park
+Hvilken nationalpark i British Columbia i Canada er kendt for regnskov og kystnære øer i Haida Gwaii i Stillehavet?|Gwaii Haanas National Park Reserve
+Hvilken nationalpark i Saskatchewan i Canada er kendt for søer og skove i det nordlige Saskatchewan?|Prince Albert National Park
+Hvilken nationalpark i Newfoundland i Canada er kendt for søer og kyster på øen Newfoundland?|Terra Nova National Park
+Hvilken nationalpark i Newfoundland i Canada er kendt for bjergland og fjorde på øen Newfoundland?|Gros Morne National Park
+Hvilken nationalpark i Nova Scotia i Canada er kendt for søer og skove i det centrale Nova Scotia?|Kejimkujik National Park
+Hvilken nationalpark i New Brunswick i Canada er kendt for klipper og strande ved Bay of Fundy i det østlige New Brunswick?|Fundy National Park
+Hvilken nationalpark i British Columbia i Canada er kendt for regnskov og strande ved Stillehavet i det vestlige Vancouver Island?|Pacific Rim National Park Reserve
+Hvilken nationalpark i Ontario i Canada er kendt for en halvø og fuglereservat ved Lake Erie i det sydvestlige Ontario?|Point Pelee National Park
+Hvilken nationalpark i Manitoba i Canada er kendt for søer og skove i det vestlige Manitoba?|Riding Mountain National Park
+Hvilken nationalpark i Alberta i Canada er kendt for sletter og elge ved Edmonton i det centrale Alberta?|Elk Island National Park
+Hvilken nationalpark i Nunavut i Canada er kendt for isbjørne og bjergland i Baffin Island i Arktis?|Auyuittuq National Park
+Hvilken nationalpark i Northwest Territories i Canada er kendt for bjergland og caribou i det nordlige territorium?|Tuktut Nogait National Park
+Hvilken nationalpark i Northern Territory i Australien er kendt for store rødstenede klippeformationer i det centrale Australien?|Uluru-Kata Tjuta National Park
+Hvilken nationalpark i Northern Territory i Australien er kendt for regnskov og floder i det nordlige Australien?|Kakadu National Park
+Hvilket marint beskyttet område i Queensland i Australien er kendt for koralrev og øer i Coral Sea ud for det nordøstlige Australien?|Great Barrier Reef Marine Park
+Hvilken nationalpark i Queensland i Australien er kendt for regnskov ved Daintree-floden i det nordøstlige Queensland?|Daintree National Park
+Hvilken nationalpark i Western Australia i Australien er kendt for sandstensformationer i det østlige Kimberley?|Purnululu National Park
+Hvilken nationalpark i New South Wales i Australien er kendt for strande og skove syd for Sydney?|Royal National Park
+Hvilken nationalpark i New South Wales i Australien er kendt for Australiens højeste bjerg og alpine søer i det sydøstlige New South Wales?|Kosciuszko National Park
+Hvilken nationalpark i Queensland i Australien er kendt for sandstrande og regnskov på øen Fraser Island i det sydøstlige Queensland?|Great Sandy National Park
+Hvilken nationalpark i Northern Territory i Australien er kendt for kløfter og vandfald ved Katherine-floden i det nordlige Australien?|Nitmiluk National Park
+Hvilken nationalpark i South Australia i Australien er kendt for en stor cirkulær klippeformation i Flinders Ranges?|Wilpena Pound National Park
+Hvilken nationalpark i Victoria i Australien er kendt for klippeformationer og eukalyptusskove i det vestlige Victoria?|Grampians National Park
+Hvilken nationalpark i Victoria i Australien er kendt for en halvø og strande ved Victoria-sydspidsen?|Wilson Promontory National Park
+Hvilken nationalpark i New South Wales i Australien er kendt for regnskov og bjergland i det centrale New South Wales?|Barrington Tops National Park
+Hvilken nationalpark i South Island i New Zealand er kendt for fjorde og regnskov i det sydvestlige South Island?|Fiordland National Park
+Hvilken nationalpark i North Island i New Zealand er kendt for vulkaner og farverige kratersøer i det centrale North Island?|Tongariro National Park
+Hvilken nationalpark i South Island i New Zealand er kendt for strande og kyststier i det nordvestlige South Island?|Abel Tasman National Park
+Hvilken nationalpark i South Island i New Zealand er kendt for New Zealands højeste bjerg og gletsjere i det centrale South Island?|Aoraki/Mount Cook National Park
+Hvilken nationalpark i North Island i New Zealand er kendt for en vulkan på North Islands vestkyst?|Egmont National Park
+Hvilken nationalpark i South Island i New Zealand er kendt for gletsjere og regnskov på South Islands vestkyst?|Westland National Park
+Hvilken nationalpark i North Island i New Zealand er kendt for søer og skove i det østlige North Island?|Te Urewera National Park
+Hvilken nationalpark i South Island i New Zealand er kendt for bjergland og kystnære strande i det nordlige South Island?|Kahurangi National Park
+Hvilken nationalpark i Mpumalanga i Sydafrika er kendt for savanne og floder ved Mozambique-grænsen i det nordøstlige Sydafrika?|Kruger National Park
+Hvilken nationalpark i Kunene i Namibia er kendt for en stor saltpande og savanne i det nordlige Namibia?|Etosha National Park
+Hvilken nationalpark i Erongo i Namibia er kendt for sanddyner og bjergland i det centrale Namibia?|Namib-Naukluft National Park
+Hvilken nationalpark i Western Region i Uganda er kendt for regnskov og bjergrillaer i det vestlige Uganda?|Bwindi Impenetrable National Park
+Hvilken nationalpark i Nord-Kivu i Den Demokratiske Republik Congo er kendt for vulkaner og regnskov i det østlige Congo?|Virunga National Park
+Hvilken nationalpark i Est i Rwanda er kendt for savanne og søer i det østlige Rwanda?|Akagera National Park
+Hvilken nationalpark i Western Region i Uganda er kendt for søer og floder i det vestlige Uganda ved Kongo-grænsen?|Queen Elizabeth National Park
+Hvilken nationalpark i Western Region i Uganda er kendt for isdækkede bjergtoppe i det vestlige Uganda?|Rwenzori Mountains National Park
+Hvilken nationalpark i Kajiado i Kenya er kendt for savanne og elefanter ved Kilimanjaro i det sydlige Kenya?|Amboseli National Park
+Hvilken nationalpark i Manyara i Tanzania er kendt for savanne og floder i det nordlige Tanzania?|Tarangire National Park
+Hvilken nationalpark i Mara i Tanzania er kendt for savanne og dyrevandringer i det nordlige Tanzania?|Serengeti National Park
+Hvilken nationalpark i Assam i Indien er kendt for floder og elefanter i det nordøstlige Indien?|Manas National Park
+Hvilken nationalpark i Gujarat i Indien er kendt for savanne og asiatiske løver i det vestlige Indien?|Gir National Park
+Hvilken nationalpark i Assam i Indien er kendt for græsstepper og indiske næsehorn i det nordøstlige Indien?|Kaziranga National Park
+Hvilken nationalpark i Rajasthan i Indien er kendt for bjergland og tigre i det nordøstlige Indien?|Ranthambore National Park
+Hvilken nationalpark i Madhya Pradesh i Indien er kendt for bjergland og tigre i det centrale Indien?|Bandhavgarh National Park
+Hvilken nationalpark i Vestbengalen i Indien er kendt for mangrover og Bengal-tigre i Bengalbugten?|Sundarbans National Park
+Hvilken nationalpark i Khumbu i Nepal er kendt for Everest og alpine bjergland i det nordøstlige Nepal?|Sagarmatha National Park
+Hvilket beskyttet område i Gandaki i Nepal er kendt for bjergtoppe og søer i Annapurna-massivet i det centrale Nepal?|Annapurna Conservation Area
+Hvilken nationalpark i Terai i Nepal er kendt for græsstepper og floder i det sydlige Nepal?|Chitwan National Park
+Hvilket vildtreservat i Uthai Thani i Thailand er kendt for regnskov og bjergland i det vestlige Thailand?|Huai Kha Khaeng Wildlife Sanctuary
+Hvilken nationalpark i Surat Thani i Thailand er kendt for regnskov og Cheow Lan-søen i det sydlige Thailand?|Khao Sok National Park
+Hvilken nationalpark i Sarawak i Malaysia er kendt for regnskov og kyster på øen Borneo i det østlige Malaysia?|Bako National Park
+Hvilken nationalpark i Sabah i Malaysia er kendt for bjergtoppe og regnskov på øen Borneo i det nordlige Malaysia?|Kinabalu National Park
+Hvilken nationalpark i Bali i Indonesien er kendt for regnskov og vulkaner på øen Bali i det vestlige Indonesien?|Bali Barat National Park
+Hvilken nationalpark i Nusa Tenggara i Indonesien er kendt for øer og komodo-varaner mellem Flores og Sumbawa?|Komodo National Park
+Hvilken nationalpark i Java i Indonesien er kendt for vulkaner og kratersøer på øen Java?|Bromo Tengger Semeru National Park
+Hvilken nationalpark i Misiones i Argentina er kendt for vandfald og regnskov ved Paraná-floden i det nordøstlige Argentina?|Iguazú National Park
+Hvilken nationalpark i Magallanes i Chile er kendt for granittoppe og gletsjere i det sydlige Chile?|Torres del Paine National Park
+Hvilken nationalpark i Santa Cruz i Argentina er kendt for store isfelter og bjergsøer i det sydlige Argentina?|Los Glaciares National Park
+Hvilken nationalpark i Río Negro i Argentina er kendt for søer og bjergland i det vestlige Argentina ved Chile?|Nahuel Huapi National Park
+Hvilket naturreservat i Chubut i Argentina er kendt for delfiner og hvaler ved Atlanterhavet i det sydlige Argentina?|Península Valdés Nature Reserve
+Hvilken nationalpark i Amazonas i Brasilien er kendt for regnskov ved Amazonfloden i det nordlige Brasilien?|Amazonia National Park
+Hvilken nationalpark i Paraná i Brasilien er kendt for vandfald og regnskov ved Iguaçu-floden i det sydlige Brasilien?|Iguaçu National Park
+Hvilken nationalpark i Goiás i Brasilien er kendt for vandfald og klippeformationer i det centrale Brasilien?|Chapada dos Veadeiros National Park
+Hvilken nationalpark i Maranhão i Brasilien er kendt for sanddyner og regnvandssøer i det nordøstlige Brasilien?|Lençóis Maranhenses National Park
+Hvilken nationalpark i Rio de Janeiro i Brasilien er kendt for bjergland og vandfald i det sydøstlige Brasilien?|Itatiaia National Park
+Hvilken nationalpark i Lumbini i Nepal er kendt for en nationalpark i det sydlige Nepal, nær grænsen til Indien, med tigre og floder?|Bardiya National Park
+Hvilken nationalpark i Bagmati i Nepal er kendt for en nationalpark i det centrale Nepal, nær grænsen til Tibet, med bjergland og floder?|Langtang National Park
+Hvilken nationalpark i Karnali i Nepal er kendt for en nationalpark i det vestlige Nepal, nær grænsen til Kina, med søer og bjergland?|Rara National Park
+Hvilken nationalpark i Sudurpashchim i Nepal er kendt for en nationalpark i det vestlige Nepal, nær grænsen til Indien, med skove og bjergland?|Khaptad National Park
+Hvilken nationalpark i Koshi i Nepal er kendt for en nationalpark i det østlige Nepal, nær grænsen til Kina, med bjergland og floder?|Makalu-Barun National Park
+Hvilken nationalpark i Karnataka i Indien er kendt for en nationalpark i det sydlige Indien, nær grænsen til Kerala, med tigre og floder?|Bandipur National Park
+Hvilken nationalpark i Madhya Pradesh i Indien er kendt for en nationalpark i det centrale Indien, nær grænsen til Chhattisgarh, med tigre og floder?|Kanha National Park
+Hvilken nationalpark i Uttarakhand i Indien er kendt for en nationalpark i det nordlige Indien, nær grænsen til Nepal, med tigre og floder?|Corbett National Park
+Hvilken nationalpark i Amhara i Etiopien er kendt for bjergland over Tekeze-kløften i det nordlige Etiopien, med floder og bjergland?|Simien Mountains National Park
+Hvilken nationalpark i Oromia i Etiopien er kendt for bjergland i det sydøstlige Etiopien, med floder og bjergland?|Bale Mountains National Park
+Hvilken nationalpark i Afar i Etiopien er kendt for en nationalpark i det nordlige Etiopien, nær grænsen til Eritrea, med floder og bjergland?|Awash National Park
+Hvilken nationalpark i Makueni i Kenya er kendt for en nationalpark i det sydøstlige Kenya, nær grænsen til Tanzania, med savanne og floder?|Tsavo East National Park
+Hvilken nationalpark i Nyeri i Kenya er kendt for en nationalpark i det centrale Kenya, nær grænsen til Uganda, med bjergland og floder?|Aberdare National Park
+Hvilken nationalpark i Nakuru i Kenya er kendt for en nationalpark i det centrale Kenya, nær grænsen til Uganda, med kløfter og floder?|Hell's Gate National Park
+Hvilken nationalpark i Nakuru i Kenya er kendt for en nationalpark i det centrale Kenya, nær grænsen til Uganda, med søer og flamingoer?|Lake Nakuru National Park
+Hvilken nationalpark i Southern Province i Sri Lanka er kendt for en nationalpark i det sydlige Sri Lanka, nær grænsen til Indien, med savanne og floder?|Yala National Park
+Hvilken nationalpark i North Western Province i Sri Lanka er kendt for en nationalpark i det nordvestlige Sri Lanka, nær grænsen til Indien, med savanne og floder?|Wilpattu National Park
+Hvilken nationalpark i Prachuap Khiri Khan i Thailand er kendt for regnskov og bjergland i det vestlige Thailand, nær grænsen til Myanmar, med skove og floder?|Kui Buri National Park
+Hvilken nationalpark i Chiang Mai i Thailand er kendt for en nationalpark i det nordlige Thailand, nær grænsen til Myanmar, med bjergland og floder?|Doi Inthanon National Park
+Hvilken nationalpark i Kanchanaburi i Thailand er kendt for en nationalpark i det vestlige Thailand, nær grænsen til Myanmar, med søer og floder?|Srinakarin National Park
+Hvilken nationalpark i Nakhon Ratchasima i Thailand er kendt for en nationalpark i det nordøstlige Thailand, nær grænsen til Laos, med skove og floder?|Thap Lan National Park
+Hvilken nationalpark i Loei i Thailand er kendt for en nationalpark i det nordøstlige Thailand, nær grænsen til Laos, med bjergland og floder?|Phu Kradueng National Park
+Hvilken nationalpark i Phang Nga i Thailand er kendt for en nationalpark i det sydlige Thailand, nær grænsen til Malaysia, med strande og floder?|Khao Lak Lamru National Park
+Hvilken nationalpark i Phuket i Thailand er kendt for en nationalpark på øen Phuket, nær grænsen til Andamanhavet, med strande og floder?|Sirinath National Park
+Hvilken nationalpark i Trat i Thailand er kendt for en nationalpark i det østlige Thailand, nær grænsen til Cambodia, med strande og floder?|Koh Chang National Park
+Hvilken nationalpark i Lombok i Indonesien er kendt for en nationalpark på øen Lombok, mellem Bali og Sumbawa, med vulkaner og søer?|Gunung Rinjani National Park
+Hvilken nationalpark i Bolívar i Venezuela er kendt for en nationalpark i det sydøstlige Venezuela, nær grænsen til Brasilien, med regnskov og vandfald?|Parque Nacional de Canaima
+Hvilken nationalpark i Veraguas i Panama er kendt for øer og strande i Golfen af Chiriquí i det sydvestlige Panama?|Parque Nacional de Coiba
+Hvilken nationalpark i Chiriquí i Panama er kendt for en nationalpark i det vestlige Panama, nær grænsen til Costa Rica, med vulkaner og bjergland?|Parque Nacional Volcán Barú
+Hvilken nationalpark i Aragon i Spanien er kendt for en nationalpark i det nordøstlige Spanien, nær grænsen til Frankrig, med kløfter og bjergland?|Ordesa y Monte Perdido National Park
+Hvilken nationalpark i Mallorca i Spanien er kendt for en nationalpark på øen Mallorca, nær grænsen til Middelhavet, med bjergland og kyster?|Sierra de Tramuntana National Park
+Hvilken nationalpark i Balearerne i Spanien er kendt for en nationalpark i Balearerne, nær grænsen til Middelhavet, med øer og strande?|Cabrera National Park
+Hvilken nationalpark i Castilla-La Mancha i Spanien er kendt for en nationalpark i det centrale Spanien, nær grænsen til Andalusien, med vådområder og floder?|Tablas de Daimiel National Park
+Hvilken nationalpark i Galicien i Spanien er kendt for en nationalpark i det nordvestlige Spanien, nær grænsen til Atlanterhavet, med øer og strande?|Islas Atlánticas de Galicia National Park
+Hvilken nationalpark i La Palma i Spanien er kendt for en nationalpark på øen La Palma, nær grænsen til Atlanterhavet, med vulkaner og bjergland?|Caldera de Taburiente National Park
+Hvilken nationalpark i Andalusien i Spanien er kendt for en nationalpark i det sydlige Spanien, nær grænsen til Portugal, med bjergland og floder?|Tejeda, Almijara y Alhama National Park
+Hvilken nationalpark i Provence i Frankrig er kendt for en nationalpark i det sydøstlige Frankrig, nær grænsen til Italien, med klipper og strande?|Calanques National Park
+Hvilken nationalpark i Fransk Guyana i Frankrig er kendt for en nationalpark i Sydamerika, mellem Surinam mod vest og Brasilien mod syd, med regnskov og floder?|Parc national de la Guyane
+Hvilken nationalpark i Apulien i Italien er kendt for en nationalpark i det sydøstlige Italien, nær grænsen til Adriaterhavet, med bjergland og kyster?|Gargano National Park
+Hvilken nationalpark i Calabrien i Italien er kendt for en nationalpark i det sydlige Italien, nær grænsen til Basilicata, med bjergland og floder?|Pollino National Park
+Hvilken nationalpark i Ligurien i Italien er kendt for en nationalpark i det nordvestlige Italien, nær grænsen til Frankrig, med kyster og landsbyer?|Cinque Terre National Park
+Hvilken nationalpark i Toscana i Italien er kendt for en nationalpark i det centrale Italien, nær grænsen til Emilia-Romagna, med skove og floder?|Foreste Casentinesi National Park
+Hvilken nationalpark i Niedersachsen i Tyskland er kendt for en nationalpark i det nordlige Tyskland, nær grænsen til Sachsen-Anhalt, med bjergland og floder?|Harz National Park
+Hvilken nationalpark i Thüringen i Tyskland er kendt for en nationalpark i det centrale Tyskland, nær grænsen til Hessen, med skove og floder?|Hainich National Park
+Hvilken nationalpark i Niedersachsen i Tyskland er kendt for en nationalpark i det nordvestlige Tyskland, nær grænsen til Nordsøen, med vadehav og øer?|Niedersächsisches Wattenmeer National Park
+Hvilken nationalpark i New South Wales i Australien er kendt for en nationalpark i det vestlige New South Wales, nær grænsen til Sydney, med bjergland og floder?|Blue Mountains National Park
+Hvilken nationalpark i New South Wales i Australien er kendt for en nationalpark i det nordlige Sydney, nær grænsen til Tasmanhavet, med skove og floder?|Ku-ring-gai Chase National Park
+Hvilket vandfald i Californien i USA en tretrins vandfald i Yosemite National Park, der løber fra Upper Fall til Lower Fall?|Yosemite Falls
+Hvilket vandfald i Californien i USA et vandfald ved Merced River i Yosemite National Park, nær Nevada Fall?|Vernal Fall
+Hvilket vandfald i Californien i USA er et vandfald ved Merced River i Yosemite National Park, opstrøms fra Vernal Fall?|Nevada Fall
+Hvilket vandfald i Californien i USA et vandfald ved Tenaya Creek i Yosemite National Park, nær Yosemite Village?|Bridalveil Fall
+Hvilket vandfald i Oregon i USA et dobbeltt vandfald ved Columbia River Gorge, nord for Portland?|Multnomah Falls
+Hvilket vandfald i Bolívar i Venezuela er et vandfald i Canaima National Park, der falder fra en klippe over Auyán-tepui?|Angel Falls
+Hvilket vandfald i Cundinamarca i Colombia et vandfald ved Bogotá-floden syd for Bogotá i de kolombianske Andes?|Tequendama Falls
+Hvilket vandfald i Biobío i Chile et vandfald ved Laja-floden i Biobío-regionen i det centrale Chile?|Salto del Laja
+Hvilket vandfald i Misiones i Argentina et system af vandfald ved Iguaçu-floden på grænsen til Brasilien i det nordøstlige Argentina?|Iguazú Falls
+Hvilket vandfald i Suðurland i Island et vandfald i Skaftafell nær Vatnajökull i det sydøstlige Island?|Svartifoss
+Hvilket vandfald i Suðurland i Island et vandfald ved Markarfljot i det sydlige Island, nær Seljalandsfoss?|Kirkufoss
+Hvilket vandfald i Southland i New Zealand et højt vandfald i Fiordland National Park i det sydvestlige South Island?|Sutherland Falls
+Hvilket vandfald i Canterbury i New Zealand et vandfald ved Hooker River nær Aoraki/Mount Cook i det centrale South Island?|Hooker Falls
+Hvilket vandfald i West Coast i New Zealand et vandfald ved Hokitika-floden på West Coast i det nordvestlige South Island?|Hokitika Falls
+Hvilket vandfald i Fiordland i New Zealand er et vandfald ved Hollyford River i Fiordland National Park?|Humboldt Falls
+Hvilket vandfald i Tasmania i Australien et vandfald i Russell Forest ved Great Western Highway i det vestlige Tasmania?|Russell Falls
+Hvilket vandfald i Tasmania i Australien et vandfald i Strahan-området i det vestlige Tasmania?|Lady Barron Falls
+Hvilket vandfald i New South Wales i Australien et vandfald i Blue Mountains vest for Sydney?|Katoomba Falls
+Hvilket vandfald i New South Wales i Australien et vandfald ved Kangaroo River i Budawang Ranges i det sydøstlige New South Wales?|Carrington Falls
+Hvilket vandfald i New South Wales i Australien et vandfald ved Wollombi Brook i det centrale New South Wales?|Wollombi Falls
+Hvilket vandfald i Karnataka i Indien et vandfald ved Sharavati-floden i det vestlige Ghats i Karnataka?|Jog Falls
+Hvilket vandfald i Karnataka i Indien et vandfald ved Mandovi-floden på grænsen mellem Karnataka og Goa?|Dudhsagar Falls
+Hvilket vandfald i Meghalaya i Indien et vandfald ved Kynshi-floden i det nordøstlige Indien nær Cherrapunji?|Nohkalikai Falls
+Hvilket vandfald i Kerala i Indien et vandfald ved Chalakudy-floden i det vestlige Ghats i Kerala?|Athirappilly Falls
+Hvilket vandfald i Tamil Nadu i Indien et vandfald ved Kaveri-floden i det vestlige Ghats i Tamil Nadu?|Hogenakkal Falls
+Hvilket vandfald i Guizhou i Kina et vandfald ved Pisha-floden i det sydvestlige Kina i Guizhou?|Huangguoshu Falls
+Hvilket vandfald i Shanxi i Kina et vandfald ved Yellow River i det nordlige Kina?|Hukou Falls
+Hvilket vandfald i Yunnan i Kina et vandfald ved det kinesisk-vietnamesiske grænseområde i Yunnan?|Detian Falls
+Hvilket vandfald i Wakayama i Japan et vandfald ved Nachi-floden i det sydlige Honshu i Wakayama?|Nachi Falls
+Hvilket vandfald i Tochigi i Japan et vandfald ved Daiya-floden i Nikko i det centrale Honshu?|Kegon Falls
+Hvilket vandfald i Fukushima i Japan et vandfald ved Abukuma-floden i det nordlige Honshu?|Fukuroda Falls
+Hvilket vandfald i Shiga i Japan et vandfald ved Takatsuki-floden i det vestlige Honshu i Shiga?|Mii Falls
+Hvilket vandfald i Kanchanaburi i Thailand et vandfald ved Erawan-floden i det vestlige Thailand?|Erawan Falls
+Hvilket vandfald i Luang Prabang i Laos et vandfald ved Kuang Si-floden nord for Luang Prabang i det nordlige Laos?|Kuang Si Falls
+Hvilket vandfald i Chiang Mai i Thailand et vandfald ved Mae Sa-floden nord for Chiang Mai i det nordlige Thailand?|Mae Sa Falls
+Hvilket vandfald i Chiang Mai i Thailand et vandfald ved Pha Suea-floden i det nordlige Thailand?|Namtok Pha Suea
+Hvilket vandfald i Lanao del Norte i Filippinerne et vandfald ved Tinago-floden i Mindanao i det nordlige Filippinerne?|Tinago Falls
+Hvilket vandfald i Negros Oriental i Filippinerne et vandfald ved Casaroro-floden på øen Negros i Filippinerne?|Casaroro Falls
+Hvilket vandfald i Pangasinan i Filippinerne et vandfald ved Bolinao-floden på øen Luzon i det nordvestlige Filippinerne?|Bolinao Falls
+Hvilket vandfald i Øst-Java i Indonesien et vandfald ved Paniis-floden i det østlige Java i Indonesien?|Tumpak Sewu Falls
+Hvilket vandfald i Øst-Java i Indonesien et vandfald ved Tumpak Sewu-området i det østlige Java i Indonesien?|Madakaripura Falls
+Hvilket vandfald i Bali i Indonesien et vandfald ved Sekumpul-floden i det nordlige Bali?|Sekumpul Falls
+Hvilket vandfald i KwaZulu-Natal i Sydafrika et højt vandfald ved Tugela-floden i Drakensberg i det østlige Sydafrika?|Tugela Falls
+Hvilket vandfald i Northern Cape i Sydafrika et vandfald ved Orange-floden på grænsen til Namibia i det nordlige Sydafrika?|Augrabies Falls
+Hvilket vandfald i Ontario i Canada et vandfald ved Inglis-floden i det nordlige Ontario?|Inglis Falls
+Hvilket vandfald i Alberta i Canada et vandfald ved Athabasca-floden i Jasper National Park?|Athabasca Falls
+Hvilket vandfald i British Columbia i Canada et vandfald ved Yoho National Park i det østlige British Columbia?|Takakkaw Falls
+Hvilket vandfald i British Columbia i Canada et vandfald ved Murtle-floden i Wells Gray Provincial Park?|Helmcken Falls
+Hvilket vandfald i Wales i Storbritannien et vandfald ved Afon Prichard i det nordvestlige Wales?|Swallow Falls
+Hvilket vandfald i Yorkshire i Storbritannien et vandfald ved River Wharfe i Yorkshire Dales i det nordlige England?|Thorntonforce Falls
+Hvilket vandfald i Yorkshire i Storbritannien et vandfald ved River Twiss i Yorkshire Dales?|Ingleton Falls
+Hvilket vandfald i Wales i Storbritannien et vandfald ved Afon Clywedog i det centrale Wales?|Pistyll Rhaeadr
+Hvilket vandfald i North Yorkshire i Storbritannien er et vandfald ved Hardraw Gill i Yorkshire Dales i det nordlige England?|Hardraw Force
+Hvilket vandfald i Hordaland i Norge et vandfald ved Olstippen i det vestlige Norge?|Kjosfossen
+Hvilket vandfald i Kainuu i Finland et vandfald ved Oulankajoki-floden i det østlige Finland?|Nahkakoski Falls
+Hvilket vandfald i Nord-Ostrobothnia i Finland et vandfald ved Kiiminki-floden i det nordlige Finland?|Kiiminkoski Falls
+Hvilket vandfald i Oregon i USA er et vandfald ved Bridal Veil Creek i Columbia River Gorge, nær Multnomah Falls?|Bridal Veil Falls
+Hvilken ø i Galápagos er den største ø i Galápagos, øst for Fernandina og vest for Santa Cruz?|Isabela
+Hvilken ø i Galápagos er den vestligste store ø i Galápagos, vest for Isabela?|Fernandina
+Hvilken ø i Galápagos er den østlige ø i Galápagos, øst for Santa Cruz?|San Cristobal
+Hvilken ø i Galápagos er en central ø i Galápagos, mellem Isabela og San Cristobal?|Santa Cruz
+Hvilken ø i Galápagos er en sydlig ø i Galápagos, syd for San Cristobal?|Española
+Hvilken ø i Galápagos er en nordlig ø i Galápagos, nord for Santa Cruz?|Genovesa
+Hvilken ø i Hawaii er den vestligste beboede ø i Hawaii, vest for Kauai?|Niihau
+Hvilken ø i Hawaii er en lille ubebygget ø i Hawaii, syd for Maui?|Kahoolawe
+Hvilken ø i Kanarerne er en nordøstlig ø i Kanarerne, øst for Fuerteventura?|Lanzarote
+Hvilken ø i Kanarerne er den vestligste og sydligste ø i Kanarerne, vest for La Gomera?|El Hierro
+Hvilken ø i Kanarerne er en lille ø nord for Lanzarote i Kanarerne?|La Graciosa
+Hvilken ø i Balearerne er den sydligste ø i Balearerne, syd for Ibiza?|Formentera
+Hvilken ø i Grækenland er en ø i Kykladerne i Det Ægæiske Hav, nord for Naxos?|Mykonos
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, vest for Skopelos?|Skiathos
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, øst for Skiathos og nord for Alonnisos?|Skopelos
+Hvilken ø i Grækenland er en ø i Kykladerne i Det Ægæiske Hav, nordvest for Mykonos?|Syros
+Hvilken ø i Grækenland er en ø i Kykladerne i Det Ægæiske Hav, syd for Syros?|Serifos
+Hvilken ø i Grækenland er en ø i Kykladerne i Det Ægæiske Hav, øst for Andros?|Tinos
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, øst for Samos og nord for Rhodos?|Ikaria
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, vest for Kos og nord for Karpathos?|Astypalea
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, syd for Peloponnes?|Kythera
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, syd for Kos og nord for Kreta?|Karpathos
+Hvilken ø i Grækenland er en ø i Det Ægæiske Hav, øst for Leros og nord for Kos?|Kalymnos
+Hvilken ø i Storbritannien er en lille ø i Den Engelske Kanal, sydvest for Guernsey?|Sark
+Hvilken ø i Shetland er den største ø i Shetland, nord for Fair Isle og syd for Unst?|Mainland
+Hvilken ø i Shetland er en ø i Shetland, nord for Mainland og vest for Unst?|Yell
+Hvilken ø i Shetland er den nordligste store ø i Shetland, øst for Yell?|Unst
+Hvilken ø i Shetland er en lille ø vest for Shetlands hovedøer?|Foula
+Hvilken ø i Orkney er den største ø i Orkney, nord for South Ronaldsay?|Mainland
+Hvilken ø i Orkney er en ø i Orkney, vest for Mainland?|Hoy
+Hvilken ø i Orkney er en ø syd for Mainland i Orkney?|South Ronaldsay
+Hvilken ø i Orkney er en ø i Orkney, øst for Mainland?|Westray
+Hvilken ø i Hebriderne er en ø syd for Lewis i Hebriderne, mellem Lewis og North Uist?|Harris
+Hvilken ø i Hebriderne er en ø i de indre Hebriderne, syd for Jura?|Islay
+Hvilken ø i Hebriderne er en ø i Firth of Clyde, vest for Skotland?|Arran
+Hvilken ø i Hebriderne er en lille ø i de ydre Hebriderne, vest for Coll?|Tiree
+Hvilken ø i Hebriderne er en lille ø i de ydre Hebriderne, øst for Tiree?|Coll
+Hvilken ø i Hebriderne er en ø i de ydre Hebriderne, syd for North Uist?|Barra
+Hvilken ø i Hebriderne er en ø i de indre Hebriderne, vest for Skye?|Eigg
+Hvilken ø i Irland er den største ø ud for County Mayo i det vestlige Irland?|Achill
+Hvilken ø i Irland er en ø ud for Irlands nordkyst, nord for County Antrim?|Rathlin
+Hvilken ø i Irland er en lille ø ud for Irlands nordvestkyst, nord for Donegal?|Tory
+Hvilken ø i Færøerne er en lille ø i Færøerne, syd for Streymoy?|Koltur
+Hvilken ø i Færøerne er en lille ø syd for Stóra Dímun i Færøerne?|Litla Dímun
+Hvilken ø i Svalbard er en ø i Svalbard, vest for Spitsbergen?|Prins Karls Øya
+Hvilken ø i Svalbard er den sydligste ø i Svalbard, syd for Spitsbergen?|Bjørnøya
+Hvilken ø i Island er en lille ø nord for Island ved Arktis-kredsen?|Grimsey
+Hvilken ø i Danmark er en lille ø i Østersøen, øst for Bornholm?|Christiansø
+Hvilken ø i Bahamas er en ø i Bahamas, nord for Grand Bahama og vest for Eleuthera?|Abaco
+Hvilken ø i Bahamas er den vestligste store ø i Bahamas, nord for Andros?|Grand Bahama
+Hvilken ø i Bahamas er en ø i Bahamas, øst for Andros og nord for Exuma?|Eleuthera
+Hvilken ø i Bahamas er en økæde i Bahamas, syd for Eleuthera?|Exuma
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, nord for Barbuda og øst for St. Kitts?|Antigua
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, nord for Antigua?|Barbuda
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, syd for Guadeloupe og nord for Martinique?|Dominica
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, syd for St. Vincent?|Grenada
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, nord for Grenada og syd for Saint Lucia?|Saint Vincent
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, vest for Antigua og nord for Nevis?|Saint Kitts
+Hvilken ø i Caribien er en ø i Det Caribiske Hav, syd for Saint Kitts?|Nevis
+Hvilken ø i Fiji er en ø i Fiji, øst for Viti Levu?|Koro
+Hvilken ø i Vanuatu er den største ø i Vanuatu, nord for Efate?|Espiritu Santo
+Hvilken ø i Vanuatu er en ø i Vanuatu, syd for Efate?|Tanna
+Hvilken ø i Salomonøerne er den største ø i Salomonøerne, øst for Guadalcanal?|Malaita
+Hvilken ø i Salomonøerne er en ø i Salomonøerne, nordøst for Guadalcanal?|Santa Isabel
+Hvilken ø i Ny Kaledonien er en ø i Ny Kaledonien, øst for Grande Terre?|Lifou
+Hvilken ø i Ny Kaledonien er en ø i Ny Kaledonien, nord for Grande Terre?|Ouvéa
+Hvilken ø i Marianaøerne er en ø i de nordlige Marianaøer, syd for Saipan?|Tinian
+Hvilken ø i Marianaøerne er en ø i de nordlige Marianaøer, syd for Tinian?|Rota
+Hvilken ø i Marianaøerne er en ø i de nordlige Marianaøer, nord for Tinian?|Agrihan
+Hvilken ø i Fransk Polynesien er en ø i Fransk Polynesien, vest for Tahiti?|Moorea
+Hvilken ø i Fransk Polynesien er en ø i Fransk Polynesien, øst for Tahiti?|Raiatea
+Hvilken ø i Fransk Polynesien er en ø i Fransk Polynesien, vest for Raiatea?|Bora Bora
+Hvilken ø i Marquesas er den største ø i Marquesas, nord for Hiva Oa?|Nuku Hiva
+Hvilken ø i Marquesas er en ø i Marquesas, syd for Nuku Hiva?|Hiva Oa
+Hvilken ø i Marquesas er en ø i Marquesas, syd for Hiva Oa?|Fatu Hiva
+Hvilken ø i Tuamotu er en ø i Tuamotu, vest for Rangiroa?|Makatea
+Hvilken ø i Tuamotu er en stor atol i Tuamotu, øst for Makatea?|Rangiroa
+Hvilken ø i Tuamotu er en stor atol i Tuamotu, syd for Rangiroa?|Fakarava
+Hvilken ø i Tuamotu er en atol i Tuamotu, nordvest for Makatea?|Anaa
+Hvilken ø i Australøerne er en ø i Australøerne, syd for Tahiti?|Rurutu
+Hvilken ø i Australøerne er en ø i Australøerne, syd for Rurutu?|Tubuai
+Hvilken ø i Australøerne er en ø i Australøerne, øst for Tubuai?|Raivavae
+Hvilken ø i Cookøerne er en ø i Cookøerne, nord for Rarotonga?|Aitutaki
+Hvilken ø i Cookøerne er en ø i Cookøerne, sydøst for Rarotonga?|Mangaia
+Hvilken ø i Polynesien er en ø i Polynesien, øst for Samoa og vest for Tonga?|Niue
+Hvilken ø i Tokelau er en atol i Tokelau, nord for Nukulaelae?|Fakaofo
+Hvilken ø i Tokelau er en atol i Tokelau, syd for Fakaofo?|Nukulaelae
+Hvilken ø i Marshalløerne er en atol i Marshalløerne, vest for Kwajalein?|Enewetak
+Hvilken ø i Marshalløerne er en atol i Marshalløerne, vest for Enewetak?|Jaluit
+Hvilken ø i Kiribati er en ø i Kiribati, vest for Tarawa?|Banaba
+Hvilken ø i Polynesien er en lille østat i Stillehavet, vest for Kiribati?|Nauru
+Hvilken ø i Indonesien er en ø i Indonesien, mellem Sumbawa og Flores?|Komodo
+Hvilken ø i Indonesien er en ø i Indonesien, syd for Halmahera og vest for Papua?|Obi
+Hvilken ø i Indonesien er en ø i Indonesien, øst for Buru og vest for Papua?|Seram
+Hvilken ø i Indonesien er en ø i Indonesien, vest for Seram?|Buru
+Hvilken ø i Indonesien er en ø i Indonesien, syd for Seram?|Ambon
+Hvilken ø i Indonesien er en ø i Indonesien, nord for Tidore og vest for Papua?|Ternate
+Hvilken ø i Indonesien er en ø i Indonesien, syd for Ternate?|Tidore
+Hvilken ø i Indonesien er en ø i Indonesien, nord for Halmahera?|Morotai
+Hvilken ø i Indonesien er en ø i Indonesien, øst for Timor?|Alor
+Hvilken ø i Indonesien er en ø i Indonesien, nord for Timor?|Wetar
+Hvilken ø i Filippinerne er en ø i Filippinerne, øst for Luzon og vest for Mindoro?|Marinduque
+Hvilken ø i Filippinerne er en lille ø i Filippinerne, syd for Cebu?|Siquijor
+Hvilken ø i Filippinerne er en ø i Batanes, nord for Luzon?|Itbayat
+Hvilken ø i Malaysia er en ø i Malaysia, nord for fastlandet og vest for Perak?|Penang
+Hvilken ø i Thailand er en ø i Thailand, syd for Phuket og øst for Koh Tao?|Koh Samui
+Hvilken ø i Thailand er en øgruppe i Thailand, syd for Krabi og øst for Phuket?|Koh Phi Phi
+Hvilken ø i Thailand er en ø i Thailand, øst for Koh Samui og nord for Cambodja?|Koh Chang
+Hvilken ø i Thailand er en ø i Thailand, syd for Koh Samui?|Koh Tao
+Hvilken ø i Thailand er en ø i Thailand, syd for Koh Phi Phi?|Koh Lanta
+Hvilken ø i Vietnam er en øgruppe i Vietnam, syd for fastlandet?|Con Dao
+Hvilken ø i Cambodja er en ø i Cambodja, syd for fastlandet ved Thailandbugten?|Koh Rong
+Hvilken ø i Sri Lanka er en ø i Sri Lanka, nordvest for fastlandet?|Mannar
+Hvilken ø i Indien er en ø i Andamanerne, nord for Middle Andaman?|North Andaman
+Hvilken ø i Indien er en ø i Andamanerne, syd for Middle Andaman?|South Andaman
+Hvilken ø i Indien er en ø i Andamanerne, øst for South Andaman?|Havelock
+Hvilken ø i Indien er en ø i Andamanerne, øst for Havelock?|Neil
+Hvilken ø i Indien er en ø i Nicobarerne, nord for Great Nicobar?|Car Nicobar
+Hvilken ø i Indien er den største ø i Nicobarerne, syd for Car Nicobar?|Great Nicobar
+Hvilken ø i Indien er en ø i Lakshadweep, syd for Kavaratti?|Minicoy
+Hvilken ø i Indien er en ø i Lakshadweep, vest for Kavaratti?|Agatti
+Hvilken ø i Komorerne er den største ø i Komorerne, nord for Mohéli?|Grande Comore
+Hvilken ø i Komorerne er en ø i Komorerne, syd for Grande Comore?|Mohéli
+Hvilken ø i Komorerne er en ø i Komorerne, øst for Mohéli og syd for Grande Comore?|Anjouan
+Hvilken flod i England løber ved York og løber ud i Humber ved Goole?|Ouse
+Hvilken flod i England løber ved Sunderland og udmunder i Nordsøen ved Sunderland?|Wear
+Hvilken flod i England løber ved Liverpool og udmunder i Irsk Hav ved Liverpool Bay?|Mersey
+Hvilken flod i England løber ved Preston og udmunder i Irsk Hav ved Lytham St Annes?|Ribble
+Hvilken flod i England løber ved Plymouth og udmunder i Engelske Kanal ved Plymouth Sound?|Tamar
+Hvilken flod i Skotland løber ved Aberlour og udmunder i Moray Firth?|Spey
+Hvilken flod i Irland løber ved Dublin og udmunder i Irsk Hav ved Dublin Bay?|Lee
+Hvilken flod i Irland løber ved Cork og udmunder i Atlanterhavet ved Youghal?|Blackwater
+Hvilken flod i Irland løber ved Drogheda og udmunder i Irsk Hav ved Drogheda?|Boyne
+Hvilken flod i Irland løber ved Waterford og udmunder i Irsk Hav ved Waterford Harbour?|Suir
+Hvilken flod i Irland løber ved New Ross og løber ud i Suir ved Waterford?|Nore
+Hvilken flod i Irland løber ved Tralee og udmunder i Atlanterhavet ved Tralee Bay?|Feale
+Hvilken flod i Irland løber ved Ballina og udmunder i Atlanterhavet ved Ballina?|Moy
+Hvilken flod i Irland løber ved Belfast og udmunder i Belfast Lough?|Lagan
+Hvilken flod i Spanien løber ved Málaga og udmunder i Middelhavet ved Málaga?|Guadalhorce
+Hvilken flod i Spanien løber ved Ourense og løber ud i Miño ved Ourense?|Limia
+Hvilken flod i Spanien løber ved Monforte de Lemos og løber ud i Miño ved Torralba de Ourense?|Sil
+Hvilken flod i Spanien løber ved Girona og udmunder i Middelhavet ved Torroella de Montgrí?|Ter
+Hvilken flod i Spanien løber ved Lleida og løber ud i Ebro ved Mequinenza?|Segre
+Hvilken flod i Portugal løber ved Portimão og udmunder i Atlanterhavet ved Portimão?|Arade
+Hvilken flod i Italien løber ved Latina og udmunder i Tyrrhenerhavet ved Gaeta?|Garigliano
+Hvilken flod i Italien løber ved Frosinone og løber ud i Garigliano i det sydlige Italien?|Liri
+Hvilken flod i Italien løber ved La Spezia og udmunder i Ligurienerhavet ved La Spezia?|Magra
+Hvilken flod i Ungarn løber ved Budapest og udmunder i Sortehavet ved Tulcea?|Danube
+Hvilken flod i Kroatien løber ved Šibenik og udmunder i Adriaterhavet ved Šibenik?|Krka
+Hvilken flod i Slovenien løber ved Tolmin og løber ud i Isonzo ved Monfalcone?|Soča
+Hvilken flod i Slovenien løber ved Brezovica og løber ud i Sava ved Sisak?|Kolpa
+Hvilken flod i Grækenland løber ved Thessaloniki og udmunder i Ægæerhavet ved Thessaloniki?|Axios
+Hvilken flod i Tyrkiet løber ved Eskişehir og udmunder i Sortehavet ved Karasu?|Sakarya
+Hvilken flod i Tyrkiet løber ved Sivas og udmunder i Sortehavet ved Samsun?|Kızılırmak
+Hvilken flod i Tyrkiet løber ved Tokat og udmunder i Sortehavet ved Giresun?|Yeşilırmak
+Hvilken flod i Tyrkiet løber ved Adana og udmunder i Middelhavet ved Adana?|Seyhan
+Hvilken flod i Kina løber ved Yibin og løber ud i Yangtze ved Yibin?|Jinsha
+Hvilken flod i Kina løber ved Shenyang og udmunder i Bohai-havet ved Panjin?|Liao
+Hvilken flod i Kina løber ved Harbin og løber ud i Heilongjiang i det nordøstlige Kina?|Songhua
+Hvilken flod i Kina løber ved Kaifeng og løber ud i Yangtze ved Yangzhou?|Huai
+Hvilken flod i Kina løber ved Changsha og løber ud i Yangtze ved Yueyang?|Xiang
+Hvilken flod i Kina løber ved Changsha og løber ud i Xiang ved Changsha?|Yuan
+Hvilken flod i Pakistan løber ved Karachi og udmunder i Det Arabiske Hav ved Karachi?|Indus
+Hvilken flod i Indien løber ved Prayagraj og løber ud i Ganges ved Prayagraj?|Yamuna
+Hvilken flod i Indien løber ved Vijayawada og udmunder i Bengalbugten ved Vijayawada?|Krishna
+Hvilken flod i Indien løber ved Surat og udmunder i Det Arabiske Hav ved Surat?|Tapi
+Hvilken flod i Indien løber ved Devprayag og løber ud i Alaknanda ved Devprayag?|Bhagirathi
+Hvilken flod i Indien løber ved Raichur og løber ud i Krishna i det sydlige Indien?|Tungabhadra
+Hvilken flod i Indien løber ved Paithan og løber ud i Godavari ved Paithan?|Purna
+Hvilken flod i Indien løber ved Bhandara og løber ud i Godavari i det centrale Indien?|Wainganga
+Hvilken flod i Indien løber ved Jhansi og løber ud i Yamuna ved Banda?|Betwa
+Hvilken flod i Indien løber ved Dhemaji og løber ud i Brahmaputra ved Dhemaji?|Subansiri
+Hvilken flod i Indien løber ved Tezu og løber ud i Brahmaputra i det nordøstlige Indien?|Lohit
+Hvilken flod i Indien løber ved Rupnagar og løber ud i Beas ved Punjab?|Satluj
+Hvilken flod i Indien løber ved Hoshiarpur og løber ud i Satluj ved Punjab?|Beas
+Hvilken flod i Indien løber ved Pathankot og løber ud i Chenab ved Punjab?|Ravi
+Hvilken flod i Indien løber ved Akhnur og løber ud i Indus ved Punjab?|Chenab
+Hvilken flod i Myanmar løber ved Pyay og udmunder i Golfen af Martaban øst for Yangon?|Sittaung
+Hvilken flod i Myanmar løber ved Khamti og løber ud i Irrawaddy i det centrale Myanmar?|Chindwin
+Hvilken flod i Thailand løber ved Kanchanaburi og udmunder i Thailandbugten ved Phetchaburi?|Mae Klong
+Hvilken flod i Thailand løber ved Ubon Ratchathani og løber ud i Mekong ved Ubon Ratchathani?|Mun
+Hvilken flod i Thailand løber ved Khon Kaen og løber ud i Mun i det nordøstlige Thailand?|Chi
+Hvilken flod i Laos løber ved Pakse og løber ud i Mekong ved Pakse?|Sekong
+Hvilken flod i Cambodja løber ved Phnom Penh og udmunder i Thailandbugten ved Kampot?|Bassac
+Hvilken flod i Australien løber ved Hay og løber ud i Murrumbidgee ved Hay?|Lachlan
+Hvilken flod i Australien løber ved Dubbo og løber ud i Barwon-Darling i det centrale New South Wales?|Macquarie
+Hvilken flod i Australien løber ved Narrabri og løber ud i Barwon ved Walgett?|Namoi
+Hvilken flod i Australien løber ved Moree og løber ud i Barwon-Darling i det nordvestlige New South Wales?|Gwydir
+Hvilken flod i Australien løber ved St George og løber ud i Murray-Darling-systemet i det sydlige Queensland?|Condamine
+Hvilken flod i Australien løber ved Rockhampton og udmunder i Coral Sea ved Rockhampton?|Fitzroy
+Hvilken flod i Australien løber ved Grafton og udmunder i Stillehavet ved Yamba?|Clarence
+Hvilken flod i Australien løber ved Ballina og udmunder i Stillehavet ved Ballina?|Richmond
+Hvilken flod i Australien løber ved Sydney og udmunder i Broken Bay ved Barrenjoey?|Hawkesbury
+Hvilken flod i Australien løber ved Penrith og løber sammen med Grose ved Yarramundi, nord for Penrith, hvor den bliver til Hawkesbury?|Nepean
+Hvilken flod i Australien løber ved Newcastle og udmunder i Tasmanhavet ved Newcastle?|Hunter
+Hvilken flod i Australien løber ved Taree og udmunder i Stillehavet ved Harrington og Old Bar?|Manning
+Hvilken flod i Egypten løber ved Khartoum og udmunder i Middelhavet ved Alexandria?|Nile
+Hvilken flod i Sudan løber ved Malakal og løber ud i Den Hvide Nil i det sydlige Sudan?|Sobat
+Hvilken flod i Sudan løber ved Khartoum og løber ud i Nilen ved Khartoum?|Atbara
+Hvilken flod i Etiopien løber ved Lalibela og løber ud i Atbara i Sudan?|Tekeze
+Hvilken flod i Somalia løber ved Kismayo og udmunder i Det Indiske Ocean ved Goobweyn, nord for Kismayo?|Jubba
+Hvilken flod i Tanzania løber ved Morogoro og udmunder i Det Indiske Ocean ved Saadani?|Wami
+Hvilken flod i Tanzania løber ved Bagamoyo og udmunder i Det Indiske Ocean nord for Bagamoyo?|Ruvu
+Hvilken flod i Tanzania løber ved Vila Cabral og udmunder i Det Indiske Ocean på grænsen mellem Mozambique og Tanzania?|Rovuma
+Hvilken flod i Sydafrika løber ved Vereeniging og løber ud i Orange i det nordlige Sydafrika?|Vaal
+Hvilken flod i Botswana løber ved Kanye og løber ud i Orange i det nordlige Sydafrika?|Molopo
+Hvilken flod i Sydafrika løber ved Brits og løber ud i Limpopo i det nordøstlige Sydafrika?|Crocodile
+Hvilken flod i Sydafrika løber ved Maputo og udmunder i Det Indiske Ocean ved Maputo?|Incomati
+Hvilken flod i Mozambique løber ved Chimoio og udmunder i Det Indiske Ocean i det centrale Mozambique?|Pungwe
+Hvilken flod i Mozambique løber ved Gorongosa og udmunder i Det Indiske Ocean i det sydøstlige Mozambique?|Save
+Hvilken flod i Namibia løber ud i Linyanti-sumpene ved grænsen mellem Namibia og Botswana?|Kwando
+Hvilken flod i Zambia løber ved Chipata og løber ud i Zambezi i det østlige Zambia?|Luangwa
+Hvilken flod i Zambia løber fra Bangweulu-søen og løber ud i Mweru-søen i det nordlige Zambia?|Luapula
+Hvilken flod i Zambia løber ved Kasama og løber ud i Bangweulu-søen i det nordlige Zambia?|Chambeshi
+Hvilken flod i Republikken Congo løber ved Ouesso og løber ud i Congo i det vestlige Republikken Congo?|Sangha
+Hvilken flod i Congo løber ved Lukini og løber ud i Kasai i det centrale Congo?|Sankuru
+Hvilken flod i Congo løber ved Kikwit og løber ud i Kasai i det vestlige Congo?|Lulua
+Hvilken flod i Congo løber ved Kasongo Lunda og løber ud i Congo i det vestlige Congo?|Kwango
+Hvilken flod i Congo løber ved Bandundu og løber ud i Congo i det vestlige Congo?|Kwilu
+Hvilken flod i Congo løber ved Kamina og løber ud i Congo i det centrale Congo?|Lomami
+Hvilken flod i Congo løber ved Bunia og løber ud i Congo ved Kisangani?|Ituri
+Hvilken sø i Canada er en sø i Manitoba, vest for Hudson Bay?|Lake Churchill
+Hvilken sø i Malawi er en lang sø i Afrikas Rift Valley, mellem Malawi og Mozambique?|Lake Nyasa
+Hvilken sø i Kenya er en saltvandssø i Rift Valley i det nordlige Kenya og det sydlige Etiopien?|Lake Turkana
+Hvilken sø i Etiopien er en stor sø i det nordlige Etiopien, hvor Den Blå Nil udspringer?|Lake Tana
+Hvilken sø i Niger er en sø i Sahel-området, mellem Niger, Tchad, Nigeria og Cameroun?|Lake Chad
+Hvilken sø i Ghana er en stor kunstig sø i Ghana, dannet af Volta-floden og Akosombo-dæmningen?|Lake Volta
+Hvilken sø i Uganda er en sø i Rift Valley, mellem Uganda og Den Demokratiske Republik Congo?|Lake Edward
+Hvilken sø i Uganda er en sø i det vestlige Uganda, kendt for sine øer og bjerge?|Lake Bunyonyi
+Hvilken sø i Kenya er en sø i Rift Valley i det centrale Kenya, vest for Nairobi?|Lake Naivasha
+Hvilken sø i Kenya er en sø i Rift Valley i det centrale Kenya, kendt for sine flamingoer?|Lake Nakuru
+Hvilken sø i Kenya er en sø i Rift Valley i det nordlige Kenya, nær Baringo-distriktet?|Lake Baringo
+Hvilken sø i Tanzania er en sø i Rift Valley i det nordlige Tanzania, nær Arusha?|Lake Manyara
+Hvilken sø i Tanzania er en sø i Rift Valley i det nordlige Tanzania, vest for Manyara?|Lake Eyasi
+Hvilken sø i Rusland er en dyb sø i Sibirien, mellem Irkutsk og Ulan-Ude?|Baikalsøen
+Hvilken sø i Kirgisistan er en højtliggende sø i Kirgisistan, øst for Bisjkek?|Issyk-Kul-søen
+Hvilken sø i Iran er en saltvandssø i det vestlige Iran, nord for Tabriz?|Lake Urmia
+Hvilken sø i Tyrkiet er en saltvandssø i det østlige Tyrkiet, vest for byen Van?|Lake Van
+Hvilken sø i Armenien er en højtliggende sø i det østlige Armenien, nær Sevan-byen?|Lake Sevan
+Hvilken sø i Iran er en sø i det centrale Iran, øst for Isfahan og terminal for Zayandeh-floden?|Gavkhouni-søen
+Hvilken sø i Indonesien er en vulkansk caldera-sø i det nordlige Sumatra?|Lake Toba
+Hvilken sø i Myanmar er en sø i det centrale Myanmar, nær Taunggyi?|Lake Inle
+Hvilken sø i Kina er en stor sø i det centrale Kina, nær Nanchang?|Lake Poyang
+Hvilken sø i Kina er en sø i det østlige Kina, nær Suzhou?|Lake Taihu
+Hvilken sø i Kina er en stor sø i det centrale Kina, nær Yueyang?|Lake Dongting
+Hvilken sø i Kina er en stor sø i det østlige Kina, nær Huai'an?|Lake Hongze
+Hvilken sø i Kina er en sø i det nordøstlige Kina, nær grænsen til Mongoliet?|Lake Hulun
+Hvilken sø i Rusland er en sø i det russiske Fjernøsten, nær Vladivostok?|Lake Khanka
+Hvilken sø i Kina er en saltvandssø i det nordvestlige Kina, nær Xining?|Lake Qinghai
+Hvilken sø i Kina er en saltvandssø i Tibet, nord for Lhasa?|Lake Namtso
+Hvilken sø i Kina er en sø i Tibet, nær Mount Kailash og grænsen til Indien?|Lake Manasarovar
+Hvilken sø i Estland er en stor sø mellem Estland og Letland, nær Tartu?|Lake Peipsi
+Hvilken sø i Finland er en stor sø i det sydøstlige Finland, nær Lappeenranta?|Lake Saimaa
+Hvilken sø i Finland er en stor sø i det nordlige Finland, nær Inari-byen?|Lake Inari
+Hvilken sø i Finland er en sø i det østlige Finland, nær Joensuu?|Lake Pielinen
+Hvilken sø i Finland er en sø i det centrale Finland, nær Lahti?|Lake Vesijärvi
+Hvilken sø i Italien er en sø i det nordlige Italien, nær Milano og grænsen til Schweiz?|Lake Como
+Hvilken sø i Italien er en sø i det nordlige Italien, mellem Verona og Brescia?|Lake Garda
+Hvilken sø i Østrig er en sø i det centrale Østrig, nær Gmunden?|Attersee
+Hvilken sø i Østrig er en sø i det centrale Østrig, nær Hallstatt?|Hallstättersee
+Hvilken sø i Ungarn er en sø i det vestlige Ungarn, nær Balatonfüred?|Lake Balaton
+Hvilken sø i Nordmakedonien er en dyb sø mellem Nordmakedonien og Albanien, nær Ohrid-byen?|Lake Ohrid
+Hvilken sø i Montenegro er en sø mellem Montenegro og Albanien, nær Podgorica?|Lake Skadar
+Hvilken sø i Nordmakedonien er en sø mellem Nordmakedonien, Albanien og Grækenland, nær Prespa-byen?|Lake Prespa
+Hvilken sø i Nordmakedonien er en sø mellem Nordmakedonien og Grækenland, nær Doiran-byen?|Lake Doiran
+Hvilken sø i Grækenland er en sø i det nordlige Grækenland, nær Serres?|Lake Kerkini
+Hvilken sø i Grækenland er en sø i det centrale Grækenland, nær Karditsa?|Lake Plastiras
+Hvilken sø i Grækenland er en sø i det nordlige Grækenland, nær Xanthi?|Lake Vistonida
+Hvilken sø i Grækenland er en sø i det nordlige Grækenland, nær Thessaloniki?|Lake Volvi
+Hvilken sø i Frankrig er en sø i det østlige Frankrig, nær Chambéry?|Lac du Bourget
+Hvilken sø i Schweiz er en sø i det vestlige Schweiz, nær Neuchâtel?|Lac de Neuchâtel
+Hvilken sø i Schweiz er en sø i det nordvestlige Schweiz, nær Biel?|Lac de Bienne
+Hvilken sø i Schweiz er en sø i det vestlige Schweiz, nær Murten?|Lac de Morat
+Hvilken sø i Storbritannien er en sø i det centrale Skotland, mellem Glasgow og Stirling?|Loch Lomond
+Hvilken sø i Storbritannien er en sø i det nordlige Skotland, nær Inverness?|Loch Ness
+Hvilken sø i Storbritannien er en sø i det nordlige Skotland, nær Lochcarron?|Loch Maree
+Hvilken sø i Storbritannien er en sø i det vestlige Skotland, nær Morar-byen?|Loch Morar
+Hvilken sø i Storbritannien er en sø i det vestlige Skotland, nær Oban?|Loch Awe
+Hvilken sø i Storbritannien er en sø i det centrale Skotland, nær Perth?|Loch Tay
+Hvilken sø i Storbritannien er en sø i det vestlige Skotland, nær Kyle of Lochalsh?|Loch Shiel
+Hvilken sø i Storbritannien er en sø i det vestlige Skotland, nær Cairndow?|Loch Fyne
+Hvilken sø i Storbritannien er en sø i det centrale Skotland, nær Dunoon?|Loch Goil
+Hvilken sø i Storbritannien er en sø i Fife i det østlige Skotland, nær Leven-byen?|Loch Leven
+Hvilken sø i Storbritannien er en sø i det centrale Skotland, nær Aberfoyle?|Loch Katrine
+Hvilken sø i Irland er en sø i det centrale Irland, nær Nenagh?|Lough Derg
+Hvilken sø i Irland er en sø i det centrale Irland, nær Athlone?|Lough Ree
+Hvilken sø i Irland er en sø i det vestlige Irland, nær Castlebar?|Lough Mask
+Hvilken sø i Irland er en sø i det centrale Irland, nær Tullamore?|Lough Ennell
+Hvilken sø i Spanien er en sø i det nordøstlige Spanien, nær Girona?|Lago de Banyoles
+Hvilken sø i Australien er en stor saltvandssø i det sydlige Australien, nær Coober Pedy?|Lake Eyre
+Hvilken sø i Australien er en sø i det sydlige Australien, nær Murray Mouth?|Lake Alexandrina
+Hvilken sø i Australien er en saltvandssø i det sydlige Australien, nær Port Lincoln?|Lake Gairdner
+Hvilken sø i Australien er en saltvandssø i det sydlige Australien, nær Adelaide?|Lake Torrens
+Hvilken sø i Australien er en saltvandssø i det vestlige New South Wales, nær Wilcannia?|Lake Mungo
+Hvilken sø i Australien er en saltvandssø i det sydlige Australien, nær Marree?|Lake Frome
+Hvilken sø i Australien er en sø i New South Wales, nær Newcastle?|Lake Macquarie
+Hvilken sø i Australien er en kunstig sø i Canberra, mellem New South Wales og Australian Capital Territory?|Lake Burley Griffin
+Hvilken sø i New Zealand er en stor sø i det centrale North Island, nær Taupo-byen?|Lake Taupo
+Hvilken sø i New Zealand er en sø i det centrale South Island, nær Twizel?|Lake Tekapo
+Hvilken sø i New Zealand er en sø i det sydvestlige South Island, nær Wanaka-byen?|Lake Wanaka
+Hvilken sø i New Zealand er en sø i det vestlige South Island, nær Franz Josef Glacier?|Lake Matheson
+Hvilken sø i New Zealand er en sø i det nordlige North Island, nær Rotorua?|Lake Rotoroa
+Hvilken sø i USA er en sø i det nordlige Californien, nær Oregon-grænsen?|Klamath Lake
+Hvilken sø i USA er en sø i det østlige Nevada, nær Walker River?|Walker Lake
+Hvilken sø i USA er en tør sø i det østlige Californien, nær Owens Valley?|Owens Lake
+Hvilken sø i Bolivien er en stor saltflade i det sydvestlige Bolivien, nær Uyuni?|Salar de Uyuni
+Hvilken sø i Chile er en saltflade i det nordlige Chile, nær San Pedro de Atacama?|Salar de Atacama
+Hvilken sø i Bolivien er en sø i det vestlige Bolivien, nær Oruro?|Lake Poopó
+Hvilken sø i Peru er en højtliggende sø mellem Peru og Bolivia, nær Puno?|Lake Titicaca
+Hvilken sø i Venezuela er en sø i det centrale Venezuela, nær Valencia-byen?|Lake Valencia
+Hvilken sø i Brasilien er en lagune i det sydlige Brasilien, nær Porto Alegre?|Lagoa dos Patos
+Hvilken sø i Sverige er en stor sø i det vestlige Sverige og Sveriges største sø?|Lake Vänern
+Hvilken sø i Sverige er en stor sø i det centrale Sverige og Sveriges næststørste sø?|Lake Vättern
+Hvilken sø i Sverige er en stor sø i det centrale Sverige og Sveriges tredje største sø?|Lake Mälaren
+Hvilken sø i Sverige er en stor sø i det centrale Sverige og Sveriges fjerde største sø?|Lake Hjälmaren
+Hvilken sø i Sverige er en stor sø i det centrale Sverige, nær Dalarna?|Lake Siljan
+Hvilken sø i Tyskland er en stor sø i det sydlige Tyskland og Tysklands største sø?|Lake Constance
+Hvilken sø i Tyskland er en stor sø i det sydøstlige Tyskland og Tysklands næststørste sø?|Lake Chiemsee
+Hvilken sø i Tyskland er en stor sø i det sydøstlige Tyskland og Tysklands tredje største sø?|Lake Starnberger See
+Hvilken sø i Polen er en stor sø i det nordøstlige Polen og Polens største sø?|Lake Śniardwy
+Hvilken sø i Polen er en stor sø i det nordøstlige Polen og Polens næststørste sø?|Lake Mamry
+Hvilket bjerg i Indien er landets højeste og ligger i Himalaya på grænsen mellem Indien og Nepal?|Kanchenjunga
+Hvilket bjerg i Bhutan er landets højeste og ligger i Himalaya på grænsen mellem Bhutan og Tibet?|Gangkhar Puensum
+Hvilket bjerg i Myanmar er landets højeste og ligger i det nordlige Myanmar, nær grænsen til Kina?|Hkakabo Razi
+Hvilket bjerg i Laos er landets højeste og ligger i det nordlige Laos, nær grænsen til Vietnam?|Phou Bia
+Hvilket bjerg i Cambodja er landets højeste og ligger i det østlige Cambodja, nær grænsen til Vietnam?|Phnom Aural
+Hvilket bjerg i Mongoliet er landets højeste og ligger i det vestlige Mongoliet, nær grænsen til Rusland?|Khüiten Peak
+Hvilket bjerg i Rusland er landets højeste og ligger i det nordlige Kaukasus, nær grænsen til Georgien?|Mount Elbrus
+Hvilket bjerg i Kirgisistan er landets højeste og ligger i Pamir på grænsen mellem Kirgisistan og Tadsjikistan?|Lenin Peak
+Hvilket bjerg i Usbekistan er landets højeste og ligger i det sydlige Usbekistan, nær grænsen til Tadsjikistan?|Hazrat-e Sultan
+Hvilket bjerg i Turkmenistan er landets højeste og ligger i det østlige Turkmenistan, nær grænsen til Afghanistan?|Atdaš
+Hvilket bjerg i Afghanistan er landets højeste og ligger i Hindu Kush på grænsen mellem Afghanistan og Pakistan?|Noshaq
+Hvilket bjerg i Tyrkiet er landets højeste og ligger i det østlige Tyrkiet, nær grænsen til Armenien?|Mount Ararat
+Hvilket bjerg i Syrien er landets højeste og ligger i det sydlige Syrien, nær grænsen til Israel og Libanon?|Mount Hermon
+Hvilket bjerg i Jordan er landets højeste og ligger i det sydlige Jordan, nær grænsen til Saudi-Arabien?|Mount Rum
+Hvilket bjerg i Israel er landets højeste og ligger i det nordlige Israel, nær grænsen til Libanon?|Mount Meron
+Hvilket bjerg i Saudi-Arabien er landets højeste og ligger i det sydvestlige Saudi-Arabien, nær grænsen til Yemen?|Jabal Sawda
+Hvilket bjerg i Oman er landets højeste og ligger i det nordlige Oman, nær grænsen til De Forenede Arabiske Emirater?|Jabal Shams
+Hvilket bjerg i De Forenede Arabiske Emirater er landets højeste og ligger i det østlige De Forenede Arabiske Emirater, nær Ras al Khaimah?|Jebel Jais
+Hvilket bjerg i Qatar er landets højeste og ligger i det vestlige Qatar, nær grænsen til Saudi-Arabien?|Jebel Dukhan
+Hvilket bjerg i Cypern er landets højeste og ligger i det sydlige Cypern, nær grænsen til Middelhavet?|Mount Olympus
+Hvilket bjerg i Albanien er landets højeste og ligger på grænsen mellem Albanien og Nordmakedonien?|Mount Korab
+Hvilket bjerg i Bulgarien er landets højeste og ligger i Rila i det centrale Bulgarien, syd for Sofia?|Mount Musala
+Hvilket bjerg i Rumænien er landets højeste og ligger i Carpathianbjergene i det centrale Rumænien?|Moldoveanu
+Hvilket bjerg i Ungarn er landets højeste og ligger i det nordlige Ungarn, nær grænsen til Slovakiet?|Mount Kékes
+Hvilket bjerg i Serbien er landets højeste og ligger i det sydlige Serbien, nær grænsen til Kosovo?|Mount Đeravica
+Hvilket bjerg i Kroatien er landets højeste og ligger på grænsen mellem Kroatien og Bosnien-Hercegovina?|Mount Dinara
+Hvilket bjerg i Bosnien-Hercegovina er landets højeste og ligger i det centrale Bosnien-Hercegovina, nær grænsen til Montenegro?|Mount Maglic
+Hvilket bjerg i Slovenien er landets højeste og ligger i de juliske Alper i det nordvestlige Slovenien?|Mount Triglav
+Hvilket bjerg i Montenegro er landets højeste og ligger i det nordlige Montenegro, nær grænsen til Albanien?|Mount Zla Kolata
+Hvilket bjerg i Moldova er landets højeste og ligger i det centrale Moldova, nær grænsen til Rumænien?|Mount Bobeica
+Hvilket bjerg i Ukraine er landets højeste og ligger i Karpaterne i det vestlige Ukraine, nær grænsen til Rumænien?|Mount Hoverla
+Hvilket bjerg i Letland er landets højeste og ligger i det centrale Letland, nær grænsen til Litauen?|Gaiziņkalns
+Hvilket bjerg i Estland er landets højeste og ligger i det sydøstlige Estland, nær grænsen til Letland?|Suur Munamägi
+Hvilket bjerg i Finland er landets højeste og ligger på grænsen mellem Finland og Norge?|Mount Halti
+Hvilket bjerg i Sverige er landets højeste og ligger i Lapland i det nordlige Sverige, nær grænsen til Norge?|Mount Kebnekaise
+Hvilket bjerg i Norge er landets højeste og ligger i Jotunheimen i det centrale Norge?|Mount Galdhøpiggen
+Hvilket bjerg i Irland er landets højeste og ligger i det sydvestlige Irland, nær grænsen til Kerry?|Carrauntoohil
+Hvilket bjerg i Nederlandene er landets højeste og ligger i det sydøstlige Nederlandene, nær grænsen til Tyskland og Belgien?|Mount Vaalserberg
+Hvilket bjerg i Belgien er landets højeste og ligger i det østlige Belgien, nær grænsen til Tyskland?|Signal de Botrange
+Hvilket bjerg i Luxembourg er landets højeste og ligger i det nordlige Luxembourg, nær grænsen til Belgien?|Kneiff
+Hvilket bjerg i Spanien er landets højeste og ligger i Pyrenæerne på grænsen mellem Spanien og Frankrig?|Pico de Aneto
+Hvilket bjerg i Portugal er landets højeste og ligger i Serra da Estrela i det centrale Portugal?|Ponto de São Bartolomeu
+Hvilket bjerg i Andorra er landets højeste og ligger i det centrale Andorra, nær grænsen til Spanien og Frankrig?|Coma Pedrosa
+Hvilket bjerg i Østrig er landets højeste og ligger i de høje Tauern i det vestlige Østrig, nær grænsen til Italien?|Grossglockner
+Hvilket bjerg i Tjekkiet er landets højeste og ligger i Riesengebirge på grænsen mellem Tjekkiet og Polen?|Mount Sněžka
+Hvilket bjerg i Tyskland er landets højeste og ligger i de bayerske Alper på grænsen mellem Tyskland og Østrig?|Zugspitze
+Hvilket bjerg i Guatemala er landets højeste og ligger i det vestlige Guatemala, nær grænsen til Mexico?|Volcán Tajumulco
+Hvilket bjerg i Belize er landets højeste og ligger i det nordlige Belize, nær grænsen til Mexico?|Doyle's Delight
+Hvilket bjerg i Honduras er landets højeste?|Cerro Las Tunas
+Hvilket bjerg i El Salvador er landets højeste og ligger i det nordlige El Salvador, nær grænsen til Honduras?|Cerro El Pital
+Hvilket bjerg i Nicaragua er landets højeste og ligger i det nordlige Nicaragua, nær grænsen til Honduras?|Mogotón
+Hvilket bjerg i Costa Rica er landets højeste og ligger i det centrale Costa Rica, nær grænsen til Panama?|Cerro Chirripó
+Hvilket bjerg i Kuba er landets højeste og ligger i det østlige Kuba, nær grænsen til Det Caribiske Hav?|Pico Turquino
+Hvilket bjerg i Den Dominikanske Republik er landets højeste og ligger i det centrale Den Dominikanske Republik, nær grænsen til Haiti?|Pico Duarte
+Hvilket bjerg i Puerto Rico er landets højeste og ligger i det centrale Puerto Rico, nær grænsen til Atlanterhavet?|Cerro de Punta
+Hvilket bjerg i Trinidad og Tobago er landets højeste og ligger i det nordlige Trinidad, nær grænsen til Atlanterhavet?|La Neverie
+Hvilket bjerg i Guyana er landets højeste og ligger i det sydlige Guyana, nær grænsen til Venezuela og Brasilien?|Mount Roraima
+Hvilket bjerg i Surinam er landets højeste og ligger i det sydlige Surinam, nær grænsen til Brasilien?|Juliana Top
+Hvilket bjerg i Colombia er landets højeste og ligger i det nordlige Colombia, i Sierra Nevada de Santa Marta, nær grænsen til Venezuela?|Simón Bolívar
+Hvilket bjerg i Venezuela er landets højeste og ligger i det vestlige Venezuela, nær grænsen til Colombia?|Pico Bolívar
+Hvilket bjerg i Chile er landets højeste og ligger i det nordlige Chile, nær grænsen til Argentina?|Ojos del Salado
+Hvilket bjerg i Uruguay er landets højeste og ligger i det centrale Uruguay, nær grænsen til Brasilien?|Cerro Catedral
+Hvilket bjerg i Paraguay er landets højeste og ligger i det østlige Paraguay, nær grænsen til Brasilien?|Cerro Peró
+Hvilket bjerg i Brasilien er landets højeste og ligger i det nordvestlige Brasilien, nær grænsen til Venezuela?|Pico da Neblina
+Hvilket bjerg i Egypten er landets højeste og ligger i Sinai-halvøen i det østlige Egypten, nær grænsen til Israel?|Mount Catherine
+Hvilket bjerg i Libyen er landets højeste og ligger i det nordlige Libyen, nær grænsen til Egypten?|Mount Bik
+Hvilket bjerg i Sudan er landets højeste og ligger i det vestlige Sudan, nær grænsen til Centralafrikanske Republik?|Mount Jebel Marra
+Hvilket bjerg i Etiopien er landets højeste og ligger i det nordlige Etiopien, nær grænsen til Sudan?|Ras Dashen
+Hvilket bjerg i Somalia er landets højeste og ligger i det centrale Somalia, nær grænsen til Etiopien?|Mount Shidle Cal Madow
+Hvilket bjerg i Uganda er landets højeste og ligger i det vestlige Uganda, nær grænsen til Den Demokratiske Republik Congo?|Mount Stanley
+Hvilket bjerg i Tanzania er landets højeste og ligger i det nordlige Tanzania, nær grænsen til Kenya?|Mount Kilimanjaro
+Hvilket bjerg i Rwanda er landets højeste og ligger i det nordvestlige Rwanda, nær grænsen til Den Demokratiske Republik Congo?|Mount Karisimbi
+Hvilket bjerg i Burundi er landets højeste og ligger i det nordlige Burundi, nær grænsen til Rwanda?|Mount Heha
+Hvilket bjerg i Centralafrikanske Republik er landets højeste og ligger i det centrale Centralafrikanske Republik, nær grænsen til Cameroun?|Mount Ngoua
+Hvilket bjerg i Tchad er landets højeste og ligger i Tibesti i det nordlige Tchad, nær grænsen til Libyen?|Emi Koussi
+Hvilket bjerg i Niger er landets højeste og ligger i det nordlige Niger, nær grænsen til Algeriet?|Idelan
+Hvilket bjerg i Mali er landets højeste og ligger i det østlige Mali, nær grænsen til Burkina Faso?|Mount Hombori Tondo
+Hvilken nationalpark i Senegal er kendt for regnskov og dyreliv i det østlige Senegal, nær grænsen til Guinea?|Niokolo-Koba National Park
+Hvilket bjerg i Guinea er landets højeste og ligger på grænsen mellem Guinea og Elfenbenskysten?|Mount Nimba
+Hvilket bjerg i Sierra Leone er landets højeste og ligger i det nordlige Sierra Leone, nær grænsen til Guinea?|Mount Bintumani
+Hvilket bjerg i Liberia er landets højeste og ligger i det nordlige Liberia, nær grænsen til Guinea?|Mount Wologizi
+Hvilket bjerg i Ghana er landets højeste og ligger i det centrale Ghana, nær grænsen til Togo?|Mount Afadjato
+Hvilket bjerg i Benin er landets højeste og ligger i det nordlige Benin, nær grænsen til Burkina Faso?|Mount Sokbaro
+Hvilket bjerg i Congo er landets højeste og ligger i det nordlige Congo, nær grænsen til Cameroun?|Mount Nibou
+Hvilket bjerg i Ækvatorialguinea er landets højeste og ligger på øen Bioko i Ækvatorialguinea, ved Atlanterhavet i Guineabugten?|Pico Basilé
+Hvilket bjerg i Angola er landets højeste og ligger i det centrale Angola, nær grænsen til Namibia?|Mount Moco
+Hvilket bjerg i Botswana er landets højeste og ligger i det nordlige Botswana, nær grænsen til Namibia?|Otse Hill
+Hvilket bjerg i Zimbabwe er landets højeste og ligger i det nordøstlige Zimbabwe, nær grænsen til Mozambique?|Mount Nyangani
+Hvilket bjerg i Malawi er landets højeste og ligger i det sydlige Malawi, nær grænsen til Mozambique?|Sapitwa Peak
+Hvilket bjerg i Sydafrika er landets højeste og ligger i det østlige Sydafrika, nær grænsen til Lesotho?|Mount Mafadi
+Hvilket bjerg i Madagaskar er landets højeste og ligger i det nordlige Madagaskar, nær grænsen til Det Indiske Ocean?|Maromokotro
+Hvilket bjerg i Mauritius er landets højeste og ligger i det sydvestlige Mauritius, nær grænsen til Det Indiske Ocean?|Piton de la Petite Rivière Noire
+Hvilket bjerg i Seychellerne er landets højeste og ligger på øen Mahé i Seychellerne, nær grænsen til Det Indiske Ocean?|Morne Blanc
+Hvilket bjerg i Komorerne er landets højeste og ligger på øen Grande Comore i Komorerne, nær grænsen til Det Indiske Ocean?|Kartala
+Hvilket bjerg i Fiji er landets højeste og ligger på øen Viti Levu i Fiji, i Stillehavet?|Mount Tomanivi
+Hvilket bjerg i Salomonøerne er landets højeste og ligger på øen Guadalcanal i Salomonøerne, i Stillehavet?|Mount Popomanaseu
+Hvilket bjerg i Vanuatu er landets højeste og ligger på øen Espiritu Santo i Vanuatu, i Stillehavet?|Mount Tabwema
+Hvilket bjerg i Ny Kaledonien er landets højeste og ligger på øen Grande Terre i Ny Kaledonien, i Stillehavet?|Mont Panié
+Hvilket bjerg i Samoa er landets højeste og ligger på øen Savai'i i Samoa, i Stillehavet?|Mount Si'ulepa
+Hvilken halvø i Rusland strækker sig mod syd fra Sibirien mellem Okhotskhavet og Beringhavet?|Kamtchatka-halvøen
+Hvilken halvø i Rusland strækker sig mod nord fra Sibirien ud i Kara-havet?|Taimyr-halvøen
+Hvilken halvø i Mexico strækker sig mod syd fra det nordvestlige Mexico mellem Stillehavet og Golfen af Californien?|Baja California-halvøen
+Hvilken halvø i Canada strækker sig mod nordøst fra Canada mellem Hudson Bay og Atlanterhavet?|Ungava-halvøen
+Hvilken halvø i Canada strækker sig mod sydøst fra Canada mellem Atlanterhavet og Golfen af St. Lawrence?|Nova Scotia-halvøen
+Hvilken halvø i Canada strækker sig mod sydøst fra Newfoundland ud i Atlanterhavet ved St. Johns?|Avalon-halvøen
+Hvilken halvø i USA strækker sig mod nordvest fra det nordvestlige USA ud i Stillehavet?|Olympic-halvøen
+Hvilken halvø i Frankrig strækker sig mod nordvest fra det nordvestlige Frankrig ud i Den Engelske Kanal?|Cotentin-halvøen
+Hvilken halvø i Frankrig strækker sig mod vest fra det nordvestlige Frankrig ud i Atlanterhavet?|Brittany-halvøen
+Hvilken halvø i Storbritannien strækker sig mod vest fra det sydvestlige England ud i Atlanterhavet?|Cornwall-halvøen
+Hvilken halvø i Storbritannien strækker sig mod vest fra det nordvestlige Wales ud i Irsk Hav?|Lleyn-halvøen
+Hvilken halvø i Indonesien strækker sig mod nordøst fra Sulawesi ud i Celebes-havet?|Minahasa-halvøen
+Hvilken halvø i Australien strækker sig mod syd fra det sydlige Australien ud i Great Australian Bight?|Eyre-halvøen
+Hvilken halvø i Australien strækker sig mod nordvest fra det sydlige Australien ud i Spencer Gulf?|Yorke-halvøen
+Hvilken halvø i Australien strækker sig mod sydøst fra Victoria ud i Bass Strait?|Mornington-halvøen
+Hvilken halvø i Australien strækker sig mod sydvest fra Victoria ud i Port Phillip?|Bellarine-halvøen
+Hvilken halvø i Australien strækker sig mod syd fra det sydlige Australien ud i Det Indiske Ocean?|Fleurieu-halvøen
+Hvilken halvø i New Zealand strækker sig mod vest fra North Island ud i Tasmanhavet?|Gulf-halvøen
+Hvilken halvø i Somalia strækker sig mod øst fra det østlige Afrika ud i Det Indiske Ocean?|Somalia-halvøen
+Hvilken halvø i Ukraine strækker sig mod sydøst fra det østlige Europa ud i Sortehavet?|Krim-halvøen
+Hvilket næs i Sydafrika ligger på Kaphalvøen vest for Kapstaden, hvor Atlanterhavet og Det Indiske Ocean mødes?|Kap det Gode Håb
+Hvilket næs i Mauretanien er det vestligste punkt i Afrika, ved Atlanterhavet nær grænsen til Senegal?|Kap Blanc
+Hvilket næs i Chile er det sydligste punkt i Sydamerika, ved Atlanterhavet nær Magellanstrædet?|Kap Horn
+Hvilket næs i Argentina er det østligste punkt på Tierra del Fuego, ved Atlanterhavet nær Magellanstrædet?|Kap Virgins
+Hvilket næs i USA strækker sig mod øst fra Massachusetts ud i Atlanterhavet ved Cape Cod Bay?|Kap Cod
+Hvilket næs i USA er det østligste punkt på USAs fastland, ved Atlanterhavet i North Carolina?|Kap Hatteras
+Hvilket næs i USA ligger ved Atlanterhavet i det sydlige North Carolina, nær Wilmington?|Kap Fear
+Hvilket næs i USA ligger ved Atlanterhavet i det sydlige New Jersey, nær Atlantic City?|Kap May
+Hvilket næs i USA ligger ved Atlanterhavet i det østlige Virginia, nær Chesapeake Bay?|Kap Charles
+Hvilket næs i Canada ligger ved Atlanterhavet på Newfoundland?|Kap Race
+Hvilket næs i Canada er det østligste punkt i Canada, ved Atlanterhavet på Newfoundland?|Kap Spear
+Hvilket næs i Australien er det østligste punkt i Australien, ved Stillehavet nær Byron Bay?|Kap Byron
+Hvilket næs i Australien er det sydvestligste punkt i Australien, ved Det Indiske Ocean nær Albany?|Kap Leeuwin
+Hvilket næs i Australien ligger ved Bass Strait i det sydvestlige Victoria, nær Apollo Bay?|Kap Otway
+Hvilket næs i Storbritannien er det nordligste punkt på det britiske fastland, ved Atlanterhavet i det nordvestlige Skotland?|Kap Wrath
+Hvilket næs i Storbritannien er det sydligste punkt i England, ved Atlanterhavet i det sydvestlige Cornwall?|Kap Lizard
+Hvilket næs i Frankrig ligger på Korsika ved Middelhavet, nord for Ajaccio?|Kap Corse
+Hvilket næs i Tunesien ligger ved Middelhavet i det nordøstlige Tunesien, nær grænsen til Algeriet?|Kap Bon
+Hvilket næs i Grækenland er det sydligste punkt i det græske fastland, ved Det Ioniske Hav nær Pylos?|Kap Matapan
+Hvilket næs i Grækenland ligger ved Det Ægæiske Hav syd for Athen?|Kap Sounion
+Hvilket næs i Spanien ligger ved Atlanterhavet i det nordvestlige Galicien, nær grænsen til Portugal?|Kap Finisterre
+Hvilket næs i Portugal er det vestligste punkt i det europæiske fastland, ved Atlanterhavet nær Lissabon?|Kap Roca
+Hvilket næs i Somalia er det østligste punkt i Afrika, ved Det Indiske Ocean nær grænsen til Oman?|Kap Guardafui
+Hvilket næs i Portugal ligger ved Atlanterhavet i det sydvestlige Portugal, nær Sagres?|Kap Saint Vincent
+Hvilket næs i Spanien ligger ved Middelhavet i det sydøstlige Spanien, nær Cartagena?|Kap Palos
+Hvilket næs i Norge er det nordligste punkt på det norske fastland, ved Barentshavet i Finnmark?|Kap Nordkinn
+Hvilket næs i Norge ligger på Magerøya i det nordlige Norge, nær grænsen til Ishavet?|Kap Nordkapp
+Hvilket næs i USA ligger ved Stillehavet i det nordvestlige Oregon?|Kap Arago
+Hvilket stræde adskiller Sicilien fra Italien og forbinder Tyrrhenerhavet med Det Ioniske Hav?|Messinastrædet
+Hvilket stræde adskiller Krim-halvøen fra Kuban og forbinder Azovhavet med Sortehavet?|Kerchstrædet
+Hvilket stræde adskiller Borneo fra Sumatra og forbinder Sydkinesiske Hav med Java-havet?|Karimatastrædet
+Hvilket stræde adskiller Sydamerika fra Antarktis og forbinder Atlanterhavet med Stillehavet?|Drakestrædet
+Hvilket stræde adskiller Sydamerika fra Tierra del Fuego og forbinder Atlanterhavet med Stillehavet?|Beagle-kanalen
+Hvilket stræde adskiller Grønland fra Ellesmere Island og forbinder Ishavet med Baffin Bay?|Naresstrædet
+Hvilket stræde adskiller Banks Island fra Victoria Island og forbinder Beaufort-havet med Ishavet?|McClure-strædet
+Hvilket stræde adskiller New Zealand fra Chatham Island og forbinder Tasmanhavet med Stillehavet?|Clarence-strædet
+Hvilket stræde adskiller Bali fra Java og forbinder Java-havet med Det Indiske Ocean?|Bali-strædet
+Hvilket stræde adskiller Timor fra Alor og forbinder Banda-havet med Savuhavet?|Ombai-strædet
+Hvilket stræde adskiller Wetar fra det østlige Timor og forbinder Banda-havet med Det Indiske Ocean?|Wetar-strædet
+Hvilket stræde adskiller Timor fra Australien og forbinder Timor-havet med Det Indiske Ocean?|Timorstrædet
+Hvilket stræde adskiller Sakhalin fra Hokkaido og forbinder Okhotskhavet med Det Japanske Hav?|La Pérouse-strædet
+Hvilket stræde adskiller Foxe-halvøen på Baffin Island fra Southampton Island og forbinder Hudson Bay med Foxe Basin?|Foxe-kanalen
+Hvilket stræde adskiller Kyushu fra Shikoku og forbinder Seto Indre Hav med Det Japanske Hav?|Bungostrædet
+Hvilket stræde adskiller Banks Island fra Victoria Island og forbinder Viscount Melville Sound med Amundsen Gulf?|Prince of Wales-strædet
+Hvilken bugt i Frankrig ligger mellem Frankrig mod vest og Spanien mod syd?|Bay of Biscay
+Hvilken bugt i Canada ligger mellem Nova Scotia og New Brunswick?|Bay of Fundy
+Hvilken bugt i Sverige ligger mellem Sverige mod vest og Finland mod øst?|Botniske Bugt
+Hvilken bugt i Letland ligger mellem Letland mod syd og Estland mod nord?|Rigabugten
+Hvilken golf i Mexico ligger mellem Mexico mod syd og USA mod nord?|Golfen af Mexico
+Hvilken golf i Mexico ligger mellem Baja California-halvøen mod vest og Mexico mod øst?|Golfen af Californien
+Hvilken golf i USA ligger mellem Alaska mod nord og Aleutiske Øer mod syd?|Golfen af Alaska
+Hvilken golf i Canada ligger mellem Quebec mod vest og Newfoundland mod øst?|Golfen af St. Lawrence
+Hvilken bugt i Canada ligger mellem Baffin Island og Melville-halvøen, nord for Hudson Bay?|Foxe Basin
+Hvilken bugt i Canada ligger mellem Victoria Island og fastlandet Nunavut?|Coronation Gulf
+Hvilken bugt i Canada ligger mellem fastlandets nordkyst og det sydøstlige Victoria Island, vest for King William Island?|Queen Maud Gulf
+Hvilken bugt i New Zealand ligger mellem North Island mod vest og Tasmanhavet mod øst, nær Napier?|Hawke-bugten
+Hvilken golf i Australien ligger mellem Queensland mod nord og Northern Territory mod vest?|Golfen af Carpentaria
+Hvilken golf i Australien ligger mellem Eyre-halvøen og Yorke-halvøen?|Golfen af Spencer
+Hvilken golf i Australien ligger mellem Yorke-halvøen og Fleurieu-halvøen?|Golfen af St Vincent
+Hvilken bugt i Australien ligger på vestkysten, med Det Indiske Ocean mod vest og land mod øst?|Shark Bay
+Hvilken golf i Oman ligger mellem Oman mod syd og Iran mod nord?|Golfen af Oman
+Hvilken golf i Jordan ligger mellem Jordan mod øst og Israel mod vest?|Golfen af Aqaba
+Hvilken golf i Egypten ligger mellem Egypten mod vest og Saudi-Arabien mod øst?|Golfen af Suez
+Hvilken golf i Indien ligger mellem Gujarat mod vest og Maharashtra mod øst?|Golfen af Khambhat
+Hvilken golf i Indien ligger mellem Indien mod vest og Sri Lanka mod øst?|Golfen af Mannar
+Hvilken bugt i Indien ligger mellem Andhra Pradesh mod vest og Bengalbugten mod øst?|Vizagapatam-bugten
+Hvilken golf i Myanmar ligger mellem Myanmar mod vest og Thailand mod øst?|Golfen af Martaban
+Hvilken golf i Vietnam ligger mellem Vietnam mod vest og Det Sydkinesiske Hav mod øst?|Golfen af Tonkin
+Hvilken bugt i Nigeria ligger mellem Nigeria mod vest og Cameroun mod øst?|Bight of Biafra
+Hvilken golf i Nigeria ligger mellem Afrika mod nord og Atlanterhavet mod syd?|Golfen af Guinea
+Hvilken bugt i Benin ligger mellem Benin mod vest og Togo mod øst?|Bight of Benin
+Hvilken bugt i Sydafrika ligger mellem Kaphalvøen mod vest og Sydafrika mod øst?|False Bay
+Hvilken bugt i Montenegro ligger mellem Montenegro mod vest og Adriaterhavet mod øst?|Bay of Kotor
+Hvilken bugt i New Zealand ligger mellem North Island mod vest og Coromandel-halvøen mod øst?|Hauraki-bugten
+Hvilken golf i Frankrig ligger mellem Spanien mod vest og Frankrig mod nord, ved Toulon?|Golfen af Lyons
+Hvilken golf i Italien ligger mellem Italien mod nord og Middelhavet mod syd?|Golfen af Genoa
+Hvilken golf i Italien ligger mellem Italien mod nord og Det Ioniske Hav mod syd?|Golfen af Taranto
+Hvilken gletsjer i Grønland løber ud i Disko Bugt på vestkysten af Grønland?|Jakobshavn Isbræ
+Hvilken gletsjer i Antarktis ligger ved Rosshavet i det vestlige Antarktis?|Ross Ice Shelf
+Hvilken gletsjer i Antarktis ligger ved Weddellhavet i det østlige Antarktis?|Filchner-Ronne Ice Shelf
+Hvilken gletsjer i Antarktis ligger ved Weddellhavet i det østlige Antarktis, nær Palmer Land?|Larsen Ice Shelf
+Hvilken gletsjer i Antarktis ligger ved Amundsenhavet i det vestlige Antarktis?|Thwaites
+Hvilken gletsjer i Argentina ligger i det sydlige Argentina, nær grænsen til Chile?|Perito Moreno
+Hvilken gletsjer i Canada ligger i Rocky Mountains i det vestlige Alberta, nær grænsen til British Columbia?|Columbia Icefield
+Hvilken gletsjer i Canada ligger i Rocky Mountains i det vestlige Alberta, nær Jasper National Park?|Athabasca Glacier
+Hvilken gletsjer i USA ligger i det sydøstlige Alaska, nær grænsen til Canada?|Malaspina
+Hvilken gletsjer i USA ligger i det sydcentrale Alaska, med østlige bifloder fra Canada?|Bering Glacier
+Hvilken gletsjer i USA ligger i det centrale Washington, nær grænsen til Canada?|South Cascade
+Hvilken gletsjer i Canada ligger på Ellesmere Island i Nunavut, nær 80°N?|Agassiz Ice Cap
+Hvilken gletsjer i Canada ligger centralt på Baffin Island, i indlandet?|Barnes Ice Cap
+Hvilken gletsjer i Grønland ligger i det nordvestlige Grønland?|Humboldt-gletsjeren
+Hvilken gletsjer i Antarktis ligger i det østlige Antarktis, nær grænsen til Amery Is-søen?|Lambert
+Hvilken is-hylde i Antarktis ligger i det østlige Antarktis, nær Weddellhavet, fodret af Jutulstraumen?|Fimbul Ice Shelf
+Hvilken gletsjer i Island ligger i det sydlige Island, nær grænsen til Vatnajökull?|Mýrdalsjökull
+Hvilken gletsjer i Island ligger i det nordvestlige Island, i Vestfjordene?|Drangajökull
+Hvilken gletsjer i Indien ligger i det nordlige Indien, nær grænsen til Pakistan og Kina?|Siachen
+Hvilken gletsjer i Indien ligger i det nordlige Indien, nær grænsen til Tibet?|Gangotri
+Hvilken gletsjer i Indien ligger i det nordøstlige Indien, nær grænsen til Nepal?|Zemu
+Hvilken vulkan i USA ligger i det sydvestlige Washington, nær grænsen til Oregon?|Mount St. Helens
+Hvilken vulkan i USA ligger i det nordøstlige Californien, nær grænsen til Nevada?|Lassen Peak
+Hvilken vulkan i USA ligger på Hawaiis store ø i Stillehavet, i den sydøstlige del af øen?|Kilauea
+Hvilken vulkan i Indonesien ligger i det østlige Java, nær grænsen til Tengger-bjergene?|Mount Bromo
+Hvilken vulkan i Indonesien ligger i Sundastrædet mellem Java og Sumatra, nær grænsen til Det Indiske Ocean?|Anak Krakatau
+Hvilken vulkan i New Zealand ligger på North Island i New Zealand, nær grænsen til Tasmanhavet?|Mount Taranaki
+Hvilken vulkan i New Zealand ligger på North Island i New Zealand, i Tongariro National Park?|Ruapehu
+Hvilken vulkan i Colombia ligger i det sydvestlige Colombia, nær grænsen til Ecuador?|Galeras
+Hvilken vulkan i Ecuador ligger i det centrale Ecuador, i Andesbjergene?|Tungurahua
+Hvilken vulkan i Chile ligger i det sydcentrale Chile, i Biobío-regionen?|Villarrica
+Hvilken vulkan i Tanzania ligger i det nordlige Tanzania, nær grænsen til Kenya?|Ol Doinyo Lengai
+Hvilken vulkan i Etiopien ligger i Afar-depressionen i det nordlige Etiopien, nær grænsen til Eritrea, og er kendt for sin aktive lava-sø?|Erta Ale
+Hvilken vulkan i Rusland ligger på Kamchatka-halvøen i det russiske Fjernøsten, nær grænsen til Beringhavet?|Bezymianny
+Hvilken vulkan i Japan ligger på Hokkaido i det nordlige Japan, nær grænsen til Stillehavet?|Usu
+Hvilken vulkan i Rusland ligger på øen Paramushir i Kurilerne, nær grænsen til Okhotskhavet?|Ebeko
+Hvilken vulkan i Filippinerne ligger på øen Luzon i Filippinerne, nær grænsen til Batangas?|Taal
+Hvilket område i USA ligger i det sydvestlige USA og det nordvestlige Mexico, mellem Californien og Arizona?|Sonoran
+Hvilket område i Australien ligger i det centrale Australien, mellem Northern Territory og South Australia?|Simpson
+Hvilket område i Australien ligger i det sydøstlige Australien, mellem New South Wales og Victoria?|Mallee
+Hvilket område i Australien ligger i det sydlige Australien, mellem South Australia og Western Australia?|Great Victoria
+Hvilket område i Libyen ligger i det nordlige Afrika, mellem Middelhavet mod nord og Sudan mod syd?|Libyan Desert
+Hvilket område i Egypten ligger i det nordvestlige Afrika, mellem Middelhavet mod nord og Libyen mod vest?|Egyptian Western Desert
+Hvilket område i Libyen ligger i det sydlige Libyen, mellem Sahara mod nord og Tchad mod øst?|Fezzan
+Hvilket område i Kina ligger i det nordvestlige Kina, mellem Mongoliet mod nord og Gobi mod syd?|Badain Jaran
+Hvilket område i Kina ligger i det indre Mongoliet i det nordlige Kina, nær grænsen til Mongoliet?|Ordos
+Hvilket område i Mongoliet ligger i det vestlige Mongoliet, nær grænsen til Kasakhstan?|Dzungarian Gobi
+Hvilket område i Kina ligger i det nordvestlige Qinghai, langt fra Mongoliet-grænsen?|Qaidam Basin
+Hvilket område i Kasakhstan ligger i det centrale Kasakhstan, mellem Uralbjergene mod vest og Altaj mod øst?|Kazakh Steppe
+Hvilket område i Ukraine ligger i det sydlige Ukraine ved Sortehavets nordkyst, med Rusland mod øst og Moldova mod vest?|Pontic Steppe
+Hvilket område i Kasakhstan ligger i det centrale Asien, mellem Rusland mod nord og Kina mod øst?|Eurasian Steppe
+Hvilket område i Sydafrika ligger i det østlige Sydafrika, med Drakensberg mod vest og Det Indiske Ocean mod øst?|Veldt
+Hvilket område i USA ligger i det vestlige Texas og det østlige New Mexico, mellem Rocky Mountains mod vest og Rio Grande mod øst?|Llano Estacado
+Hvilket område i Canada ligger i det centrale Canada, mellem Rocky Mountains mod vest og Hudson Bay mod øst?|Canadian Prairies
+Hvilket område i Brasilien ligger i det centrale Brasilien, mellem Amazonfloden mod nord og São Francisco mod øst?|Cerrado
+Hvilket område i Brasilien ligger i det indre af det nordøstlige Brasilien, med Atlanterhavet mod øst?|Caatinga
+Hvilket område i Brasilien ligger i det centrale Brasilien, mellem Bolivia mod vest og Paraguay mod syd?|Pantanal
+Hvilket område i Argentina ligger i det sydlige Argentina, mellem Andes mod vest og Atlanterhavet mod øst?|Patagonian Steppe
+Hvilket sted i USA ligger i det nordlige Arizona, hvor Colorado-floden har skåret sig gennem klippen?|Grand Canyon
+Hvilket sted i Peru ligger i det sydlige Peru, nær grænsen til Arequipa, dybere end Grand Canyon?|Colca Canyon
+Hvilket sted i Namibia ligger i det sydlige Namibia, nær grænsen til Sydafrika?|Fish River Canyon
+Hvilket sted i Marokko ligger i det sydøstlige Marokko, ca. 180 km fra Algeriet, og er en smal kløft i en floddalsmur?|Todra Gorge
+Hvilket sted i Marokko ligger i det centrale Marokko, i en kløft ved en flod, der løber mod Atlanterhavet?|Dades Gorge
+Hvilket sted i Frankrig ligger i det sydøstlige Frankrig, ca. 100 km fra Italien, og er en kløft i en floddalsmur?|Verdon Gorge
+Hvilket sted i USA ligger i det nordlige Arizona, nær grænsen til Utah, i Antelope-dalen?|Antelope Canyon
+Hvilket sted i USA ligger i det nordlige Arizona, nær grænsen til Utah, i Colorado-flodens sving?|Horseshoe Bend
+Hvilket sted i Sydafrika ligger i det nordøstlige Sydafrika, nær grænsen til Mozambique, i Blyde-flodens dal?|Blyde River Canyon
+Hvilket sted i Kina ligger i det centrale Kina, nær grænsen til Chongqing, i Yangtze-floden?|Three Gorges
+Hvilket sted i Kina ligger i det nordøstlige Guangxi, i en floddal med karstformationer?|Li River
+Hvilket sted i Kina ligger i Gansu, med farverige, lagdelte klippeformationer?|Zhangye Danxia
+Hvilket sted i Etiopien ligger i det nordlige Etiopien, nær grænsen til Eritrea, ved Det Røde Hav?|Danakil Depression
+Hvilket sted i USA ligger i det østlige Californien, nær grænsen til Nevada, med Badwater Basin som laveste punkt?|Death Valley
+Hvilket sted i Egypten ligger i det nordvestlige Egypten, nær grænsen til Libyen, ved Middelhavet?|Qattara Depression
+Hvilket sted i Kina ligger i Xinjiang, i en depression, der er et af de varmeste steder i Asien?|Turpan Depression
+Hvilket sted i USA ligger i det østlige Californien, nær grænsen til Nevada, i Death Valley?|Badwater Basin
+Hvilket sted i Storbritannien ligger i det sydøstlige England, ved Den Engelske Kanal nær Dover?|White Cliffs of Dover
+Hvilket sted i Storbritannien ligger i det nordøstlige Nordirland, over Irsk Hav fra Skotland?|Giant's Causeway
+Hvilket sted i Mexico ligger i det vestlige Mexico, ved Stillehavet i Acapulco, og er kendt for sine klippe-springere?|La Quebrada
+Hvilket sted i USA ligger i det sydøstlige Utah, nær grænsen til Arizona, med store sandstensformationer?|Monument Valley
+Hvilket sted i USA ligger i det sydlige Utah, nær grænsen til Arizona, med hoodoo-formationer?|Bryce Canyon
+Hvilket sted i Tyrkiet ligger i det centrale Tyrkiet, ca. 250 km nord for Syrien-grænsen, med kegleformede klippeformationer?|Cappadocia
+Hvilket sted i Tyrkiet ligger i Denizli i det sydvestlige Tyrkiet, med kalkstensformationer?|Pamukkale
+Hvilket sted i Storbritannien ligger på Isle of Wight, ved Atlanterhavet i det sydlige England?|Needles
+Hvilket sted i Spanien ligger i det sydøstlige Spanien, ved Middelhavet nær Albir, med klippeformationer?|Serra Gelada
+Hvilket byggeværk i USA forbinder San Francisco med Marin County over Golden Gate-strædet ved Stillehavet?|Golden Gate Bridge
+Hvilket byggeværk i USA forbinder Manhattan med New Jersey over Hudsonfloden?|George Washington Bridge
+Hvilket byggeværk i USA forbinder Brooklyn med Staten Island over Narrows ved New York?|Verrazzano-Narrows Bridge
+Hvilket byggeværk i USA forbinder Michigan-halvøerne over Straits of Mackinac i Michigan?|Mackinac Bridge
+Hvilket byggeværk i USA forbinder Virginia-halvøerne over Chesapeake Bay i Virginia?|Chesapeake Bay Bridge-Tunnel
+Hvilket byggeværk i Japan forbinder Honshu med Awaji Island over Akashi-strædet?|Akashi Kaikyō Bridge
+Hvilket byggeværk i Japan forbinder Honshu med Shikoku over Seto Indre Hav?|Tatara Bridge
+Hvilket byggeværk i Japan forbinder Yokohama med Yokosuka over Tokyo-bugten?|Yokohama Bay Bridge
+Hvilket byggeværk i Kina forbinder Hong Kong med Zhuhai og Macau over Pearl River-deltaet?|Hong Kong-Zhuhai-Macau Bridge
+Hvilket byggeværk i Kina forbinder Shanghai med Ningbo over Hangzhou-bugten?|Hangzhou Bay Bridge
+Hvilket byggeværk i Kina forbinder Qingdao med Huangdao over Jiaozhou-bugten?|Jiaozhou Bay Bridge
+Hvilket byggeværk i Storbritannien forbinder Hull med Hessle over Humber-floden i det nordøstlige England?|Humber Bridge
+Hvilket byggeværk i Storbritannien forbinder øen Anglesey med Wales' fastland over Menai-strædet?|Menai Suspension Bridge
+Hvilket byggeværk i Australien forbinder North Sydney med Sydney over Sydney Harbour?|Sydney Harbour Bridge
+Hvilket byggeværk i Storbritannien forbinder Dundee med Fife over Firth of Tay?|Tay Rail Bridge
+Hvilket byggeværk i Storbritannien forbinder Fife med Lothian over Firth of Forth i Skotland?|Forth Bridge
+Hvilket byggeværk i Storbritannien ligger over Thames i London, nær Tower of London?|Tower Bridge
+Hvilket byggeværk i Frankrig ligger over Seine i Paris, nær Ile de la Cité?|Pont Neuf
+Hvilket byggeværk i Frankrig ligger over Seine i Paris, mellem Invalides og Eiffel-tårnet?|Pont Alexandre III
+Hvilket byggeværk i Italien ligger over Canal Grande i Venedig, og er byens ældste stenbro?|Rialto Bridge
+Hvilket byggeværk i Danmark forbinder Sjælland med Fyn over Storebælt?|Storebælt Bridge
+Hvilket byggeværk i Danmark forbinder Sjælland med Skåne over Øresund?|Øresund Bridge
+Hvilket byggeværk i Storbritannien forbinder Folkestone i England med Calais i Frankrig under Den Engelske Kanal?|Channel Tunnel
+Hvilket byggeværk i Schweiz forbinder Erstfeld med Airolo gennem Gotthard-massivet i de schweiziske Alper?|Gotthard Base Tunnel
+Hvilket byggeværk i Schweiz forbinder Brig med Raron gennem Lötschberg-massivet i de schweiziske Alper?|Lötschberg Base Tunnel
+Hvilket byggeværk i Schweiz forbinder Brig i Schweiz med Iselle i Italien gennem Simplonpasset?|Simplon Tunnel
+Hvilket byggeværk i Egypten forbinder Middelhavet med Det Røde Hav gennem Suez-kanalen?|Suez Canal
+Hvilket byggeværk i Panama forbinder Atlanterhavet med Stillehavet gennem Panama-kanalen?|Panama Canal
+Hvilket byggeværk i Grækenland forbinder Det Ægæiske Hav med Det Ioniske Hav gennem Korinth-kanalen?|Corinth Canal
+Hvilket byggeværk i Tyskland forbinder Kielerfjorden med Elben gennem Kiel-kanalen?|Kiel Canal
+Hvilket byggeværk i Canada forbinder Lake Erie med Lake Ontario gennem Welland-kanalen?|Welland Canal
+Hvilket byggeværk i USA forbinder Buffalo med Albany gennem Erie-kanalen i New York?|Erie Canal
+Hvilket byggeværk i Storbritannien forbinder Manchester med Liverpool gennem Manchester-kanalen?|Manchester Ship Canal
+Hvilket byggeværk i Canada forbinder De Store Søer med Atlanterhavet gennem St. Lawrence-floden?|St Lawrence Seaway
+Hvilken valuta bruger Zambia som officiel valuta? Landet i det sydlige Afrika, der grænser til Tanzania mod nord og Namibia mod vest|zambisk kwacha
+Hvilken valuta bruger Malawi som officiel valuta? Landet i det sydøstlige Afrika, der grænser til Tanzania mod nord og Mozambique mod øst|malawisk kwacha
+Hvilken valuta bruger Zimbabwe som officiel valuta siden 5. april 2024? Landet i det sydlige Afrika, der grænser til Mozambique mod øst og Sydafrika mod syd?|Zimbabwe Gold (ZiG)
+Hvilken valuta bruger Mozambique som officiel valuta? Landet i det sydøstlige Afrika, der grænser til Tanzania mod nord og Sydafrika mod syd|mosambikisk metical
+Hvilken valuta bruger Botswana som officiel valuta? Landet i det sydlige Afrika, der grænser til Namibia mod vest og Sydafrika mod syd|botswansk pula
+Hvilken valuta bruger Namibia som officiel valuta? Landet i det sydvestlige Afrika, der grænser til Angola mod nord og Sydafrika mod syd|namibisk dollar
+Hvilken valuta bruger Sydafrika som officiel valuta? Landet i det sydlige Afrika, der grænser til Namibia mod nord og Mozambique mod øst|sydafrikansk rand
+Hvilken valuta bruger Lesotho som officiel valuta? Landet i det sydlige Afrika, der ligger helt inde i Sydafrika|lesothisk loti
+Hvilken valuta bruger Eswatini som officiel valuta? Landet i det sydlige Afrika, der grænser til Sydafrika mod vest og Mozambique mod øst|eswatinsk lilangeni
+Hvilken valuta bruger Kenya som officiel valuta? Landet i det østlige Afrika, der grænser til Etiopien mod nord og Tanzania mod syd|kenyansk shilling
+Hvilken valuta bruger Uganda som officiel valuta? Landet i det østlige Afrika, der grænser til Sydsudan mod nord og Tanzania mod syd?|ugandisk shilling
+Hvilken valuta bruger Rwanda som officiel valuta? Landet i det centrale Afrika, der grænser til Uganda mod nord og Tanzania mod syd|rwandisk franc
+Hvilken valuta bruger Etiopien som officiel valuta? Landet i det østlige Afrika, der grænser til Sudan mod vest og Somalia mod øst|etiopisk birr
+Hvilken valuta bruger Djibouti som officiel valuta? Landet i det østlige Afrika, der grænser til Eritrea mod nord og Etiopien mod syd|djiboutisk franc
+Hvilken valuta bruger Eritrea som officiel valuta? Landet i det østlige Afrika, der grænser til Sudan mod vest og Etiopien mod syd|eritreas Nakfa
+Hvilken valuta bruger Sudan som officiel valuta? Landet i det nordøstlige Afrika, der grænser til Egypten mod nord og Etiopien mod syd|sudanesiske pund
+Hvilken valuta bruger South Sudan som officiel valuta? Landet i det nordøstlige Afrika, der grænser til Sudan mod nord og Etiopien mod øst|south sudanesiske pund
+Hvilken valuta bruger Egypten som officiel valuta? Landet i det nordøstlige Afrika, der grænser til Libyen mod vest og Sudan mod syd|egyptisk pund
+Hvilken valuta bruger Libyen som officiel valuta? Landet i det nordlige Afrika, der grænser til Egypten mod øst og Algeriet mod vest|libysk dinar
+Hvilken valuta bruger Algeriet som officiel valuta? Landet i det nordlige Afrika, der grænser til Marokko mod vest og Tunesien mod øst|algerisk dinar
+Hvilken valuta bruger Marokko som officiel valuta? Landet i det nordvestlige Afrika, der grænser til Algeriet mod øst og Mauretanien mod syd|marokkansk dirham
+Hvilken valuta bruger Mauretanien som officiel valuta? Landet i det vestlige Afrika, der grænser til Marokko mod nord og Mali mod øst|mauretansk ouguiya
+Hvilken valuta bruger Mali som officiel valuta? Landet i det vestlige Afrika, der grænser til Algeriet mod nord og Burkina Faso mod syd|malisk franc
+Hvilken valuta bruger Guinea som officiel valuta? Landet i det vestlige Afrika, der grænser til Senegal mod nord og Elfenbenskysten mod syd|guineansk franc
+Hvilken valuta bruger Liberia som officiel valuta? Landet i det vestlige Afrika, der grænser til Guinea mod nord og Elfenbenskysten mod øst|liberiansk dollar
+Hvilken valuta bruger Elfenbenskysten som officiel valuta? Landet i det vestlige Afrika, der grænser til Liberia mod vest og Burkina Faso mod nord|ivoriansk franc
+Hvilken valuta bruger Togo som officiel valuta? Landet i det vestlige Afrika, der grænser til Ghana mod vest og Benin mod øst|togoisk franc
+Hvilken valuta bruger Nigeria som officiel valuta? Landet i det vestlige Afrika, der grænser til Benin mod vest og Cameroun mod øst|nigeriansk naira
+Hvilken valuta bruger Kamerun som officiel valuta? Landet i det centrale Afrika, der grænser til Nigeria mod vest og Tchad mod øst|kamerunsk franc
+Hvilken valuta bruger Tchad som officiel valuta? Landet i det centrale Afrika, der grænser til Libyen mod nord og Sudan mod øst|tchadisk franc
+Hvilken valuta bruger Centralafrikanske Republik som officiel valuta? Landet i det centrale Afrika, der grænser til Tchad mod nord og Sydsudan mod øst?|centralafrikansk franc
+Hvilken valuta bruger Congo som officiel valuta? Landet i det centrale Afrika, der grænser til Cameroun mod nordvest og Gabon mod vest?|congolsk franc
+Hvilken valuta bruger Gabon som officiel valuta? Landet i det centrale Afrika, der grænser til Cameroun mod nord og Congo mod øst|gabonesisk franc
+Hvilken valuta bruger Angola som officiel valuta? Landet i det centrale Afrika, der grænser til Namibia mod syd og Den Demokratiske Republik Congo mod øst|angolisk kwanza
+Hvilken valuta bruger Den Demokratiske Republik Congo som officiel valuta? Landet i det centrale Afrika, der grænser til Uganda mod nord og Zambia mod syd|demokratisk republik congolesisk franc
+Hvilken valuta bruger Ækvatorialguinea som officiel valuta? Landet i det centrale Afrika, der grænser til Cameroun mod nord og Gabon mod syd|ærkvatorialguineansk franc
+Hvilken valuta bruger São Tomé og Príncipe som officiel valuta? Øgruppen i Det Atlanterhavet Hav vest for Gabon og Cameroun|são tomé- og príncipisk dobra
+Hvilken valuta bruger Mauritius som officiel valuta? Østaten i Det Indiske Ocean, øst for Madagaskar og syd for Seychellerne|mauritisk rupee
+Hvilken valuta bruger Seychellerne som officiel valuta? Øgruppen i Det Indiske Ocean, nord for Mauritius og øst for Kenya|seychellisk rupee
+Hvilken valuta bruger Komorerne som officiel valuta? Øgruppen i Det Indiske Ocean, nord for Madagaskar og vest for Seychellerne|komorisk franc
+Hvilken valuta bruger Kap Verde som officiel valuta? Øgruppen i Atlanterhavet, vest for Senegal og nord for Guinea-Bissau|capverdisk escudo
+Hvilken valuta bruger Niger som officiel valuta? Landet i det vestlige Afrika, der grænser til Algeriet mod nord og Nigeria mod syd|nigerisk franc
+Hvilken valuta bruger Gambia som officiel valuta? Landet i det vestlige Afrika, der kun grænser til Senegal og ligger helt inde i Senegal?|gambisk dalasi
+Hvilken valuta bruger Israel som officiel valuta? Landet i det vestlige Asien, der grænser til Libanon mod nord og Jordan mod øst|israelisk shekel
+Hvilken valuta bruger Jordan som officiel valuta? Landet i det vestlige Asien, der grænser til Syrien mod nord og Saudi-Arabien mod syd|jordansk dinar
+Hvilken valuta bruger Libanon som officiel valuta? Landet i det vestlige Asien, der grænser til Syrien mod nord og Israel mod syd|libanesisk pund
+Hvilken valuta bruger Irak som officiel valuta? Landet i det vestlige Asien, der grænser til Tyrkiet mod nord og Saudi-Arabien mod syd|irakisk dinar
+Hvilken valuta bruger Iran som officiel valuta? Landet i det vestlige Asien, der grænser til Tyrkiet mod nord og Afghanistan mod øst|iransk rial
+Hvilken valuta bruger Afghanistan som officiel valuta? Landet i det centrale Asien, der grænser til Iran mod vest og Pakistan mod øst|afghansk afghani
+Hvilken valuta bruger Pakistan som officiel valuta? Landet i det sydlige Asien, der grænser til Iran mod vest og Indien mod øst|pakistansk rupee
+Hvilken valuta bruger Indien som officiel valuta? Landet i det sydlige Asien, der grænser til Pakistan mod vest og Nepal mod nord|indisk rupee
+Hvilken valuta bruger Bangladesh som officiel valuta? Landet i det sydlige Asien, der grænser til Indien mod vest og Myanmar mod øst|bangladeshisk taka
+Hvilken valuta bruger Nepal som officiel valuta? Landet i det sydlige Asien, der grænser til Indien mod syd og Kina mod nord|nepalesisk rupee
+Hvilken valuta bruger Sri Lanka som officiel valuta? Østaten i Det Indiske Ocean, sydvest for Indien?|srilankisk rupee
+Hvilken valuta bruger Myanmar som officiel valuta? Landet i det sydøstlige Asien, der grænser til Indien mod vest og Thailand mod øst|myanmarsk kyat
+Hvilken valuta bruger Vietnam som officiel valuta? Landet i det sydøstlige Asien, der grænser til Laos mod vest og Kina mod nord|vietnamesisk dong
+Hvilken valuta bruger Laos som officiel valuta? Landet i det sydøstlige Asien, der grænser til Thailand mod vest og Vietnam mod øst|laotisk kip
+Hvilken valuta bruger Malaysia som officiel valuta? Landet i det sydøstlige Asien, der grænser til Thailand mod nord og Indonesien mod syd|malaysisk ringgit
+Hvilken valuta bruger Singapore som officiel valuta? Østaten i det sydøstlige Asien, syd for Malaysia og nord for Indonesien|singaporsk dollar
+Hvilken valuta bruger Indonesien som officiel valuta? Østaten i det sydøstlige Asien, mellem Malaysia mod nord og Australien mod syd|indonesisk rupiah
+Hvilken valuta bruger Filippinerne som officiel valuta? Østaten i det sydøstlige Asien, mellem Taiwan mod nord og Indonesien mod syd|filippinsk peso
+Hvilken valuta bruger Kina som officiel valuta? Landet i det østlige Asien, der grænser til Rusland mod nord og Mongoliet mod vest?|kinesisk yuan
+Hvilken valuta bruger Sydkorea som officiel valuta? Landet i det østlige Asien, der grænser til Nordkorea mod nord og Japan mod øst|koreansk won
+Hvilken valuta bruger Nordkorea som officiel valuta? Landet i det østlige Asien, der grænser til Kina mod vest og Sydkorea mod syd|nordkoreansk won
+Hvilken valuta bruger Japan som officiel valuta? Østaten i det østlige Asien, øst for Korea og vest for Stillehavet|japansk yen
+Hvilken valuta bruger Kasakhstan som officiel valuta? Landet i det centrale Asien, der grænser til Rusland mod nord og Usbekistan mod syd|kasakhisk tenge
+Hvilken valuta bruger Usbekistan som officiel valuta? Landet i det centrale Asien, der grænser til Kasakhstan mod nord og Tadsjikistan mod øst|usbekisk sum
+Hvilken valuta bruger Kirgisistan som officiel valuta? Landet i det centrale Asien, der grænser til Kasakhstan mod vest og Kina mod øst|kirgisisk som
+Hvilken valuta bruger Tadsjikistan som officiel valuta? Landet i det centrale Asien, der grænser til Kirgisistan mod nord og Afghanistan mod syd|tadsjikisk somoni
+Hvilken valuta bruger Turkmenistan som officiel valuta? Landet i det centrale Asien, der grænser til Kasakhstan mod vest og Afghanistan mod syd|turkmenisk manat
+Hvilken valuta bruger Yemen som officiel valuta? Landet i det vestlige Asien, der grænser til Saudi-Arabien mod nord og Det Røde Hav mod vest|yemenitisk rial
+Hvilken valuta bruger Oman som officiel valuta? Landet i det vestlige Asien, der grænser til Saudi-Arabien mod vest og De Forenede Arabiske Emirater mod nord|omansk rial
+Hvilken valuta bruger Qatar som officiel valuta? Landet i det vestlige Asien, der grænser til Saudi-Arabien mod syd og Det Persiske Golf mod øst|qatarisk riyal
+Hvilken valuta bruger Bahrain som officiel valuta? Østaten i det vestlige Asien, ved Det Persiske Golf, øst for Saudi-Arabien|bahrainsk dinar
+Hvilken valuta bruger Sverige som officiel valuta? Landet i det nordlige Europa, der grænser til Norge mod vest og Finland mod øst|svensk krone
+Hvilken valuta bruger Danmark som officiel valuta? Landet i det nordlige Europa, der grænser til Tyskland mod syd og Sverige mod øst|dansk krone
+Hvilken valuta bruger Island som officiel valuta? Østaten i Atlanterhavet, vest for Norge og nord for Storbritannien|islandsk krone
+Hvilken valuta bruger Storbritannien som officiel valuta? Østaten i Atlanterhavet, vest for Frankrig og nord for Irland|britisk pund
+Hvilken valuta bruger Polen som officiel valuta? Landet i det centrale Europa, der grænser til Tyskland mod vest og Ukraine mod øst|polsk zloty
+Hvilken valuta bruger Tjekkiet som officiel valuta? Landet i det centrale Europa, der grænser til Tyskland mod vest og Slovakiet mod øst|tjekkisk koruna
+Hvilken valuta bruger Ungarn som officiel valuta? Landet i det centrale Europa, der grænser til Slovakiet mod nord og Rumænien mod øst|ungarsk forint
+Hvilken valuta bruger Rumænien som officiel valuta? Landet i det østlige Europa, der grænser til Ungarn mod vest og Ukraine mod nord|rumænsk leu
+Hvilken valuta bruger Bulgarien som officiel valuta? Landet i det østlige Europa, der grænser til Rumænien mod nord og Tyrkiet mod øst|bulgarsk lev
+Hvilken valuta bruger Bosnien-Hercegovina som officiel valuta? Landet i det sydlige Europa, der grænser til Kroatien mod vest og Serbien mod øst|bosnisk mark
+Hvilken valuta bruger Nordmakedonien som officiel valuta? Landet i det sydlige Europa, der grænser til Albanien mod vest og Bulgarien mod øst|nordmakedonsk denar
+Hvilken valuta bruger Albanien som officiel valuta? Landet i det sydlige Europa, der grænser til Montenegro mod nord og Grækenland mod syd|albansk lek
+Hvilken valuta bruger Ukraine som officiel valuta? Landet i det østlige Europa, der grænser til Rusland mod øst og Polen mod vest|ukrainsk hryvnia
+Hvilken valuta bruger Hviderusland som officiel valuta? Landet i det østlige Europa, der grænser til Rusland mod øst og Ukraine mod syd|hviderussisk rubel
+Hvilken valuta bruger Moldova som officiel valuta? Landet i det østlige Europa, der grænser til Rumænien mod vest og Ukraine mod øst|moldovisk leu
+Hvilken valuta bruger Georgien som officiel valuta? Landet i det vestlige Asien, der grænser til Rusland mod nord og Armenien mod syd|georgisk lari
+Hvilken valuta bruger Armenien som officiel valuta? Landet i det vestlige Asien, der grænser til Georgien mod nord og Tyrkiet mod vest|armenisk dram
+Hvilken valuta bruger Aserbajdsjan som officiel valuta? Landet i det vestlige Asien, der grænser til Georgien mod nord og Iran mod syd|aserbajdsjansk manat
+Hvilken valuta bruger Tyrkiet som officiel valuta? Landet i det sydøstlige Europa og det vestlige Asien, der grænser til Georgien mod øst og Syrien mod syd|turkisk lira
+Hvilken valuta bruger Mexico som officiel valuta? Landet i Nordamerika, der grænser til USA mod nord og Guatemala mod syd|mexicansk peso
+Hvilken valuta bruger Canada som officiel valuta? Landet i Nordamerika, der grænser til USA mod syd?|canadisk dollar
+Hvilken valuta bruger Bermuda som officiel valuta? Østaten i Atlanterhavet, sydøst for USA og nord for Bahamas|bermudisk dollar
+Hvilken valuta bruger Caymanøerne som officiel valuta? Øgruppen i Det Caribiske Hav, nord for Jamaika og øst for Cuba|cayman dollar
+Hvilken valuta bruger Bahamas som officiel valuta? Øgruppen i Det Caribiske Hav, syd for Florida og nord for Cuba|bahamansk dollar
+Hvilken valuta bruger Kuba som officiel valuta? Østaten i Det Caribiske Hav, nord for Hispaniola og øst for Florida|cubansk peso
+Hvilken valuta bruger Haiti som officiel valuta? Landet i Det Caribiske Hav, på øen Hispaniola, vest for Den Dominikanske Republik|haitisk gourde
+Hvilken valuta bruger Jamaica som officiel valuta? Østaten i Det Caribiske Hav, syd for Cuba og øst for Haiti|jamaicansk dollar
+Hvilken valuta bruger Trinidad og Tobago som officiel valuta? Østaten i Det Caribiske Hav, øst for Venezuela og syd for Grenada|trinidadisk dollar
+Hvilken valuta bruger Barbados som officiel valuta? Østaten i Det Caribiske Hav, øst for Saint Lucia og nord for Grenada|barbadisk dollar
+Hvilken valuta bruger Guatemala som officiel valuta? Landet i Mellemamerika, der grænser til Mexico mod nord og Belize mod nordøst|guatemalansk quetzal
+Hvilken valuta bruger Honduras som officiel valuta? Landet i Mellemamerika, der grænser til Guatemala mod vest og Nicaragua mod øst|honduransk lempira
+Hvilken valuta bruger Nicaragua som officiel valuta? Landet i Mellemamerika, der grænser til Honduras mod nord og Costa Rica mod syd|nicaraguansk córdoba
+Hvilken valuta bruger Panama som officiel valuta? Landet i Mellemamerika, der grænser til Costa Rica mod vest og Colombia mod øst|panamansk balboa
+Hvilken valuta bruger Colombia som officiel valuta? Landet i Sydamerika, der grænser til Venezuela mod øst og Panama mod vest|colombiansk peso
+Hvilken valuta bruger Venezuela som officiel valuta? Landet i Sydamerika, der grænser til Colombia mod vest og Brasilien mod syd|venezuelansk bolivar
+Hvilken valuta bruger Peru som officiel valuta? Landet i Sydamerika, der grænser til Ecuador mod nord og Chile mod syd|peruviansk sol
+Hvilken valuta bruger Bolivien som officiel valuta? Landet i Sydamerika, der grænser til Peru mod vest og Paraguay mod øst|boliviansk boliviano
+Hvilken valuta bruger Brasilien som officiel valuta? Landet i Sydamerika, der grænser til Colombia mod nord og Argentina mod syd|brasiliansk real
+Hvilken valuta bruger Argentina som officiel valuta? Landet i Sydamerika, der grænser til Chile mod vest og Uruguay mod nordøst|argentinisk peso
+Hvilken valuta bruger Chile som officiel valuta? Landet i Sydamerika, der grænser til Argentina mod øst og Peru mod nord|chilenisk peso
+Hvilken valuta bruger Guyana som officiel valuta? Landet i Sydamerika, der grænser til Venezuela mod nord og Surinam mod øst|guyansk dollar
+Hvilken valuta bruger Surinam som officiel valuta? Landet i Sydamerika, der grænser til Guyana mod vest og Fransk Guyana mod øst|surinamisk dollar
+Hvilken valuta bruger Australien som officiel valuta? Kontinentet i Oceanien, vest for New Zealand og syd for Indonesien?|australisk dollar
+Hvilken valuta bruger New Zealand som officiel valuta? Østaten i Oceanien, øst for Australien og syd for Fiji|newzealandske dollar
+Hvilken valuta bruger Papua Ny Guinea som officiel valuta? Landet i Oceanien, øst for Indonesien og nord for Australien?|papuansk kina
+Hvilken valuta bruger Fiji som officiel valuta? Østaten i Oceanien, øst for Papua Ny Guinea og syd for Salomonøerne|fijiansk dollar
+Hvilken valuta bruger Salomonøerne som officiel valuta? Øgruppen i Oceanien, øst for Papua Ny Guinea og nord for Fiji?|solomonisk dollar
+Hvilken valuta bruger Vanuatu som officiel valuta? Øgruppen i Oceanien, øst for Australien og syd for Salomonøerne|vanuatisk vatu
+Hvilken valuta bruger Samoa som officiel valuta? Østaten i Oceanien, vest for Tonga og syd for Fiji|samoansk tala
+Hvilken valuta bruger Kiribati som officiel valuta? Øgruppen i Oceanien, vest for Tuvalu og syd for Marshalløerne|kiribatisk dollar
+Hvilken valuta bruger Marshalløerne som officiel valuta? Øgruppen i Oceanien, vest for Kiribati og nord for Papua Ny Guinea|marshalløisk dollar
+Hvilken valuta bruger Nauru som officiel valuta? Østaten i Oceanien, vest for Kiribati og nord for Papua Ny Guinea?|australsk dollar
+Hvilken valuta bruger Cookøerne som officiel valuta? Øgruppen i Oceanien, vest for Tonga og nordvest for Fransk Polynesien?|newzealandske dollar
+Hvilket sprog er det officielle sprog i USA? Landet i Nordamerika, der grænser til Canada mod nord og Mexico mod syd|engelsk
+Hvilket sprog er det officielle sprog i Frankrig? Landet i det vestlige Europa, der grænser til Tyskland mod øst og Spanien mod syd|fransk
+Hvilket sprog er det officielle sprog i Italien? Landet i det sydlige Europa, der grænser til Frankrig mod vest og Østrig mod nord|italiensk
+Hvilket sprog er det officielle sprog i Spanien? Landet i det sydvestlige Europa, der grænser til Frankrig mod nord og Portugal mod vest|spansk
+Hvilket sprog er det officielle sprog i Portugal? Landet i det sydvestlige Europa, der grænser til Spanien mod øst og Atlanterhavet mod vest|portugisisk
+Hvilket sprog er det officielle sprog i Nederlandene? Landet i det vestlige Europa, der grænser til Tyskland mod øst og Belgien mod syd|nederlandsk
+Hvilket sprog er det officielle sprog i Norge? Landet i det nordlige Europa, der grænser til Sverige mod øst og Rusland mod øst|norsk
+Hvilket af de officielle sprog i Finland er det største og tales af flest indbyggere? Landet i det nordlige Europa, der grænser til Sverige mod vest og Rusland mod øst?|finsk
+Hvilket sprog er det officielle sprog i Island? Østaten i Atlanterhavet, vest for Norge og nord for Storbritannien|islandsk
+Hvilket af de officielle sprog i Irland er det primære sprog i forfatningen? Østaten i Atlanterhavet, vest for Storbritannien og nord for Atlanterhavet?|irsk
+Hvilket sprog er det officielle sprog i Slovakiet? Landet i det centrale Europa, der grænser til Tjekkiet mod vest og Ungarn mod syd|slovakisk
+Hvilket sprog er det officielle sprog i Grækenland? Landet i det sydøstlige Europa, der grænser til Albanien mod vest og Tyrkiet mod øst|græsk
+Hvilket sprog er det officielle sprog i Kroatien? Landet i det sydlige Europa, der grænser til Slovenien mod nord og Bosnien-Hercegovina mod øst|kroatisk
+Hvilket af de officielle sprog i Bosnien-Hercegovina er det sprog, der tales af bosniakkerne? Landet i det sydlige Europa, der grænser til Kroatien mod vest og Serbien mod øst?|bosnisk
+Hvilket sprog er det officielle sprog i Serbien? Landet i det sydlige Europa, der grænser til Kroatien mod vest og Rumænien mod øst|serbisk
+Hvilket sprog er det officielle sprog i Montenegro? Landet i det sydlige Europa, der grænser til Albanien mod syd og Serbien mod nord|montenegrinsk
+Hvilket af de officielle sprog i Hviderusland er navngivet efter landet selv? Landet i det østlige Europa, der grænser til Rusland mod øst og Ukraine mod syd?|hviderussisk
+Hvilket sprog er det officielle sprog i Rusland? Landet i det østlige Europa og det nordlige Asien, der grænser til Ukraine mod vest og Kina mod øst|russisk
+Hvilket sprog er det officielle sprog i Estland? Landet i det nordøstlige Europa, der grænser til Letland mod syd og Rusland mod øst|estisk
+Hvilket sprog er det officielle sprog i Letland? Landet i det nordøstlige Europa, der grænser til Estland mod nord og Litauen mod syd|lettisk
+Hvilket sprog er det officielle sprog i Moldova ifølge landets forfatning? Landet i det østlige Europa, der grænser til Rumænien mod vest og Ukraine mod øst?|moldovisk
+Hvilket sprog er det officielle sprog i Kina? Landet i det østlige Asien, der grænser til Rusland mod nord og Mongoliet mod nord|kinesisk
+Hvilket af de officielle sprog i Kasakhstan er titelsproget, der står forrest i forfatningen? Landet i det centrale Asien, der grænser til Rusland mod nord og Usbekistan mod syd?|kasakhisk
+Hvilket sprog er det officielle sprog i Saudi-Arabien? Landet i det vestlige Asien, der grænser til Jordan mod nord og Yemen mod syd|arabisk
+Hvilket af de to officielle sprog i Afghanistan er det sprog, der tales i det østlige Afghanistan og i Pakistan? Landet i det centrale Asien, der grænser til Iran mod vest og Pakistan mod øst?|pashto
+Hvilket af de officielle sprog i Pakistan er landets nationalsprog? Landet i det sydlige Asien, der grænser til Iran mod vest og Indien mod øst?|urdu
+Hvilket sprog er det mest talte officielle sprog i Indien? Landet i det sydlige Asien, der grænser til Pakistan mod vest og Nepal mod nord?|hindi
+Hvilket af de officielle sprog i Sri Lanka er det sprog, der tales af flest indbyggere? Østaten i Det Indiske Ocean, sydvest for Indien?|sinhalesisk
+Hvilket sprog er det officielle sprog i Thailand? Landet i det sydøstlige Asien, der grænser til Myanmar mod vest og Laos mod øst|thailandsk
+Hvilket sprog er det officielle sprog i Cambodja? Landet i det sydøstlige Asien, der grænser til Thailand mod vest og Vietnam mod øst|khmer
+Hvilket af de officielle sprog i Filippinerne er det sprog, der er baseret på tagalog? Østaten i det sydøstlige Asien, mellem Taiwan mod nord og Indonesien mod syd?|filippinsk
+Hvilket hav ligger mellem Storbritannien mod øst og Irland mod vest?|Irsk Hav
+Hvilket hav ligger mellem Storbritannien mod øst og Frankrig mod syd?|Keltiske Hav
+Hvilket hav ligger mellem Norge mod øst og Island mod vest?|Norske Hav
+Hvilket hav ligger mellem Grækenland mod vest og Tyrkiet mod øst?|Ægæerhavet
+Hvilket hav ligger mellem Italien mod øst og Korsika mod vest?|Tyrrhenerhavet
+Hvilket hav ligger øst for Balearerne og vest for Spaniens fastland?|Baleariske Hav
+Hvilket hav ligger mellem Arabiske Halvø mod vest og Indien mod øst?|Arabiske Hav
+Hvilket hav ligger mellem Japan mod øst og Korea mod vest?|Det Japanske Hav
+Hvilket hav ligger mellem Japan mod syd og Rusland mod nord?|Okhotskhavet
+Hvilket hav ligger mellem Alaska mod øst og Rusland mod vest?|Chukchi-havet
+Hvilket hav ligger mellem Australien mod vest og Ny Guinea mod nord?|Coral Sea
+Hvilket hav ligger mellem Java mod syd og Borneo mod nord?|Java-havet
+Hvilket hav ligger mellem Filippinerne mod vest og Japan mod nord?|Filippinske Hav
+Hvilket hav ligger mellem Salomonøerne mod øst og Papua Ny Guinea mod vest?|Salomonhavet
+Hvilket hav ligger mellem Iran mod nord og Arabiske Halvø mod syd?|Det Persiske Golf
+Hvilken fjord i Norge ligger i det vestlige Norge og er Norges længste fjord?|Sognefjord
+Hvilken fjord i Norge ligger i det vestlige Norge og er Norges næstlængste fjord?|Hardangerfjord
+Hvilken fjord i Norge ligger i det vestlige Norge og er kendt for sine vandfald?|Geirangerfjord
+Hvilken fjord i New Zealand ligger i det sydvestlige New Zealand og er længere end Milford Sound?|Doubtful Sound
+Hvilken by er hovedstad i Binh Dinh i Vietnam - provinsen i det centrale Vietnam, ved Det Sydkinesiske Hav?|Quy Nhon
+Hvilken by er hovedstad i Khanh Hoa i Vietnam - provinsen i det sydlige Vietnam, ved Det Sydkinesiske Hav?|Nha Trang
+Hvilken by er hovedstad i Nghe An i Vietnam - provinsen i det centrale Vietnam, nær grænsen til Laos?|Vinh
+Hvilken by er hovedstad i Dak Lak i Vietnam - provinsen i det centrale Vietnam, nær grænsen til Cambodia?|Buon Ma Thuot
+Hvilken by er hovedstad i Gia Lai i Vietnam - provinsen i det centrale Vietnam, nær grænsen til Cambodia?|Pleiku
+Hvilken by er hovedstad i Uasin Gishu i Kenya - amtet i det vestlige Kenya, nær grænsen til Uganda?|Eldoret
+Hvilken by er hovedstad i Kiambu i Kenya - amtet i det centrale Kenya, nær grænsen til Uganda?|Thika
+Hvilken by er hovedstad i Trans Nzoia i Kenya - amtet i det vestlige Kenya, nær grænsen til Uganda?|Kitale
+Hvilken by er hovedstad i Wolaita i Etiopien - regionen i det sydlige Etiopien, nær grænsen til Oromia?|Wolaita Sodo
+Hvilken nationalpark i Prachuap Khiri Khan i Thailand er kendt for bjergland og strande ved Golfen af Thailand i det centrale Thailand?|Khao Sam Roi Yot National Park

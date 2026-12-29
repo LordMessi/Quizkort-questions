@@ -4,9 +4,9 @@
    "game": "seks",
    "category": "Geografi",
    "file": "questions/seks/geografi.txt",
-   "count": 3948,
-   "sha256": "d9c9565c97abbdc6b8c8c4bd10c6dc66e8f4f839618ccd6680940a758914d646",
-   "updated": "2026-12-29T14:23:59Z"
+   "count": 5259,
+   "sha256": "412cdb20d0c77d2d579f222cc58554ba4728cf211b0cefbc107dd03911cfb02c",
+   "updated": "2026-12-29T15:16:24Z"
   },
   {
    "game": "seks",
@@ -76,9 +76,9 @@
    "game": "fire",
    "category": "Geografi",
    "file": "questions/fire/geografi.txt",
-   "count": 3831,
-   "sha256": "638f61437860fff3116364a8e3308ce91beb16b00e8f154c74380a038746689e",
-   "updated": "2026-12-29T14:23:59Z"
+   "count": 5143,
+   "sha256": "7d938c1e69ff7bc8ab554873219f6ba70d127295838d56b2ff196339eaf54a9f",
+   "updated": "2026-12-29T15:16:24Z"
   },
   {
    "game": "fire",
