@@ -1060,3 +1060,966 @@ Hvad hedder den tynde hinde, der omgiver hjertet?|Hjertesækken (perikardiet)
 Hvad kaldes det, når hjertet slår uregelmæssigt og hurtigt i forkamrene, og risikoen for blodprop stiger?|Atrieflimren (forkammerflimren)
 Hvilket stof i tobak gør rygning stærkt vanedannende?|Nikotin
 Hvilken fransk videnskabsmand har lagt navn til opvarmningsmetoden, der dræber bakterier i mælk?|Louis Pasteur (pasteurisering)
+Hvad hedder den flade knogle, der danner pandens front og rummer bihulerne over øjnene?|Os frontale (pandebensplade)
+Hvad hedder den knogle nederst bagest i kraniet, hvor hovedet møder rygsøjlen, på latin?|Os occipitale (nakkebenet)
+Hvad hedder den lille knogleplade, der danner næsens ydre ramme mellem øjnene?|Næsebenet (os nasale)
+Hvad hedder de tre par benplader, der danner næsens indre sidevægge og filterer indåndingsluften?|Muslingebenene (conchae nasales)
+Hvad hedder den lille knogleplade ved øjets indre hjørne, der bærer tårekanalen?|Tårebenet (os lacrimale)
+Hvad hedder den lange knogle i låret, kroppens kraftigste?|Lårbenet (femur)
+Hvad hedder den håndrodsknogle, der ligger på lillefingersiden og har en krogformet udvækst?|Hamaten (krogbenet)
+Hvad hedder håndrodsknoglen på lillefingersiden, der ligger ved siden af lunatum?|Triquetrum
+Hvad hedder de fire håndrodsknogler, der ligger forrest i håndleddet, fra tommelfingersiden?|Trapezium, trapezoiden, capitatum og hamatum
+Hvad hedder fodrodsknoglen, der danner led med springbenet og kileknoglerne?|Naviculare
+Hvad hedder de tre kileformede fodrodsknogler foran springbenet?|Kileknoglerne (cuneiformia)
+Hvad hedder den fremstående knude på forsiden af skinnebenet, som man nemt kan mærke?|Skinnebenets knude (tuberositas tibiae)
+Hvad hedder den kanal i kraniet, hvorigennem synsnerven passerer?|Den optiske kanal (canalis opticus)
+Hvad hedder det mellemøreknogle, der har en hammerlignende form og er størst af de tre?|Hammeren (malleus)
+Hvad hedder den knogle, der danner siden af bækkenet og bærer hoftens ledskål?|Tarmbenet (os ilium)
+Hvad hedder den knogle, der danner bagdelen af bækkenet og er forbundet med korsbenet?|Sædebenet (os ischii)
+Hvad hedder de små bruskspidser, der forbinder ribbenenes ender med brystbenet?|Ribbenbruskene (cartilagines costales)
+Hvad hedder den muskel på bagsiden af låret, der ligger indvendigt og har et langt senehoved?|Semitendinosus
+Hvad hedder den muskel på bagsiden af låret, der ligger mellem biceps og semitendinosus?|Semimembranosus
+Hvad hedder den muskel på forsiden af låret, der ligger mest overfladisk og retter knæet?|Rectus femoris
+Hvad hedder den muskel på ydersiden af låret, der er den bredeste af quadriceps?|Vastus lateralis
+Hvad hedder den muskel på indersiden af låret, der hjælper med at rette knæet?|Vastus medialis
+Hvad hedder den muskel på forsiden af låret, der ligger dybt under rectus femoris?|Vastus intermedius
+Hvad hedder den lange muskel, der går fra lænden til låret og er kroppens vigtigste hoftebøjer?|Psoas major
+Hvad hedder den muskel, der forbinder hoftebenet med femur og ligger foran lårbenets hals?|Iliacus
+Hvad hedder den muskelgruppe, der ligger tæt på ryghvirvlerne og finjusterer rygsøjlens stilling?|Multifidus
+Hvad hedder den ydre skrå mavemuskel, der løber fra ribbenene til bækkenet?|Obliquus externus abdominis
+Hvad hedder den indvendige skrå mavemuskel, der ligger under den ydre?|Obliquus internus abdominis
+Hvad hedder den dybeste, flade muskel i bugvæggen, der ligner en seneplade?|Transversus abdominis
+Hvad hedder den hvide seneplade i midten af maven, hvor rectus abdominis mødes?|Linea alba
+Hvad hedder den mellemste sædemuskel, der holder hoften stabil ved gang?|Gluteus medius
+Hvad hedder den mindste sædemuskel, der ligger dybt under de to andre?|Gluteus minimus
+Hvad hedder den muskel, der går fra nakken til skulderbladet og hjælper med at trække skulderen op?|Levator scapulae
+Hvad hedder de to muskler, der ligger bag på nakken og danner et X, når man ser fra oven?|Spleniusmusklerne
+Hvad hedder den mindre brystmuskel, der ligger under pectoralis major?|Pectoralis minor
+Hvad hedder den muskel, der går fra kraniet til overarmens tuberositas og hjælper med at løfte armen?|Supraspinatus
+Hvad hedder den muskel, der ligger bag på skulderbladet og hjælper med at dreje armen udad?|Infraspinatus
+Hvad hedder den muskel, der ligger under skulderbladet og hjælper med at dreje armen indad?|Subscapularis
+Hvad hedder den muskel, der ligger bag på skulderen og hjælper med at trække armen ned?|Teres minor
+Hvad hedder den muskel på overarmens forside, der bøjer albuen og ligger under biceps?|Brachialis
+Hvad hedder den muskel på underarmens yderside, der hjælper med at bøje albuen og dreje underarmen?|Brachioradialis
+Hvad hedder den muskel på underarmens forside, der drejer underarmen, så håndfladen vender nedad?|Pronator quadratus
+Hvad hedder den muskel på underarmens bagside, der drejer håndfladen opad?|Supinator
+Hvad hedder den muskel på underarmens forside, der bøjer håndleddet mod tommelfingersiden?|Flexor carpi radialis
+Hvad hedder den muskel på underarmens bagside, der strækker håndleddet mod tommelfingersiden?|Extensor carpi radialis
+Hvad hedder den lange, tynd muskel, der løber fra overarm til håndryg og kan mærkes ved håndleddet?|Palmaris longus
+Hvad hedder de små muskler i håndfladen, der bøjer fingrene i metakarpofalangealleddet?|Lumbricales
+Hvad hedder de små muskler mellem fingrene, der adducerer og abducerer dem?|Interossei
+Hvad hedder den dybe lægmuskel, der ligger under gastrocnemius og er vigtig for spring?|Soleus
+Hvad hedder den muskel på indersiden af underbenet, der løfter foden indad?|Tibialis posterior
+Hvad hedder de muskler på ydersiden af underbenet, der drejer foden udad?|Peroneusmusklerne (fibularismusklerne)
+Hvad hedder den muskel, der forbinder hoften med skinnebenet og danner en stram bandage på ydersiden af låret?|Tensor fasciae latae
+Hvad hedder den muskel, der lukker øjnene og ligger omkring øjets omkreds?|Orbicularis oculi
+Hvad hedder den muskel, der rynker panden og ligger over øjenbrynene?|Frontalis
+Hvad hedder den tynde muskel, der danner huden på halsen og hjælper med at trække underkæben ned?|Platysma
+Hvad hedder den muskel, der trækker munden ned og giver sørgeligt udtryk?|Depressor anguli oris
+Hvad hedder den muskel, der trækker underlæben ned?|Depressor labii inferioris
+Hvad hedder den muskel, der løfter overlæben og giver et fnuglende udtryk?|Levator labii superioris
+Hvad hedder den muskel, der danner mundens bund og hjælper med at holde tungen på plads?|Mylohyoideus
+Hvad hedder den muskel, der danner bækkenbunden og holder blære og tarm på plads?|Levator ani (bækkenbundsmusklen)
+Hvad hedder den muskel, der danner lukkemusklen omkring endetarmen?|Sfinkter ani
+Hvad hedder den muskel, der danner lukkemusklen omkring urinrøret?|Sfinkter urethrae
+Hvad hedder den muskel på underarmens bagside, der strækker fingrene?|Extensor digitorum
+Hvad hedder den muskel i håndfladen, der bøjer fingrene og ligger overfladisk?|Flexor digitorum superficialis
+Hvad hedder den muskel i håndfladen, der bøjer fingrene helt og ligger dybt?|Flexor digitorum profundus
+Hvad hedder de muskler, der danner tommelfingerens oppositionsbevægelse?|Thenar-musklerne
+Hvad hedder de muskler, der danner lillefingeren og hjælper med at bevæge den?|Hypothenar-musklerne
+Hvad hedder den lange muskel på indersiden af låret, der fører låret indad og er den største adduktor?|Adductor magnus
+Hvad hedder den muskel på indersiden af låret, der ligger over adductor magnus?|Adductor longus
+Hvad hedder den muskel på indersiden af låret, der ligger under adductor longus?|Adductor brevis
+Hvad hedder den muskel, der forbinder hoftebenet med femur og ligger på indersiden af låret?|Pectineus
+Hvad hedder den muskel, der ligger bag på hoften og hjælper med at strække og udadrottere hoften?|Gluteus maximus
+Hvad hedder den muskel, der ligger bag på nakken og hjælper med at rette hovedet?|Erector spinae (rygstrækkermusklerne)
+Hvad hedder den muskel, der danner de to fremspringende muskler på nakken, når man spænder?|Sternocleidomastoideus
+Hvad hedder den muskel, der danner underarmens bagside og hjælper med at strække håndleddet?|Extensor carpi ulnaris
+Hvad hedder den muskel, der danner håndfladen og hjælper med at bøje tommelfingeren?|Flexor pollicis brevis
+Hvad hedder den muskel, der danner storetåen og hjælper med at bevæge den?|Abductor hallucis
+Hvad hedder den muskel, der danner lårets bagside og bøjer knæet?|Biceps femoris
+Hvad hedder den muskel, der danner nakken og hjælper med at dreje hovedet?|Splenius capitis
+Hvad hedder den muskel, der danner underarmens forside og hjælper med at dreje underarmen?|Pronator teres
+Hvilken hjernenerve, nummer 2, fører synsindtryk fra nethinden til hjernen?|Synsnerven (nervus opticus)
+Hvilken hjernenerve, nummer 3, styrer øjets bevægelse og pupillens sammentrækning?|Ojenbevægelsesnerven (nervus oculomotorius)
+Hvilken hjernenerve, nummer 4, fører den øverste skrå muskel i øjet og drejer øjet nedad?|Troklearnerve (nervus trochlearis)
+Hvilken hjernenerve, nummer 6, fører den ydre lige muskel i øjet og drejer øjet udad?|Abducensnerve (nervus abducens)
+Hvilken hjernenerve, nummer 11, hjælper med at dreje hovedet og løfte skuldrene?|Tilvækstnerven (nervus accessorius)
+Hvilken hjernenerve, nummer 12, styrer tungen og hjælper med at tale?|Tungenerven (nervus hypoglossus)
+Hvad hedder den del af hjernestammen, der ligger mellem lillehjernen og forlængede marv og styrer vejrtrækning?|Broen (pons)
+Hvad hedder den samling af grå substans i hjernens dybde, der styrer bevægelser og vaner?|Basale ganglier
+Hvad hedder den del af hjernen, der omsætter sanseindtryk fra kroppen og er vigtig for berøring?|Somatosensorisk cortex
+Hvad hedder det område i hjernebarken, der styrer frivillige bevægelser?|Motorisk cortex
+Hvad hedder den mellemste af de tre hjernehinder, der ligger under dura mater?|Arachnoidea (spindelvævshinde)
+Hvad hedder de fire forbindelser mellem hjernen og lillehjernen, samlet kaldet?|Lillehjernestilkene
+Hvilken klap sidder mellem højre hjertekammer og lungepulsåren?|Lungeklappen (pulmonalisklappen)
+Hvilken klap sidder mellem venstre hjertekammer og hovedpulsåren?|Aortaklappen
+Hvilken stor arterie fører blodet fra højre hjertekammer til lungerne?|Lungepulsåren (arteria pulmonalis)
+Hvilken arterieforsyning fører blodet til maven og bugspytkirtlen?|Øvre mesenterialarterie (a. mesenterica superior)
+Hvilken arterie fører blodet til nyrene og er vigtig for blodtryksreguleringen?|Nyrepulsåren (arteria renalis)
+Hvilken arterie fører blodet til leveren og er vigtig for fordøjelsen?|Leverpulsåren (arteria hepatica)
+Hvilken arterie fører blodet til milten og bugspytkirtlen?|Miltsarterien (arteria splenica)
+Hvilken vene fører blodet fra hovedet og halsen tilbage til hjertet?|Halsvenen (vena jugularis)
+Hvilken vene fører blodet fra armen tilbage til hjertet?|Armevenen (vena brachialis)
+Hvilken vene fører blodet fra benet tilbage til hjertet og er den største overfladiske?|Den store rosenåre (vena saphena magna)
+Hvilken vene fører blodet fra nyren tilbage til hjertet?|Nyrevenen (vena renalis)
+Hvilken vene fører blodet fra leveren tilbage til hjertet?|Levervenen (vena hepatica)
+Hvilken arterie fører blodet til hjernen og løber gennem nakken?|Halspulsåren (arteria carotis)
+Hvilken arterie fører blodet til armen og løber gennem skulderen?|Kravebenarterien (arteria subclavia)
+Hvilken arterie fører blodet til foden og løber gennem underbenet?|Bagre skinnebensarterien (arteria tibialis posterior)
+Hvilket stof i blodet binder kulmonoxid og forhindrer iltoptagelsen?|Carboxyhæmoglobin
+Hvilket protein i blodet transporterer fedtstoffer og kaldes det dårlige kolesterol?|LDL (low-density lipoprotein)
+Hvad hedder den del af fordøjelseskanalen, hvor madbolden dannes?|Mundhulen (cavitas oris)
+Hvad hedder den del af mavesækken, hvor den forbinder med spiserøret?|Mavens indløb (cardia)
+Hvad hedder den øverste del af mavesækken, der buer opad?|Mavens hvælving (fundus)
+Hvad hedder den midterste del af mavesækken, hvor maden opblødes?|Mavens corpus
+Hvad hedder den nederste del af mavesækken, hvor den forbinder med tolvfingertarmen?|Mavens pylorus
+Hvad hedder den første del af tyndtarmen, hvor galden og bugspyttet strømmer ind?|Tolvfingertarmen (duodenum)
+Hvad hedder den blindgyde på tyktarmen, hvor ormevedhænget sidder?|Blindtarmen (caecum)
+Hvad hedder den spytkirtel, der ligger foran øret og er den største?|Ørespytkirtlen (parotis)
+Hvad hedder den spytkirtel, der ligger under underkæben og er den næststørste?|Underkæbespytkirtlen (submandibularis)
+Hvad hedder den spytkirtel, der ligger under tungen og er den mindste?|Tungespytkirtlen (sublingualis)
+Hvad hedder enzymet i bugspyttet, der spalter proteiner?|Trypsin
+Hvad hedder enzymet i bugspyttet, der spalter stivelse?|Pancreas-amylase
+Hvad hedder den lille pose under leveren, hvor galden opbevares?|Galdeblæren (vesica biliaris)
+Hvad hedder kanalen, der fører galden fra leveren til tolvfingertarmen?|Galdekanalen (ductus choledochus)
+Hvad hedder cellerne i bugspytkirtlen, der producerer glukagon?|Alfacellerne
+Hvad hedder cellerne i bugspytkirtlen, der producerer somatostatin?|Deltacellerne
+Hvad hedder den ringmuskel, der styrer passagen fra spiserøret til mavesækken?|Cardia (maveindløbet)
+Hvad hedder den ringmuskel, der styrer passagen fra tyndtarmen til tyktarmen?|Ileocecalventilen
+Hvor i kroppen sidder skjoldbruskkirtlen, der producerer thyroxin?|På halsen foran luftrøret
+Hvilket hormon fra skjoldbruskkirtlen regulerer stofskiftet og kaldes T4?|Thyroxin (T4)
+Hvilket hormon fra skjoldbruskkirtlen er den aktive form af T4?|Trijodthyronin (T3)
+Hvilket hormon fra biskjoldbruskkirtlerne hæver kalkindholdet i blodet?|Parathyreoideahormon (PTH)
+Hvilket hormon fra binyrebarken regulerer salt og vandbalance?|Aldosteron
+Hvilket hormon fra hypofysens forlap stimulerer mælkeproduktionen?|Prolaktin
+Hvilket hormon fra hypofysens forlap stimulerer vækst?|Væksthormon (somatotropin)
+Hvor sidder hypofysen?|Under hjernen i kilebenets sadel
+Hvilket hormon fra hypothalamus stimulerer hypofysens produktion af væksthormon?|GHRH (væksthormon-releasing hormon)
+Hvilket hormon fra hypofysen stimulerer binyrerne til at producere kortisol?|ACTH (adrenocorticotropt hormon)
+Hvilket hormon fra hypofysen stimulerer ægløsningen?|LH (luteiniserende hormon)
+Hvilket hormon fra æggestokkene stimulerer brystudviklingen i puberteten?|Østrogen
+Hvilket hormon fra testiklerne er det vigtigste mandlige kønshormon?|Testosteron
+Hvilket transportprotein i blodet holder på væsken og transporterer fedtstoffer?|Albumin
+Hvor sidder binyrerne, der producerer adrenalin og kortisol?|Øverst på nyrerne
+Hvilket hormon fra hypofysens forlap stimulerer ægblæreudviklingen?|FSH (follikelstimulerende hormon)
+Hvad hedder det knogle, der findes i kraniet nederst bagest og forbinder hovedet med rygsøjlen?|Nakkebenet
+Hvad hedder det muskel, der findes i bugvæggen og drejler overkroppen?|Obliquus externus
+Hvad hedder det organ, der findes i halsen foran luftrøret og producerer thyroxin?|Skjoldbruskkirtlen
+Hvad hedder det organ, der findes i øverst på nyrerne og producerer adrenalin og kortisol?|Binyrerne
+Hvad hedder det organ, der findes i ryggen i bughulen og filtrerer blodet og danner urin?|Nyrerne
+Hvad hedder det organ, der findes i bækkenet og opbevarer urin?|Blæren
+Hvad hedder det organ, der findes i bag brystbenet og modner T-celler?|Thymus
+Hvad hedder det organ, der findes i bughulen og opbløder maden?|Mavesækken
+Hvad hedder det organ, der findes i bughulen og optager næring?|Jejunum
+Hvad hedder det organ, der findes i bughulen og optager B12 og galdesyrer?|Ileum
+Hvad hedder det organ, der findes i bækkenet og samler afføring?|Rektum
+Hvad hedder det organ, der findes i halsen og fører luft til lungerne?|Trachea
+Hvad hedder det organ, der findes i lungerne og forgrener luftrøret?|Bronkierne
+Hvad hedder det organ, der findes i hjernens dybde og danner nye erindringer?|Hippocampus
+Hvad hedder det organ, der findes i hjernens dybde og videresender sanseindtryk?|Thalamus
+Hvad hedder det organ, der findes i hjernestammen og koordinerer bevægelser?|Pons
+Hvad hedder det organ, der findes i hjernen i siden og behandler hørelse?|Tindingelappen
+Hvad hedder det organ, der findes i hjernen øverst bagest og behandler berøring og smerte?|Isselappen
+Hvad hedder det organ, der findes i hypothalamus og fungerer som kroppens hovedur?|Suprachiasmatisk kerne
+Hvad hedder det organ, der findes i hovedet og modtager lysindtryk?|Øjet
+Hvad hedder det organ, der findes i hovedet og sidder lyd og balance?|Øret
+Hvad hedder det organ, der findes i ansigtet og modtager lugtindtryk?|Næsen
+Hvad hedder det organ, der findes i mundhulen og modtager smag?|Tungen
+Hvad hedder det organ, der findes i kroppens overflade og beskytter og regulerer temperatur?|Huden
+Hvad hedder det organ, der findes i fingeren og beskytter fingerspidsen?|Neglen
+Hvad hedder det organ, der findes i huden og beskytter huden?|Håret
+Hvad hedder det organ, der findes i huden og køler kroppen?|Svedkirtlerne
+Hvad hedder det organ, der findes i huden og udsudler hud og hår?|Talgkirtlerne
+Hvad hedder det organ, der findes i urinrøret og producerer sædvæske?|Prostata
+Hvad hedder det organ, der findes i pungen og producerer sædceller og testosteron?|Testiklerne
+Hvad hedder det organ, der findes i bækkenet og producerer æg og østrogen?|Æggestokkene
+Hvad hedder det organ, der findes i bækkenet og bærer fosteret?|Livmoderen
+Hvad hedder det organ, der findes i bækkenet og fører ægget til livmoderen?|Æggelederen
+Hvad hedder det organ, der findes i fosteret og forbinder fosteret med moderkagen?|Navlestrengen
+Hvad hedder den hvide ostelignende masse, der dækker nyfødtes hud ved fødslen?|Vernix caseosa
+Hvad hedder det organ, der findes i ganen og hænger ned bagerst i ganen?|Drøblen
+Hvad hedder det organ, der findes i struben og lukker for luftrøret ved synkning?|Epiglottis
+Hvad hedder det organ, der findes i struben og danner lyd ved vejrtrækning?|Stemmebåndene
+Hvad hedder den skillelinje mellem yderøret og mellemøret, der overfører lydvibrationer?|Trommehinden
+Hvad hedder det organ, der findes i det indre øre og registrerer hovedets drejninger?|Vestibulærorganet
+Hvad hedder det organ, der findes i det indre øre og omdanner lyd til nervesignaler?|Cochlea
+Hvad hedder det hormon, der findes i bugspytkirtlen og sænker blodsukkeret?|Insulin
+Hvad hedder det signalstof i hjernen, der er vigtigt for belønning?|Dopamin
+Hvad hedder det signalstof i hjernen og tarmen, der regulerer humør og søvn?|Serotonin
+Hvad hedder det hormon, der findes i nyrerne og øger dannelsen af røde blodlegemer?|Erytropoietin
+Hvad hedder det hormon, der findes i nyrerne og regulerer blodtrykket?|Renin
+Hvad hedder forstadiet til angiotensin, der dannes i leveren?|Angiotensinogen
+Hvad hedder det hormon, der findes i bugspytkirtlen og hæmmer andre hormoner?|Somatostatin
+Hvad hedder det hormon, der findes i mavesækken og stimulerer mavesaft?|Gastrin
+Hvad hedder det hormon, der findes i tarmen og stimulerer bugspyttet?|Sekretin
+Hvad hedder det hormon, der findes i tarmen og stimulerer galdeblæren?|Cholecystokinin
+Hvad hedder det hormon, der findes i hypothalamus og mangler ofte ved narkolepsi?|Orexin
+Hvad hedder det hormon, der findes i nyrerne og aktiverer D-vitamin?|Calcitriol
+Hvad hedder det enzym, der findes i tarmen og spalter peptider?|Peptidase
+Hvad hedder det enzym, der findes i tarmen og nedbryder maltose?|Maltase
+Hvad hedder det enzym, der findes i tarmen og nedbryder bordsukker?|Sukrase
+Hvilken hjernenerve fører smag fra tungen sammen med facialis og vagus?|Glossopharyngeus
+Hvad hedder det nerve, der findes i underarmen og føles ved albue?|Ulnarnerven
+Hvad hedder det nerve, der findes i overarmen og styrer underarmens bagside?|Radialnerven
+Hvad hedder det nerve, der findes i hjernen til bughulen og styrer fordøjelsen?|Vagusnerven
+Hvad hedder det nerve, der findes i ansigtet og styrer ansigtsmusklerne?|Facialisnerven
+Hvad hedder det nerve, der findes i det indre øre og leder hørelse og balance?|Vestibulocochlearis
+Hvad hedder det nerve, der findes i næsen og leder lugtindtryk?|Olfactorisk nerve
+Hvad hedder det nerve, der findes i øjet og fører synsindtryk?|Optisk nerve
+Hvad hedder det nerve, der findes i musklerne og sender signaler til musklerne?|Motorisk nerve
+Hvad hedder det nerve, der findes i huden og sender signaler fra huden?|Sensorisk nerve
+Hvad hedder det blodcelle, der findes i blodet og binder ilt?|Røde blodlegemer
+Hvad hedder det blodcelle, der findes i blodet og bekæmper infektioner?|Hvide blodlegemer
+Hvad hedder det blodcelle, der findes i blodet og lukker hullet ved skade?|Blodplader
+Hvad hedder det blodcelle, der findes i blodet og er flest af de hvide?|Neutrofile granulocytter
+Hvad hedder det blodcelle, der findes i blodet og frigiver histamin?|Basofile granulocytter
+Hvad hedder det blodcelle, der findes i blodet og bliver til makrofager?|Monocytter
+Hvad hedder det blodcelle, der findes i blodet og danner antistoffer?|B-lymfocytter
+Hvad hedder det blodcelle, der findes i blodet og bekæmper virusinficerede celler?|T-lymfocytter
+Hvad hedder det blodcelle, der findes i blodet og bekæmper kræftceller?|Naturdrabere
+Hvilken sygdom rammer huden og giver rød, varm, spændt hud og feber?|Cellulitis
+Hvilken sygdom rammer huden og giver ringformet, skællende udslæt med rød kant?|Ringorm
+Hvilken sygdom rammer neglene og giver fortykket, misfarvet negleplade?|Neglesvamp
+Hvilken sygdom rammer bihulerne og giver trykkende smerte bag øjnene?|Bihulebetændelse
+Hvilken sygdom rammer struben og giver bjældeklangende hoste hos små børn?|Strubehovedbetændelse
+Hvilken sygdom rammer lungerne og giver feber, hoste med slim og smerte ved vejrtrækning?|Lungebetændelse
+Hvilken sygdom rammer bronkierne og giver hvæsende vejrtrækning og slimhindebetændelse?|Bronkitis
+Hvilken sygdom rammer lungerne og er kronisk obstruktiv lungesygdom?|KOL
+Hvilken sygdom rammer næsen og giver kløe, nysen og vandig udflåd ved pollen?|Høfeber
+Hvilken sygdom rammer mellemøret og giver smerte bag trommehinden hos små børn?|Mellemørebetændelse
+Hvilken sygdom rammer yderøret og giver smerte ved berøring af øremuslingen?|Yderørebetændelse
+Hvilken sygdom rammer mund, hænder og fødder og giver sår hos små børn?|Hånd-fod-mund-syge
+Hvilken sygdom rammer ørespytkirtlen og giver hævelse foran og under øret?|Parotitis epidemica (fåresyge)
+Hvilken sygdom rammer tarmen og giver vandig diarré og feber efter forurenet mad?|Salmonellose
+Hvilken sygdom rammer tarmen og giver blodig diarré?|Bakteriel dysenteri
+Hvilken sygdom rammer underlivet og giver smertefuld vandladning?|Gonoré
+Hvilken sygdom rammer underlivet og giver blærer i underlivet?|Genital herpes
+Hvilken sygdom rammer livmoderhalsen og kan føre til livmoderhalskræft?|HPV-infektion
+Hvilken sygdom rammer lymfeknuderne og giver mononukleose med træthed?|Epstein-Barr-virus
+Hvilken sygdom rammer organerne og er hyppig hos gravide?|Cytomegalovirus
+Hvilken sygdom rammer hjernen og giver feber og kan give hjernebetændelse?|West Nile-feber
+Hvilken sygdom rammer leddene og giver feber, udslæt og ledssmerter?|Denguefeber
+Hvilken sygdom rammer fosteret og kan give mikrocefali?|Zika-virus
+Hvilken sygdom rammer hjernen og giver feber og søvnforstyrrelser?|Sovesyge
+Hvilken sygdom rammer huden og giver sår, der ikke heler?|Leishmaniasis
+Hvilken sygdom rammer ben og bryst og giver enorm hævelse?|Elefantiasis
+Hvilken sygdom rammer tarmen og giver mavesmerter og vægttab?|Spulorm
+Hvilken sygdom rammer tarmen og giver diarré og mavesmerter?|Cryptosporidium
+Hvilken sygdom rammer tarmen og giver blodig diarré og kan give nyresvigt?|EHEC-infektion
+Hvilken sygdom rammer tarmen og giver diarré og opkastning?|Norovirus
+Hvilken sygdom rammer tarmen og giver diarré og feber hos børn?|Rotavirus
+Hvilken sygdom rammer tarmen og giver svær diarré efter antibiotika?|Clostridium difficile-infektion
+Hvilken sygdom rammer lungerne og giver feber og hoste?|Pneumoni
+Hvilken sygdom rammer lungerne og giver hoste med blod og vægttab?|Tuberkulose
+Hvilken sygdom rammer luftvejene og giver gøende hoste med hiven?|Kighoste
+Hvilken sygdom rammer halsen og danner grålige belægninger?|Difteri
+Hvilken sygdom rammer musklerne og giver kæbeklemme og spasmer?|Stivkrampe
+Hvilken sygdom rammer musklerne og lammer musklerne ved nervegift?|Botulisme
+Hvilken sygdom rammer huden og giver sort nekrose?|Miltbrand
+Hvilken sygdom rammer lymfeknuderne og giver store ømme hævelser?|Pest
+Hvilken sygdom rammer tarmen og giver risvandsdiarré?|Kolera
+Hvilken sygdom rammer tarmen og giver høj feber og tyfuspletter?|Tyfus
+Hvilken sygdom rammer blodet og giver feberanfald hver anden eller tredje dag?|Malaria
+Hvilken sygdom rammer leveren og farver huden gul?|Gul feber
+Hvilken sygdom rammer blodet og giver blødningsfeber?|Ebola
+Hvilken sygdom rammer lungerne og giver lungebetændelse efter vandrør?|Legionærsygen
+Hvilken sygdom rammer huden og giver hvide pletter og tab af følesans?|Spedalskhed
+Hvilken sygdom rammer underlivet og begynder med et smertefrit sår?|Syfilis
+Hvilken sygdom rammer underlivet og er ofte uden symptomer?|Klamydia
+Hvilken sygdom rammer kinderne og giver knaldrøde kinder?|Lussingesyge
+Hvilken sygdom rammer fosteret og er farlig i de første graviditetsmåneder?|Røde hunde
+Hvilken sygdom rammer spytkirtlerne og giver hamsterkinder?|Fåresyge
+Hvilken sygdom rammer huden og giver røde pletter og høj feber?|Mæslinger
+Hvilken sygdom rammer huden og giver kløende blærer?|Skoldkopper
+Hvilken sygdom rammer nervesystemet og giver smertefulde blærer i et bånd?|Helvedesild
+Hvilken sygdom rammer lymfeknuderne og giver hævede lymfeknuder og træthed?|Kyssesyge
+Hvilken sygdom rammer bugspytkirtlen og giver insulinresistens?|Type 2-diabetes
+Hvilken sygdom rammer maven og giver fedt, højt blodtryk og højt blodsukker?|Metabolisk syndrom
+Hvilken sygdom rammer hjertet og giver brystsmerter ved anstrengelse?|Hjertekrampe
+Hvilken sygdom rammer lungen og giver åndenød og brystsmerter?|Lungeemboli
+Hvilken sygdom rammer hjertet og giver uregelmæssig hurtig rytme?|Atrieflimren
+Hvilken sygdom rammer lungerne og giver åndenød?|Dyspnø
+Hvilken sygdom rammer urinen og giver blod i urinen?|Hæmaturi
+Hvilken sygdom rammer tørsten og giver sygelig tørst?|Polydipsi
+Hvilken sygdom rammer skjoldbruskkirtlen og giver forhøjet stofskifte?|Hypertyreose
+Hvilken sygdom rammer leveren og giver arvelig jernophobning?|Hæmokromatose
+Hvilken sygdom rammer blodet og giver arvelig blodmangel omkring Middelhavet?|Thalassæmi
+Hvilken sygdom rammer huden og giver blåviolette pletter?|Kaposis sarkom
+Hvilken sygdom rammer ansigtet og giver lammelse i den ene ansigtshalvdel?|Facialisparese
+Hvilken sygdom rammer hjernen og giver vanskeligheder med lærte bevægelser?|Apraksi
+Hvilken sygdom rammer svælget og giver synkebesvær?|Dysfagi
+Hvilken sygdom rammer øjet og giver dobbeltsyn?|Diplopi
+Hvilken sygdom rammer øjet og giver rød, klistret øjenbetændelse?|Konjunktivitis
+Hvilken sygdom rammer øjenlåget og giver en rød bule ved øjenlågets kant?|Bygkorn
+Hvilken sygdom rammer kirtlerne og giver tør mund og tørre øjne?|Sjögrens syndrom
+Hvilken sygdom rammer leddene og er slidgigt?|Artrose
+Hvilken sygdom rammer albuen og er tennisalbue?|Lateral epikondylit
+Hvilken sygdom rammer brystryggen og giver en pukkel?|Kyfose
+Hvilken sygdom rammer hjernen og giver tics?|Tourettes syndrom
+Hvilken sygdom rammer hjernen og blander sanser, fx farver ved tal?|Synæstesi
+Hvilken sygdom rammer blodtrykket og giver svimmelhed ved hurtig oprejning?|Ortostatisk hypotension
+Hvilken sygdom rammer hjernen og er besvimelse?|Synkope
+Hvilken sygdom rammer næsen og er næseblod?|Epistaxis
+Hvilken sygdom rammer tarmen og er forstoppelse?|Obstipation
+Hvilken sygdom rammer huden og er kløe?|Pruritus
+Hvilken sygdom rammer afføringen og er sort afføring ved blødning højt i tarmen?|Melæna
+Hvilken sygdom rammer fingrene og giver kolbeformet fortykkede fingerspidser?|Trommestikfingre
+Hvilken sygdom rammer mavemundingen og er hikke?|Singultus
+Hvilken sygdom rammer huden og er børneeksem?|Atopisk dermatitis
+Hvilken sygdom rammer huden og er kødædende infektion?|Nekrotiserende fasciitis
+Hvilken sygdom rammer krigssåret og giver knitrende væv ved berøring?|Gasgangræn
+Hvilken sygdom rammer tarmen og er tarmstop?|Ileus
+Hvilken sygdom rammer tandkødet og er tandkødsbetændelse?|Gingivitis
+Hvilken sygdom rammer hjernen og giver rysten og stivhed ved dopaminmangel?|Parkinsons sygdom
+Hvilken sygdom rammer hjernen og giver demens med hukommelsestab?|Alzheimers sygdom
+Hvilken sygdom rammer rygsøjlen og kan give en bambusrygsøjle?|Morbus Bechterew
+Hvilken sygdom rammer fingrene og krummer fingrene ind mod håndfladen?|Dupuytrens kontraktur
+Hvilken sygdom rammer kroppen og giver høj, slank krop og lange fingre?|Marfans syndrom
+Hvilken sygdom rammer hjernen og er på autismespektret?|Aspergers syndrom
+Hvilken sygdom rammer psyken og opdigter sygdom for opmærksomhed?|Münchhausens syndrom
+Hvilken sygdom rammer hjernen og tror, at et nært menneske er udskiftet?|Capgras syndrom
+Hvilken sygdom rammer hjernen og giver pludselige søvnanfald og katapleksi?|Narkolepsi
+Hvilken sygdom rammer hjernen og beskrevet i 1917 som sovesyge?|Encephalitis lethargica
+Hvilken sygdom rammer huden og gav kramper og koldbrand i middelalderen?|Ergotisme
+Hvilken sygdom rammer blodet og er hyppig arvelig blødersygdom?|Von Willebrands sygdom
+Hvilken sygdom rammer hjernen og giver synshallucinationer og parkinsonisme?|Lewy body-demens
+Hvilken sygdom rammer knoglerne og giver knogleskørhed og let brud?|Osteoporose
+Hvilken sygdom rammer tarmen og mangler laktase?|Laktoseintolerance
+Hvilken sygdom rammer øjet og er den hyppigste form for farveblindhed?|Rød-grøn farveblindhed
+Hvilken sygdom rammer blodet og giver for lavt natrium hos udholdenhedsatleter?|Hyponatriæmi
+Hvilken sygdom rammer øjet og giver vanskeligheder med at læse avisen?|Presbyopi
+Hvilken sygdom rammer huden og giver rødlige, skællende plakker?|Psoriasis
+Hvilken sygdom rammer vitamin B3 og giver de tre D er?|Pellagra
+Hvilken sygdom rammer leveren og er leverbetændelse?|Hepatitis
+Hvilken sygdom rammer tobakken og gør rygning vanedannende?|Nikotinafhængighed
+Hvilken sygdom rammer bugspytkirtlen og giver type 2-diabetes?|Insulinresistens
+Hvilken sygdom rammer blodsukkeret og giver for lavt blodsukker?|Hypoglykæmi
+Hvilken sygdom rammer hjernen og er slagtilfælde?|Apopleksi
+Hvilken sygdom rammer pigmentcellerne og er ondartet hudkræft?|Melanom
+Hvilken sygdom rammer hornhinden og giver sløret billede?|Astigmatisme
+Hvad hedder det vitamin, der findes i øjet og forhindrer natteblindhed?|A-vitamin
+Hvad hedder det vitamin, der findes i nervesystemet og forhindrer beriberi?|B1-vitamin (thiamin)
+Hvad hedder det vitamin, der findes i hjernen og deltager i aminosyreomsætningen?|B6-vitamin (pyridoxin)
+Hvad hedder det vitamin, der findes i tarmen og kræves til nervefunktion og bloddannelse?|B12-vitamin
+Hvad hedder det vitamin, der findes i fosteret og forebygger rygmarvsbrok?|B9-vitamin (folat)
+Hvad hedder det vitamin, der findes i bindsvævet og forhindrer skørbug?|C-vitamin
+Hvad hedder det vitamin, der findes i knoglerne og aktiveres i nyrerne og danner knogler?|D-vitamin
+Hvad hedder det vitamin, der findes i fedt og virker som antioxidant?|E-vitamin
+Hvad hedder det vitamin, der findes i coenzym A og indgår i coenzym A?|Pantotensyre
+Hvad hedder det vitamin, der findes i vitamin B3 og mangel giver pellagra?|Niacin
+Hvad hedder det vitamin, der findes i fosteret og anbefales gravide?|Folat
+Hvad hedder det mineral, der findes i hæmoglobin og binder ilt i hæmoglobin?|Jern
+Hvad hedder det mineral, der findes i tænderne og forhindrer huller i tænderne?|Fluor
+Hvad hedder det mineral, der findes i knoglerne og indgår i knoglernes hydroxyapatit?|Fosfor
+Hvad hedder det mineral, der findes i blodtrykket og hæver blodtrykket ved overskud?|Natrium
+Hvad hedder det mineral, der findes i enzymer og deltager i enzymer?|Mangan
+Hvad hedder det mineral, der findes i insulin og forbedrer insulinfølsomheden?|Krom
+Hvad hedder det lægemiddel, der findes i blodet og fortynder blodet og virker mod K-vitamin?|Warfarin
+Hvad hedder det lægemiddel, der findes i blodet og fortynder blodet?|Heparin
+Hvad hedder det lægemiddel, der findes i leveren og sænker blodsukkeret ved type 2-diabetes?|Metformin
+Hvad hedder det lægemiddel, der findes i mavesækken og efterligner GLP-1?|Semaglutid
+Hvad hedder det lægemiddel, der findes i pupillerne og udvider pupillerne?|Atropin
+Hvad hedder det lægemiddel, der findes i hjernen og er smertestillende?|Morfin
+Hvad hedder det lægemiddel, der findes i blodet og smertestillende og blodfortyndende?|Aspirin
+Hvad hedder det lægemiddel, der findes i betændelse og virker mod betændelse og smerte?|Ibuprofen
+Hvad hedder det lægemiddel, der findes i bakterier og dræber bakterier?|Penicillin
+Hvad hedder det lægemiddel, der findes i tuberkulosebakterier og virker mod tuberkulose?|Streptomycin
+Hvad hedder det lægemiddel, der findes i bakterier og var det første sulfapræparat?|Prontosil
+Hvad hedder det lægemiddel, der findes i alkohol og gør alkohol ubehageligt?|Disulfiram
+Hvad hedder det lægemiddel, der findes i fosteret og gav misdannelser hos gravide?|Thalidomid
+Hvad hedder det lægemiddel, der findes i potensen og virker mod impotens?|Viagra
+Hvad hedder det lægemiddel, der findes i hjernen og er antidepressivum?|Fluoxetin
+Hvad hedder det lægemiddel, der findes i hjernen og er første antipsykotikum?|Klorpromazin
+Hvad hedder det lægemiddel, der findes i hjernen og er beroligende middel?|Diazepam
+Hvad hedder det lægemiddel, der findes i transplantationer og forebygger afstødning?|Ciclosporin
+Hvad hedder det lægemiddel, der findes i parasitter og virker mod flodblindhed?|Ivermectin
+Hvad hedder det lægemiddel, der findes i malaria og stammer fra malurt?|Artemisinin
+Hvad hedder det lægemiddel, der findes i kræft og udvindes af stillehavstaks?|Taxol
+Hvad hedder det lægemiddel, der findes i kræft og udvindes af rosen-singrøn?|Vincristin
+Hvad hedder det lægemiddel, der findes i svampe og virker mod svampe?|Nystatin
+Hvad hedder det lægemiddel, der findes i kolesterol og sænker kolesterol?|Statiner
+Hvad hedder det lægemiddel, der findes i blodtrykket og virker mod blodtrykket?|ACE-hæmmere
+Hvad hedder det lægemiddel, der findes i hjertet og  sænker puls og blodtryk?|Beta-blokkere
+Hvad hedder det specialist, der findes i børn og behandler børns sygdomme?|Pædiater
+Hvad hedder det specialist, der findes i hjertet og behandler hjertesygdomme?|Kardiolog
+Hvad hedder det specialist, der findes i nervesystemet og behandler nervesygdomme?|Neurolog
+Hvad hedder det specialist, der findes i kræft og behandler kræft?|Onkolog
+Hvad hedder det specialist, der findes i underlivet og behandler kvindesygdomme?|Gynækolog
+Hvad hedder det specialist, der findes i knogler og behandler knogler og led?|Ortopæd
+Hvad hedder det specialist, der findes i operationer og udfører operationer?|Kirurg
+Hvad hedder det specialist, der findes i bedøvelse og giver bedøvelse?|Anæstesiolog
+Hvad hedder det specialist, der findes i psyken og behandler psykiske lidelser?|Psykiater
+Hvad hedder det specialist, der findes i billeder og tolker røntgen og scanninger?|Radiolog
+Hvad hedder det specialist, der findes i øjet og behandler øjensygdomme?|Øjenlæge
+Hvad hedder det specialist, der findes i hovedet og behandler øre, næse og hals?|Øre-næse-hals-læge
+Hvad hedder det specialist, der findes i tænderne og behandler tænder?|Tandlæge
+Hvad hedder det specialist, der findes i bevægelse og behandler bevægelser?|Fysioterapeut
+Hvad hedder det specialist, der findes i hverdagen og træner hverdagsfunktioner?|Ergoterapeut
+Hvad hedder det specialist, der findes i pleje og plejer syge patienter?|Sygeplejerske
+Hvilken person paviste tuberkulosebakterien og udviklede postulaterne?|Robert Koch
+Hvilken person hendes celler blev til HeLa-linjen?|Henrietta Lacks
+Hvilken person bidrog til DNA-dobbeltspiralens opdagelse?|Rosalind Franklin
+Hvilken person medopdagede DNA-strukturen?|James Watson
+Hvilken person fandt bevægelige gener hos majs?|Barbara McClintock
+Hvilken forsker delte Nobelprisen i 2023 for mRNA-forskning?|Katalin Karikó
+Hvilken person blev første person helbredt for HIV?|Timothy Brown
+Hvilken person beregnede baner for rumrejsende?|Katherine Johnson
+Hvilken person bestemte insulins struktur?|Dorothy Hodgkin
+Hvilken person udviklede lægemidler mod kræft og gigt?|Gertrude Elion
+Hvilken forsker fandt gener for døgnuret sammen med Hall og Rosbash?|Michael Rosbash
+Hvilken person undersøgte mavesaft gennem en fistel?|William Beaumont
+Hvilken person beskrev ansigtsnerven?|Charles Bell
+Hvilken person udviklede frenologi?|Franz Joseph Gall
+Hvilken person beskrev refleksen med navnet?|Joseph Babinski
+Hvilken person beskrev hysterisk lammelse?|Jean-Martin Charcot
+Hvilken person opdagede Salvarsan?|Paul Ehrlich
+Hvilken person beskrev fagocytose?|Elie Metchnikoff
+Hvilken person beskrev Golgi-apparatet?|Camillo Golgi
+Hvilken person beskrev fingerbøl mod hjertesvigt?|William Withering
+Hvilken person indførte kviksølvtermometret?|Daniel Fahrenheit
+Hvilken person udviklede første poliovaccine?|Jonas Salk
+Hvilken person opdagede penicillinen?|Alexander Fleming
+Hvilken person gjorde penicillin brugbart?|Howard Florey
+Hvilken person rensede penicillin?|Ernst Chain
+Hvilken person udviklede Prontosil?|Gerhard Domagk
+Hvilken person tog initiativ til insulinforsøg?|Frederick Banting
+Hvilken person fikk første insulinindsprøjtning?|Leonard Thompson
+Hvilken person opdagede radium?|Marie Skłodowska-Curie
+Hvilken person opdagede røntgenstråler?|Wilhelm Röntgen
+Hvilken person krævede håndvask?|Ignaz Semmelweis
+Hvilken person paviste kolerasmittens kilde?|John Snow
+Hvilken person demonstrerede æterbedøvelse?|William Morton
+Hvilken person indførte spinalbedøvelse?|August Bier
+Hvilken person var pioner i mavekirurgi?|Theodor Billroth
+Hvilken person fik Nobelpris for blodkarssyning?|Alexis Carrel
+Hvilken person var pioner i hjernekirurgi?|Harvey Cushing
+Hvilken person kortlagde hjernebarken?|Wilder Penfield
+Hvilken person fandt sprogcenter?|Paul Broca
+Hvilken person fandt sprogforståelsescenter?|Carl Wernicke
+Hvilken person fikk første lægeeksamen i Danmark?|Nielsine Nielsen
+Hvilken person direktør for Statens Serum Institut?|Thorvald Madsen
+Hvilken person udviklede Gram-farvningen?|Hans Christian Gram
+Hvilken person undersøgte mæslingeepidemi på Færøerne?|P.L. Panum
+Hvilken person beskrev lymfekarsystemet?|Thomas Bartholin
+Hvilken person grundlagde geologien?|Niels Steensen
+Hvilken person fikk magt ved det danske hof?|Struensee
+Hvilken person bragte koppepodningen til England?|Lady Mary Wortley Montagu
+Hvilken person grundlagde det danske redningsfirma Falck?|Sophus Falck
+Hvilken person grundlagde Røde Kors?|Henry Dunant
+Hvad hedder det begreb, der findes i hjernen og har delta-bølger i den dybeste søvn?|Slow wave-søvn
+Hvad hedder det begreb, der findes i indsovningen og er små ryk lige når man falder i søvn?|Hypnisk ryk
+Hvad hedder det begreb, der findes i kernen og fokuserer på kernemuskulaturen?|Pilates
+Hvad hedder det begreb, der findes i efter træning og er forhøjet iltforbrug efter træning?|EPOC
+Hvad hedder det begreb, der findes i maraton og er at løbe tør for glykogen?|Mur
+Hvad hedder det begreb, der findes i energiforbrug og angiver hvilestofskifte som 1?|MET
+Hvad hedder det begreb, der findes i leddet og er forstuvning?|Distorsion
+Hvad hedder det begreb, der findes i træning og er forsinket muskelømhed?|DOMS
+Hvad hedder det begreb, der findes i musklerne og er fortykkelse efter styrketræning?|Hypertrofi
+Hvad hedder det begreb, der findes i iltoptagelse og angives i ml ilt pr. minut pr. kilogram?|Kondital
+Hvad hedder det begreb, der findes i vægten og angiver body mass index?|BMI
+Hvad hedder det begreb, der findes i kulhydrater og angiver, hvor meget blodsukkeret stiger?|Glykæmisk indeks
+Hvad hedder det begreb, der findes i mad og bygger på olivenolie, grønt og fisk?|Middelhavskosten
+Hvad hedder det begreb, der findes i grønne kartofler og giver gift ved lys?|Solanin
+Hvad hedder det begreb, der findes i stivelsesrige madvarer og dannes ved hård stegning eller fritering?|Akrylamid
+Hvad hedder det begreb, der findes i PKU og indeholder fenylalanin?|Aspartam
+Hvad hedder det begreb, der findes i nyfødte og giver 0-10 point for tilstand?|Apgar-score
+Hvad hedder det begreb, der findes i graviditeten og vurderer risikoen for kromosomfejl i uge 11-14?|Nakkefoldsscanning
+Hvad hedder det begreb, der findes i graviditeten og udtager fostervand med en nål?|Amniocentese
+Hvad hedder det begreb, der findes i fødslen og fødes i efterbyrdsfasen?|Placenta
+Hvad hedder det begreb, der findes i testiklerne og producerer mandligt kønshormon?|Leydigceller
+Hvad hedder det begreb, der findes i blodets rumfang og angiver andelen af røde blodlegemer?|Hæmatokrit
+Hvad hedder det begreb, der findes i blodet og giver seglformede røde blodlegemer?|Seglcelleanæmi
+Hvad hedder det begreb, der findes i blodet og lagrer jern og måles i blodprøve?|Ferritin
+Hvad hedder det begreb, der findes i blodet og stiger ved parasitter og allergi?|Eosinofile
+Hvad hedder det begreb, der findes i blodet og angribes især af HIV?|CD4-celler
+Hvad hedder det begreb, der findes i leveren og måler betændelse?|CRP
+Hvad hedder det begreb, der findes i hæmoglobin og binder over 200 gange stærkere end ilt?|Kulmonoxid
+Hvad hedder det begreb, der findes i blod og er 0 negativ for røde blodlegemer?|Universaldonor
+Hvad hedder det begreb, der findes i graviditeten og er graviditet uden for livmoderen?|Ektopisk graviditet
+Hvad hedder den yderste af de tre hjernehinder, der er sej og beskytter hjernen?|Dura mater
+Hvad hedder den inderste af de tre hjernehinder, der ligger tæt på hjernen?|Pia mater
+Hvad hedder den del af hjernestammen, der ligger mellem broen og mellemhjernen?|Mesencephalon
+Hvad hedder den del af hjernen, der er vigtig for at behandle sprogforståelse?|Wernickes område
+Hvad hedder den del af hjernen, der er vigtig for at planlægge og kontrollere impulser?|Frontallappen
+Hvad hedder den del af hjernen, der behandler lugtindtryk og ligger i tindingelappen?|Olfaktorisk cortex
+Hvad hedder det, der findes i øjets sorte hul og regulerer lysmængden?|Pupillen
+Hvad hedder det, der findes i øjets klare linse og stiller skarpt ved akkommodation?|Linsen
+Hvad hedder det, der findes i øjets indre og er blodrig og nærer nethinden?|Årehinden (choroidea)
+Hvad hedder det, der findes i nethinden og giver det skarpeste syn?|Gule plet (macula)
+Hvad hedder det, der findes i nethinden og er hvor synsnerven forlader øjet?|Blinde plet
+Hvad hedder det, der findes i øjet og er den klare forreste del af yderhinden?|Hornhinde
+Hvad hedder det, der findes i øjet og er uregelmæssig hornhindekrumning?|Bygning
+Hvad hedder det, der findes i øjet og er uklar linse?|Grå stær
+Hvad hedder det, der findes i øjet og er skelen?|Strabisme
+Hvad hedder det, der findes i øjet og er langsynethed?|Hypermetropi
+Hvad hedder det, der findes i øjet og er nærsynethed?|Myopi
+Hvad hedder det, der findes i øjet og trækker pupillen sammen ved kraftigt lys?|Pupilrefleks
+Hvad hedder det, der findes i ørets ydre og fanger lydbølger?|Øremuslingen
+Hvad hedder det, der findes i yderøret og fører lyd til trommehinden?|Hørekanalen
+Hvad hedder det, der findes i det indre øre og modtager vibrationer fra stigbøjlen?|Ovale vindue
+Hvad hedder det, der findes i det indre øre og udligner trykket?|Rundt vindue
+Hvad hedder det, der findes i cochleaen og er det egentlige høreorgan?|Cortis organ
+Hvad hedder det, der findes i det indre øre og omdanner lydbølger til nervesignaler?|Hårceller
+Hvad hedder det, der findes i yderøret og er ørevoks?|Cerumen
+Hvad hedder det, der findes i mellemøret og forbinder mellemøret med svælget og udligner trykket?|Eustakiske rør
+Hvad hedder det, der findes i mellemøret og overfører lyd fra trommehinden?|Hammer
+Hvad hedder det, der findes i mellemøret og overfører lyd mellem hammer og stigbøjle?|Ambolt
+Hvad hedder det, der findes i mellemøret og er mindst af de tre øreknogler?|Stigbøjle
+Hvad hedder det, der findes i hudens ydre lag og beskytter kroppen?|Overhuden (epidermis)
+Hvad hedder det, der findes i hårrødderne og udskiller fedtet sekret?|Talgkirtler
+Hvad hedder det, der findes i huden og køler kroppen ved sved?|Ekkrine svedkirtler
+Hvad hedder det, der findes i hårfolliklen og giver gåsehud?|Hårrejsemusklen
+Hvad hedder det, der findes i neglens bagkant og er hvor negledannelsen sker?|Neglematrix
+Hvad hedder det, der findes i huden og opfanger især vibration?|Vater-Pacinis legeme
+Hvad hedder det, der findes i huden og opfanger tryk og stræk?|Ruffinis legemer
+Hvad hedder det, der findes i musklerne og fortæller hvor arme og ben befinder sig?|Proprioceptorer
+Hvad hedder det, der findes i huden og er børneeksem forbundet med allergi?|Atopisk eksem
+Hvad hedder det, der findes i huden og er nældefeber?|Urticaria
+Hvad hedder det, der findes i huden og giver gule, honningfarvede skorper?|Impetigo
+Hvad hedder det, der findes i fodens hud og er svamp mellem tæerne?|Fodsvamp
+Hvad hedder det, der findes i neglens rod og er betændelse i neglevolden?|Paronychia
+Hvad hedder det, der findes i huden og giver hudorme og bumser hos teenagere?|Akne
+Hvad hedder det, der findes i lymfekarrene og filtrerer lymfen?|Lymfeknuder
+Hvad hedder det, der findes i svælget og er lymfevæv bagest i svælget?|Tonsiller
+Hvad hedder det, der findes i blindtarmen og indeholder lymfevæv?|Appendix
+Hvad hedder det, der findes i tyndtarmen og er lymfevæv i tarmvæggen?|Peyers plader
+Hvad hedder det, der findes i slimhinderne og er lymfevæv i slimhinder?|MALT
+Hvad hedder det, der findes i lymfeknuderne og danner antistoffer?|B-celler
+Hvad hedder det, der findes i lymfeknuderne og aktiverer andre immunceller?|T-hjælperceller
+Hvad hedder det, der findes i blodet og dræber virusinficerede celler?|T-cytotoksiske celler
+Hvad hedder det, der findes i blodet og bekæmper kræftceller og virus?|NK-celler
+Hvad hedder det, der findes i vævet og æder indtrængende bakterier?|Makrofager
+Hvad hedder det, der findes i blodet og er flest af de hvide blodlegemer?|Neutrofiler
+Hvad hedder det, der findes i blodet og frigiver histamin ved allergi?|Basofiler
+Hvad hedder det, der findes i blodet og binder fremmede stoffer?|Antistoffer
+Hvad hedder det, der findes i blodet og er det første antistof ved infektion?|IgM
+Hvad hedder det, der findes i blodet og er forbundet med allergi?|IgE
+Hvad hedder det, der findes i blodet og findes på B-celleoverfladen?|IgD
+Hvad hedder det, der findes i blodet og angriber bakterier?|Komplementsystemet
+Hvad hedder det, der findes i blodet og er signalstoffer mellem immunceller?|Interleukiner
+Hvad hedder det, der findes i cellen og omslutter og fordøjer bakterier?|Fagocytose
+Hvad hedder det, der findes i immunsystemet og giver beskyttelse uden sygdom?|Vaccination
+Hvad hedder det, der findes i immunsystemet og  indeholder dræbte mikroorganismer?|Inaktiveret vaccine
+Hvad hedder det, der findes i immunsystemet og indeholder svækkede mikroorganismer?|Live vaccine
+Hvad hedder det, der findes i immunsystemet og indeholder kun dele af mikroorganismen?|Subunitvaccine
+Hvad hedder det, der findes i immunsystemet og indeholder neutraliseret gift?|Toxoidvaccine
+Hvad hedder det, der findes i immunsystemet og instruerer cellerne til at lave protein?|mRNA-vaccine
+Hvad hedder det, der findes i immunsystemet og udløser antistofdannelse?|Antigen
+Hvad hedder det, der findes i immuncellerne og viser fremmede stoffer til T-celler?|Antigenpræsentation
+Hvad hedder det, der findes i vaccinen og forstærker immunresponsen?|Hjælpemiddel
+Hvad hedder det, der findes i immunsystemet og giver langvarig beskyttelse efter vaccination?|Immunhukommelse
+Hvad hedder det, der findes i immunsystemet og er overreaktion på ufarlige stoffer?|Allergi
+Hvad hedder det, der findes i immunsystemet og er livstruende allergisk reaktion?|Anafylaksi
+Hvad hedder det, der findes i huden og frigiver histamin?|Mastceller
+Hvad hedder det, der findes i lymfeknuderne og er kræft i lymfevævet?|Lymfom
+Hvad hedder det, der findes i brystkirtlen og er hyppig kræft hos kvinder?|Brystkræft
+Hvad hedder det, der findes i prostata og er hyppig kræft hos mænd?|Prostatakræft
+Hvad hedder det, der findes i lungerne og er ofte forbundet med rygning?|Lungekræft
+Hvad hedder det, der findes i tyktarmen og er hyppig mave-tarmkræft?|Tyktarmskræft
+Hvad hedder det, der findes i livmoderhalsen og forebygges med HPV-vaccine?|Livmoderhalskræft
+Hvad hedder det, der findes i hjernen og er kræftspredning til hjernen?|Hjernemetastase
+Hvad hedder det, der findes i organerne og er kræft, der spreder sig?|Metastase
+Hvad hedder det, der findes i hjernen og er forbigående symptomer inden for et døgn?|TIA
+Hvad hedder det, der findes i huden og er en stafylokok, der giver hudinfektioner?|Staphylococcus aureus
+Hvad hedder det, der findes i halsen og giver strep-hals og skarlagensfeber?|Streptococcus pyogenes
+Hvad hedder det, der findes i blodet og giver meningokoksygdom?|Neisseria meningitidis
+Hvad hedder det, der findes i luftvejene og giver lungebetændelse og hjernebetændelse?|Haemophilus influenzae
+Hvad hedder det, der findes i lungerne og er bakterien bag tuberkulose?|Mycobacterium tuberculosis
+Hvad hedder det, der findes i lymfeknuderne og er bakterien bag pest?|Yersinia pestis
+Hvad hedder det, der findes i tarmen og er bakterien bag kolera?|Vibrio cholerae
+Hvad hedder det, der findes i tarmen og er bakterien bag tyfus?|Salmonella typhi
+Hvad hedder det, der findes i tarmen og kan give blodig diarré?|Escherichia coli
+Hvad hedder det, der findes i tarmen og er hyppig årsag til bakteriel madforgiftning?|Campylobacter jejuni
+Hvad hedder det, der findes i krigssåret og giver stivkrampe?|Clostridium tetani
+Hvad hedder det, der findes i tarmen og giver diarré efter antibiotika?|Clostridium difficile
+Hvad hedder det, der findes i mad og er farlig for gravide?|Listeria monocytogenes
+Hvad hedder det, der findes i mælken og giver bølgende feber?|Brucella
+Hvad hedder det, der findes i haren og giver harepest (tularæmi)?|Francisella tularensis
+Hvad hedder det, der findes i katte og giver katteklosygdom?|Bartonella
+Hvad hedder det, der findes i kattebakken og giver toksoplasmose?|Toxoplasma gondii
+Hvad hedder det, der findes i vandløb og giver ildelugtende diarré?|Giardia lamblia
+Hvad hedder det, der findes i tarmen og giver amøbediarré?|Entamoeba histolytica
+Hvad hedder det, der findes i blodet og er parasitten bag alvorlig malaria?|Plasmodium falciparum
+Hvad hedder det, der findes i tsetsefluen og giver sovesyge?|Trypanosoma brucei
+Hvad hedder det, der findes i sandfluer og giver leishmaniasis?|Leishmania
+Hvad hedder det, der findes i myggen og giver elefantiasis?|Wuchereria bancrofti
+Hvad hedder det, der findes i tarmen og er spulormen?|Ascaris lumbricoides
+Hvad hedder det, der findes i tarmen og er børneormen?|Enterobius vermicularis
+Hvad hedder det, der findes i svinekød og er bændelormen?|Taenia solium
+Hvad hedder det, der findes i ferskvandsfisk og stjæler B12-vitamin?|Diphyllobothrium latum
+Hvad hedder det, der findes i svinekød og indkapsler sig i musklerne?|Trichinella spiralis
+Hvad hedder det, der findes i luftvejene og giver influenza?|Influenzavirus
+Hvad hedder det, der findes i luftvejene og giver respiratorisk syncytial infektion?|RS-virus
+Hvad hedder det, der findes i læben og giver forkølelsessår?|Herpes simplex type 1
+Hvad hedder det, der findes i underlivet og giver genital herpes?|Herpes simplex type 2
+Hvad hedder det, der findes i huden og giver skoldkopper og helvedesild?|Varicella-zoster-virus
+Hvad hedder det, der findes i underlivet og kan give livmoderhalskræft?|Humant papillomavirus
+Hvad hedder det, der findes i blodet og angriber CD4-celler?|Humant immundefektvirus
+Hvad hedder det, der findes i leveren og giver kronisk leverbetændelse?|Hepatitis B-virus
+Hvad hedder det, der findes i leveren og kræver hepatitis B for at vokse?|Hepatitis D-virus
+Hvad hedder det, der findes i leveren og giver akut leverbetændelse?|Hepatitis E-virus
+Hvad hedder det, der findes i lungerne og giver covid-19?|SARS-CoV-2
+Hvad hedder det, der findes i lungerne og giver MERS fra dromedaren?|MERS-CoV
+Hvad hedder det, der findes i blodet og giver blødningsfeber?|Ebola-virus
+Hvad hedder det, der findes i myggen og giver denguefeber?|Dengue-virus
+Hvad hedder det, der findes i myggen og kan give hjernebetændelse?|West Nile-virus
+Hvad hedder det, der findes i myggen og giver feber og ledssmerter?|Chikungunya-virus
+Hvad hedder det, der findes i spyt og giver vandskræk?|Rabiesvirus
+Hvad hedder det, der findes i tarmen og giver børnelammelse?|Poliovirus
+Hvad hedder det, der findes i luftvejene og giver mæslinger?|Mæslingevirus
+Hvad hedder det, der findes i spytkirtlerne og giver fåresyge?|Fåresygevirus
+Hvad hedder det, der findes i fosteret og er farlig tidligt i graviditeten?|Rødhundevirus
+Hvad hedder det, der findes i blodet og giver lussingesyge?|Parvovirus B19
+Hvad hedder det, der findes i hænder og fødder og giver hånd-fod-mund-syge?|Coxsackievirus
+Hvad hedder det, der findes i tarmen og giver mave- og tarminfektioner?|Enterovirus
+Hvad hedder det, der findes i luftvejene og giver øjenbetændelse og forkølelse?|Adenovirus
+Hvad hedder det, der findes i næsen og er hyppig årsag til forkølelse?|Rhinovirus
+Hvad hedder det, der findes i luftvejene og giver forkølelse og SARS?|Corona-virus
+Hvad hedder det, der findes i cystisk fibrose og giver sejt slim ved mutation?|CFTR-genet
+Hvad hedder det, der findes i blodet og koder for hæmoglobin?|HBB-genet
+Hvad hedder det, der findes i brystet og øger risikoen for brystkræft?|BRCA1-genet
+Hvad hedder det, der findes i kræft og er vigtigt tumorundertrykkende gen?|TP53-genet
+Hvad hedder det, der findes i hjernen og øger risikoen for Alzheimers sygdom?|APOE-genet
+Hvad hedder det, der findes i hjernen og giver Huntingtons sygdom ved gentagelser?|HTT-genet
+Hvad hedder det, der findes i hjernen og giver skrøbeligt X-syndrom?|FMR1-genet
+Hvad hedder det, der findes i hjernen og giver Rett-syndrom?|MECP2-genet
+Hvad hedder det gen, hvis mutation giver Duchenne muskeldystrofi?|DMD-genet
+Hvad hedder det, der findes i rygmarven og giver spinal muskelatrofi?|SMN1-genet
+Hvad hedder det, der findes i øret og giver medfødt høretab?|GJB2-genet
+Hvilket gen er primært forbundet med Stargardt-sygdom i nethinden?|ABCA4-genet
+Hvad hedder det, der findes i nethinden og giver retinitis pigmentosa?|RPGR-genet
+Hvad hedder det, der findes i lungerne og regulerer kloridkanaler?|CFTR
+Hvad hedder det, der findes i leveren og giver hæmokromatose ved mutation?|HFE-genet
+Hvad hedder det, der findes i blodet og koder for beta-globin?|HBB
+Hvad hedder det, der findes i blodet og koder for alfa-globin?|HBA
+Hvad hedder det, der findes i hjernen og giver skrøbeligt X ved gentagelser?|FMR1
+Hvad hedder det, der findes i hjernen og regulerer genekspression?|MECP2
+Hvad hedder det, der findes i mmHg og måles i millimeter kviksølv?|Blodtryk
+Hvad hedder det, der findes i slag pr. minut og måles ved hjertets slag?|Puls
+Hvad hedder det, der findes i grader Celsius og måles normalt omkring 37 grader?|Temperatur
+Hvad hedder det, der findes i procent og måles med pulsoksimeter?|Oxygenmætning
+Hvad hedder det, der findes i mmol/l og måles i millimol pr. liter?|Blodsukker
+Hvad hedder det, der findes i g/dl og måler iltbindende protein?|Hæmoglobin
+Hvad hedder det, der findes i pr. liter og tæller hvide blodlegemer?|Leukocytter
+Hvad hedder det, der findes i pr. liter og tæller blodplader?|Trombocytter
+Hvad hedder det, der findes i mmol/l og måler fedtstof i blodet?|Kolesterol
+Hvad hedder det, der findes i blodtryk og angiver systolisk og diastolisk tryk?|BT
+Hvad hedder det, der findes i hjernen og måler hjernens elektriske aktivitet?|EEG
+Hvad hedder det, der findes i kroppen og giver snitbilleder af kroppen?|CT
+Hvad hedder det, der findes i kroppen og giver detaljerede billeder uden røntgen?|MR
+Hvad hedder det, der findes i kroppen og giver billeder med lydbølger?|Ultralyd
+Hvad hedder det, der findes i knoglerne og viser knogler uden at operere?|Røntgen
+Hvad hedder det, der findes i personlighed og er følelsesmæssig ustabilitet?|Neuroticisme
+Hvad hedder det, der findes i tanker og er ubehag ved modstridende overbevisninger?|Kognitiv dissonans
+Hvad hedder det, der findes i børn og beskriver barnets bånd til omsorgsperson?|Tilknytningsteori
+Hvad hedder det, der findes i børn og inddeler børns tilknytningstyper?|Fremmedsituationen
+Hvad hedder det, der findes i børn og viser efterligning af vold?|Bobo-dukke-forsøget
+Hvad hedder det, der findes i hunde og er at savle ved en lyd efter mad?|Betinget refleks
+Hvad hedder det, der findes i rotter og er hvor rotter trykker på pedal for mad?|Skinner-kassen
+Hvad hedder det, der findes i flertallet og viser at deltagere giver forkerte svar for at følge flertallet?|Asch-forsøget
+Hvad hedder det, der findes i børn og opdelte børns tænkning i stadier?|Piaget
+Hvad hedder det, der findes i behov og opstillede behovspyramiden?|Maslow
+Hvad hedder det, der findes i terapi og udviklede klientcentreret terapi?|Rogers
+Hvad hedder det, der findes i drømme og udgav Drømmetydning omkring år 1900?|Freud
+Hvad hedder det, der findes i udvikling og indførte zonen for nærmeste udvikling?|Vygotskij
+Hvad hedder det, der findes i tilknytning og stod bag tilknytningsteorien?|Bowlby
+Hvad hedder det, der findes i tilknytning og udviklede fremmedsituationen?|Ainsworth
+Hvad hedder det, der findes i dissonans og formulerede kognitiv dissonans i 1957?|Festinger
+Hvad hedder det, der findes i glemsel og beskrev glemselskurven i 1880erne?|Ebbinghaus
+Hvad hedder det, der findes i hukommelse og angav kapaciteten som magisk tal syv plus-minus to?|Miller
+Hvad hedder det, der findes i flow og beskrev tilstanden af fuld fordybelse?|Csikszentmihalyi
+Hvad hedder det, der findes i adfærd og forkortes OCD?|Tvangslidelse
+Hvad hedder det, der findes i hypofysen og stimulerer æggeblærernes modning?|FSH
+Hvad hedder det, der findes i knoglen og nedbryder knoglevæv?|Osteoklaster
+Hvad hedder det, der findes i albuen og tillader kun bøjning og strækning?|Hængselled
+Hvad hedder det, der findes i tommelfingeren og har form efter et stykke hesteudstyr?|Sadelled
+Hvad hedder det, der findes i hjertet og er trykket mens hjertet trækker sig sammen?|Systolisk blodtryk
+Hvad hedder det, der findes i hvile og dominerer under hvile og fordøjelse?|Parasympatiske system
+Hvad hedder det, der findes i kamp og dominerer ved kamp eller flugt?|Sympatiske system
+Hvad hedder det, der findes i navlen og er arret efter navlesnoren?|Umbilicus
+Hvad hedder det, der findes i nyfødte og er den hvide ostelignende masse?|Vernix
+Hvad hedder det, der findes i øjet og lagde navn til prikplancherne til farvesyn?|Shinobu Ishihara
+Hvad hedder det, der findes i øjet og opfandt øjenspejlet i 1851?|Hermann von Helmholtz
+Hvad hedder det, der findes i benet og er skinnebenet på latin?|Tibia
+Hvad hedder det, der findes i hjertelungeredning og er 30 brystkompressioner for hver to indblæsninger?|30:2-reglen
+Hvad hedder det, der findes i hjertet og giver elektrisk stød ved livstruende rytme?|Defibrillator (AED)
+Hvad hedder det, der findes i skader og er ro, is, kompression og elevation?|RICE
+Hvad hedder det, der findes i blodtrykket og er livstruende fald i blodtryk?|Chok
+Hvad hedder det, der findes i kroppen og er livstruende afkøling under 35 grader?|Hypotermi
+Hvad hedder det, der findes i kroppen og er livstruende overophedning?|Hypertermi
+Hvad hedder det, der findes i hjernen og er overophedning med bevidsthedstab?|Solstik
+Hvad hedder det, der findes i badet og er at trække vand over kroppen ved varme?|Vandtrækning
+Hvad hedder det, der findes i blodkarrene og er blodtab der kræver tryk?|Blødning
+Hvad hedder det, der findes i såret og er bandage med tryk mod blødning?|Trykbandage
+Hvad hedder det, der findes i blødning og er lårbånd der stopper blødning i arm eller ben?|Tourniquet
+Hvad hedder det, der findes i blodkarrene og er at tage blodprøve fra en vene?|Venepunktur
+Hvad hedder det, der findes i blodkarrene og er indgift i en vene?|Intravenøs
+Hvad hedder det, der findes i huden og er indgift under huden?|Subkutan
+Hvad hedder det, der findes i musklerne og er indgift i en muskel?|Intramuskulær
+Hvad hedder det, der findes i mund og er indgift gennem munden?|Oralt
+Hvad hedder det, der findes i hjernen og er søvnstadiet uden hurtige øjenbevægelser?|Non-REM-søvn
+Hvad hedder det, der findes i hjernen og er langsomme bølger i den dybeste søvn?|Delta-bølger
+Hvad hedder det, der findes i søvncyklus og varer en søvncyklus hos voksne cirka?|90 minutter
+Hvad hedder det, der findes i dagslur og giver mindst risiko for søvndrukken ved 10-20 minutter?|Middagslur
+Hvad hedder det, der findes i iltoptagelse og angiver maksimal iltoptagelse?|VO2max
+Hvad hedder det, der findes i musklerne og er hurtige hvide fibre?|Type 2-fibre
+Hvad hedder det, der findes i hælbenet og er smerte i akillessenen?|Achilles tendinopati
+Hvad hedder det, der findes i skinnebenet og giver smerte foran skinnebenet?|Shin splints
+Hvad hedder det, der findes i håndleddet og giver sovende fingre?|Carpal tunnel
+Hvad hedder det, der findes i albuen og giver smerte på ydersiden af albuen?|Tennisalbue
+Hvad hedder det, der findes i albuen og giver smerte på indersiden af albuen?|Golfalbue
+Hvad hedder det, der findes i knæet og giver smerte og låsning i knæet?|Meniskskade
+Hvad hedder det, der findes i knæet og er ACL og rives ofte over i håndbold?|Forreste korsbånd
+Hvad hedder det, der findes i knæet og er PCL og beskytter mod bagudskred?|Bageste korsbånd
+Hvad hedder det, der findes i knæet og er den indvendige halvmåneformede brusk?|Mediale menisk
+Hvad hedder det, der findes i knæet og er den ydvendige halvmåneformede brusk?|Laterale menisk
+Hvad hedder det, der findes i musklerne og giver 4 kcal pr. gram?|Protein
+Hvad hedder det, der findes i energien og giver 9 kcal pr. gram?|Fedt
+Hvad hedder det, der findes i blodsukkeret og er det simple sukker kroppen bruger?|Glukose
+Hvad hedder det, der findes i frugter og er frugtsukker?|Fruktose
+Hvad hedder det, der findes i bordsukker og er disakkarid af glukose og fruktose?|Saccharose
+Hvad hedder det, der findes i mælkesukker og er den anden del af laktose?|Galaktose
+Hvad hedder det, der findes i planter og er ufordøjelige kostfibre?|Cellulose
+Hvad hedder det, der findes i vegetabilske olier og er umættede fedtsyrer?|Omega-6
+Hvad hedder det, der findes i kød og er forbundet med hjertesygdom?|Mættet fedt
+Hvad hedder det, der findes i industri og er forbundet med forhøjet kolesterol?|Transfedt
+Hvad hedder det, der findes i mad og fodrer gavnlige bakterier i tarmen?|Prebiotika
+Hvad hedder det, der findes i blodet og mangler ved hæmofili A?|Koagulationsfaktor VIII
+Hvad hedder det, der findes i blodet og mangler ved hæmofili B?|Koagulationsfaktor IX
+Hvad hedder det, der findes i befrugtningen og er det befrugtede æg før første deling?|Zygote
+Hvad hedder det, der findes i livmoderen og sætter sig fast omkring en uge efter befrugtningen?|Blastocyst
+Hvad hedder det, der findes i fosteret og kaldes barnet før uge 9?|Embryo
+Hvad hedder det, der findes i graviditeten og kaldes barnet fra uge 9?|Foster
+Hvad hedder det, der findes i fosteret og har normalt tre blodkar?|Navlestreng
+Hvad hedder det, der findes i fosteret og er væsken fosteret svømmer i?|Amnionvæske
+Hvad hedder det, der findes i nyfødte og tages fra en fod for at finde medfødte sygdomme?|Hælprøve
+Hvad hedder det, der findes i graviditeten og stammer fra to æg?|Toæggede tvillinger
+Hvad hedder det, der findes i spædbarnet og griber om en finger?|Grasp-refleks
+Hvad hedder det, der findes i spædbarnet og søger mod brystet?|Rooting-refleks
+Hvad hedder det, der findes i spædbarnet og suger ved berøring af læben?|Suck-refleks
+Hvad hedder det, der findes i spædbarnet og rykker ved pludselig lyd?|Startle-refleks
+Hvad hedder det, der findes i spædbarnet og vifter tæerne ved prikling på fodsålen?|Babinski-refleks
+Hvad hedder det, der findes i spædbarnet og rykker armen ved berøring?|Tapping-refleks
+Hvad hedder det, der findes i børn og er overgangen til voksen alder?|Pubertet
+Hvad hedder det, der findes i piger og er første menstruation?|Menarche
+Hvad hedder det, der findes i kvinder og er hvor menstruationen endegyldigt ophører?|Menopause
+Hvad hedder det, der findes i mænd og er gradvis fald i testosteron?|Andropause
+Hvad hedder det, der findes i halsen og er de syv øverste hvirvler?|Cervikalhvirvler
+Hvad hedder det, der findes i brystet og er de tolv midterste hvirvler?|Thoracalhvirvler
+Hvad hedder det, der findes i lændens og er de fem nederste hvirvler?|Lumbalhvirvler
+Hvad hedder det, der findes i bækkenet og er dannet af fem sammenvoksede hvirvler?|Sacrumbens
+Hvad hedder det, der findes i halebenet og er dannet af fire sammenvoksede hvirvler?|Coccyx
+Hvad hedder det, der findes i ribbenene og forbinder ribbenenes ender med brystbenet?|Ribbenbrusk
+Hvad hedder det, der findes i brystet og forankrer ribbenene foran?|Brystbenet
+Hvad hedder det, der findes i skulderen og danner skulderens bageste ramme?|Skulderbladet
+Hvad hedder det, der findes i overarmen og går fra skulder til albue?|Overarmbenet
+Hvad hedder det, der findes i underbenet og bærer kroppens vægt til foden?|Skinnebenet
+Hvad hedder det, der findes i ganen og danner bagsiden af næseskillevæggen?|Gaadebenet
+Hvad hedder det, der findes i ansigtet og bærer de øverste tænder?|Overkæben
+Hvad hedder det, der findes i kraniet og danner pandens front?|Pandebenspladen
+Hvad hedder det, der findes i kraniet og danner siderne og bagdelen af hjerneskallen?|Issbenet
+Hvad hedder det, der findes i bækkenet og er vokset sammen af tre knogler?|Hoftebenet
+Hvad hedder det, der findes i bækkenet og danner bækkenets bund?|Skambenet
+Hvad hedder det, der findes i hoften og forbinder hofteben og lårben?|Hofteleddet
+Hvad hedder det, der findes i knæet og forbinder lårben og skinneben?|Knæleddet
+Hvad hedder det, der findes i albuen og forbinder overarm og underarm?|Albueleddet
+Hvad hedder det, der findes i hånden og har otte håndrodsknogler?|Håndleddet
+Hvad hedder det, der findes i foden og forbinder fodroden med skinnebenet?|Fodleddet
+Hvad hedder det, der findes i tænderne og er de forreste kindtænder?|Præmolærer
+Hvad hedder det, der findes i børn og er de tyve tænder et barn normalt har?|Mælketænder
+Hvad hedder det, der findes i voksne og er de 32 tænder inklusive visdomstænder?|Blivende tænder
+Hvad hedder det, der findes i tanden og er det hårde lag der dækker tandkronen?|Emaljen
+Hvad hedder det, der findes i tandkødet og er tandkødet omkring tænderne?|Gingiva
+Hvad hedder det, der findes i tanden og er støttevævet omkring tanden?|Parodontium
+Hvad hedder det, der findes i muskelcellen og glider forbi myosin ved sammentrækning?|Aktin
+Hvad hedder det, der findes i skeletmusklerne og er den muskeltype der er tværstribet?|Tværstribet muskulatur
+Hvad hedder det, der findes i hjertet og er den muskeltype der findes i hjertet?|Hjertemuskel
+Hvad hedder det, der findes i hjertet og er sammentrækningsfasen?|Systole
+Hvad hedder det, der findes i kroppen og er kroppens evne til at holde balancen?|Homeostase
+Hvad hedder det, der findes i kroppen og er kroppens samlede omsætning?|Metabolisme
+Hvad hedder det, der findes i kroppen og er nedbrydning af stoffer til energi?|Katabolisme
+Hvad hedder det, der findes i kroppen og er opbygning af stoffer fra energi?|Anabolisme
+Hvad hedder det, der findes i blodet og er blodets syre-base-balance?|Basisk
+Hvad hedder det, der findes i blodet og angiver surhed eller basiskhed?|pH
+Hvad hedder det, der findes i cellens og er vandtransport gennem halvgennemtrængelig membran?|Osmose
+Hvad hedder det, der findes i cellens og er transport fra høj til lav koncentration?|Diffusion
+Hvad hedder det, der findes i cellens og kræver energi for at transportere stoffer?|Aktiv transport
+Hvad hedder det, der findes i cellen og optager stoffer ved at indfælde membran?|Endocytose
+Hvad hedder det, der findes i cellen og udskiller stoffer ved at udfælde membran?|Exocytose
+Hvad hedder det, der findes i cellen og omdanner næring til energi?|Mitokondrier
+Hvad hedder det, der findes i cellen og indeholder cellens arvemasse?|Kerne
+Hvad hedder det, der findes i cellen og er væsken inde i cellen?|Cytosol
+Hvad hedder det, der findes i cellen og afgrænser cellen og regulerer transport?|Cellemembran
+Hvad hedder det, der findes i cellen og er cellens styrecener?|Nukleus
+Hvad hedder det, der findes i cellen og sorterer og pakker proteiner?|Golgi-apparat
+Hvad hedder det, der findes i cellen og fordøjer affaldsstoffer?|Lysosom
+Hvad hedder det, der findes i cellen og nedbryder giftstoffer?|Peroxisom
+Hvad hedder det, der findes i cellen og er lagringsrum i planteceller?|Vakuole
+Hvad hedder det, der findes i arvemassen og er samling af gener?|Kromosom
+Hvad hedder det, der findes i arvemassen og er enheden for arv?|Gen
+Hvad hedder det, der findes i arvemassen og bærer arvemassen?|DNA
+Hvad hedder det, der findes i arvemassen og bærer besked fra DNA til ribosom?|RNA
+Hvad hedder det, der findes i reaktioner og øger hastigheden af kemiske reaktioner?|Enzym
+Hvad hedder det, der findes i kroppen og er signalstof der bærer besked i blodet?|Hormon
+Hvad hedder det, der findes i synapsen og overfører signal mellem nerveceller?|Neurotransmitter
+Hvad hedder det, der findes i nervecellen og er mellemrummet mellem to nerveceller?|Synapse
+Hvad hedder det, der findes i nervesystemet og støtter nervecellerne?|Gliaceller
+Hvad hedder det, der findes i blodkarrene og måler blodtrykket?|Baroreceptorer
+Hvad hedder det, der findes i blodet og måler ilt og kuldioxid?|Kemoreceptorer
+Hvad hedder det, der findes i huden og måler temperatur?|Temperaturreceptorer
+Hvad hedder det, der findes i tungen og opfanger smag?|Smagsløg
+Hvad hedder det, der findes i næsen og opfanger dufte?|Lugt receptorer
+Hvad hedder det, der findes i nethinden og opfanger lys?|Synsceller
+Hvad hedder det, der findes i lungerne og måler lungefunktion?|Spirometri
+Hvad hedder det, der findes i blodkarrene og fører blod væk fra hjertet?|Arterie
+Hvad hedder det, der findes i blodkarrene og fører blod mod hjertet?|Vene
+Hvad hedder det, der findes i benene og forhindrer blodet i at løbe baglæns?|Veneklapper
+Hvad hedder det, der findes i hjertet og sidder mellem højre hjertekammer og lungepulsåren?|Pulmonalisklap
+Hvad hedder det, der findes i hjertet og sidder mellem venstre hjertekammer og hovedpulsåren?|Aortaklap
+Hvad hedder det, der findes i hjertet og sidder mellem venstre forkammer og venstre hjertekammer?|Mitralklap
+Hvad hedder det, der findes i hjertet og sidder mellem højre forkammer og højre hjertekammer?|Tricuspidalklap
+Hvad hedder det, der findes i hjertet og fører iltrigt blod til venstre forkammer?|Lungevener
+Hvad hedder det, der findes i hjertet og tømmer sig i højre forkammer?|Hulvener
+Hvad hedder det, der findes i hjertet og forsyner selve hjertemusklen med ilt?|Kranspulsårer
+Hvad hedder det, der findes i skulderen og forbinder brystben og skulderblad?|Kravebenet
+Hvor mange brysthvirvler har et menneske normalt?|Tolv
+Hvor mange fingerledsknogler er der i hver hånd?|Fjorten
+Hvor mange lapper har den venstre lunge?|To
+Hvor mange dage lever et rødt blodlegeme i blodbanen cirka?|Et hundrede tyve
+Hvor mange knogler har et voksent menneske cirka?|To hundrede seks
+Hvor mange procent af kroppen udgøres cirka af vand hos en voksen mand?|Tres
+Hvor mange kilokalorier giver et gram protein omtrent?|Fire
+Hvor mange point gives ved Apgar-score i alt?|Ti
+Hvad kaldes proteinet fra leveren, forkortet CRP, der måler betændelse?|C-reaktivt protein
+Hvad hedder den muskel, der danner ryggen og hjælper med at rette rygsøjlen?|Multifidus
+Hvad hedder den muskel, der danner skuldren og hjælper med at løfte armen?|Deltoideus
+Hvad hedder den muskel, der adducerer tommelfingeren mod håndfladen?|Adductor pollicis
+Hvad hedder den muskel, der danner lillefingeren og hjælper med at bevæge den?|Opponens digiti minimi
+Hvad hedder den muskel, der danner underbenets yderside og hjælper med at dreje foden udad?|Peroneus longus
+Hvad hedder den muskel, der danner ryggens øverste del og hjælper med at trække skulderbladene sammen?|Rhomboid major
+Hvad hedder den del af hjernen, der forbinder de to hjernehalvdele og består af millioner af fibre?|Corpus callosum
+Hvad hedder den del af hjernen, der behandler hørelse?|Temporallappen
+Hvad hedder den del af hjernen, der behandler synsindtryk?|Occipitallappen
+Hvad hedder den del af hjernen, der behandler berøring og smerte?|Parietallappen
+Hvad hedder arterien, der fører blodet til nyrene?|Arteria renalis
+Hvad hedder arterien, der fører blodet til leveren?|Arteria hepatica
+Hvad hedder venen, der fører blodet fra armen tilbage til hjertet?|Vena brachialis
+Hvad hedder venen, der fører blodet fra nyren tilbage til hjertet?|Vena renalis
+Hvad hedder venen, der fører blodet fra leveren tilbage til hjertet?|Vena hepatica
+Hvad hedder arterien, der fører blodet til hånden og løber gennem håndleddet?|Arteria radialis
+Hvad hedder arterien, der fører blodet til benet og løber gennem lysken?|Arteria femoralis
+Hvad kaldes proteinet i blodet, der binder ilt og giver røde blodlegemer deres røde farve?|Hæmoglobin
+Hvad kaldes koagulationsfaktoren, der mangler ved blødersygdommen hæmofili B?|Faktor IX
+Hvad kaldes de hvide blodlegemer, der er flest af og først fremme ved bakteriel infektion?|Neutrofile
+Hvad kaldes de hvide blodlegemer, der danner antistoffer?|B-celler
+Hvad kaldes de hvide blodlegemer, der bekæmper virusinficerede celler og kræftceller?|T-celler
+Hvad kaldes de hvide blodlegemer, der bekæmper virusinficerede celler uden antistoffer?|NK-celler
+Hvad hedder den stigende del af tyktarmen, der løber op langs højre side?|Colon ascendens
+Hvad hedder den vandrette del af tyktarmen, der løber over maven?|Colon transversum
+Hvad hedder den faldende del af tyktarmen, der løber ned langs venstre side?|Colon descendens
+Hvad hedder den brusk, der danner strubens bageste ring og er vigtig for vejrtrækningen?|Cricoidea
+Hvad hedder den brusk, der danner strubens stemmebånd og er parret?|Arytenoidea
+Hvad hedder den del af luftrøret, hvor det deler sig i bronkierne?|Carina
+Hvad hedder de små luftveje i lungerne, der fører luft til alveolerne?|Bronkioler
+Hvad hedder de små luftrør, der ender i alveolerne og er de mindste luftveje?|Terminalbronkioler
+Hvad hedder de små luftrør, der fører luft til alveolerne og har ingen brusk?|Respiratoriske bronkioler
+Hvad hedder de små luftrør, der fører luft til alveolerne og er de mindste?|Ductuli alveolares
+Hvad hedder den øverste del af den højre lunge?|Øvre lungeflige (lobus superior)
+Hvad hedder den nederste del af den højre lunge?|Nedre lungeflige (lobus inferior)
+Hvad hedder den mellemste del af den højre lunge?|Mellemste lungeflige (lobus medius)
+Hjertet kaldes på latin?|cor
+Hjernen kaldes på latin?|cerebrum
+Rygsøjlen kaldes på latin?|columna vertebralis
+Rygmarven kaldes på latin?|medulla spinalis
+Leveren kaldes på latin?|hepar
+Milten kaldes på latin?|lien
+Nyren kaldes på latin?|ren
+Blæren kaldes på latin?|vesica urinaria
+Mavesækken kaldes på latin?|gaster
+Spiserøret kaldes på latin?|oesophagus
+Lungen kaldes på latin?|pulmo
+Huden kaldes på latin?|cutis
+Øjet kaldes på latin?|oculus
+Øret kaldes på latin?|auris
+Næsen kaldes på latin?|nasus
+Tungen kaldes på latin?|lingua
+Læben kaldes på latin?|labium
+Kindbenet kaldes på latin?|os zygomaticum
+Overkæben kaldes på latin?|maxilla
+Underkæben kaldes på latin?|mandibula
+Skulderbladet kaldes på latin?|scapula
+Overarmbenet kaldes på latin?|humerus
+Albuebenet kaldes på latin?|ulna
+Spolebenet kaldes på latin?|radius
+Lægbenet kaldes på latin?|fibula
+Lårbenet kaldes på latin?|femur
+Knæskallen kaldes på latin?|patella
+Hælbenet kaldes på latin?|calcaneus
+Brystbenet kaldes på latin?|sternum
+Kilebenet kaldes på latin?|os sphenoidale
+Pandebenspladen kaldes på latin?|os frontale
+Issbenet kaldes på latin?|os parietale
+Nakkebenet kaldes på latin?|os occipitale
+Tindingebenet kaldes på latin?|os temporale
+Tungebenet kaldes på latin?|os hyoideum
+En muskel kaldes på latin?|musculus
+En sene kaldes på latin?|tendo
+Et led kaldes på latin?|articulatio
+En nerve kaldes på latin?|nervus
+Lillehjernen kaldes på latin?|cerebellum
+Hypofysen kaldes på latin?|hypophysis
+Skjoldbruskkirtlen kaldes på latin?|glandula thyroidea
+Binyrerne kaldes på latin?|glandulae suprarenales
+Bugspytkirtlen kaldes på latin?|pancreas
+Galdeblæren kaldes på latin?|vesica biliaris
+Gallen kaldes på latin?|fel
+Blodet kaldes på latin?|sanguis
+Urinen kaldes på latin?|urina
+Sveden kaldes på latin?|sudor
+Tåren kaldes på latin?|lacrima
+Mælk kaldes på latin?|lac
+Moderkagen kaldes på latin?|placenta
+Navlestrengen kaldes på latin?|funis umbilicalis
+Livmoderen kaldes på latin?|uterus
+Æggelederen kaldes på latin?|tuba uterina
+Æggestokken kaldes på latin?|ovarium
+Testiklen kaldes på latin?|testis
+Prostata kaldes på latin?|prostatas
+Skeden kaldes på latin?|vagina
+Klitoris kaldes på latin?|clitoris
+Brystkirtlen kaldes på latin?|mamma
+Maveporten kaldes på latin?|pylorus
+Tolvfingertarmen kaldes på latin?|duodenum
+Tomtarmen kaldes på latin?|jejunum
+Krumtarmen kaldes på latin?|ileum
+Blindtarmen kaldes på latin?|caecum
+Ormevedhænget kaldes på latin?|appendix vermiformis
+Tyktarmen kaldes på latin?|colon
+Endetarmen kaldes på latin?|rectum
+Halsen kaldes på latin?|collum
+Nakken kaldes på latin?|cervix
+Lændens kaldes på latin?|lumbus
+Bækkenet kaldes på latin?|pelvis
+Hoften kaldes på latin?|coxa
+Knæet kaldes på latin?|genu
+Hvad hedder fodleddet på latin?|Articulatio talocruralis
+Foden kaldes på latin?|pes
+Hånden kaldes på latin?|manus
+Fingeren kaldes på latin?|digitus
+Tåen kaldes på latin?|digitus pedis
+Tommelfingeren kaldes på latin?|pollex
+Lillefingeren kaldes på latin?|minimus
+Hvad hedder luftrørets forgreninger i lungerne på latin?|Bronchi
+Hvad hedder de små luftrør i lungerne på latin?|Bronchioli
+Hvad hedder mellemgulvet på latin?|Diaphragma
+Hvad hedder mellemørets tre knogler samlet på latin?|Ossicula auditus
+Hvad hedder trommehinden på latin?|Membrana tympanica
+Hvad hedder øjets hvide yderhinde på latin?|Sclera
+Hvad hedder øjets farvede ring på latin?|Iris
+Hvad hedder pupillen på latin?|Pupilla
+Hvad hedder øjets linse på latin?|Lens
+Hvad hedder nethinden på latin?|Retina
+Hvad hedder øjets glaslegeme på latin?|Corpus vitreum
+Hvad hedder hudens yderste lag på latin?|Epidermis
+Hvad hedder neglen på latin?|Unguis
