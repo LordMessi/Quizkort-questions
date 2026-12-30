@@ -3443,3 +3443,1414 @@ Hvem skrev romanen 'Buddenbrooks' om en købmandsslægts forfald i Lübeck?|Thom
 Hvilket spansk landskab er en del af Don Quijotes fulde navn?|La Mancha
 Hvilken fransk forfatter skrev romankredsen 'Den menneskelige komedie'?|Honoré de Balzac
 Hvem skrev den historiske ridderroman 'Ivanhoe'?|Walter Scott
+Hvilken dansk forfatter skrev 'Gammel og ung' i 1835?|Hans Christian Andersen
+Hvilken dansk forfatter står bag 'Billedbog uden Billeder' fra 1839?|Hans Christian Andersen
+Hvem skrev 'De vilde Svaner', udgivet i 1838?|Hans Christian Andersen
+Hvilken forfatter skrev 'Ole Lukøje' i 1841?|Hans Christian Andersen
+Hvem er forfatteren til 'Fugle og børn' fra 1843?|Hans Christian Andersen
+Hvem er forfatteren til 'Den standhaftige Tinsoldat' fra 1838?|Hans Christian Andersen
+Hvem er forfatteren til 'Pigen og Skorstenfejeren' fra 1844?|Hans Christian Andersen
+Hvem er forfatteren til 'Keiseren af Danmark' fra 1850?|Hans Christian Andersen
+Hvem er forfatteren til 'Dæmonerne' fra 1812?|Adam Oehlenschläger
+Hvilken dansk forfatter står bag 'Agnete og Havmanden' fra 1812?|Adam Oehlenschläger
+Hvem skrev 'Skjaldeminder', udgivet i 1804?|Adam Oehlenschläger
+Hvilken forfatter skrev 'Heinrich von Effringens ungdomsforløb' i 1809?|Adam Oehlenschläger
+Hvem er forfatteren til 'Min bekjendelse' fra 1792?|Jens Baggesen
+Hvad hedder Jens Baggesens digtsamling fra 1802?|Gunder Lykke
+Hvilken roman af Jens Baggesen udkom i 1803?|Melusine
+Hvilken roman skrev dansk forfatter Jens Baggesen i 1806?|Ahasverus
+Hvem er forfatteren til 'Skrøbelig ungdom' fra 1826?|Steen Steensen Blicher
+Hvilken dansk forfatter skrev 'Døden i Thy' i 1826?|Steen Steensen Blicher
+Hvem er forfatteren til 'Præsten i Vejlby' fra 1829?|Steen Steensen Blicher
+Hvilken dansk forfatter står bag 'Tredie paaskedag' fra 1826?|Steen Steensen Blicher
+Hvem skrev 'Fortællinger fra en gammel købstad', udgivet i 1826?|Steen Steensen Blicher
+Hvilken forfatter skrev 'Kæmpehøjen' i 1835?|B.S. Ingemann
+Hvilken digtsamling udgav B.S. Ingemann i 1837?|Bondebryllup
+Hvad hedder B.S. Ingemanns digtsamling fra 1838?|Elverdalen
+Hvilket skuespil af J.L. Heiberg udkom i 1824?|Studenterlivet
+Hvilket skuespil skrev dansk forfatter J.L. Heiberg i 1826?|Comedianerne
+Hvad hedder skuespillet af J.L. Heiberg fra 1827?|Et ja eller et nej
+Hvem er forfatteren til 'Begrebet Angest' fra 1844?|Søren Kierkegaard
+Hvem skrev 'Kunstnerens dagbog', udgivet i 1845?|Søren Kierkegaard
+Hvilken forfatter skrev 'Sygdommen til døden' i 1849?|Søren Kierkegaard
+Hvem er forfatteren til 'Afsluttende uvidenskabelig efterskrift' fra 1851?|Søren Kierkegaard
+Hvilken roman af J.P. Jacobsen udkom i 1874?|Skæbnens hus
+Hvilken roman skrev dansk forfatter J.P. Jacobsen i 1880?|Pan og Platon
+Hvad hedder romanen af J.P. Jacobsen fra 1880?|Fru Sophie Papillon
+Hvilken dansk forfatter skrev 'Den gamle og døden' i 1888?|Karl Gjellerup
+Hvem er forfatteren til 'En digterkrone' fra 1891?|Karl Gjellerup
+Hvilken dansk forfatter står bag 'Diktatorens død' fra 1908?|Karl Gjellerup
+Hvem skrev 'Atma', udgivet i 1911?|Karl Gjellerup
+Hvilken forfatter skrev 'Fortællinger' i 1887?|Karl Gjellerup
+Hvilken roman skrev Henrik Pontoppidan i 1911?|Fru Fønss
+Hvad hedder Henrik Pontoppidans roman fra 1913?|Både og
+Hvilken roman af Henrik Pontoppidan udkom i 1918?|Det overflødige menneske
+Hvilken roman skrev dansk forfatter Henrik Pontoppidan i 1922?|De tre ungkarle
+Hvad hedder romanen af Henrik Pontoppidan fra 1926?|Vingebladet
+Hvilken dansk forfatter skrev 'Den lille ukjendte' i 1928?|Henrik Pontoppidan
+Hvem er forfatteren til 'Hævnen' fra 1902?|Johannes V. Jensen
+Hvilken dansk forfatter står bag 'Marie Grubbe' fra 1907?|Johannes V. Jensen
+Hvem skrev 'Ahasver', udgivet i 1911?|Johannes V. Jensen
+Hvilken forfatter skrev 'Menneskenes vidunder' i 1926?|Johannes V. Jensen
+Hvilken digtsamling udgav Johannes V. Jensen i 1926?|Elegier
+Hvad hedder Herman Bangs roman fra 1896?|Haugtussa
+Hvilken roman af Herman Bang udkom i 1887?|Hid eller did
+Hvilken roman skrev dansk forfatter Herman Bang i 1889?|Fyren
+Hvad hedder romanen af Herman Bang fra 1890?|Tine
+Hvilken dansk forfatter skrev 'Minder' i 1898?|Herman Bang
+Hvem er forfatteren til 'Til et lille land' fra 1899?|Herman Bang
+Hvilken dansk forfatter står bag 'Aften efter aften' fra 1900?|Herman Bang
+Hvem skrev 'Det lille mellemrum', udgivet i 1904?|Herman Bang
+Hvilken forfatter skrev 'Den unge pige' i 1905?|Herman Bang
+Hvilken roman skrev Amalie Skram i 1884?|Eksperimentet
+Hvilken roman skrev dansk forfatter Amalie Skram i 1898?|Helene
+Hvad hedder romanen af Amalie Skram fra 1899?|Den nye ungdom
+Hvilken dansk forfatter skrev 'Ellen' i 1900?|Amalie Skram
+Hvem er forfatteren til 'Skæbne' fra 1902?|Amalie Skram
+Hvilken dansk forfatter står bag 'Dinesen' fra 1914?|Martin Andersen Nexø
+Hvem skrev 'Morten Dreyer', udgivet i 1918?|Martin Andersen Nexø
+Hvilken forfatter skrev 'Ellen' i 1920?|Martin Andersen Nexø
+Hvilken roman skrev Martin Andersen Nexø i 1921?|Mødre
+Hvad hedder Martin Andersen Nexøs roman fra 1923?|Ditlev
+Hvilken roman af Martin Andersen Nexø udkom i 1924?|Kærlighedens trælle
+Hvilken roman skrev dansk forfatter Martin Andersen Nexø i 1925?|Kristin
+Hvad hedder romanen af Martin Andersen Nexø fra 1926?|Børnenes ven
+Hvilken dansk forfatter skrev 'Hovedstrømninger i det 19. århundredes litteratur' i 1871?|Georg Brandes
+Hvem er forfatteren til 'Sten' fra 1880?|Georg Brandes
+Hvilken dansk forfatter står bag 'Hør godt efter!' fra 1938?|Tom Kristensen
+Hvem skrev 'Sjæle på ventetid', udgivet i 1939?|Tom Kristensen
+Hvilken forfatter skrev 'Slægten' i 1942?|Tom Kristensen
+Hvilken roman skrev Tom Kristensen i 1945?|Den røde bog
+Hvad hedder Bjarne Reuters roman fra 1942?|Kampen om Jylland
+Hvilken roman af Bjarne Reuter udkom i 1944?|Det brede land
+Hvilken roman skrev dansk forfatter Bjarne Reuter i 1945?|Dagen efter sejren
+Hvad hedder romanen af Bjarne Reuter fra 1947?|Under voldsdom
+Hvilken dansk forfatter skrev 'Svanen' i 1950?|Bjarne Reuter
+Hvem er forfatteren til 'Tromlen' fra 1951?|Bjarne Reuter
+Hvilken dansk forfatter står bag 'Skilsmissen' fra 1952?|Bjarne Reuter
+Hvem skrev 'Væk', udgivet i 1956?|Bjarne Reuter
+Hvilken forfatter skrev 'Hvide klovne' i 1958?|Bjarne Reuter
+Hvilken roman skrev Bjarne Reuter i 1961?|Konkurrence
+Hvad hedder Bjarne Reuters roman fra 1962?|En sommer
+Hvilken roman af Aksel Sandemose udkom i 1931?|En flygtig ungdoms erindringer
+Hvilken roman skrev dansk forfatter Aksel Sandemose i 1936?|Ondskabens rige
+Hvad hedder romanen af Aksel Sandemose fra 1937?|Voksne mennesker
+Hvilken dansk forfatter skrev 'Det var paa Fuglevaagen' i 1939?|Aksel Sandemose
+Hvem er forfatteren til 'Panorama over det store øde land' fra 1947?|Aksel Sandemose
+Hvilken dansk forfatter står bag 'Emanuel' fra 1935?|Hans Kirk
+Hvem skrev 'De grønne skove', udgivet i 1938?|Hans Kirk
+Hvilken forfatter skrev 'Jeg går min egen vej' i 1939?|Hans Kirk
+Hvilken roman skrev Hans Kirk i 1942?|De fire hvide heste
+Hvad hedder Hans Kirks roman fra 1943?|Tøsedrengene
+Hvilken roman af Hans Kirk udkom i 1944?|Den grønne skov
+Hvad hedder romanen af Viggo Johansen fra 1915?|Palle på eventyr
+Hvilken dansk forfatter skrev 'Palle i himlen' i 1919?|Viggo Johansen
+Hvem er forfatteren til 'I en rød gynge' fra 1963?|Leif Davidsen
+Hvilken dansk forfatter står bag 'Døden i Skagen' fra 1967?|Leif Davidsen
+Hvem skrev 'Rejsen', udgivet i 1969?|Leif Davidsen
+Hvilken forfatter skrev 'Mørkets fane' i 1973?|Leif Davidsen
+Hvilken roman skrev Karen Blixen i 1936?|Babylons skønhed
+Hvad hedder Karen Blixens roman fra 1937?|Afrikansk portræt
+Hvem er forfatteren til 'Syv gode venner' fra 1949?|Karen Blixen
+Hvad hedder romanen af Klaus Rifbjerg fra 1957?|En vandpyt til minde
+Hvilken dansk forfatter skrev 'De små dør' i 1960?|Klaus Rifbjerg
+Hvem er forfatteren til 'Dengang' fra 1971?|Klaus Rifbjerg
+Hvilken dansk forfatter står bag 'Den lange rejse mod vest' fra 1972?|Klaus Rifbjerg
+Hvem skrev 'Havørnen', udgivet i 1991?|Klaus Rifbjerg
+Hvilken forfatter skrev 'Alene sammen' i 1958?|Villy Sørensen
+Hvilken roman skrev Villy Sørensen i 1961?|Lille paradis
+Hvad hedder Jess Tellers roman fra 1967?|Kærlighedens slægt
+Hvilken roman af Jess Teller udkom i 1968?|En håndfuld frø
+Hvilken roman skrev dansk forfatter Jess Teller i 1974?|En skarv
+Hvilken dansk forfatter skrev 'Ansigt til ansigt' i 1955?|Tove Ditlevsen
+Hvem er forfatteren til 'Vidunderbarn' fra 1962?|Tove Ditlevsen
+Hvilken dansk forfatter står bag 'En voksen kvinde' fra 1963?|Tove Ditlevsen
+Hvem skrev 'De ufuldkomne', udgivet i 1966?|Tove Ditlevsen
+Hvilken roman skrev Tove Ditlevsen i 1984?|En dag ad gangen
+Hvad hedder Dan Turèlls roman fra 1969?|Den blå spatel
+Hvilken roman af Dan Turèll udkom i 1972?|Billet til en dreng
+Hvilken roman skrev dansk forfatter Dan Turèll i 1973?|Den korte drøm
+Hvad hedder romanen af Dan Turèll fra 1975?|Korsikansk kystvej
+Hvilken dansk forfatter skrev 'Dræbersvend' i 1979?|Dan Turèll
+Hvem er forfatteren til 'Eden' fra 2010?|Peter Høeg
+Hvilken dansk forfatter står bag 'Tage' fra 2013?|Peter Høeg
+Hvem skrev 'De frække drenge', udgivet i 1937?|Morten Korch
+Hvilken forfatter skrev 'Familien Brügger' i 1937?|Morten Korch
+Hvilken roman skrev Morten Korch i 1940?|Ravnebæk
+Hvilken roman af Dorte Stoltze udkom i 1976?|Der var engang
+Hvilken roman skrev dansk forfatter Dorte Stoltze i 1981?|Hjælp til kvinder
+Hvad hedder romanen af Lise Lotte Hansen fra 1969?|De lykkelige
+Hvilken dansk forfatter skrev 'Forfatteren' i 1977?|Lise Lotte Hansen
+Hvem er forfatteren til 'Husker du, hjerte' fra 1988?|Lise Lotte Hansen
+Hvilken dansk forfatter står bag 'Jeg er en kvinde' fra 1958?|Vita Andersen
+Hvem skrev 'Brand', udgivet i 1866?|Henrik Ibsen
+Hvad hedder Henrik Ibsens skuespil fra 1888?|Fruen fra Havet
+Hvilket skuespil af Henrik Ibsen udkom i 1884?|Vildanden
+Hvilket skuespil skrev norsk forfatter Henrik Ibsen i 1886?|Rosmersholm
+Hvad hedder skuespillet af Henrik Ibsen fra 1890?|Hedda Gabler
+Hvilken norsk forfatter skrev 'Lille Eyolf' i 1894?|Henrik Ibsen
+Hvem er forfatteren til 'John Gabriel Borkman' fra 1896?|Henrik Ibsen
+Hvilken norsk forfatter står bag 'Når vi døde vågner' fra 1899?|Henrik Ibsen
+Hvem skrev 'De unges forbund', udgivet i 1869?|Henrik Ibsen
+Hvilken forfatter skrev 'Kejser og Galilæer' i 1873?|Henrik Ibsen
+Hvilket skuespil skrev Henrik Ibsen i 1850?|Catilina
+Hvad hedder Henrik Ibsens skuespil fra 1877?|Samfundets støtte
+Hvilken digtsamling af Henrik Ibsen udkom i 1862?|Lyriske dramatiske digte
+Hvad hedder skuespillet af Henrik Ibsen fra 1862?|Kjærlighedens komedie
+Hvilken norsk forfatter skrev 'Arne' i 1859?|Bjørnstjerne Bjørnson
+Hvem er forfatteren til 'Brudesleien' fra 1872?|Bjørnstjerne Bjørnson
+Hvem skrev 'Paal', udgivet i 1880?|Bjørnstjerne Bjørnson
+Hvilken forfatter skrev 'Marion' i 1884?|Bjørnstjerne Bjørnson
+Hvilken roman skrev Bjørnstjerne Bjørnson i 1889?|Leopold
+Hvad hedder Bjørnstjerne Bjørnsons roman fra 1898?|Ragnhild
+Hvem er forfatteren til 'Fantefortællinger' fra 1895?|Bjørnstjerne Bjørnson
+Hvilken roman skrev norsk forfatter Knut Hamsun i 1894?|Pan
+Hvad hedder romanen af Knut Hamsun fra 1892?|Mysterier
+Hvilken norsk forfatter står bag 'Husfrue' fra 1921?|Sigrid Undset
+Hvem skrev 'Manden i huset', udgivet i 1922?|Sigrid Undset
+Hvilken forfatter skrev 'Vredens dag' i 1923?|Sigrid Undset
+Hvilken roman skrev Sigrid Undset i 1930?|Den brændende busk
+Hvad hedder Sigrid Undsets roman fra 1935?|Over gærdet – livet
+Hvilken roman af Sigrid Undset udkom i 1939?|Madame Dorothea
+Hvilken roman skrev norsk forfatter Sigrid Undset i 1941?|Jenny
+Hvad hedder romanen af Sigrid Undset fra 1949?|Himladalen
+Hvilken norsk forfatter skrev 'Vårflaum' i 1889?|Arne Garborg
+Hvem er forfatteren til 'Troll og menneske' fra 1891?|Arne Garborg
+Hvilken norsk forfatter står bag 'Stjålne år' fra 1946?|Tarjei Vesaas
+Hvem skrev 'Søvngens hus', udgivet i 1948?|Tarjei Vesaas
+Hvilken forfatter skrev 'Det halve kongerige' i 1951?|Tarjei Vesaas
+Hvilken roman skrev Tarjei Vesaas i 1953?|Bildet i ruden
+Hvad hedder Tarjei Vesaass roman fra 1955?|Høstsonaten
+Hvilken roman af Tarjei Vesaas udkom i 1961?|Giovanni
+Hvilken roman skrev norsk forfatter Tarjei Vesaas i 1976?|Stillegjemt
+Hvilken svensk forfatter skrev 'Jerusalem' i 1901?|Selma Lagerlöf
+Hvem er forfatteren til 'Kastellet' fra 1912?|Selma Lagerlöf
+Hvem skrev 'Mirakler', udgivet i 1907?|August Strindberg
+Hvilket skuespil skrev August Strindberg i 1887?|Fadren
+Hvad hedder August Strindbergs skuespil fra 1903?|Sonaten i d-moll
+Hvilket skuespil af August Strindberg udkom i 1901?|Ett drömspel
+Hvilket skuespil skrev svensk forfatter August Strindberg i 1907?|Spöksonaten
+Hvem er forfatteren til 'Mamma' fra 1889?|August Strindberg
+Hvilken svensk forfatter står bag 'Kranekvinnan' fra 1889?|August Strindberg
+Hvilken forfatter skrev 'Dikter' i 1885?|Verner von Heidenstam
+Hvilken roman skrev Verner von Heidenstam i 1890?|Vendelin
+Hvad hedder Verner von Heidenstams digtsamling fra 1905?|Hjältar
+Hvilken roman af Verner von Heidenstam udkom i 1912?|Erik XIV
+Hvilken digtsamling skrev svensk forfatter Erik Axel Karlfeldt i 1895?|Månbilder
+Hvad hedder digtsamlingen af Erik Axel Karlfeldt fra 1899?|Norrlandstjejer
+Hvilken svensk forfatter skrev '1912' i 1912?|Erik Axel Karlfeldt
+Hvem er forfatteren til 'Sånger' fra 1922?|Erik Axel Karlfeldt
+Hvilken svensk forfatter står bag 'Höstkvällar' fra 1927?|Erik Axel Karlfeldt
+Hvem skrev 'Barabbas', udgivet i 1950?|Pär Lagerkvist
+Hvilken forfatter skrev 'Bo' i 1947?|Pär Lagerkvist
+Hvilken digtsamling udgav Pär Lagerkvist i 1938?|Ars poetica
+Hvad hedder Pär Lagerkvists digtsamling fra 1949?|Dikter
+Hvilken roman af Hjalmar Söderberg udkom i 1896?|Fridtjof
+Hvilken roman skrev svensk forfatter Hjalmar Söderberg i 1901?|Gertrud
+Hvad hedder romanen af Hjalmar Söderberg fra 1901?|Kris
+Hvilken svensk forfatter skrev 'Långfredag' i 1911?|Hjalmar Söderberg
+Hvem er forfatteren til 'Utvandrarna' fra 1949?|Vilhelm Moberg
+Hvilken svensk forfatter står bag 'Nybyggarna' fra 1956?|Vilhelm Moberg
+Hvem skrev 'Invandrarna', udgivet i 1952?|Vilhelm Moberg
+Hvilken forfatter skrev 'Sista brevet till Sverige' i 1959?|Vilhelm Moberg
+Hvilken roman skrev Astrid Lindgren i 1945?|Pippi Långstrump
+Hvad hedder Astrid Lindgrens roman fra 1952?|Karlsson på taket
+Hvilken roman skrev svensk forfatter Astrid Lindgren i 1973?|Bröderna Lejonhjärta
+Hvad hedder romanen af Astrid Lindgren fra 1954?|Mio, min Mio
+Hvilken svensk forfatter skrev 'Emil i Lønneberga' i 1963?|Astrid Lindgren
+Hvem er forfatteren til 'Rasmus på luffen' fra 1956?|Astrid Lindgren
+Hvilken svensk forfatter står bag 'Madicken' fra 1960?|Astrid Lindgren
+Hvem skrev 'Kalle Blomsterdal', udgivet i 1950?|Astrid Lindgren
+Hvilken forfatter skrev 'Lotta på Bråken' i 1947?|Astrid Lindgren
+Hvilken roman skrev Astrid Lindgren i 1964?|Vi på Saltkråkan
+Hvad hedder Johan Falkbergets roman fra 1908?|Eldguden
+Hvilken roman af Johann Wolfgang von Goethe udkom i 1774?|Die Leiden des jungen Werthers
+Hvilken roman skrev tysk forfatter Johann Wolfgang von Goethe i 1795?|Wilhelm Meisters Lehrjahre
+Hvad hedder skuespillet af Johann Wolfgang von Goethe fra 1808?|Faust. Eine Tragödie
+Hvilken tysk forfatter skrev 'Die Wahlverwandtschaften' i 1809?|Johann Wolfgang von Goethe
+Hvem er forfatteren til 'Faust. Zweiter Teil' fra 1832?|Johann Wolfgang von Goethe
+Hvilken tysk forfatter står bag 'Egmont' fra 1788?|Johann Wolfgang von Goethe
+Hvem skrev 'Götz von Berlichingen', udgivet i 1771?|Johann Wolfgang von Goethe
+Hvilken forfatter skrev 'Iphigenie auf Tauris' i 1779?|Johann Wolfgang von Goethe
+Hvilken roman skrev Johann Wolfgang von Goethe i 1821?|Wilhelm Meisters Wanderjahre
+Hvad hedder Friedrich Schillers skuespil fra 1781?|Die Räuber
+Hvilket skuespil af Friedrich Schiller udkom i 1784?|Kabale und Liebe
+Hvilket skuespil skrev tysk forfatter Friedrich Schiller i 1787?|Don Carlos
+Hvad hedder skuespillet af Friedrich Schiller fra 1801?|Die Jungfrau von Orleans
+Hvem er forfatteren til 'Maria Stuart' fra 1800?|Friedrich Schiller
+Hvilken tysk forfatter står bag 'Wallenstein' fra 1798?|Friedrich Schiller
+Hvem skrev 'Die Bürgschaft', udgivet i 1799?|Friedrich Schiller
+Hvilken forfatter skrev 'Die Götter Griechenlands' i 1788?|Friedrich Schiller
+Hvem er forfatteren til 'Die Verwandlung' fra 1915?|Franz Kafka
+Hvem er forfatteren til 'Das Urteil' fra 1912?|Franz Kafka
+Hvem er forfatteren til 'In der Strafkolonie' fra 1914?|Franz Kafka
+Hvilken roman skrev tysk forfatter Franz Kafka i 1925?|Der Proceß
+Hvad hedder romanen af Franz Kafka fra 1926?|Das Schloß
+Hvilken tysk forfatter skrev 'Amerika' i 1927?|Franz Kafka
+Hvem er forfatteren til 'Josephine, die Sängerin, oder die Geschichte eines Falles' fra 1924?|Franz Kafka
+Hvilken tysk forfatter står bag 'Ein Bericht für eine Akademie' fra 1917?|Franz Kafka
+Hvilken forfatter skrev 'Königliche Hoheit' i 1906?|Thomas Mann
+Hvilken roman skrev Thomas Mann i 1924?|Der Zauberberg
+Hvem er forfatteren til 'Der Tod in Venedig' fra 1912?|Thomas Mann
+Hvilken roman af Thomas Mann udkom i 1933?|Joseph und seine Brüder
+Hvilken roman skrev tysk forfatter Thomas Mann i 1939?|Lotte in Weimar
+Hvilken tysk forfatter skrev 'Mario und der Zauberer' i 1930?|Thomas Mann
+Hvem er forfatteren til 'Felix Krull' fra 1922?|Thomas Mann
+Hvilken tysk forfatter står bag 'Tristan' fra 1901?|Thomas Mann
+Hvem skrev 'Unterm Rad', udgivet i 1906?|Hermann Hesse
+Hvilken forfatter skrev 'Peter Camenzind' i 1904?|Hermann Hesse
+Hvilken roman skrev Hermann Hesse i 1919?|Demian
+Hvad hedder Hermann Hesses roman fra 1922?|Siddhartha
+Hvilken roman af Hermann Hesse udkom i 1927?|Steppenwolf
+Hvilken roman skrev tysk forfatter Hermann Hesse i 1943?|Das Glasperlenspiel
+Hvad hedder romanen af Hermann Hesse fra 1914?|Rosshalde
+Hvilken tysk forfatter skrev 'Kuriose Geschichten' i 1921?|Hermann Hesse
+Hvem er forfatteren til 'Buch der Lieder' fra 1827?|Heinrich Heine
+Hvilken tysk forfatter står bag 'Die Heimkehr' fra 1823?|Heinrich Heine
+Hvem skrev 'Atta Troll', udgivet i 1834?|Heinrich Heine
+Hvilken forfatter skrev 'Die Loreley' i 1832?|Heinrich Heine
+Hvilken digtsamling udgav Heinrich Heine i 1840?|Romanzero
+Hvad hedder Heinrich Heines digtsamling fra 1847?|Neue Gedichte
+Hvem er forfatteren til 'Der Sandmann' fra 1816?|E.T.A. Hoffmann
+Hvem er forfatteren til 'Der goldene Topf' fra 1814?|E.T.A. Hoffmann
+Hvilken tysk forfatter skrev 'Die Elixiere des Teufels' i 1821?|E.T.A. Hoffmann
+Hvem er forfatteren til 'Klein Zaches, genannt Zinnober' fra 1818?|E.T.A. Hoffmann
+Hvem skrev 'Der zerbrochene Krug', udgivet i 1808?|Heinrich von Kleist
+Hvilken forfatter skrev 'Penthesilea' i 1808?|Heinrich von Kleist
+Hvem er forfatteren til 'Die Marquise von O.' fra 1808?|Heinrich von Kleist
+Hvilket skuespil af Heinrich von Kleist udkom i 1810?|Prinz Friedrich von Homburg
+Hvem er forfatteren til 'Die Verlobung in St. Domingo' fra 1811?|Heinrich von Kleist
+Hvad hedder skuespillet af Georg Büchner fra 1835?|Danton's Tod
+Hvilken tysk forfatter skrev 'Woyzeck' i 1837?|Georg Büchner
+Hvem er forfatteren til 'Lenz' fra 1839?|Georg Büchner
+Hvilken tysk forfatter står bag 'Heinrich von Ofterdingen' fra 1799?|Novalis
+Hvem skrev 'Die Lehrlinge zu Sais', udgivet i 1798?|Novalis
+Hvilken forfatter skrev 'Hymnen an die Nacht' i 1800?|Novalis
+Hvilken roman skrev Jean Paul i 1797?|Das Leben des Aloys Claudius
+Hvad hedder Jean Pauls roman fra 1797?|Siebenkäs
+Hvilken roman af Jean Paul udkom i 1800?|Titan
+Hvilken roman skrev tysk forfatter Jean Paul i 1796?|Quintus Fixlein
+Hvad hedder romanen af Theodor Fontane fra 1888?|Irrungen, Wirrungen
+Hvilken tysk forfatter skrev 'Frau Jenny Treibel' i 1892?|Theodor Fontane
+Hvem er forfatteren til 'Effi Briest' fra 1895?|Theodor Fontane
+Hvilken tysk forfatter står bag 'Mathilde' fra 1880?|Theodor Fontane
+Hvem skrev 'L'Adultera', udgivet i 1881?|Theodor Fontane
+Hvilken forfatter skrev 'Cécile' i 1898?|Theodor Fontane
+Hvilken roman skrev Theodor Fontane i 1890?|Stine
+Hvad hedder Theodor Fontanes roman fra 1897?|Romantiker
+Hvilken roman af Theodor Fontane udkom i 1898?|Vor dem Sturm
+Hvilken roman skrev tysk forfatter Theodor Fontane i 1899?|Unterm Sternenbanner
+Hvad hedder romanen af Stefan Zweig fra 1912?|Amok
+Hvilken østrigsk forfatter skrev 'Sternstunden der Menschheit' i 1927?|Stefan Zweig
+Hvem er forfatteren til 'Schachnovelle' fra 1941?|Stefan Zweig
+Hvilken østrigsk forfatter står bag 'Marie Antoinette' fra 1932?|Stefan Zweig
+Hvem skrev 'Die Welt von Gestern', udgivet i 1944?|Stefan Zweig
+Hvilken forfatter skrev 'Drei Dichter ihres Lebens' i 1913?|Stefan Zweig
+Hvilket skuespil skrev Franz Grillparzer i 1817?|Die Ahnfrau
+Hvad hedder Franz Grillparzers skuespil fra 1831?|Medea
+Hvilket skuespil af Franz Grillparzer udkom i 1819?|Sappho
+Hvilket skuespil skrev østrigsk forfatter Franz Grillparzer i 1830?|Ein treuer Diener seines Herrn
+Hvad hedder skuespillet af Franz Grillparzer fra 1821?|Das goldene Vließ
+Hvilken østrigsk forfatter skrev 'Der Traum ein Leben' i 1825?|Franz Grillparzer
+Hvem er forfatteren til 'Ottokar, König von Böhmen' fra 1831?|Franz Grillparzer
+Hvilken østrigsk forfatter står bag 'Der Nachbar' fra 1840?|Adalbert Stifter
+Hvem skrev 'Der Bergsänger', udgivet i 1846?|Adalbert Stifter
+Hvilken forfatter skrev 'Nachsommer' i 1857?|Adalbert Stifter
+Hvem er forfatteren til 'Die Witwe aus der Pfalz' fra 1852?|Adalbert Stifter
+Hvem er forfatteren til 'Heimwege' fra 1848?|Adalbert Stifter
+Hvem er forfatteren til 'Brigitta' fra 1854?|Adalbert Stifter
+Hvem er forfatteren til 'Der Hochwald' fra 1853?|Adalbert Stifter
+Hvilken østrigsk forfatter skrev 'Anatol' i 1893?|Arthur Schnitzler
+Hvem er forfatteren til 'Liebelei' fra 1895?|Arthur Schnitzler
+Hvilken østrigsk forfatter står bag 'Reigen' fra 1898?|Arthur Schnitzler
+Hvem skrev 'Professor Bernhardi', udgivet i 1912?|Arthur Schnitzler
+Hvilken forfatter skrev 'Der einsame Weg' i 1905?|Arthur Schnitzler
+Hvilken roman skrev Arthur Schnitzler i 1924?|Fräulein Else
+Hvem er forfatteren til 'Traumnovelle' fra 1926?|Arthur Schnitzler
+Hvilket skuespil af Hugo von Hofmannsthal udkom i 1891?|Der Tor und der Tod
+Hvilket skuespil skrev østrigsk forfatter Hugo von Hofmannsthal i 1911?|Jedermann
+Hvad hedder skuespillet af Hugo von Hofmannsthal fra 1908?|Der Rosenkavalier
+Hvilken østrigsk forfatter skrev 'Die Frau im Fenster' i 1901?|Hugo von Hofmannsthal
+Hvem er forfatteren til 'Gedichte' fra 1907?|Hugo von Hofmannsthal
+Hvilken østrigsk forfatter står bag 'Das Stundenbuch' fra 1905?|Rainer Maria Rilke
+Hvem skrev 'Neue Gedichte', udgivet i 1907?|Rainer Maria Rilke
+Hvilken forfatter skrev 'Die Sonette an Orpheus' i 1922?|Rainer Maria Rilke
+Hvilken digtsamling udgav Rainer Maria Rilke i 1923?|Duineser Elegien
+Hvad hedder Rainer Maria Rilkes digtsamling fra 1921?|Das Buch von Amadis
+Hvem er forfatteren til 'Briefe an einen jungen Dichter' fra 1907?|Rainer Maria Rilke
+Hvilken roman skrev østrigsk forfatter Robert Musil i 1906?|Törleß
+Hvem er forfatteren til 'Drei Frauen' fra 1924?|Robert Musil
+Hvilken østrigsk forfatter skrev 'Der Mann ohne Eigenschaften' i 1930?|Robert Musil
+Hvem er forfatteren til 'Baal' fra 1918?|Bertolt Brecht
+Hvilken tysk forfatter står bag 'Die Dreigroschenoper' fra 1928?|Bertolt Brecht
+Hvem skrev 'Mahagonny', udgivet i 1927?|Bertolt Brecht
+Hvilken forfatter skrev 'Leben des Galilei' i 1939?|Bertolt Brecht
+Hvilket skuespil skrev Bertolt Brecht i 1939?|Mutter Courage und ihre Kinder
+Hvad hedder Bertolt Brechts skuespil fra 1943?|Der gute Mensch von Sezuan
+Hvilket skuespil af Bertolt Brecht udkom i 1945?|Der Kaukasische Kreidekreis
+Hvilket skuespil skrev tysk forfatter Bertolt Brecht i 1933?|Furcht und Elend des dritten Reichs
+Hvad hedder romanen af Erich Maria Remarque fra 1929?|Im Westen nichts Neues
+Hvilken tysk forfatter skrev 'Der Weg zurück' i 1930?|Erich Maria Remarque
+Hvem er forfatteren til 'Leben im Todeshaus' fra 1932?|Erich Maria Remarque
+Hvilken tysk forfatter står bag 'Drei Kameraden' fra 1936?|Erich Maria Remarque
+Hvem skrev 'Die Nacht', udgivet i 1934?|Erich Maria Remarque
+Hvilken roman skrev Joseph Roth i 1930?|Hiob
+Hvad hedder Joseph Roths roman fra 1924?|Tarabas
+Hvilken roman af Joseph Roth udkom i 1924?|Hotel Savoy
+Hvem er forfatteren til 'Die Legende vom heiligen Trinker' fra 1939?|Joseph Roth
+Hvad hedder romanen af Alfred Döblin fra 1923?|Die drei Sprünge des Baron Münchhausen
+Hvilken tysk forfatter skrev 'Bergkristall' i 1928?|Alfred Döblin
+Hvem er forfatteren til 'Der Hauptmann von Köpenick' fra 1931?|Alfred Döblin
+Hvem skrev 'Pünktchen und Anton', udgivet i 1932?|Erich Kästner
+Hvilken forfatter skrev 'Das fliegende Klassenzimmer' i 1933?|Erich Kästner
+Hvilken roman skrev Erich Kästner i 1931?|Fabian
+Hvad hedder Erich Kästners roman fra 1930?|Drei Männer im Regenmantel
+Hvilken roman af Erich Kästner udkom i 1939?|Der 35. Mai
+Hvem er forfatteren til 'Als Hitler die Blumen meiner Freundin aß' fra 1968?|Erich Kästner
+Hvad hedder romanen af Hanns Heinz Ewers fra 1910?|Der Vampir
+Hvilken tysk forfatter skrev 'Die Blechtrommel' i 1959?|Günter Grass
+Hvem er forfatteren til 'Katz und Maus' fra 1961?|Günter Grass
+Hvilken tysk forfatter står bag 'Hundejahre' fra 1963?|Günter Grass
+Hvem skrev 'Ausweglos', udgivet i 1966?|Günter Grass
+Hvilken forfatter skrev 'Örtlich betäubt' i 1969?|Günter Grass
+Hvilken roman skrev Günter Grass i 1977?|Der Butt
+Hvad hedder Günter Grasss roman fra 1989?|Ein weites Feld
+Hvilken roman af Günter Grass udkom i 2002?|Im Krebsgang
+Hvilken roman skrev tysk forfatter Heinrich Böll i 1963?|Ansichten eines Clowns
+Hvad hedder romanen af Heinrich Böll fra 1959?|Die Verzauberung
+Hvilken tysk forfatter skrev 'Die verlorene Ehre der Katharina Blum' i 1974?|Heinrich Böll
+Hvem er forfatteren til 'Frost' fra 1963?|Thomas Bernhard
+Hvilken østrigsk forfatter står bag 'Die Dinge' fra 1965?|Thomas Bernhard
+Hvem skrev 'Amras', udgivet i 1964?|Thomas Bernhard
+Hvilken forfatter skrev 'Fiktionen' i 1971?|Thomas Bernhard
+Hvilken roman skrev Thomas Bernhard i 1970?|Gespielin
+Hvad hedder Thomas Bernhards roman fra 1971?|Die Vorhölle
+Hvilken roman af Thomas Bernhard udkom i 1972?|Der Hund von Baskerville
+Hvilken roman skrev østrigsk forfatter Thomas Bernhard i 1976?|Die Ausgewanderten
+Hvad hedder romanen af Thomas Bernhard fra 1978?|Nachschrift
+Hvilken østrigsk forfatter skrev 'Holzfällen' i 1984?|Thomas Bernhard
+Hvem er forfatteren til 'Auto' fra 1983?|Thomas Bernhard
+Hvem skrev 'Alte Meister', udgivet i 1985?|Thomas Bernhard
+Hvilken roman skrev Thomas Bernhard i 1982?|Wittgensteins Neffe
+Hvad hedder Thomas Bernhards roman fra 1990?|Die Mücke
+Hvilken roman af Thomas Bernhard udkom i 1969?|Der Kulterer
+Hvilket skuespil skrev østrigsk forfatter Peter Handke i 1968?|Kaspar
+Hvad hedder romanen af Peter Handke fra 1966?|Die Wiederholung
+Hvilken østrigsk forfatter skrev 'Als das Wünschen noch möglich war' i 1977?|Peter Handke
+Hvem er forfatteren til 'Die Geschichte einer Jugend' fra 1978?|Peter Handke
+Hvilken tysk forfatter står bag 'Der Mann im Hinterhaus' fra 1957?|Siegfried Lenz
+Hvem skrev 'Die Soldaten und die Anderen', udgivet i 1961?|Siegfried Lenz
+Hvilken forfatter skrev 'Deutschstunde' i 1968?|Siegfried Lenz
+Hvilken roman skrev Siegfried Lenz i 1969?|Sommer vor der Hochzeit
+Hvad hedder Siegfried Lenzs roman fra 1972?|Der Bräutigam
+Hvilken roman af Siegfried Lenz udkom i 1975?|Die Invasion
+Hvilken roman skrev tysk forfatter Siegfried Lenz i 1976?|Das Messer
+Hvad hedder romanen af Uwe Johnson fra 1959?|Mutmaßungen über Jakob
+Hvilken tysk forfatter skrev 'Die Zärtlichkeit der Würden' i 1961?|Uwe Johnson
+Hvem er forfatteren til 'Jahreszeiten' fra 1971?|Uwe Johnson
+Hvilken tysk forfatter står bag 'Annas Reich' fra 1971?|Uwe Johnson
+Hvem skrev 'Bilder deines Lebens', udgivet i 1974?|Uwe Johnson
+Hvilken forfatter skrev 'Der geteilte Himmel' i 1963?|Christa Wolf
+Hvilken roman skrev Christa Wolf i 1968?|Nachdenken über Christa T.
+Hvad hedder Christa Wolfs roman fra 1968?|Ein neues Leben
+Hvilken roman af Christa Wolf udkom i 1996?|Medea. Stimmen
+Hvem er forfatteren til 'Was bleibt' fra 1992?|Christa Wolf
+Hvad hedder skuespillet af Gerhart Hauptmann fra 1892?|Die Weber
+Hvilken tysk forfatter skrev 'Die versunkene Glocke' i 1896?|Gerhart Hauptmann
+Hvem er forfatteren til 'Rose Bernd' fra 1909?|Gerhart Hauptmann
+Hvilken tysk forfatter står bag 'Der Biberpelz' fra 1893?|Gerhart Hauptmann
+Hvem skrev 'Einsame Menschen', udgivet i 1891?|Gerhart Hauptmann
+Hvilken forfatter skrev 'Undine' i 1892?|Gerhart Hauptmann
+Hvilken roman skrev Max Frisch i 1954?|Stiller
+Hvad hedder Max Frischs roman fra 1957?|Homo faber
+Hvilken roman af Max Frisch udkom i 1962?|Bildnis eines Künstlers
+Hvilket skuespil skrev schweizisk forfatter Max Frisch i 1968?|Montag oder Die abendfüllende Unterhaltung
+Hvad hedder romanen af Martin Walser fra 1961?|Eifersucht
+Hvilken tysk forfatter skrev 'Perseus' i 1963?|Martin Walser
+Hvem er forfatteren til 'Die verkaufte Geburt' fra 1965?|Martin Walser
+Hvilken tysk forfatter står bag 'Das Schwanenhaus' fra 1977?|Martin Walser
+Hvem skrev 'Der Abgewandte', udgivet i 1985?|Martin Walser
+Hvilken forfatter skrev 'Don Juan kommt aus dem Krieg' i 1953?|Max Frisch
+Hvilket skuespil skrev Max Frisch i 1961?|Andorra
+Hvad hedder Max Frischs skuespil fra 1969?|Die große Wäsche
+Hvem er forfatteren til 'Mensch und Werk' fra 1976?|Max Frisch
+Hvilken roman skrev schweizisk forfatter Friedrich Dürrenmatt i 1951?|Der Richter und sein Henker
+Hvad hedder skuespillet af Friedrich Dürrenmatt fra 1962?|Die Physiker
+Hvilken schweizisk forfatter skrev 'Der Besuch' i 1956?|Friedrich Dürrenmatt
+Hvem er forfatteren til 'Die Sonnenblume' fra 1963?|Friedrich Dürrenmatt
+Hvilken schweizisk forfatter står bag 'Romulus der Große' fra 1949?|Friedrich Dürrenmatt
+Hvem skrev 'Gott wars', udgivet i 1962?|Friedrich Dürrenmatt
+Hvilken forfatter skrev 'Der Auftrag des Herrn' i 1964?|Friedrich Dürrenmatt
+Hvilken roman skrev Friedrich Dürrenmatt i 1952?|Der Tunnel
+Hvad hedder Friedrich Dürrenmatts skuespil fra 1953?|Die Panne
+Hvilket skuespil skrev engelsk forfatter William Shakespeare i 1601?|Hamlet
+Hvad hedder skuespillet af William Shakespeare fra 1606?|Macbeth
+Hvilken engelsk forfatter skrev 'Othello' i 1605?|William Shakespeare
+Hvem er forfatteren til 'King Lear' fra 1606?|William Shakespeare
+Hvilken engelsk forfatter står bag 'Romeo and Juliet' fra 1595?|William Shakespeare
+Hvem skrev 'Julius Caesar', udgivet i 1599?|William Shakespeare
+Hvilken forfatter skrev 'Richard III' i 1592?|William Shakespeare
+Hvilket skuespil skrev William Shakespeare i 1597?|Henry IV, Part 1
+Hvad hedder William Shakespeares skuespil fra 1598?|Henry IV, Part 2
+Hvilket skuespil af William Shakespeare udkom i 1599?|Henry V
+Hvad hedder skuespillet af William Shakespeare fra 1607?|Antony and Cleopatra
+Hvem er forfatteren til 'Cymbeline' fra 1610?|William Shakespeare
+Hvem skrev 'A Winter's Tale', udgivet i 1611?|William Shakespeare
+Hvilken forfatter skrev 'As You Like It' i 1599?|William Shakespeare
+Hvilket skuespil skrev William Shakespeare i 1602?|Twelfth Night
+Hvilket skuespil af William Shakespeare udkom i 1596?|The Merchant of Venice
+Hvad hedder skuespillet af William Shakespeare fra 1604?|Measure for Measure
+Hvilken engelsk forfatter skrev 'The Merry Wives of Windsor' i 1597?|William Shakespeare
+Hvem er forfatteren til 'All's Well, That Ends Well' fra 1602?|William Shakespeare
+Hvem skrev 'King John', udgivet i 1595?|William Shakespeare
+Hvilken forfatter skrev 'Troilus and Cressida' i 1602?|William Shakespeare
+Hvilket skuespil skrev William Shakespeare i 1608?|Pericles
+Hvad hedder William Shakespeares digtsamling fra 1609?|The Sonnets
+Hvilken digtsamling af William Shakespeare udkom i 1593?|Venus and Adonis
+Hvilken digtsamling skrev engelsk forfatter William Shakespeare i 1594?|The Rape of Lucrece
+Hvad hedder digtsamlingen af Geoffrey Chaucer fra 1390?|The Canterbury Tales
+Hvilken engelsk forfatter skrev 'Troilus and Criseyde' i 1385?|Geoffrey Chaucer
+Hvem er forfatteren til 'The Legend of Good Women' fra 1386?|Geoffrey Chaucer
+Hvilken engelsk forfatter står bag 'The Faerie Queene' fra 1590?|Edmund Spenser
+Hvem skrev 'Amoretti', udgivet i 1595?|Edmund Spenser
+Hvilken forfatter skrev 'Epithalamion' i 1596?|Edmund Spenser
+Hvilken digtsamling udgav Edmund Spenser i 1579?|The Shepheard's Calendar
+Hvad hedder Christopher Marlowes skuespil fra 1590?|Doctor Faustus
+Hvilket skuespil af Christopher Marlowe udkom i 1589?|The Jew of Malta
+Hvilket skuespil skrev engelsk forfatter Christopher Marlowe i 1587?|Tamburlaine
+Hvad hedder skuespillet af Christopher Marlowe fra 1592?|Edward II
+Hvilken engelsk forfatter skrev 'Dido, Queen of Carthage' i 1586?|Christopher Marlowe
+Hvem er forfatteren til 'Songs and Sonnets' fra 1633?|John Donne
+Hvilken engelsk forfatter står bag 'Elegies' fra 1633?|John Donne
+Hvem skrev 'Devotions', udgivet i 1624?|John Donne
+Hvilken forfatter skrev 'Biathanatos' i 1643?|John Donne
+Hvilken digtsamling udgav John Milton i 1667?|Paradise Lost
+Hvad hedder John Miltons digtsamling fra 1671?|Paradise Regained
+Hvilket skuespil af John Milton udkom i 1671?|Samson Agonistes
+Hvem er forfatteren til 'Areopagitica' fra 1644?|John Milton
+Hvad hedder skuespillet af John Milton fra 1634?|Comus
+Hvilken engelsk forfatter skrev 'Lycidas' i 1637?|John Milton
+Hvem er forfatteren til 'All for Love' fra 1681?|John Dryden
+Hvilken engelsk forfatter står bag 'Aurengzebe' fra 1675?|John Dryden
+Hvem skrev 'Essay of Dramatic Poesy', udgivet i 1668?|John Dryden
+Hvilken forfatter skrev 'Mac Flecknoe' i 1682?|John Dryden
+Hvilken digtsamling udgav John Dryden i 1682?|Absalom and Achitophel
+Hvad hedder Alexander Popes digtsamling fra 1712?|The Rape of the Lock
+Hvilken digtsamling af Alexander Pope udkom i 1728?|The Dunciad
+Hvilken digtsamling skrev engelsk forfatter Alexander Pope i 1711?|An Essay on Criticism
+Hvad hedder digtsamlingen af Alexander Pope fra 1717?|Eloisa to Abelard
+Hvilken engelsk forfatter skrev 'Windsor-Forest' i 1713?|Alexander Pope
+Hvem er forfatteren til 'An Essay on Man' fra 1733?|Alexander Pope
+Hvilken engelsk forfatter står bag 'Gulliver's Travels' fra 1726?|Jonathan Swift
+Hvem skrev 'A Modest Proposal', udgivet i 1729?|Jonathan Swift
+Hvilken forfatter skrev 'A Tale of a Tub' i 1704?|Jonathan Swift
+Hvem er forfatteren til 'The Drapier's Letters' fra 1724?|Jonathan Swift
+Hvilken roman skrev engelsk forfatter Henry Fielding i 1742?|Joseph Andrews
+Hvad hedder romanen af Henry Fielding fra 1743?|Jonathan Wild
+Hvilken engelsk forfatter skrev 'Amelia' i 1752?|Henry Fielding
+Hvilken engelsk forfatter står bag 'Clarissa' fra 1748?|Samuel Richardson
+Hvem skrev 'The History of Sir Charles Grandison', udgivet i 1753?|Samuel Richardson
+Hvilken forfatter skrev 'Roderick Random' i 1748?|Tobias Smollett
+Hvilken roman skrev Tobias Smollett i 1751?|Peregrine Pickle
+Hvad hedder Tobias Smolletts roman fra 1771?|Humphry Clinker
+Hvem er forfatteren til 'Travels through France and Italy' fra 1766?|Tobias Smollett
+Hvilken roman skrev engelsk forfatter Samuel Johnson i 1759?|Rasselas
+Hvem er forfatteren til 'The Rambler' fra 1750?|Samuel Johnson
+Hvilken engelsk forfatter skrev 'The Idler' i 1758?|Samuel Johnson
+Hvem er forfatteren til 'Lives of the Most Eminent English Poets' fra 1779?|Samuel Johnson
+Hvilken engelsk forfatter står bag 'A Dictionary of the English Language' fra 1755?|Samuel Johnson
+Hvem skrev 'The Vicar of Wakefield', udgivet i 1766?|Oliver Goldsmith
+Hvilken forfatter skrev 'She Stoops to Conquer' i 1773?|Oliver Goldsmith
+Hvilken digtsamling udgav Oliver Goldsmith i 1770?|The Deserted Village
+Hvad hedder Oliver Goldsmiths digtsamling fra 1765?|The Traveller
+Hvem er forfatteren til 'The Citizen of the World' fra 1760?|Oliver Goldsmith
+Hvad hedder romanen af Laurence Sterne fra 1768?|A Sentimental Journey
+Hvilken engelsk forfatter skrev 'Reflections on the Revolution in France' i 1790?|Edmund Burke
+Hvem er forfatteren til 'Sense and Sensibility' fra 1811?|Jane Austen
+Hvilken engelsk forfatter står bag 'Pride and Prejudice' fra 1813?|Jane Austen
+Hvem skrev 'Mansfield Park', udgivet i 1814?|Jane Austen
+Hvilken forfatter skrev 'Emma' i 1815?|Jane Austen
+Hvilken roman skrev Jane Austen i 1817?|Persuasion
+Hvad hedder Jane Austens roman fra 1818?|Northanger Abbey
+Hvilken roman af Jane Austen udkom i 1871?|Lady Susan
+Hvilken roman skrev skotsk forfatter Walter Scott i 1814?|Waverley
+Hvad hedder romanen af Walter Scott fra 1815?|Guy Mannering
+Hvilken skotsk forfatter skrev 'The Antiquary' i 1816?|Walter Scott
+Hvem er forfatteren til 'Rob Roy' fra 1817?|Walter Scott
+Hvilken skotsk forfatter står bag 'The Heart of Mid-Lothian' fra 1818?|Walter Scott
+Hvilken roman skrev Walter Scott i 1821?|The Pirate
+Hvad hedder Walter Scotts roman fra 1821?|Kenilworth
+Hvilken roman af Walter Scott udkom i 1822?|Peveril of the Peak
+Hvad hedder romanen af Walter Scott fra 1824?|Redgauntlet
+Hvem er forfatteren til 'Childe Harold's Pilgrimage' fra 1812?|Lord Byron
+Hvem skrev 'Manfred', udgivet i 1817?|Lord Byron
+Hvilken forfatter skrev 'The Corsair' i 1814?|Lord Byron
+Hvilken digtsamling udgav Lord Byron i 1814?|Lara
+Hvad hedder Lord Byrons digtsamling fra 1817?|Beppo
+Hvilken digtsamling af Lord Byron udkom i 1813?|The Giaour
+Hvilken digtsamling skrev engelsk forfatter Lord Byron i 1815?|Hebrew Melodies
+Hvad hedder digtsamlingen af Percy Bysshe Shelley fra 1813?|Queen Mab
+Hvilken engelsk forfatter skrev 'Revolt of Islam' i 1818?|Percy Bysshe Shelley
+Hvem er forfatteren til 'Prometheus Unbound' fra 1820?|Percy Bysshe Shelley
+Hvilken engelsk forfatter står bag 'Adonais' fra 1821?|Percy Bysshe Shelley
+Hvem skrev 'The Mask of Anarchy', udgivet i 1819?|Percy Bysshe Shelley
+Hvem er forfatteren til 'Defence of Poetry' fra 1821?|Percy Bysshe Shelley
+Hvad hedder John Keatss digtsamling fra 1818?|Endymion
+Hvilken digtsamling af John Keats udkom i 1820?|Lamia
+Hvilken digtsamling skrev engelsk forfatter John Keats i 1820?|Isabella
+Hvad hedder digtsamlingen af John Keats fra 1819?|The Fall of Hyperion
+Hvilken engelsk forfatter skrev 'Lyrical Ballads' i 1798?|William Wordsworth
+Hvem er forfatteren til 'The Prelude' fra 1805?|William Wordsworth
+Hvilken engelsk forfatter står bag 'The Excursion' fra 1814?|William Wordsworth
+Hvem skrev 'Home at Grasmere', udgivet i 1835?|William Wordsworth
+Hvilken forfatter skrev 'Kubla Khan' i 1816?|Samuel Taylor Coleridge
+Hvilken digtsamling udgav Samuel Taylor Coleridge i 1816?|Christabel
+Hvem er forfatteren til 'Biographia Literaria' fra 1817?|Samuel Taylor Coleridge
+Hvilken digtsamling skrev engelsk forfatter Alfred, Lord Tennyson i 1850?|In Memoriam
+Hvad hedder digtsamlingen af Alfred, Lord Tennyson fra 1833?|The Lady of Shalott
+Hvilken engelsk forfatter skrev 'Idylls of the King' i 1859?|Alfred, Lord Tennyson
+Hvem er forfatteren til 'The Princess' fra 1847?|Alfred, Lord Tennyson
+Hvilken engelsk forfatter står bag 'Maud' fra 1855?|Alfred, Lord Tennyson
+Hvilken forfatter skrev 'Crossing the Bar' i 1889?|Alfred, Lord Tennyson
+Hvilken digtsamling udgav Robert Browning i 1844?|Poems
+Hvad hedder Robert Brownings digtsamling fra 1855?|Men and Women
+Hvilken digtsamling af Robert Browning udkom i 1868?|The Ring and the Book
+Hvilken digtsamling skrev engelsk forfatter Robert Browning i 1871?|Dramatic Romances and Lyrics
+Hvem er forfatteren til 'Great Expectations' fra 1861?|Charles Dickens
+Hvilken engelsk forfatter står bag 'Bleak House' fra 1852?|Charles Dickens
+Hvem skrev 'Dombey and Son', udgivet i 1848?|Charles Dickens
+Hvilken forfatter skrev 'Little Dorrit' i 1857?|Charles Dickens
+Hvilken roman skrev Charles Dickens i 1859?|A Tale of Two Cities
+Hvad hedder Charles Dickenss roman fra 1843?|Martin Chuzzlewit
+Hvilken roman af Charles Dickens udkom i 1841?|Barnaby Rudge
+Hvilken roman skrev engelsk forfatter Charles Dickens i 1841?|The Old Curiosity Shop
+Hvad hedder romanen af Charles Dickens fra 1870?|The Mystery of Edwin Drood
+Hvilken engelsk forfatter skrev 'A Christmas Carol' i 1843?|Charles Dickens
+Hvem er forfatteren til 'The Chimes' fra 1844?|Charles Dickens
+Hvem skrev 'The Battle of Life', udgivet i 1846?|Charles Dickens
+Hvilken forfatter skrev 'The Haunted House' i 1859?|Charles Dickens
+Hvem er forfatteren til 'The Seven Poor Travellers' fra 1854?|Charles Dickens
+Hvilken roman af William Makepeace Thackeray udkom i 1852?|Henry Esmond
+Hvilken roman skrev engelsk forfatter William Makepeace Thackeray i 1854?|The Newcomes
+Hvad hedder romanen af William Makepeace Thackeray fra 1857?|The Virginians
+Hvilken engelsk forfatter skrev 'Pendennis' i 1848?|William Makepeace Thackeray
+Hvem er forfatteren til 'The Last Chronicle of Barset' fra 1867?|Anthony Trollope
+Hvilken engelsk forfatter står bag 'Barchester Towers' fra 1857?|Anthony Trollope
+Hvem skrev 'The Warden', udgivet i 1855?|Anthony Trollope
+Hvilken forfatter skrev 'Doctor Thorne' i 1858?|Anthony Trollope
+Hvilken roman skrev Anthony Trollope i 1862?|The Small House at Allington
+Hvad hedder Anthony Trollopes roman fra 1864?|Can You Forgive Her?
+Hvilken roman af Anthony Trollope udkom i 1866?|Lady Lindsay
+Hvilken roman skrev engelsk forfatter Anthony Trollope i 1868?|The Vicar of Bullhampton
+Hvad hedder romanen af Anthony Trollope fra 1871?|Ralph the Heir
+Hvilken engelsk forfatter skrev 'The Prime Minister' i 1876?|Anthony Trollope
+Hvem er forfatteren til 'An American Senator' fra 1877?|Anthony Trollope
+Hvem skrev 'Adam Bede', udgivet i 1859?|George Eliot
+Hvilken forfatter skrev 'The Mill on the Floss' i 1860?|George Eliot
+Hvilken roman skrev George Eliot i 1863?|Romola
+Hvad hedder George Eliots roman fra 1866?|Silas Marner
+Hvilken roman af George Eliot udkom i 1866?|Felix Holt
+Hvad hedder romanen af George Eliot fra 1876?|Daniel Deronda
+Hvilken engelsk forfatter skrev 'Scenes of Clerical Life' i 1858?|George Eliot
+Hvem er forfatteren til 'Hard Times' fra 1854?|Charles Dickens
+Hvem skrev 'Shirley', udgivet i 1849?|Charlotte Brontë
+Hvilken forfatter skrev 'Villette' i 1853?|Charlotte Brontë
+Hvilken roman skrev Charlotte Brontë i 1857?|The Professor
+Hvad hedder Emily Brontës roman fra 1847?|Wuthering Heights
+Hvilken roman skrev engelsk forfatter Anne Brontë i 1848?|The Tenant of Wildfell Hall
+Hvad hedder romanen af Elizabeth Gaskell fra 1845?|Mary Barton
+Hvilken engelsk forfatter skrev 'Cranford' i 1853?|Elizabeth Gaskell
+Hvem er forfatteren til 'North and South' fra 1855?|Elizabeth Gaskell
+Hvilken engelsk forfatter står bag 'Sylvia's Lovers' fra 1863?|Elizabeth Gaskell
+Hvem skrev 'The Ordeal of Richard Feverel', udgivet i 1859?|George Meredith
+Hvilken forfatter skrev 'Evan Harrington' i 1861?|George Meredith
+Hvilken roman skrev George Meredith i 1871?|Beauchamp's Career
+Hvad hedder George Merediths roman fra 1878?|The Egoist
+Hvilken roman af George Meredith udkom i 1885?|Diana of the Crossways
+Hvilken roman skrev engelsk forfatter George Meredith i 1876?|Sandra Belloni
+Hvad hedder romanen af Rider Haggard fra 1885?|King Solomon's Mines
+Hvilken engelsk forfatter skrev 'She' i 1887?|Rider Haggard
+Hvem er forfatteren til 'Allan Quatermain' fra 1889?|Rider Haggard
+Hvilken engelsk forfatter står bag 'The Witch of the Mountains' fra 1891?|Rider Haggard
+Hvem skrev 'Ayesha', udgivet i 1905?|Rider Haggard
+Hvilken forfatter skrev 'A Study in Scarlet' i 1887?|Arthur Conan Doyle
+Hvilken roman skrev Arthur Conan Doyle i 1890?|The Sign of Four
+Hvad hedder Arthur Conan Doyles roman fra 1902?|The Hound of the Baskervilles
+Hvilken roman af Arthur Conan Doyle udkom i 1914?|The Valley of Fear
+Hvilken roman skrev engelsk forfatter Arthur Conan Doyle i 1912?|The Lost World
+Hvem er forfatteren til 'His Last Bow' fra 1927?|Arthur Conan Doyle
+Hvilken engelsk forfatter skrev 'The Bruce-Partington Plans' i 1904?|Arthur Conan Doyle
+Hvem er forfatteren til 'The Jungle Book' fra 1894?|Rudyard Kipling
+Hvilken forfatter skrev 'Captains Courageous' i 1897?|Rudyard Kipling
+Hvem er forfatteren til 'Puck of Pook's Hill' fra 1906?|Rudyard Kipling
+Hvem er forfatteren til 'Rewards and Fairies' fra 1910?|Rudyard Kipling
+Hvem er forfatteren til 'Just So Stories' fra 1902?|Rudyard Kipling
+Hvilken digtsamling skrev engelsk forfatter Rudyard Kipling i 1892?|Barrack-Room Ballads
+Hvad hedder digtsamlingen af Rudyard Kipling fra 1910?|If
+Hvilken engelsk forfatter skrev 'The Time Machine' i 1895?|H. G. Wells
+Hvem er forfatteren til 'The Island of Doctor Moreau' fra 1896?|H. G. Wells
+Hvilken engelsk forfatter står bag 'The Invisible Man' fra 1897?|H. G. Wells
+Hvem skrev 'The War of the Worlds', udgivet i 1898?|H. G. Wells
+Hvilken forfatter skrev 'The First Men in the Moon' i 1901?|H. G. Wells
+Hvilken roman skrev H. G. Wells i 1904?|The Food of the Gods
+Hvad hedder H. G. Wellss roman fra 1905?|Kipps
+Hvilken roman af H. G. Wells udkom i 1909?|Tono-Bungay
+Hvilken roman skrev engelsk forfatter H. G. Wells i 1909?|Ann Veronica
+Hvad hedder romanen af H. G. Wells fra 1909?|The History of Mr Polly
+Hvilken engelsk forfatter skrev 'A Modern Utopia' i 1905?|H. G. Wells
+Hvilken polsk forfatter står bag 'Almayer's Folly' fra 1895?|Joseph Conrad
+Hvem skrev 'An Outcast of the Islands', udgivet i 1896?|Joseph Conrad
+Hvilken forfatter skrev 'The Nigger of the 'Narcissus'' i 1897?|Joseph Conrad
+Hvem er forfatteren til 'Heart of Darkness' fra 1899?|Joseph Conrad
+Hvad hedder Joseph Conrads roman fra 1900?|Lord Jim
+Hvilken roman af Joseph Conrad udkom i 1904?|Nostromo
+Hvilken roman skrev polsk forfatter Joseph Conrad i 1907?|The Secret Agent
+Hvad hedder romanen af Joseph Conrad fra 1911?|Under Western Eyes
+Hvilken polsk forfatter skrev 'Victory' i 1915?|Joseph Conrad
+Hvem er forfatteren til 'The Shadow Line' fra 1917?|Joseph Conrad
+Hvilken engelsk forfatter står bag 'Under the Greenwood Tree' fra 1872?|Thomas Hardy
+Hvem skrev 'Desperate Remedies', udgivet i 1871?|Thomas Hardy
+Hvilken forfatter skrev 'Far from the Madding Crowd' i 1874?|Thomas Hardy
+Hvilken roman skrev Thomas Hardy i 1878?|The Return of the Native
+Hvad hedder Thomas Hardys roman fra 1886?|The Mayor of Casterbridge
+Hvilken roman af Thomas Hardy udkom i 1887?|The Woodlanders
+Hvilken roman skrev engelsk forfatter Thomas Hardy i 1891?|Tess of the d'Urbervilles
+Hvad hedder romanen af Thomas Hardy fra 1895?|Jude the Obscure
+Hvilken engelsk forfatter skrev 'Two on an Island' i 1893?|Thomas Hardy
+Hvem er forfatteren til 'The Hand of Ethel Cardew' fra 1906?|Thomas Hardy
+Hvem skrev 'A Mummer's Tale', udgivet i 1886?|George Moore
+Hvilken forfatter skrev 'Esther Waters' i 1894?|George Moore
+Hvilken roman skrev George Moore i 1905?|The Lake
+Hvad hedder George Moores roman fra 1901?|An Englishman's Home
+Hvilken roman af George Moore udkom i 1911?|The Making of a Marchioness
+Hvilken roman skrev amerikansk forfatter Henry James i 1877?|The American
+Hvad hedder romanen af Henry James fra 1881?|The Portrait of a Lady
+Hvilken amerikansk forfatter skrev 'The Princess' i 1885?|Henry James
+Hvem er forfatteren til 'The Bostonians' fra 1886?|Henry James
+Hvem skrev 'Washington Square', udgivet i 1880?|Henry James
+Hvilken forfatter skrev 'Daisy Miller' i 1878?|Henry James
+Hvilken roman skrev Henry James i 1878?|The Europeans
+Hvem er forfatteren til 'The Turn of the Screw' fra 1898?|Henry James
+Hvilken roman af Henry James udkom i 1897?|What Maisie Knew
+Hvad hedder romanen af Henry James fra 1904?|The Golden Bowl
+Hvilken amerikansk forfatter skrev 'The Adventures of Tom Sawyer' i 1876?|Mark Twain
+Hvilken amerikansk forfatter står bag 'The Prince and the Pauper' fra 1881?|Mark Twain
+Hvem skrev 'Roughing It', udgivet i 1872?|Mark Twain
+Hvilken forfatter skrev 'Life on the Mississippi' i 1883?|Mark Twain
+Hvilken roman skrev Mark Twain i 1889?|A Connecticut Yankee in King Arthur's Court
+Hvad hedder Mark Twains roman fra 1894?|Pudd'nhead Wilson
+Hvem er forfatteren til 'The Innocents Abroad' fra 1869?|Mark Twain
+Hvem er forfatteren til 'Following the Equator' fra 1897?|Mark Twain
+Hvad hedder romanen af Herman Melville fra 1846?|Typee
+Hvilken amerikansk forfatter skrev 'Omoo' i 1847?|Herman Melville
+Hvem er forfatteren til 'Redburn' fra 1849?|Herman Melville
+Hvem skrev 'White-Jacket', udgivet i 1850?|Herman Melville
+Hvilken forfatter skrev 'Pierre' i 1852?|Herman Melville
+Hvilken roman skrev Herman Melville i 1849?|Mardi
+Hvad hedder Herman Melvilles roman fra 1857?|The Confidence-Man
+Hvem er forfatteren til 'Twice-Told Tales' fra 1837?|Nathaniel Hawthorne
+Hvilken roman skrev amerikansk forfatter Nathaniel Hawthorne i 1850?|The Scarlet Letter
+Hvad hedder romanen af Nathaniel Hawthorne fra 1851?|The House of the Seven Gables
+Hvilken amerikansk forfatter skrev 'The Blithedale Romance' i 1852?|Nathaniel Hawthorne
+Hvem er forfatteren til 'The Marble Faun' fra 1860?|Nathaniel Hawthorne
+Hvilken amerikansk forfatter står bag 'Mosses from an Old Manse' fra 1846?|Nathaniel Hawthorne
+Hvem skrev 'The House of Mirth', udgivet i 1905?|Edith Wharton
+Hvilken forfatter skrev 'Ethan Frome' i 1911?|Edith Wharton
+Hvilken roman skrev Edith Wharton i 1912?|The Reef
+Hvad hedder Edith Whartons roman fra 1913?|The Custom of the Country
+Hvilken roman af Edith Wharton udkom i 1902?|The Valley of Decision
+Hvilken roman skrev amerikansk forfatter Edith Wharton i 1917?|Summer
+Hvad hedder romanen af Edith Wharton fra 1920?|The Age of Innocence
+Hvilken amerikansk forfatter skrev 'The Glimpses of the Moon' i 1922?|Edith Wharton
+Hvem er forfatteren til 'The Mother's Recompense' fra 1925?|Edith Wharton
+Hvilken amerikansk forfatter står bag 'The Marrying Kind' fra 1911?|Edith Wharton
+Hvilken roman skrev Willa Cather i 1913?|O Pioneers!
+Hvad hedder Willa Cathers roman fra 1915?|The Song of the Lark
+Hvilken roman af Willa Cather udkom i 1918?|My Antonia
+Hvilken roman skrev amerikansk forfatter Willa Cather i 1922?|One of Ours
+Hvad hedder romanen af Willa Cather fra 1912?|Alexander's Bridge
+Hvilken amerikansk forfatter skrev 'Death Comes for the Archbishop' i 1927?|Willa Cather
+Hvem er forfatteren til 'Sapphira and the Slave Girl' fra 1940?|Willa Cather
+Hvilken amerikansk forfatter står bag 'Main Street' fra 1920?|Sinclair Lewis
+Hvem skrev 'Babbitt', udgivet i 1922?|Sinclair Lewis
+Hvilken forfatter skrev 'Arrowsmith' i 1925?|Sinclair Lewis
+Hvilken roman skrev Sinclair Lewis i 1927?|Elmer Gantry
+Hvad hedder Sinclair Lewiss roman fra 1929?|Dodsworth
+Hvilken roman af Sinclair Lewis udkom i 1935?|It Can't Happen Here
+Hvilken roman skrev amerikansk forfatter Sinclair Lewis i 1927?|The Man Who Knew Coolidge
+Hvem er forfatteren til 'In Our Time' fra 1925?|Ernest Hemingway
+Hvilken amerikansk forfatter skrev 'The Torrents of Spring' i 1926?|Ernest Hemingway
+Hvem er forfatteren til 'The Sun Also Rises' fra 1926?|Ernest Hemingway
+Hvilken amerikansk forfatter står bag 'Men Without Women' fra 1927?|Ernest Hemingway
+Hvem skrev 'A Farewell to Arms', udgivet i 1929?|Ernest Hemingway
+Hvilken forfatter skrev 'Green Hills of Africa' i 1935?|Ernest Hemingway
+Hvem er forfatteren til 'Death in the Afternoon' fra 1932?|Ernest Hemingway
+Hvad hedder Ernest Hemingways roman fra 1943?|For Whom the Bell Tolls
+Hvilken roman af Ernest Hemingway udkom i 1952?|The Old Man and the Sea
+Hvem er forfatteren til 'The Snows of Kilimanjaro' fra 1936?|Ernest Hemingway
+Hvem er forfatteren til 'A Moveable Feast' fra 1964?|Ernest Hemingway
+Hvilken amerikansk forfatter står bag 'This Side of Paradise' fra 1920?|F. Scott Fitzgerald
+Hvem skrev 'The Beautiful and Damned', udgivet i 1922?|F. Scott Fitzgerald
+Hvilken forfatter skrev 'The Great Gatsby' i 1925?|F. Scott Fitzgerald
+Hvilken roman skrev F. Scott Fitzgerald i 1934?|Tender Is the Night
+Hvad hedder F. Scott Fitzgeralds roman fra 1941?|The Last Tycoon
+Hvilken roman af William Faulkner udkom i 1929?|Sartoris
+Hvilken roman skrev amerikansk forfatter William Faulkner i 1929?|The Sound and the Fury
+Hvad hedder romanen af William Faulkner fra 1930?|As I Lay Dying
+Hvilken amerikansk forfatter skrev 'A Rose for Emily' i 1931?|William Faulkner
+Hvem er forfatteren til 'Light in August' fra 1932?|William Faulkner
+Hvilken amerikansk forfatter står bag 'Absalom, Absalom!' fra 1936?|William Faulkner
+Hvem skrev 'The Unvanquished', udgivet i 1938?|William Faulkner
+Hvilken forfatter skrev 'The Hamlet' i 1940?|William Faulkner
+Hvem er forfatteren til 'Go Down, Moses' fra 1942?|William Faulkner
+Hvem er forfatteren til 'The Bear' fra 1942?|William Faulkner
+Hvilken roman af William Faulkner udkom i 1948?|Intruder in the Dust
+Hvad hedder romanen af William Faulkner fra 1962?|The Reivers
+Hvilken amerikansk forfatter skrev 'The Red Pony' i 1933?|John Steinbeck
+Hvem er forfatteren til 'Tortilla Flat' fra 1935?|John Steinbeck
+Hvilken amerikansk forfatter står bag 'In Dubious Battle' fra 1936?|John Steinbeck
+Hvem skrev 'Of Mice and Men', udgivet i 1937?|John Steinbeck
+Hvilken forfatter skrev 'The Grapes of Wrath' i 1939?|John Steinbeck
+Hvilken roman skrev John Steinbeck i 1945?|Cannery Row
+Hvad hedder John Steinbecks roman fra 1947?|The Pearl
+Hvilken roman skrev amerikansk forfatter John Steinbeck i 1952?|East of Eden
+Hvad hedder romanen af John Steinbeck fra 1961?|The Winter of Our Discontent
+Hvem er forfatteren til 'The Mother' fra 1919?|Pearl Buck
+Hvilken amerikansk forfatter står bag 'The Good Earth' fra 1931?|Pearl Buck
+Hvem skrev 'The Son', udgivet i 1932?|Pearl Buck
+Hvilken forfatter skrev 'The Big House' i 1940?|Pearl Buck
+Hvilken roman skrev Pearl Buck i 1944?|Dragon Seed
+Hvad hedder Theodore Dreisers roman fra 1900?|Sister Carrie
+Hvilken roman af Theodore Dreiser udkom i 1911?|Jennie Gerhardt
+Hvilken roman skrev amerikansk forfatter Theodore Dreiser i 1912?|The Financier
+Hvad hedder romanen af Theodore Dreiser fra 1914?|The Titan
+Hvilken amerikansk forfatter skrev 'The Stoic' i 1911?|Theodore Dreiser
+Hvem er forfatteren til 'An American Tragedy' fra 1925?|Theodore Dreiser
+Hvem skrev 'Go Tell It on the Mountain', udgivet i 1953?|James Baldwin
+Hvilken forfatter skrev 'Giovanni's Room' i 1956?|James Baldwin
+Hvem er forfatteren til 'The Fire Next Time' fra 1963?|James Baldwin
+Hvad hedder James Baldwins skuespil fra 1954?|The Amen Corner
+Hvilken roman af James Baldwin udkom i 1974?|If Beale Street Could Talk
+Hvilken roman skrev amerikansk forfatter Toni Morrison i 1970?|The Bluest Eye
+Hvad hedder romanen af Toni Morrison fra 1973?|Sula
+Hvilken amerikansk forfatter skrev 'Song of Solomon' i 1977?|Toni Morrison
+Hvem er forfatteren til 'Beloved' fra 1987?|Toni Morrison
+Hvilken amerikansk forfatter står bag 'Jazz' fra 1992?|Toni Morrison
+Hvilken forfatter skrev 'Love' i 2003?|Toni Morrison
+Hvilken roman skrev Toni Morrison i 2012?|Home
+Hvad hedder Toni Morrisons roman fra 2008?|A Mercy
+Hvem er forfatteren til 'Playing in the Dark' fra 1992?|Toni Morrison
+Hvilken roman skrev amerikansk forfatter J.D. Salinger i 1951?|The Catcher in the Rye
+Hvem er forfatteren til 'Nine Stories' fra 1953?|J.D. Salinger
+Hvilken amerikansk forfatter skrev 'Franny and Zooey' i 1961?|J.D. Salinger
+Hvem er forfatteren til 'Raise High the Roof Beam, Carpenters' fra 1963?|J.D. Salinger
+Hvilken amerikansk forfatter står bag 'Seymour: An Introduction' fra 1965?|J.D. Salinger
+Hvilken forfatter skrev 'The Martian Chronicles' i 1950?|Ray Bradbury
+Hvad hedder Ray Bradburys roman fra 1957?|Dandelion Wine
+Hvilken roman af Ray Bradbury udkom i 1962?|Something Wicked This Way Comes
+Hvilken roman skrev amerikansk forfatter Ray Bradbury i 1976?|The Witch and the Giant
+Hvad hedder romanen af Ray Bradbury fra 1980?|Death Is a Lonely Business
+Hvilken amerikansk forfatter skrev 'I Sing the Body Electric' i 1969?|Ray Bradbury
+Hvem er forfatteren til 'The Foghorn' fra 1975?|Ray Bradbury
+Hvilken amerikansk forfatter står bag 'Zen and the Art of Writing' fra 1978?|Ray Bradbury
+Hvem skrev 'Green Shadows, White Whale', udgivet i 1968?|Ray Bradbury
+Hvilken forfatter skrev 'The Tootsie Pop Kid and Other Stories' i 1979?|Ray Bradbury
+Hvilken roman skrev Ray Bradbury i 1982?|The Man in the Maze
+Hvilken roman af Ray Bradbury udkom i 1972?|The Halloween Tree
+Hvem er forfatteren til 'The Day It Rained Perfectly' fra 1973?|Ray Bradbury
+Hvad hedder romanen af Ray Bradbury fra 1971?|The Long Rain
+Hvem er forfatteren til 'Gargantua' fra 1534?|François Rabelais
+Hvilken fransk forfatter står bag 'Pantagruel' fra 1532?|François Rabelais
+Hvem skrev 'Fables', udgivet i 1668?|Jean de La Fontaine
+Hvilken forfatter skrev 'Pensées' i 1670?|Blaise Pascal
+Hvilken roman skrev Madame de La Fayette i 1678?|La Princesse de Clèves
+Hvad hedder Marivauxs skuespil fra 1730?|Le Jeu de l'amour et du hasard
+Hvilket skuespil af Marivaux udkom i 1734?|L'Heure de la veuve
+Hvilken roman skrev fransk forfatter Marivaux i 1734?|Le Paysan parvenu
+Hvad hedder skuespillet af Marivaux fra 1737?|Les Fausses Confidences
+Hvilken fransk forfatter skrev 'La Dispute' i 1740?|Marivaux
+Hvem er forfatteren til 'La Double éducation' fra 1759?|Marivaux
+Hvilken fransk forfatter står bag 'Le Barbier de Séville' fra 1775?|Pierre Beaumarchais
+Hvem skrev 'Le Mariage de Figaro', udgivet i 1778?|Pierre Beaumarchais
+Hvilken forfatter skrev 'Les Liaisons dangereuses' i 1782?|Choderlos de Laclos
+Hvilken roman skrev Donatien Alphonse François de Sade i 1791?|Justine
+Hvem er forfatteren til 'Philosophie dans le boudoir' fra 1795?|Donatien Alphonse François de Sade
+Hvem er forfatteren til 'Correspondance' fra 1671?|Madame de Sévigné
+Hvilken roman skrev fransk forfatter Bernardin de Saint-Pierre i 1787?|Paul et Virginie
+Hvad hedder romanen af François-René de Chateaubriand fra 1801?|Atala
+Hvilken fransk forfatter skrev 'René' i 1802?|François-René de Chateaubriand
+Hvem er forfatteren til 'Le Génie du christianisme' fra 1802?|François-René de Chateaubriand
+Hvilken fransk forfatter står bag 'Les Martyrs' fra 1809?|François-René de Chateaubriand
+Hvem skrev 'Mémoires d'outre-tombe', udgivet i 1848?|François-René de Chateaubriand
+Hvilken forfatter skrev 'Le Rouge et le Noir' i 1830?|Stendhal
+Hvilken roman skrev Stendhal i 1839?|La Chartreuse de Parme
+Hvad hedder Stendhals roman fra 1855?|Lucien Leuwen
+Hvem er forfatteren til 'Vie de Henry Brulard' fra 1892?|Stendhal
+Hvilken roman skrev fransk forfatter Honoré de Balzac i 1829?|Les Chouans
+Hvad hedder romanen af Honoré de Balzac fra 1831?|La Peau de chagrin
+Hvem er forfatteren til 'Le Père Goriot' fra 1835?|Honoré de Balzac
+Hvilken fransk forfatter står bag 'Gobseck' fra 1835?|Honoré de Balzac
+Hvem skrev 'Le Lys dans la vallée', udgivet i 1835?|Honoré de Balzac
+Hvilken forfatter skrev 'César Birotteau' i 1837?|Honoré de Balzac
+Hvilken roman skrev Honoré de Balzac i 1837?|Illusions perdues
+Hvad hedder Honoré de Balzacs roman fra 1839?|Un événement dans la vie d'un provincial
+Hvilken roman af Honoré de Balzac udkom i 1846?|La Duchesse de Langeais
+Hvad hedder romanen af Honoré de Balzac fra 1846?|La Cousine Bette
+Hvilken fransk forfatter skrev 'Splendeurs et misères des courtisanes' i 1847?|Honoré de Balzac
+Hvem er forfatteren til 'Le Cousin Pons' fra 1847?|Honoré de Balzac
+Hvem skrev 'Histoire des Treize', udgivet i 1834?|Honoré de Balzac
+Hvilken roman skrev Victor Hugo i 1820?|Bug-Jargal
+Hvad hedder Victor Hugos roman fra 1819?|Han d'Islande
+Hvilken digtsamling af Victor Hugo udkom i 1826?|Odes et ballades
+Hvilken digtsamling skrev fransk forfatter Victor Hugo i 1829?|Les Orientales
+Hvad hedder skuespillet af Victor Hugo fra 1830?|Hernani
+Hvilken fransk forfatter skrev 'Notre-Dame de Paris' i 1831?|Victor Hugo
+Hvem er forfatteren til 'Claude Gueux' fra 1834?|Victor Hugo
+Hvilken fransk forfatter står bag 'Ruy Blas' fra 1838?|Victor Hugo
+Hvem skrev 'Les Contemplations', udgivet i 1856?|Victor Hugo
+Hvilken forfatter skrev 'Les Misérables' i 1862?|Victor Hugo
+Hvilken roman skrev Victor Hugo i 1862?|Les Travailleurs de la mer
+Hvad hedder Victor Hugos roman fra 1869?|L'Homme qui rit
+Hvilken roman af Victor Hugo udkom i 1874?|Quatrevingt-treize
+Hvilket skuespil skrev fransk forfatter Victor Hugo i 1832?|Le Roi s'amuse
+Hvilken fransk forfatter skrev 'Salammbô' i 1862?|Gustave Flaubert
+Hvem er forfatteren til 'L'Éducation sentimentale' fra 1869?|Gustave Flaubert
+Hvilken fransk forfatter står bag 'Trois Contes' fra 1877?|Gustave Flaubert
+Hvem skrev 'Bouvard et Pécuchet', udgivet i 1881?|Gustave Flaubert
+Hvilken forfatter skrev 'La Fortune des Rougon' i 1871?|Émile Zola
+Hvilken roman skrev Émile Zola i 1872?|La Curée
+Hvad hedder Émile Zolas roman fra 1873?|Le Ventre de Paris
+Hvilken roman af Émile Zola udkom i 1874?|La Conquête de Plassans
+Hvilken roman skrev fransk forfatter Émile Zola i 1877?|L'Assommoir
+Hvad hedder romanen af Émile Zola fra 1880?|Nana
+Hvilken fransk forfatter skrev 'Au Bonheur des Dames' i 1883?|Émile Zola
+Hvem er forfatteren til 'Une Page d'amour' fra 1878?|Émile Zola
+Hvilken fransk forfatter står bag 'Son Excellence Eugène Rougon' fra 1876?|Émile Zola
+Hvem skrev 'L'Œuvre', udgivet i 1886?|Émile Zola
+Hvilken roman skrev Émile Zola i 1887?|La Terre
+Hvad hedder Émile Zolas roman fra 1888?|Le Rêve
+Hvilken roman af Émile Zola udkom i 1890?|La Bête humaine
+Hvad hedder romanen af Émile Zola fra 1892?|La Débâcle
+Hvilken fransk forfatter skrev 'Le Docteur Pascal' i 1893?|Émile Zola
+Hvem er forfatteren til 'Lourdes' fra 1894?|Émile Zola
+Hvem skrev 'Les Bas-fonds', udgivet i 1894?|Émile Zola
+Hvilken forfatter skrev 'Boule de suif' i 1880?|Guy de Maupassant
+Hvem er forfatteren til 'La Maison Tellier' fra 1881?|Guy de Maupassant
+Hvad hedder Guy de Maupassants roman fra 1883?|Une vie
+Hvilken roman af Guy de Maupassant udkom i 1885?|Bel-Ami
+Hvilken roman skrev fransk forfatter Guy de Maupassant i 1887?|Pierre et Jean
+Hvem er forfatteren til 'Le Horla' fra 1887?|Guy de Maupassant
+Hvilken fransk forfatter skrev 'Notre cœur' i 1893?|Guy de Maupassant
+Hvem er forfatteren til 'Yvette' fra 1886?|Guy de Maupassant
+Hvilken fransk forfatter står bag 'La Vie errante' fra 1896?|Guy de Maupassant
+Hvem skrev 'Fort comme la mort', udgivet i 1890?|Guy de Maupassant
+Hvilken forfatter skrev 'La Jeune Parque' i 1911?|Paul Valéry
+Hvilken digtsamling udgav Paul Valéry i 1922?|Charmes
+Hvad hedder Paul Valérys digtsamling fra 1920?|Le Cimetière marin
+Hvilken digtsamling af Paul Valéry udkom i 1945?|Cantique des pierres
+Hvilken digtsamling skrev fransk forfatter Paul Valéry i 1931?|Album de vers et de proses
+Hvad hedder digtsamlingen af Guillaume Apollinaire fra 1913?|Alcools
+Hvilken fransk forfatter skrev 'Calligrammes' i 1918?|Guillaume Apollinaire
+Hvem er forfatteren til 'Le Guet' fra 1912?|Guillaume Apollinaire
+Hvilken fransk forfatter står bag 'La Femme assise' fra 1914?|Guillaume Apollinaire
+Hvem skrev 'Le Potomak', udgivet i 1919?|Jean Cocteau
+Hvilken forfatter skrev 'Le Sang d'un poète' i 1930?|Jean Cocteau
+Hvilket skuespil skrev Jean Cocteau i 1923?|Le Bel indifférent
+Hvad hedder Jean Cocteaus skuespil fra 1930?|La Voix humaine
+Hvilken roman af Jean Cocteau udkom i 1927?|Les Enfants terribles
+Hvilket skuespil skrev fransk forfatter Jean Cocteau i 1926?|Orphée
+Hvad hedder skuespillet af Jean Cocteau fra 1960?|Le Testament d'Orphée
+Hvilken fransk forfatter skrev 'Les Parents terribles' i 1938?|Jean Cocteau
+Hvem er forfatteren til 'Le Livre blanc' fra 1926?|Jean Cocteau
+Hvilken fransk forfatter står bag 'La Séquestrée de l'Amiraute' fra 1895?|André Gide
+Hvem skrev 'Les Nourritures terrestres', udgivet i 1897?|André Gide
+Hvilken forfatter skrev 'Les Paludes' i 1895?|André Gide
+Hvilken roman skrev André Gide i 1909?|La Porte étroite
+Hvad hedder André Gides roman fra 1911?|Les Incertains
+Hvilken roman af André Gide udkom i 1914?|La Tentative de Juliette
+Hvilken roman skrev fransk forfatter André Gide i 1914?|Les Caves du Vatican
+Hvad hedder romanen af André Gide fra 1919?|La Symphonie pastorale
+Hvem er forfatteren til 'Si le grain ne meurt' fra 1924?|André Gide
+Hvilken fransk forfatter står bag 'Du côté de chez Swann' fra 1913?|Marcel Proust
+Hvem skrev 'À l'ombre des jeunes filles en fleurs', udgivet i 1918?|Marcel Proust
+Hvilken forfatter skrev 'Le Côté de Guermantes' i 1920?|Marcel Proust
+Hvilken roman skrev Marcel Proust i 1921?|Sodome et Gomorrhe
+Hvad hedder Marcel Prousts roman fra 1923?|La Prisonnière
+Hvilken roman af Marcel Proust udkom i 1925?|Albertine disparue
+Hvilken roman skrev fransk forfatter Marcel Proust i 1927?|Le Temps retrouvé
+Hvad hedder romanen af Colette fra 1900?|Claudine à l'école
+Hvem er forfatteren til 'Claudine en ménage' fra 1902?|Colette
+Hvilken fransk forfatter står bag 'Le Joli sport' fra 1908?|Colette
+Hvem skrev 'La Fille de la côte', udgivet i 1907?|Colette
+Hvilken forfatter skrev 'La Vagabonde' i 1914?|Colette
+Hvilken roman skrev Colette i 1920?|Chéri
+Hvad hedder Colettes roman fra 1922?|L'Enfant terrible
+Hvilken roman af Colette udkom i 1923?|Minuit
+Hvilken roman skrev fransk forfatter Colette i 1923?|Le Blé en herbe
+Hvem er forfatteren til 'Sido' fra 1928?|Colette
+Hvem er forfatteren til 'Jean-Christophe' fra 1904?|Romain Rolland
+Hvilken fransk forfatter står bag 'Colombe' fra 1908?|Romain Rolland
+Hvem skrev 'Diderot', udgivet i 1906?|Romain Rolland
+Hvilken forfatter skrev 'Les Deux Magots' i 1925?|Romain Rolland
+Hvilket skuespil skrev Romain Rolland i 1925?|Christophe Colomb
+Hvad hedder Romain Rollands roman fra 1931?|Le Voyage de Pierre
+Hvilket skuespil af Paul Claudel udkom i 1911?|L'Annonce faite à Marie
+Hvilket skuespil skrev fransk forfatter Paul Claudel i 1912?|Le Partage de midi
+Hvad hedder skuespillet af Paul Claudel fra 1913?|L'Échange
+Hvilken fransk forfatter skrev 'L'Otage' i 1914?|Paul Claudel
+Hvem er forfatteren til 'Tête d'or' fra 1918?|Paul Claudel
+Hvilken fransk forfatter står bag 'Le Soulier de satin' fra 1929?|Paul Claudel
+Hvem skrev 'Electre', udgivet i 1937?|Jean Giraudoux
+Hvilken forfatter skrev 'Intermezzo' i 1933?|Jean Giraudoux
+Hvilket skuespil skrev Jean Giraudoux i 1930?|Amphitryon 38
+Hvad hedder Jean Giraudouxs skuespil fra 1935?|La Guerre de Troie n'aura pas lieu
+Hvilket skuespil af Jean Giraudoux udkom i 1939?|Ondine
+Hvilket skuespil skrev fransk forfatter Jean Giraudoux i 1945?|La Folle de Chaillot
+Hvad hedder romanen af Jean-Paul Sartre fra 1938?|La Nausée
+Hvilken fransk forfatter skrev 'Les Mouches' i 1943?|Jean-Paul Sartre
+Hvem er forfatteren til 'Huis clos' fra 1944?|Jean-Paul Sartre
+Hvilken fransk forfatter står bag 'L'Âge de raison' fra 1945?|Jean-Paul Sartre
+Hvem skrev 'La Mort dans l'âme', udgivet i 1948?|Jean-Paul Sartre
+Hvilket skuespil skrev Jean-Paul Sartre i 1959?|Le Diable et le Bon Dieu
+Hvad hedder Jean-Paul Sartres roman fra 1945?|Les Chemins de la liberté
+Hvem er forfatteren til 'Critique de la raison dialectique' fra 1960?|Jean-Paul Sartre
+Hvem er forfatteren til 'L'Existentialisme est un humanisme' fra 1946?|Jean-Paul Sartre
+Hvad hedder skuespillet af Jean-Paul Sartre fra 1946?|Kean
+Hvem er forfatteren til 'L'Étranger' fra 1942?|Albert Camus
+Hvilken fransk forfatter står bag 'Le Mythe de Sisyphe' fra 1942?|Albert Camus
+Hvem skrev 'Caligula', udgivet i 1945?|Albert Camus
+Hvilken forfatter skrev 'Le Malentendu' i 1944?|Albert Camus
+Hvilken roman skrev Albert Camus i 1947?|La Peste
+Hvem er forfatteren til 'L'Homme révolté' fra 1951?|Albert Camus
+Hvilket skuespil af Albert Camus udkom i 1950?|Les Justes
+Hvilken roman skrev fransk forfatter Albert Camus i 1955?|Le Premier Homme
+Hvad hedder romanen af Louis-Ferdinand Céline fra 1932?|Voyage au bout de la nuit
+Hvilken fransk forfatter skrev 'Mort à crédit' i 1936?|Louis-Ferdinand Céline
+Hvem er forfatteren til 'Nord' fra 1941?|Louis-Ferdinand Céline
+Hvilken fransk forfatter står bag 'Guignol' fra 1944?|Louis-Ferdinand Céline
+Hvem skrev 'L'Église', udgivet i 1949?|Louis-Ferdinand Céline
+Hvilken roman skrev André Breton i 1924?|Poisson soluble
+Hvad hedder André Bretons digtsamling fra 1926?|Les Champs magnétiques
+Hvilken roman af André Breton udkom i 1928?|Nadja
+Hvilken digtsamling skrev fransk forfatter André Breton i 1924?|Prime-Saut
+Hvad hedder romanen af André Malraux fra 1925?|Les Conquérants
+Hvilken fransk forfatter skrev 'La Voie royale' i 1934?|André Malraux
+Hvem er forfatteren til 'La Condition humaine' fra 1933?|André Malraux
+Hvilken fransk forfatter står bag 'L'Espoir' fra 1936?|André Malraux
+Hvem skrev 'Le Temps du mépris', udgivet i 1935?|André Malraux
+Hvilken forfatter skrev 'Les Noyers de l'Altenburg' i 1938?|André Malraux
+Hvem er forfatteren til 'Les Voix du silence' fra 1951?|André Malraux
+Hvem er forfatteren til 'L'Anti-Mémoires' fra 1967?|André Malraux
+Hvilken digtsamling af Louis Aragon udkom i 1927?|Le Fou
+Hvilken digtsamling skrev fransk forfatter Louis Aragon i 1926?|Les Larmes d'Éros
+Hvad hedder romanen af Louis Aragon fra 1926?|Le Paquebot Tenace
+Hvilken fransk forfatter skrev 'Les Beaux Suicides' i 1928?|Louis Aragon
+Hvem er forfatteren til 'Aurélien' fra 1944?|Louis Aragon
+Hvilken fransk forfatter står bag 'Antigone' fra 1942?|Jean Anouilh
+Hvem skrev 'Le Bal des voleurs', udgivet i 1943?|Jean Anouilh
+Hvilken forfatter skrev 'Le Voyageur de la mer' i 1946?|Jean Anouilh
+Hvilket skuespil skrev Jean Anouilh i 1946?|La Répétition
+Hvad hedder Jean Anouilhs skuespil fra 1957?|Colombe
+Hvilken roman skrev fransk forfatter François Mauriac i 1923?|Genitrix
+Hvad hedder romanen af François Mauriac fra 1927?|Thérèse Desqueyroux
+Hvilken fransk forfatter skrev 'La Vie de Jésus' i 1931?|François Mauriac
+Hvem er forfatteren til 'Le Nœud de vipères' fra 1932?|François Mauriac
+Hvilken fransk forfatter står bag 'Le Désert de l'amour' fra 1930?|François Mauriac
+Hvem skrev 'Le Sang', udgivet i 1947?|François Mauriac
+Hvilken forfatter skrev 'Le Mal' i 1956?|François Mauriac
+Hvilket skuespil skrev Voltaire i 1718?|Œdipe
+Hvad hedder Voltaires digtsamling fra 1728?|La Henriade
+Hvilken roman af Voltaire udkom i 1747?|Zadig
+Hvem er forfatteren til 'Micromégas' fra 1752?|Voltaire
+Hvilken fransk forfatter skrev 'L'Ingénu' i 1770?|Voltaire
+Hvem er forfatteren til 'Julie' fra 1761?|Jean-Jacques Rousseau
+Hvilken fransk forfatter står bag 'Émile' fra 1762?|Jean-Jacques Rousseau
+Hvem skrev 'Les Confessions', udgivet i 1782?|Jean-Jacques Rousseau
+Hvem er forfatteren til 'Discours sur l'origine et les fondements de l'inégalité parmi les hommes' fra 1755?|Jean-Jacques Rousseau
+Hvad hedder Denis Diderots roman fra 1796?|Jacques le Fataliste
+Hvem er forfatteren til 'Le Neveu de Rameau' fra 1762?|Denis Diderot
+Hvilken roman skrev fransk forfatter Denis Diderot i 1748?|Les Bijoux indiscrets
+Hvem er forfatteren til 'La Promenade de l'infini' fra 1778?|Denis Diderot
+Hvilken fransk forfatter skrev 'La Religieuse' i 1799?|Denis Diderot
+Hvem er forfatteren til 'Lettres persanes' fra 1721?|Montesquieu
+Hvilken fransk forfatter står bag 'De l'esprit des lois' fra 1748?|Montesquieu
+Hvem skrev 'Considérations sur la grandeur et la décadence des Romains', udgivet i 1734?|Montesquieu
+Hvilken forfatter skrev 'Ruslan and Lyudmila' i 1820?|Alexander Pushkin
+Hvilket skuespil skrev Alexander Pushkin i 1825?|Boris Godunov
+Hvad hedder Alexander Pushkins digtsamling fra 1833?|Eugene Onegin
+Hvilken digtsamling af Alexander Pushkin udkom i 1834?|The Bronze Horseman
+Hvilken roman skrev russisk forfatter Alexander Pushkin i 1836?|The Captain's Daughter
+Hvem er forfatteren til 'The Queen of Spades' fra 1834?|Alexander Pushkin
+Hvem er forfatteren til 'Dead Souls' fra 1842?|Nikolai Gogol
+Hvilken russisk forfatter står bag 'Taras Bulba' fra 1835?|Nikolai Gogol
+Hvem skrev 'The Government Inspector', udgivet i 1836?|Nikolai Gogol
+Hvem er forfatteren til 'Nevsky Prospect' fra 1835?|Nikolai Gogol
+Hvem er forfatteren til 'A Sportsman's Sketches' fra 1852?|Ivan Turgenev
+Hvilken roman af Ivan Turgenev udkom i 1856?|Rudin
+Hvilken roman skrev russisk forfatter Ivan Turgenev i 1859?|The Nest of the Gentlefolk
+Hvem er forfatteren til 'First Love' fra 1860?|Ivan Turgenev
+Hvilken russisk forfatter skrev 'On the Eve' i 1860?|Ivan Turgenev
+Hvem er forfatteren til 'Fathers and Sons' fra 1862?|Ivan Turgenev
+Hvilken russisk forfatter står bag 'Smoke' fra 1867?|Ivan Turgenev
+Hvem skrev 'Virgin Soil', udgivet i 1874?|Ivan Turgenev
+Hvilken forfatter skrev 'Asya' i 1857?|Ivan Turgenev
+Hvem er forfatteren til 'Poor Folk' fra 1846?|Fyodor Dostoevsky
+Hvad hedder Fyodor Dostoevskys roman fra 1862?|The House of the Dead
+Hvilken roman af Fyodor Dostoevsky udkom i 1864?|Notes from Underground
+Hvilken roman skrev russisk forfatter Fyodor Dostoevsky i 1866?|The Gambler
+Hvad hedder romanen af Fyodor Dostoevsky fra 1866?|Crime and Punishment
+Hvilken russisk forfatter skrev 'The Double' i 1866?|Fyodor Dostoevsky
+Hvem er forfatteren til 'The Idiot' fra 1869?|Fyodor Dostoevsky
+Hvilken russisk forfatter står bag 'Demons' fra 1872?|Fyodor Dostoevsky
+Hvem skrev 'The Brothers Karamazov', udgivet i 1880?|Fyodor Dostoevsky
+Hvilken forfatter skrev 'Childhood' i 1852?|Leo Tolstoy
+Hvilken roman skrev Leo Tolstoy i 1854?|Boyhood
+Hvad hedder Leo Tolstoys roman fra 1857?|Youth
+Hvilken roman af Leo Tolstoy udkom i 1863?|The Cossacks
+Hvilken roman skrev russisk forfatter Leo Tolstoy i 1869?|War and Peace
+Hvad hedder romanen af Leo Tolstoy fra 1878?|Anna Karenina
+Hvilken russisk forfatter skrev 'The Death of Ivan Ilyich' i 1886?|Leo Tolstoy
+Hvem er forfatteren til 'The Kreutzer Sonata' fra 1889?|Leo Tolstoy
+Hvilken russisk forfatter står bag 'Resurrection' fra 1899?|Leo Tolstoy
+Hvem skrev 'Hadji Murad', udgivet i 1912?|Leo Tolstoy
+Hvilken forfatter skrev 'A Confession' i 1882?|Leo Tolstoy
+Hvem er forfatteren til 'What Is Art?' fra 1897?|Leo Tolstoy
+Hvad hedder Anton Chekhovs skuespil fra 1887?|Ivanov
+Hvilket skuespil af Anton Chekhov udkom i 1888?|The Proposal
+Hvilket skuespil skrev russisk forfatter Anton Chekhov i 1888?|The Bear
+Hvad hedder skuespillet af Anton Chekhov fra 1896?|The Seagull
+Hvilken russisk forfatter skrev 'Uncle Vanya' i 1896?|Anton Chekhov
+Hvem er forfatteren til 'Three Sisters' fra 1901?|Anton Chekhov
+Hvilken russisk forfatter står bag 'The Cherry Orchard' fra 1904?|Anton Chekhov
+Hvem skrev 'Ward No. 6', udgivet i 1894?|Anton Chekhov
+Hvilken forfatter skrev 'The Lady with the Dog' i 1897?|Anton Chekhov
+Hvem er forfatteren til 'The Kiss' fra 1887?|Anton Chekhov
+Hvem er forfatteren til 'A Boring Story' fra 1892?|Anton Chekhov
+Hvem er forfatteren til 'The Black Monk' fra 1894?|Anton Chekhov
+Hvem er forfatteren til 'The Lower Depths' fra 1902?|Maxim Gorky
+Hvilken russisk forfatter står bag 'The Last Straw' fra 1904?|Maxim Gorky
+Hvem skrev 'The Bet', udgivet i 1899?|Maxim Gorky
+Hvilken forfatter skrev 'Mother' i 1906?|Maxim Gorky
+Hvilken roman skrev Maxim Gorky i 1908?|Summer People
+Hvad hedder Maxim Gorkys roman fra 1913?|Foma Gordyeff
+Hvilken roman af Maxim Gorky udkom i 1923?|The Artamonov Business
+Hvilken roman skrev russisk forfatter Maxim Gorky i 1925?|Twenty-Six Men and a Girl
+Hvem er forfatteren til 'The Gentleman from San Francisco' fra 1910?|Ivan Bunin
+Hvem er forfatteren til 'Dark Alleys' fra 1914?|Ivan Bunin
+Hvilken russisk forfatter står bag 'Michail' fra 1923?|Ivan Bunin
+Hvem skrev 'The Life of My Grandmother', udgivet i 1919?|Ivan Bunin
+Hvilken forfatter skrev 'Doctor Zhivago' i 1957?|Boris Pasternak
+Hvilken digtsamling udgav Boris Pasternak i 1953?|My Sister – Life
+Hvad hedder Boris Pasternaks digtsamling fra 1976?|Theme and Variations
+Hvilken roman af Alexander Solzhenitsyn udkom i 1962?|One Day in the Life of Ivan Denisovich
+Hvilken roman skrev russisk forfatter Alexander Solzhenitsyn i 1968?|The First Circle
+Hvad hedder romanen af Alexander Solzhenitsyn fra 1968?|Cancer Ward
+Hvilken russisk forfatter skrev 'August 1914' i 1971?|Alexander Solzhenitsyn
+Hvem er forfatteren til 'The Gulag Archipelago' fra 1973?|Alexander Solzhenitsyn
+Hvilken russisk forfatter står bag 'The Luzhin Defence' fra 1929?|Vladimir Nabokov
+Hvem skrev 'Camouflage', udgivet i 1930?|Vladimir Nabokov
+Hvilken forfatter skrev 'The Defense' i 1930?|Vladimir Nabokov
+Hvilken roman skrev Vladimir Nabokov i 1938?|The Gift
+Hvad hedder Vladimir Nabokovs roman fra 1937?|Despair
+Hvilken roman af Vladimir Nabokov udkom i 1938?|Invitation to a Beheading
+Hvilken roman skrev russisk forfatter Vladimir Nabokov i 1936?|The Real Life of Sebastian Knight
+Hvilken russisk forfatter skrev 'King, Queen, Knave' i 1949?|Vladimir Nabokov
+Hvem er forfatteren til 'Bend Sinister' fra 1947?|Vladimir Nabokov
+Hvilken forfatter skrev 'Transparent Things' i 1972?|Vladimir Nabokov
+Hvem er forfatteren til 'Speak, Memory' fra 1951?|Vladimir Nabokov
+Hvem er forfatteren til 'Laughable Love' fra 1956?|Vladimir Nabokov
+Hvem er forfatteren til 'Glory' fra 1958?|Vladimir Nabokov
+Hvem er forfatteren til 'The Dandelion Clock' fra 1933?|Vladimir Nabokov
+Hvem er forfatteren til 'Heart of a Dog' fra 1925?|Mikhail Bulgakov
+Hvem skrev 'A Country Doctor's Notes', udgivet i 1925?|Mikhail Bulgakov
+Hvilken roman skrev Mikhail Bulgakov i 1926?|Morphine
+Hvad hedder Andrei Platonovs roman fra 1927?|Chevengur
+Hvilken roman af Andrei Platonov udkom i 1929?|The Foundation Pit
+Hvilken roman skrev russisk forfatter Andrei Platonov i 1932?|Happy Moscow
+Hvad hedder romanen af Miguel de Cervantes fra 1605?|Don Quixote
+Hvilken spansk forfatter skrev 'Novelas Ejemplares' i 1613?|Miguel de Cervantes
+Hvem er forfatteren til 'Persiles' fra 1617?|Miguel de Cervantes
+Hvilken spansk forfatter står bag 'La vida es sueño' fra 1635?|Pedro Calderón de la Barca
+Hvem skrev 'El médico de su honra', udgivet i 1635?|Pedro Calderón de la Barca
+Hvilken forfatter skrev 'Fuente Ovejuna' i 1614?|Lope de Vega
+Hvilken digtsamling udgav Francisco de Quevedo i 1631?|Sueño
+Hvem er forfatteren til 'Historia universal de la infamia' fra 1935?|Jorge Luis Borges
+Hvem er forfatteren til 'Ficciones' fra 1944?|Jorge Luis Borges
+Hvem er forfatteren til 'El Aleph' fra 1949?|Jorge Luis Borges
+Hvem er forfatteren til 'El jardín de senderos que se bifurcan' fra 1941?|Jorge Luis Borges
+Hvem er forfatteren til 'Otras inquisiciones' fra 1952?|Jorge Luis Borges
+Hvilken argentinsk forfatter står bag 'El informe de Brodie' fra 1970?|Jorge Luis Borges
+Hvem skrev 'El libro de arena', udgivet i 1975?|Jorge Luis Borges
+Hvilken forfatter skrev 'Final de juego' i 1956?|Julio Cortázar
+Hvem er forfatteren til 'Bestiario' fra 1956?|Julio Cortázar
+Hvad hedder Julio Cortázars roman fra 1962?|Los premios
+Hvem er forfatteren til 'Último round' fra 1962?|Julio Cortázar
+Hvad hedder romanen af Adolfo Bioy Casares fra 1940?|La invención de Morel
+Hvilken argentinsk forfatter skrev 'El sueño de los héroes' i 1954?|Adolfo Bioy Casares
+Hvem er forfatteren til 'La trama celeste' fra 1948?|Adolfo Bioy Casares
+Hvilken argentinsk forfatter står bag 'Memoria de un elefante' fra 1963?|Adolfo Bioy Casares
+Hvem skrev 'El túnel', udgivet i 1948?|Ernesto Sábato
+Hvilken forfatter skrev 'Sobre héroes y tumbas' i 1961?|Ernesto Sábato
+Hvem er forfatteren til 'El escritor y sus fantasmas' fra 1975?|Ernesto Sábato
+Hvem er forfatteren til 'El laberinto de la soledad' fra 1950?|Octavio Paz
+Hvilken digtsamling af Octavio Paz udkom i 1957?|Piedra de sol
+Hvilken digtsamling skrev mexikansk forfatter Octavio Paz i 1960?|Libertad bajo palabra
+Hvilken peruansk forfatter skrev 'La ciudad y los perros' i 1963?|Mario Vargas Llosa
+Hvem er forfatteren til 'La casa verde' fra 1965?|Mario Vargas Llosa
+Hvilken peruansk forfatter står bag 'Conversación en La Catedral' fra 1969?|Mario Vargas Llosa
+Hvem skrev 'Pantaleón y las visitadoras', udgivet i 1973?|Mario Vargas Llosa
+Hvilken forfatter skrev 'La tía Julia y el escribidor' i 1977?|Mario Vargas Llosa
+Hvilken roman skrev Mario Vargas Llosa i 1981?|La guerra del fin del mundo
+Hvad hedder Mario Vargas Llosas roman fra 1984?|El hablador
+Hvilken roman af Mario Vargas Llosa udkom i 2010?|El sueño del Celta
+Hvem er forfatteren til 'El pez en el agua' fra 1997?|Mario Vargas Llosa
+Hvad hedder romanen af Mario Vargas Llosa fra 2006?|Travesuras de la niña mala
+Hvem er forfatteren til 'El coronel no tiene quien le escriba' fra 1961?|Gabriel García Márquez
+Hvilken colombiansk forfatter står bag 'Los funerales de la Mamá Grande' fra 1962?|Gabriel García Márquez
+Hvem skrev 'La mala hora', udgivet i 1966?|Gabriel García Márquez
+Hvilken forfatter skrev 'El otoño del patriarca' i 1975?|Gabriel García Márquez
+Hvilken roman skrev Gabriel García Márquez i 1981?|Crónica de una muerte anunciada
+Hvad hedder Gabriel García Márquezs roman fra 1985?|El amor en los tiempos del cólera
+Hvilken roman af Gabriel García Márquez udkom i 1989?|El general en su laberinto
+Hvem er forfatteren til 'Doce cuentos peregrinos' fra 1992?|Gabriel García Márquez
+Hvem er forfatteren til 'Vivir para contarla' fra 2002?|Gabriel García Márquez
+Hvilken colombiansk forfatter skrev 'Memória de mis putas tristes' i 2004?|Gabriel García Márquez
+Hvem er forfatteren til 'La Divina Commedia' fra 1321?|Dante Alighieri
+Hvilken italiensk forfatter står bag 'De vulgari eloquentia' fra 1303?|Dante Alighieri
+Hvem skrev 'Convivio', udgivet i 1331?|Dante Alighieri
+Hvilken forfatter skrev 'Canzoniere' i 1374?|Francesco Petrarca
+Hvilken digtsamling udgav Francesco Petrarca i 1340?|Trionfi
+Hvad hedder Francesco Petrarcas digtsamling fra 1374?|Rime
+Hvilken digtsamling skrev italiensk forfatter Giovanni Boccaccio i 1374?|Teseida
+Hvad hedder digtsamlingen af Torquato Tasso fra 1575?|Gerusalemme liberata
+Hvilken italiensk forfatter skrev 'Orlando furioso' i 1516?|Ludovico Ariosto
+Hvem er forfatteren til 'La locanda' fra 1751?|Carlo Goldoni
+Hvilken italiensk forfatter står bag 'La bottega del caffè' fra 1750?|Carlo Goldoni
+Hvem skrev 'Il teatro alla moda', udgivet i 1750?|Carlo Goldoni
+Hvilken forfatter skrev 'Tramelini' i 1753?|Carlo Goldoni
+Hvilket skuespil skrev Pietro Metastasio i 1734?|La clemenza di Tito
+Hvad hedder Alessandro Manzonis roman fra 1827?|I promessi sposi
+Hvilken digtsamling af Giacomo Leopardi udkom i 1824?|Canti
+Hvilken digtsamling skrev italiensk forfatter Giacomo Leopardi i 1812?|Idilli
+Hvem er forfatteren til 'Operette morali' fra 1826?|Giacomo Leopardi
+Hvilken italiensk forfatter skrev 'Il giorno' i 1763?|Giuseppe Parini
+Hvem er forfatteren til 'Saul' fra 1775?|Vittorio Alfieri
+Hvilken italiensk forfatter står bag 'Virginia' fra 1776?|Vittorio Alfieri
+Hvem skrev 'Mirra', udgivet i 1777?|Vittorio Alfieri
+Hvilket skuespil skrev Vittorio Alfieri i 1781?|Orazio consolato
+Hvad hedder Vittorio Alfieris skuespil fra 1782?|Merope
+Hvilket skuespil af Vittorio Alfieri udkom i 1783?|Filippo II
+Hvilket skuespil skrev italiensk forfatter Vittorio Alfieri i 1783?|Agide
+Hvad hedder skuespillet af Vittorio Alfieri fra 1784?|Antigone
+Hvilken italiensk forfatter skrev 'Dido' i 1784?|Vittorio Alfieri
+Hvilken forfatter skrev 'Timoleone' i 1787?|Vittorio Alfieri
+Hvilket skuespil skrev Vittorio Alfieri i 1788?|Jefte
+Hvad hedder Vittorio Alfieris skuespil fra 1790?|Dionea
+Hvilket skuespil af Vittorio Alfieri udkom i 1792?|Clytemnestra
+Hvem er forfatteren til 'Vita' fra 1802?|Vittorio Alfieri
+Hvem er forfatteren til 'Della magnificenza' fra 1788?|Vittorio Alfieri
+Hvem er forfatteren til 'I Malavoglia' fra 1881?|Giovanni Verga
+Hvilken italiensk forfatter står bag 'Storia di una capinera' fra 1870?|Giovanni Verga
+Hvem skrev 'Novelle', udgivet i 1888?|Giovanni Verga
+Hvilken forfatter skrev 'Mastro-don Gesualdo' i 1898?|Giovanni Verga
+Hvilken roman skrev Giovanni Verga i 1889?|L'EVA
+Hvad hedder Giovanni Vergas roman fra 1904?|La roba
+Hvilken roman af Luigi Pirandello udkom i 1922?|Uno, nessuno e centomila
+Hvilket skuespil skrev italiensk forfatter Luigi Pirandello i 1921?|Sei personaggi in cerca d'autore
+Hvad hedder romanen af Luigi Pirandello fra 1904?|Il fu Mattia Pascal
+Hvem er forfatteren til 'Questa sera si recita a soggetto' fra 1932?|Luigi Pirandello
+Hvilken italiensk forfatter står bag 'L'ombrello' fra 1916?|Luigi Pirandello
+Hvem skrev 'La coscienza di Zeno', udgivet i 1923?|Italo Svevo
+Hvilken forfatter skrev 'Una vita' i 1892?|Italo Svevo
+Hvilken roman skrev Italo Svevo i 1898?|Senilità
+Hvad hedder Gabriele D'Annunzios roman fra 1889?|Il piacere
+Hvilken roman af Gabriele D'Annunzio udkom i 1892?|L'Innocente
+Hvilken roman skrev italiensk forfatter Gabriele D'Annunzio i 1894?|Il trionfo della morte
+Hvad hedder skuespillet af Gabriele D'Annunzio fra 1904?|La figlia di Iorio
+Hvilken italiensk forfatter skrev 'Frustati' i 1895?|Gabriele D'Annunzio
+Hvem er forfatteren til 'Il fuoco' fra 1900?|Gabriele D'Annunzio
+Hvilken italiensk forfatter står bag 'Il Gattopardo' fra 1958?|Giuseppe Tomasi di Lampedusa
+Hvem skrev 'Lettere', udgivet i 1959?|Giuseppe Tomasi di Lampedusa
+Hvilken forfatter skrev 'Il barone rampante' i 1957?|Italo Calvino
+Hvilken roman skrev Italo Calvino i 1947?|Il sentiero dei nidi di ragno
+Hvad hedder Italo Calvinos roman fra 1960?|I nostri antenati
+Hvem er forfatteren til 'Le Cosmicomiche' fra 1965?|Italo Calvino
+Hvem er forfatteren til 'Marcovaldo' fra 1963?|Italo Calvino
+Hvad hedder romanen af Italo Calvino fra 1979?|Se una notte un viaggiatore
+Hvilken italiensk forfatter skrev 'Mr. Palomar' i 1983?|Italo Calvino
+Hvem er forfatteren til 'Le città invisibili' fra 1972?|Italo Calvino
+Hvilken italiensk forfatter står bag 'Il cavaliere inesistente' fra 1959?|Italo Calvino
+Hvem skrev 'Il visconte dimezzato', udgivet i 1952?|Italo Calvino
+Hvilken forfatter skrev 'Una pietra sopra' i 1980?|Italo Calvino
+Hvem er forfatteren til 'Tutto' fra 1992?|Italo Calvino
+Hvad hedder Umberto Ecos roman fra 1980?|Il nome della rosa
+Hvilken roman af Umberto Eco udkom i 1988?|Il pendolo di Foucault
+Hvilken roman skrev italiensk forfatter Umberto Eco i 2000?|Baudolino
+Hvad hedder romanen af Umberto Eco fra 1994?|L'isola del giorno prima
+Hvilken svensk forfatter skrev 'Nils Holgerssons underbara resa genom Sverige' i 1906?|Selma Lagerlöf
+Hvilken digtsamling skrev finsk forfatter Eino Leino i 1905?|Kullervo
+Hvad hedder romanen af Eino Leino fra 1903?|Aila
+Hvilken finsk forfatter skrev 'Karjalan kunniattaret' i 1905?|Eino Leino
+Hvem er forfatteren til 'Valitut runot' fra 1907?|Eino Leino
+Hvilken finsk forfatter står bag 'Runoja' fra 1910?|Eino Leino
+Hvem skrev 'With Fire and Sword', udgivet i 1884?|Henryk Sienkiewicz
+Hvilken forfatter skrev 'The Deluge' i 1886?|Henryk Sienkiewicz
+Hvilken roman skrev Henryk Sienkiewicz i 1888?|Fire in the Steppe
+Hvilken roman af Bolesław Prus udkom i 1895?|Faraon
+Hvilken roman skrev polsk forfatter Bolesław Prus i 1890?|Lalka
+Hvad hedder romanen af Stefan Żeromski fra 1897?|Syzyfowe prace
+Hvilken polsk forfatter skrev 'Przedwiośnie' i 1910?|Stefan Żeromski
+Hvem er forfatteren til 'Wierna rzeka' fra 1909?|Stefan Żeromski
+Hvilken polsk forfatter står bag 'Ferdydurke' fra 1937?|Witold Gombrowicz
+Hvem skrev 'Trans-Atlantyk', udgivet i 1953?|Witold Gombrowicz
+Hvilken forfatter skrev 'Pornografia' i 1960?|Witold Gombrowicz
+Hvilken roman skrev Witold Gombrowicz i 1965?|Kosmos
+Hvem er forfatteren til 'Dziennik' fra 1957?|Witold Gombrowicz
+Hvem er forfatteren til 'Sklepy cynamonowe' fra 1934?|Bruno Schulz
+Hvem er forfatteren til 'Sanatorium pod klepsydrą' fra 1937?|Bruno Schulz
+Hvad hedder romanen af Jaroslav Hašek fra 1923?|Osudy dobrého vojáka Švejka
+Hvem er forfatteren til 'Bílá nemoc' fra 1937?|Karel Čapek
+Hvilken tjekkisk forfatter står bag 'The Absolute at Large' fra 1925?|Karel Čapek
+Hvem skrev 'War with the Newts', udgivet i 1936?|Karel Čapek
+Hvilken forfatter skrev 'The Robber Bride' i 1931?|Karel Čapek
+Hvilken roman skrev Milan Kundera i 1967?|The Joke
+Hvad hedder Milan Kunderas roman fra 1969?|Life Is Elsewhere
+Hvilken roman af Milan Kundera udkom i 1984?|The Unbearable Lightness of Being
+Hvilken roman skrev tjekkisk forfatter Milan Kundera i 1979?|The Book of Laughter and Forgetting
+Hvad hedder romanen af Milan Kundera fra 1991?|Identity
+Hvem er forfatteren til 'Closely Watched Trains' fra 1965?|Bohumil Hrabal
+Hvilken tjekkisk forfatter står bag 'I Served the King of England' fra 1971?|Bohumil Hrabal
+Hvem skrev 'Odyssey: A Modern Sequel', udgivet i 1938?|Nikos Kazantzakis
+Hvilken forfatter skrev 'Zorba the Greek' i 1946?|Nikos Kazantzakis
+Hvilken roman skrev Nikos Kazantzakis i 1957?|Freedom or Death
+Hvad hedder Nikos Kazantzakiss roman fra 1960?|The Greek Passion
+Hvem er forfatteren til 'Report to Greco' fra 1963?|Nikos Kazantzakis
+Hvilken roman skrev græsk forfatter Nikos Kazantzakis i 1955?|The Last Temptation of Christ
+Hvad hedder romanen af Naguib Mahfouz fra 1945?|Zaynab
+Hvilken egyptisk forfatter skrev 'The Day the Leader Was Killed' i 1959?|Naguib Mahfouz
+Hvem er forfatteren til 'The Thief and the Dogs' fra 1961?|Naguib Mahfouz
+Hvilken egyptisk forfatter står bag 'Palace Walk' fra 1956?|Naguib Mahfouz
+Hvem skrev 'The Cairo Trilogy', udgivet i 1956?|Naguib Mahfouz
+Hvilken forfatter skrev 'Children of Gebelawi' i 1967?|Naguib Mahfouz
+Hvilken roman skrev Naguib Mahfouz i 1967?|Miramar
+Hvad hedder Naguib Mahfouzs roman fra 1964?|The Search
+Hvilken roman af Naguib Mahfouz udkom i 1957?|Sugar Street
+Hvem er forfatteren til 'The Days' fra 1927?|Taha Hussein
+Hvad hedder romanen af Taha Hussein fra 1937?|Children of This Age
+Hvilken israelsk forfatter skrev 'The Bridal Canopy' i 1931?|Shmuel Yosef Agnon
+Hvem er forfatteren til 'In the Prime of Her Life' fra 1935?|Shmuel Yosef Agnon
+Hvilken israelsk forfatter står bag 'A World So Small' fra 1939?|Shmuel Yosef Agnon
+Hvem skrev 'The Hermit', udgivet i 1944?|Shmuel Yosef Agnon
+Hvilken forfatter skrev 'Fima' i 1969?|Amos Oz
+Hvilken roman skrev Amos Oz i 1969?|When Grandpa Is Dead
+Hvad hedder Amos Ozs roman fra 1973?|The Street
+Hvilken roman af Amos Oz udkom i 1976?|Elsewhere, Perhaps
+Hvilken roman skrev israelsk forfatter Amos Oz i 1980?|In the Garden of the Peacocks
+Hvem er forfatteren til 'A Tale of Love and Darkness' fra 2003?|Amos Oz
+Hvilken kinesisk forfatter skrev 'Diary of a Madman' i 1918?|Lu Xun
+Hvem er forfatteren til 'The True Story of Ah Q' fra 1922?|Lu Xun
+Hvilken kinesisk forfatter står bag 'Camel Xiangzi' fra 1936?|Lao She
+Hvem skrev 'Teahouse Mistress', udgivet i 1953?|Lao She
+Hvilken forfatter skrev 'Red Sorghum' i 1986?|Mo Yan
+Hvilken roman skrev Mo Yan i 1987?|The Garlic Ballads
+Hvad hedder Mo Yans roman fra 1995?|The Republic of Wine
+Hvilken roman af Mo Yan udkom i 2006?|Life and Death Are Wearing Me Out
+Hvilken roman skrev kinesisk forfatter Eileen Chang i 1943?|Love in a Fallen City
+Hvad hedder romanen af Eileen Chang fra 1959?|Lust, Caution
+Hvilken japansk forfatter skrev 'I Am a Cat' i 1906?|Natsume Sōseki
+Hvem er forfatteren til 'Botchan' fra 1906?|Natsume Sōseki
+Hvilken japansk forfatter står bag 'Sanshiro' fra 1908?|Natsume Sōseki
+Hvem skrev 'Grass Pillow', udgivet i 1908?|Natsume Sōseki
+Hvilken forfatter skrev 'The Gate' i 1909?|Natsume Sōseki
+Hvilken roman skrev Natsume Sōseki i 1907?|Grass on the Wayside
+Hvad hedder Natsume Sōsekis roman fra 1911?|The Heart
+Hvilken roman af Natsume Sōseki udkom i 1914?|Kokoro
+Hvilken roman skrev japansk forfatter Yasunari Kawabata i 1936?|Izu Dancer
+Hvad hedder romanen af Yasunari Kawabata fra 1937?|The Snow Country
+Hvilken japansk forfatter skrev 'The Master of Go' i 1954?|Yasunari Kawabata
+Hvem er forfatteren til 'Thousand Cranes' fra 1952?|Yasunari Kawabata
+Hvem skrev 'The House of the Sleeping Beauties', udgivet i 1961?|Yasunari Kawabata
+Hvilken forfatter skrev 'The Square Eye' i 1929?|Junichiro Tanizaki
+Hvilken roman skrev Junichiro Tanizaki i 1943?|The Makioka Sisters
+Hvem er forfatteren til 'In Praise of Shadows' fra 1933?|Junichiro Tanizaki
+Hvilken roman af Junichiro Tanizaki udkom i 1956?|The Key
+Hvilken roman skrev japansk forfatter Junichiro Tanizaki i 1962?|Diary of a Mad Old Man
+Hvad hedder romanen af Shusaku Endo fra 1955?|The Sea and Poison
+Hvilken japansk forfatter skrev 'Deep River' i 1963?|Shusaku Endo
+Hvem er forfatteren til 'Silence' fra 1966?|Shusaku Endo
+Hvilken japansk forfatter står bag 'Scandal' fra 1971?|Shusaku Endo
+Hvem skrev 'The Samurai', udgivet i 1980?|Shusaku Endo
+Hvilken forfatter skrev 'The Voyage' i 1998?|Shusaku Endo
+Hvilken roman skrev Yukio Mishima i 1950?|A Confession
+Hvilken roman af Yukio Mishima udkom i 1954?|The Sound of Waves
+Hvilken roman skrev japansk forfatter Yukio Mishima i 1956?|The Temple of the Golden Pavilion
+Hvad hedder romanen af Yukio Mishima fra 1962?|The Sailor Who Fell from Grace with the Sea
+Hvilken japansk forfatter skrev 'Run, Melos, Run!' i 1963?|Yukio Mishima
+Hvem er forfatteren til 'The Death in the Mountains' fra 1962?|Yukio Mishima
+Hvilken japansk forfatter står bag 'The Decay of the Angel' fra 1967?|Yukio Mishima
+Hvem skrev 'Kitchen', udgivet i 1988?|Banana Yoshimoto
+Hvilken forfatter skrev 'Amrita' i 1989?|Banana Yoshimoto
+Hvilken roman skrev Banana Yoshimoto i 1990?|Moonlight Shadowing
+Hvad hedder Banana Yoshimotos roman fra 1991?|Lullaby
+Hvilken roman af Banana Yoshimoto udkom i 1993?|The Ice House
+Hvilken digtsamling skrev indisk forfatter Rabindranath Tagore i 1910?|Gitanjali
+Hvad hedder romanen af Rabindranath Tagore fra 1909?|Gora
+Hvilken indisk forfatter skrev 'The Hungry Stones' i 1901?|Rabindranath Tagore
+Hvem er forfatteren til 'The Post Office' fra 1912?|Rabindranath Tagore
+Hvilken indisk forfatter står bag 'The King of Dark Chamber' fra 1914?|Rabindranath Tagore
+Hvem skrev 'The Home and the World', udgivet i 1916?|Rabindranath Tagore
+Hvilken forfatter skrev 'The Bachelor of Arts' i 1937?|R.K. Narayan
+Hvilken roman skrev R.K. Narayan i 1938?|The Dark Room
+Hvad hedder R.K. Narayans roman fra 1945?|The English Teacher
+Hvem er forfatteren til 'Malgudi Days' fra 1942?|R.K. Narayan
+Hvilken roman skrev indisk forfatter R.K. Narayan i 1958?|The Guide
+Hvad hedder romanen af R.K. Narayan fra 1961?|A Tiger for a Rupee
+Hvilken indisk forfatter skrev 'My Days' i 1974?|R.K. Narayan
+Hvilken indisk forfatter står bag 'Untouchable' fra 1935?|Mulk Raj Anand
+Hvem skrev 'Coolie', udgivet i 1936?|Mulk Raj Anand
+Hvilken forfatter skrev 'The Village' i 1939?|Mulk Raj Anand
+Hvilken roman skrev Mulk Raj Anand i 1951?|Private Life of an Indian Prince
+Hvad hedder Salman Rushdies roman fra 1981?|Midnight's Children
+Hvilken roman af Salman Rushdie udkom i 1988?|The Satanic Verses
+Hvilken roman skrev britisk forfatter Salman Rushdie i 1990?|Haroun and the Sea of Stories
+Hvad hedder romanen af Salman Rushdie fra 1995?|The Moor's Account
+Hvilken britisk forfatter skrev 'Lingua Franca' i 1999?|Salman Rushdie
+Hvem er forfatteren til 'Fury' fra 2001?|Salman Rushdie
+Hvilken britisk forfatter står bag 'Shalimar the Clown' fra 2005?|Salman Rushdie
+Hvem skrev 'The God of Small Things', udgivet i 1997?|Arundhati Roy
+Hvilken forfatter skrev 'The Ministry of Utmost Happiness' i 2017?|Arundhati Roy
+Hvilken roman skrev Chinua Achebe i 1958?|Things Fall Apart
+Hvad hedder Chinua Achebes roman fra 1960?|No Longer at Ease
+Hvilken roman af Chinua Achebe udkom i 1964?|Arrow of God
+Hvilken roman skrev nigeriansk forfatter Chinua Achebe i 1966?|A Man of the People
+Hvem er forfatteren til 'The Trouble with Nigeria' fra 1966?|Chinua Achebe
+Hvilken nigeriansk forfatter skrev 'Anthills of the Savannah' i 1987?|Chinua Achebe
+Hvem er forfatteren til 'Weep Not, Child' fra 1964?|Ngũgĩ wa Thiong'o
+Hvilken kenyansk forfatter står bag 'The River Between' fra 1965?|Ngũgĩ wa Thiong'o
+Hvem skrev 'A Grain of Wheat', udgivet i 1967?|Ngũgĩ wa Thiong'o
+Hvilken forfatter skrev 'Petals of Blood' i 1977?|Ngũgĩ wa Thiong'o
+Hvilken roman skrev Ngũgĩ wa Thiong'o i 1980?|Devil on a Cross
+Hvad hedder Ngũgĩ wa Thiong'os roman fra 1989?|Matigari
+Hvilken roman af Ngũgĩ wa Thiong'o udkom i 2006?|The Wizard of the Crow
+Hvilket skuespil skrev nigeriansk forfatter Wole Soyinka i 1959?|The Lion and the Jewel
+Hvad hedder skuespillet af Wole Soyinka fra 1960?|A Dance of the Gods
+Hvilken nigeriansk forfatter skrev 'Death and the King's Horseman' i 1975?|Wole Soyinka
+Hvem er forfatteren til 'When Rain Clouds Gather' fra 1966?|Bessie Head
+Hvilken sydafrikansk forfatter står bag 'Maru' fra 1971?|Bessie Head
+Hvem skrev 'A Question of Power', udgivet i 1974?|Bessie Head
+Hvilken forfatter skrev 'Tsalaedi' i 1978?|Bessie Head
+Hvilken roman skrev Bessie Head i 1982?|The Great Zimabwe
+Hvad hedder Nadine Gordimers roman fra 1958?|A World of Strangers
+Hvilken roman af Nadine Gordimer udkom i 1968?|A Sport and a Pastime
+Hvilken roman skrev sydafrikansk forfatter Nadine Gordimer i 1966?|The Conservationist
+Hvad hedder romanen af Nadine Gordimer fra 1979?|Burger's Daughter
+Hvilken sydafrikansk forfatter skrev 'July's People' i 1981?|Nadine Gordimer
+Hvem er forfatteren til 'The Late Great' fra 1988?|Nadine Gordimer
+Hvilken sydafrikansk forfatter står bag 'Dusklands' fra 1974?|J.M. Coetzee
+Hvem skrev 'In the Heart of the Country', udgivet i 1977?|J.M. Coetzee
+Hvilken forfatter skrev 'Waiting for the Barbarians' i 1980?|J.M. Coetzee
+Hvilken roman skrev J.M. Coetzee i 1983?|The Life & Times of Michael K
+Hvad hedder J.M. Coetzees roman fra 1986?|Foe
+Hvilken roman af J.M. Coetzee udkom i 1990?|Age of Iron
+Hvilken roman skrev sydafrikansk forfatter J.M. Coetzee i 1999?|Disgrace
+Hvad hedder romanen af J.M. Coetzee fra 2003?|Elizabeth Costello
