@@ -1095,3 +1095,1385 @@ Hvad hedder den søde creme af hasselnødder og chokolade fra Piemonte?|Gianduja
 I hvilket land udviklede Daniel Peter mælkechokoladen i 1870'erne?|Schweiz
 Hvad kaldes fedtstoffet, man udvinder af kakaobønnen?|Kakaosmør
 Hvilken del af kapersplanten er de små syltede kapers, man normalt køber?|Blomsterknopperne
+Hvilket mørkt dansk brød bages ofte med surdej og forskellige kerner?|Rugbrød
+Hvilken dansk åben sandwich på mørkt brød, smurt med smør og toppet med pålæg, kaldes en klassisk frokostret?|Smørrebrød
+Hvilke varme, stegte farsboller af svinekød og kalv serveres ofte med kartoffelmos og brun sovs?|Frikadeller
+Hvilken dansk paté af indmad fra svin, bacon og løg serveres gerne på mørkt brød med syltede agurker?|Leverpostej
+Hvilken dansk pølse er fyldt med hakket svinekød, bacon og løg og ofte grillet over åben ild?|Medisterpølse
+Hvilken dansk ret af oksekød i terninger, løg og brun sovs, serveret med persille, forbindes med smørrebrød?|Hakkebøf
+Hvilken dansk juleret er en svineris med sprød svær, der serveres med æblekompot og svesker?|Flæskesteg
+Hvilken dansk ret af sprødt svinekød, syret kål og kogte kartofler serveres til frokost?|Stegt flæsk med surkål
+Hvilken dansk frokostret af stegte små fed fisk, kartoffelmos og brun sovs?|Stegte sild
+Hvilken dansk ret af indlagte små fed fisk i tomat- eller sennepssauce?|Syltede sild
+Hvilken dansk frokostret af røget små fed fisk, kartoffelmos og en kold kryddersauce?|Røget sild med remoulade
+Hvilken dansk ret af små skaldyr i en skål med mayonnaise og citron?|Rejer med remoulade
+Hvilken dansk kage er en variant af lagdelt bagværk med krydret smør og sukker?|Kanelstang
+Hvilken dansk kage er en halvmåneformet wienerbrødsret med et stykke fars i midten?|Pølsehorn
+Hvilken dansk kage er et snoet wienerbrød med krydderi og brunt sukker?|Kringle
+Hvilken dansk kage laves af en orange rodfrugt, valnødder og smørcreme?|Gulerodskage
+Hvilken dansk kage bages i en langpande med mel og smør og en sur frugt, der falder fra træer om efteråret?|Æblekage
+Hvilken dansk grød laves af knuste korn fra en græsart, mælk og sukker og spises varm?|Havregrød
+Hvilken dansk grød laves af kogt korn, mælk og sukker?|Risgrød
+Hvilken dansk grød laves af mel fra en hård kornart og vand og serveres med mælk og sukker?|Ruggrød
+Hvilken dansk grød laves af mel fra en blød kornart og vand og serveres med mælk?|Hvedegrød
+Hvilken dansk grød laves af små, røde bær, sukker og vand og serveres med flødeskum?|Hindbærgrød
+Hvilken dansk hvid ost udviklet i Danmark er kendt for sin milde smag og små huller?|Havarti
+Hvilken dansk ost, udviklet i 1897, er en fast, let hård ost med let krydret smag?|Danbo
+Hvilken dansk spiritus er en krydret snaps, ofte med krydderier og urter?|Dansk snaps
+Hvilken dansk urte snaps, ofte med fennikel og anis, forbindes med julen?|Kummelsnaps
+Hvilken dansk øltype brygges til jul med krydderier som kanel og nellike?|Juleøl
+Hvilken dansk øl brygges af et bryggeri grundlagt af J.C. Jacobsen i 1847?|Carlsberg øl
+Hvilken dansk softdrink er en klar, sød drik med smag af citron og appelsin?|Saftevand
+Hvilken dansk softdrink, produceret af et bryggeri ved Faxe, er kendt for sin sødme?|Faxe Kondi
+Hvilken dansk urt bruges ofte til fisk, især til laks og torsk?|Dild
+Hvilken dansk ret af kartofler og æg stegt sammen med smør og salt?|Kartoffelrøre
+Hvilken dansk ret af oksekød og grøntsager kogt i kraft med hvidløg?|Grydestuvning
+Hvilken dansk ret af en fyldt fladfisk med rejer og muslingekød?|Fyldt rødspætte
+Hvilken dansk ret af en stegt hvid fisk med kold kryddersauce og citron?|Stegt torsk
+Hvilken dansk frokostret af en fed, blå fisk, løg og æble?|Stegt makrel
+Hvilken dansk frokostret af en røget fed, blå fisk, kartoffelmos og sennep?|Røget makrel
+Hvilken dansk varm pølse i brød?|Pølsebrød
+Hvilken dansk pølse er en tyk, rød pølse af svinekød, ofte serveret til madpakken?|Kødpølse
+Hvilken dansk kage laves af honning, mel og krydderier og ofte bages til jul?|Honningkage
+Hvilken dansk grød laves af mørke, duftende bær, sukker og vand og serveres med flødeskum?|Hyldebærgrød
+Hvilken dansk kage laves af en sur, tynd rodfrugt, sukker og mel og ofte bages om sommeren?|Rabarberkage
+Hvilken dansk ret består af kogte kartofler, moset med smør og mælk?|Kartoffelmos
+Hvilken dansk ret består af kartofler, ristet i ovn med smør og salt?|Ristede kartofler
+Hvilken dansk ret består af hvide bønner, løg og persille, serveret med svinekød?|Bønner med flæsk
+Hvilken dansk ret består af kogte ærter med svinekød og løg?|Ærter med flæsk
+Hvilken dansk ret består af piskede æg, stegt på panden?|Røræg
+Hvilket skaldyr serveres ofte med citron og peberrod i Danmark?|Østers
+Hvilket skaldyr, med toskallede skaller, laves ofte dampet med hvidvin?|Muslinger
+Hvilken dansk ø er kendt for sine æbleplantager og granit?|Bornholm
+Hvilken dansk øl er mørk i farven og har en dyb, maltig smag?|Mørk øl
+Hvilken øl er lys og let bitter, brygget efter en tysk metode fra Pilsen?|Pilsner
+Hvilken øl brygges med øvre gær og ofte har en frugtrig smag?|Ale
+Hvilken øl brygges med nedre gær og ofte er let og afbalanceret?|Lager
+Hvilket spirende og tørret korn bruges som grundlag for øl?|Maltbyg
+Hvilket korn er hovedingrediensen i malt til øl?|Byg
+Hvilket mejeriprodukt fremstilles ved at piske fløde, indtil fedtet adskilles?|Smør
+Hvilken tynd, sur mælk, fra fløde, bruges til madpakken i Danmark?|Kærnemælk
+Hvilket syrnet mejeriprodukt laves ved at fermentere mælk med en kultur, og serveres kold?|Yoghurt
+Hvilken dansk bagværk, fremstillet af hævet dej lamineret med smør?|Wienerbrød
+Hvilken dansk ret består af kogte kartofler, mayonnaise, æg og syltede agurker?|Kartoffelsalat
+Hvilket skaldyr fanges i danske farvande og spises ofte med mayonnaise?|Krabbe
+Hvilket større skaldyr med klør serveres ofte med smør og citron?|Hummer
+Hvilken fjerkræret steges ofte i ovn med krydderier og citron?|Stegt kylling
+Hvilken fjerkræret steges ofte i ovn og serveres med rødkål og kartoffelmos?|Stegt and
+Hvilken ret består af en svineris, stegt i ovn med svær?|Svinestek
+Hvilken fisk røges ofte over bøg eller elletræ og serveres med dildsauce?|Røget laks
+Hvilken fisk røges ofte og serveres med sennep i Danmark?|Røget ål
+Hvilken dansk akvavit, produceret i Nordjylland, er kendt for sin kummelsmag?|Aalborg Akvavit
+Hvilken ret af kaninekød steges ofte i sovs med løg og hvidvin?|Stegt kanin
+Hvilket stort fjerkræ serveres ofte til jul med kartoffelmos og sovs?|Kalkun
+Hvilken hvid fisk fanges i Danmark og laves til fiskeboller?|Sej
+Hvilken dansk ret består af fiskefars, kartoffelmos og smør?|Fiskeboller
+Hvilken ret af kalvekød steges kort og serveres med smør og citron?|Kalvebøf
+Hvilken ret af oksekød steges kort på panden med løg og smør?|Oksebøf
+Hvilken dansk betegnelse dækker over spiritus destilleret fra korn eller kartoffel?|Brændevin
+Hvilken dansk ret består af stegt svinekød, æbler og kartofler?|Stegt svinebryst
+Hvilken dansk ret består af små, runde brød med kanelsmør?|Kanelboller
+Hvilken dansk ret består af små, runde brød med chokolade?|Chokoladeboller
+Hvilken dansk ret består af små, runde brød med rosiner?|Rosinboller
+Hvilken norsk gryderet består af oksekød, kartofler og løg, kogt i kraft?|Lapskaus
+Hvilken norsk ret består af store, flade farsboller af svinekød og oksekød, serveret med brun saus?|Kjøttkake
+Hvilken norsk grød laves af syrnet fløde, vand og salt og serveres med sukker?|Rømmegrøt
+Hvilket norsk bagværk, jernstegt og serveret med brun ost og syltetøj?|Vafler
+Hvilken norsk juleret består af røget svinekød, ofte hele hoveder, kogt med kartofler?|Smalahove
+Hvilken norsk fisk fanges om vinteren i Lofoten og tørres i solen?|Skrei
+Hvilken norsk ret består af saltet og tørret torsk, serveret med tomat og løg?|Klippfisk
+Hvilken norsk ret består af tørret fisk, hængt til tørre i vinden?|Tørrfisk
+Hvilke norske søde boller, serveret med flødeskum og syltetøj?|Skillingsboller
+Hvilken norsk dessert består af risengrød med flødeskum og mandelmasse?|Riskrem
+Hvilken norsk ost er hvid, fast og har karakteristiske huller?|Jarlsberg
+Hvilken norsk ost er mild, hvid og let hård, udviklet i Trondheim?|Norvegia
+Hvilken norsk øltype brygges af urt og ofte har lavt alkoholindhold?|Vørterøl
+Hvilken norsk drik er en klar saft af æbler, serveret til madpakken?|Eplemust
+Hvilket norsk øl brygges af Ringnes?|Hansa
+Hvilken norsk blå ost har en kraftig smag og blågrønne årer?|Gammelost
+Hvilken svensk kage er en lagkage af brød, pålæg, æg og majones?|Smörgåstårta
+Hvilke svenske farsboller serveres med kartoffelpuré, tranebærssylt og brun saus?|Köttbullar
+Hvilken svensk pølse er rød, flad og krydret, ofte serveret med kartoffelpuré?|Falukorv
+Hvilke svenske kartoffelpannekager serveres ofte med æg og sødsalt?|Raggmunk
+Hvilke svenske safranboller, formet som S, bages til jul?|Lussekatter
+Hvilke svenske kardemommeboller serveres med kaffe?|Kardemummabullar
+Hvilke svenske ingefærkager bages til jul og krydres med nellike og kanel?|Pepparkakor
+Hvilken svensk varm drik laves af rødvin, appelsin og krydderier til jul?|Glögg
+Hvilken svensk kage er en æblekage med gitterdej, ofte serveret til kaffen?|Äppelpaj
+Hvilken svensk hård ost, udviklet i Västerbotten, er kendt for sin nøddeagtige smag?|Västerbottensost
+Hvilken svensk rombaseret likør serveres ofte til kaffen?|Punsch
+Hvilket svensk slik er en stribet lakrids med sukker?|Polkagris
+Hvilket svensk brød, serveret med kaffe, bages med mel og sukker?|Kaffebrød
+Hvilken svensk kage laves af gulerødder, valnødder og smørcreme?|Morotstårta
+Hvilke svenske kartoffeldumplings fyldes med svinekød og løg?|Kroppkakor
+Hvilken svensk kartoffeldumping, serveret med smør og flødeskum?|Palt
+Hvilken svensk kartoffeldumping fyldes med blod og serveres med flødeskum?|Blodpalt
+Hvilke svenske kødboller, stegt på panden med løg og smør?|Pannbiff
+Hvilke svenske kartoffelkager steges på panden med smør og salt?|Potatiskakor
+Hvilken svensk ret består af æg, mel og mælk, stegt som en pandekage?|Äggakaka
+Hvilke svenske små pandekager serveres med syltetøj og flødeskum?|Plättar
+Hvilken svensk ost, fremstillet på herregårde fra 1800-tallet, er mild og let hård?|Herrgårdsost
+Hvilken finsk ret består af en rugdej med ris og kød, ofte serveret med flødeskum?|Karjalanpiirakka
+Hvilken finsk pølse er sort, fyldt med svineblod og krydderier, fra Jyväskylä?|Mustamakkara
+Hvilken finsk ret består af rensdyrkød, stegt med løg og fløde?|Poronkäristys
+Hvilken finsk grød laves af kogt ris med custard og sukker?|Riisipuuro
+Hvilken finsk gryderet består af oksekød, løg og fløde, kogt langsomt?|Karjalanpaisti
+Hvilken finsk ret består af makaroni, mælk og ost, gratineret?|Makaronilaatikko
+Hvilken finsk ret består af en tyk pandekage, bagt i ovn med mælk og æg?|Pannukakku
+Hvilken finsk påskeret består af rug og byg, gæret og kogt, serveret med smør?|Mämmi
+Hvilke finske kanelsnegle, med kanel og sukker, bages til kaffen?|Korvapuusti
+Hvilke finske ingefærkager bages til jul?|Piparkakku
+Hvilken finsk vodka, destilleret fra korn, er kendt for sin rene smag?|Koskenkorva
+Hvilket finsk slik er salt lakrids, ofte serveret til kaffen?|Salmiakki
+Hvilken finsk suppe består af fisk, kartofler og fløde, serveret med dild?|Kalakeitto
+Hvilken finsk ret består af en tærte med kød, løg og fløde?|Lihapiirakka
+Hvilket finsk slik er blå lakrids, produceret af Fazer?|Fazer Blue
+Hvilken finsk ost er frisk, blød og lavet af ko- og fåremælk?|Tuorejuusto
+Hvilken finsk juleret er en stor ham, ofte serveret med rødkål?|Joulukinkku
+Hvilken finsk snaps har smag af lakrids og salt?|Salmiakki snaps
+Hvilket finsk rugbrød er tæt og mørkt, ofte med kerner?|Ruisleipä
+Hvilken finsk varm drik er lavet af rødvin og krydderier?|Glögi
+Hvilken islandsk suppe består af kød, kartofler og gulerødder, kogt i kraft?|Kjötsúpa
+Hvilket islandsk rugbrød bages i en pudepose i ovn?|Sækjabrauð
+Hvilket islandsk brød er et sprødt, tyndt brød, bagt over varme sten?|Harðbrauð
+Hvilken islandsk varm pølse i brød serveres med senap og røget kød?|Pylsur
+Hvilken islandsk snaps er sort, fremstillet af korn og krydderier?|Brennivín
+Hvilket islandsk kød, ofte serveret med kartoffelmos, forbindes med øens får?|Lambi
+Hvilke islandske småkager, fremstillet af smør og mel, serveres til kaffen?|Smjörbrauð
+Hvilken færøsk pølse er fyldt med svinekød og krydderier?|Føroysk pylsa
+Hvilken færøsk suppe består af fisk, kartofler og fløde?|Fiskisúpa
+Hvilket færøsk surdejsbrød bages i store flade brød?|Graskager
+Hvilken færøsk ret består af svinekød, kogt i svinefedt med løg?|Køkkur
+Hvilken færøsk drik består af kaffe og sødmælk, serveret varm?|Kaffimjólk
+Hvilken grønlandsk ret består af ris, kød og løg, kogt i kraft?|Pilaff
+Hvilken grønlandsk ret er en kraftig suppe af kød, kartofler og gulerødder?|Aasuaq
+Hvilken samisk ret består af fisk, tørret over røg?|Suovas
+Hvilket nordisk bær, gult og duftende, vokser i Norden og bruges til dessert?|Hjortron
+Hvilken gul svamp, vigtig i nordisk køkken, vokser i skove og bruges til suppe?|Kantareller
+Hvilken hvid rodfrugt, mild og sød, bruges i nordisk køkken?|Persillerødder
+Hvilket dyr, hvis kød og mælk er vigtigt for samerne i Nordskandinavien?|Rensdyr
+Hvilket rødt bær, fra en dværgbusk, bruges til gelé i Norden?|Ribs
+Hvilket grønt eller gult bær, fra en tornet busk, bruges til syltetøj i Norden?|Stikkelsbær
+Hvilken fed, rød fisk, der gyder i ferskvand, er vigtig for norsk eksport?|Laks
+Hvilken italiensk pasta ret laves med æg, pecorino og guanciale?|Pasta carbonara
+Hvilken italiensk kødsauce, serveret over tagliatelle, stammer fra Emilia-Romagna?|Bolognese sauce
+Hvilken italiensk pasta ret laves med basilikum, pinjekerner, parmesan og olivenolie?|Pesto
+Hvilken italiensk pizza er toppet med tomat, mozzarella og basilikum og opkaldt efter en italiensk dronning?|Pizza Margherita
+Hvilken italiensk pizza stammer fra Napoli og har en tynd midte og en hævet rand med få toppings?|Pizza Napoletana
+Hvilken italiensk ret består af lag af pasta, kødsauce, ost og béchamel, gratineret?|Lasagne
+Hvilken italiensk ret består af arborio-ris, bouillon og parmesan, serveret cremet?|Risotto
+Hvilken italiensk ret består af majsmel, kogt i vand og salt, serveret som tilbehør?|Polenta
+Hvilken italiensk ret består af ristet brød, tomat, hvidløg og basilikum?|Bruschetta
+Hvilken italiensk salat består af tomat, mozzarella og basilikum, med olivenolie?|Caprese salad
+Hvilken italiensk hård ost, fra Parma, laves af ko-mælk og modnes i mindst 12 måneder?|Parmigiano-Reggiano
+Hvilken italiensk ost, lavet af komælk, er blød og smeltende og bruges til pizza?|Mozzarella
+Hvilken italiensk is er tættere og mere cremet end almindelig is?|Gelato
+Hvilken italiensk suppe består af grøntsager, pasta og bønner, kogt i bouillon?|Minestrone
+Hvilket fransk bagværk er lagdelt med smør og formet som en halvmåne?|Croissant
+Hvilken fransk ost er blød, cremet og dækket af en hvid skorpe?|Brie
+Hvilken fransk tærte er fyldt med æg, fløde og bacon, fra en østfransk region?|Quiche Lorraine
+Hvilken fransk ret er en tynd pandekage, ofte serveret med nutella eller citron?|Crêpe
+Hvilken fransk ret er en tyk pandekage, ofte serveret med kød og ost?|Galette
+Hvilken fransk sandwich er ristet, fyldt med skinke og ost og toppet med béchamel?|Croque-monsieur
+Hvilken fransk ret består af dampede muslinger med hvidløg og persille, serveret med pommes frites?|Moules-frites
+Hvilken fransk ret består af sneglesnegle, serveret i hvidløgssmør?|Escargot
+Hvilken fransk kage består af to skaller af mandelmasse, fyldt med ganache?|Macaron
+Hvilke franske små, søde kager, formet som små muslinger, bages i ovn?|Madeleines
+Hvilken fransk suppe består af løg, smør og brød, toppet med ost?|Soupe à l'oignon
+Hvilken fransk suppe er en kold puré af løg og kartoffel, serveret med fløde?|Vichyssoise
+Hvilken spansk drik består af rødvin, frugtsaft og frugter, serveret over is?|Sangria
+Hvilken spansk ret er en tyk omelet med kartoffel og løg, serveret i skiver?|Tortilla española
+Hvilken spansk ret er en halvrunde kage, fyldt med kød eller fisk, bagt i ovn?|Empanada
+Hvilke spanske små retter serveres ofte til drinks og deling?|Tapas
+Hvilken portugisisk suppe består af kartofler, grønkål og chouriço?|Caldo verde
+Hvilken portugisisk ret består af grillet sardin, serveret med brød?|Grillede sardiner
+Hvilken græsk ret består af kød, serveret i pitabrød med tzatziki?|Gyros
+Hvilken græsk sauce består af yoghurt, agurk, hvidløg og dild?|Tzatziki
+Hvilken græsk ret består af filodej, spinat og feta?|Spanakopita
+Hvilken salat fra Grækenland består af tomat, agurk, peberfrugter, oliven og ost?|Græsk salat
+Hvilken tysk ret består af gæret kål, serveret til flæskesteg?|Sauerkraut
+Hvilken tysk pølse er fyldt med svinekød og krydderier, ofte grillet?|Bratwurst
+Hvilken tysk ret består af tyndt, paneret kalvekød, serveret med citron?|Schnitzel
+Hvilket tysk brød er snoet, dækket af groft salt og bagt til en mørk skorpe?|Pretzel
+Hvilken tysk kage er en chokolade- og kirsebærkage med flødeskum?|Schwarzwaldtorte
+Hvilke tyske ingefærkager, krydret med krydderier, bages til jul?|Lebkuchen
+Hvilken tysk øl brygges af hvede og ofte har banan-aroma?|Weissbier
+Hvilken østrigsk ret består af tyndt, paneret kalvekød, serveret med citron og kartoffelsalat?|Wiener Schnitzel
+Hvilke østrigske kartoffeldumplings serveres med smør og løg?|Knödel
+Hvilken polsk suppe består af syrnet rug, kartoffel og pølse, serveret varm?|Żurek
+Hvilken polsk gryderet består af kål, svinekød og svesker, kogt i kraft?|Bigos
+Hvilke polske kålsvøb er fyldt med kød og ris, serveret i tomatsauce?|Gołąbki
+Hvilken polsk pølse er fyldt med svinekød og krydderier, ofte røget?|Kielbasa
+Hvilken tjekkisk ret består af oksekød, simret i en sød-syrnet sauce med gulerødder?|Svíčková
+Hvilken tjekkisk kage er et rør af dej, rullet i sukker og bagt over varmt jern?|Trdelník
+Hvilken tjekkisk ret består af kartoffelklumpe, serveret med smør og løg?|Kuba
+Hvilken ungarsk gryderet består af oksekød, kartoffel og løg, krydret med paprika?|Goulash
+Hvilken ungarsk ret består af kylling, simret i en cremet paprikasauce?|Paprikash
+Hvilken rumænsk ret består af kålsvøb fyldt med kød og ris, serveret i tomatsauce?|Sarmale
+Hvilken tyrkisk ret består af kød, serveret på spyd, ofte i pitabrød?|Kebab
+Hvilken tyrkisk ret er en fladbrød, fyldt med kød, ost eller grøntsager, bagt i ovn?|Pide
+Hvilke tyrkiske kødballer laves af hakket kød og krydderier, grillet på spyd?|Köfte
+Hvilken schweizisk ret er smeltet ost, serveret med brød, dyppet i osten?|Fondue
+Hvilken belgisk ret består af friterede kartoffelstænger, serveret med mayonnaise?|Pommes frites
+Hvilken belgisk ret består af kylling eller fisk, simret i fløde og grøntsager?|Waterzooi
+Hvilket hollandsk bagværk er to tyndt brød, fyldt med karamel?|Stroopwafel
+Hvilken hollandsk ret består af rå sild, serveret med løg og kartoffelmos?|Haring
+Hvilken hollandsk suppe består af grønne ærter, løg, kartofler og rookworst, serveret med flødeskum?|Erwtensoep
+Hvilke hollandske små, dyppede kødboller serveres med sennep?|Bitterballen
+Hvilken japansk ret består af ris, syret med eddike, formet med fisk eller grøntsager?|Sushi
+Hvilken japansk ret består af nudler i en kraftig bouillon, med kød, æg og grøntsager?|Ramen
+Hvilken japansk ret består af tykke hvedenudler i en klar bouillon?|Udon
+Hvilken japansk ret består af nudler af boghvede, serveret i bouillon?|Soba
+Hvilken japansk ret består af fisk og grøntsager, dyppet i dej og friteret?|Tempura
+Hvilken japansk ret er en pandekage af hvedemel, kål og kød, toppet med sauce og mayonnaise?|Okonomiyaki
+Hvilke japanske små bolde, fyldt med blæksprutte, bages i en speciel pande?|Takoyaki
+Hvilken japansk ret er en trekant af ris, fyldt med fisk eller grøntsager, pakket i tang?|Onigiri
+Hvilken japansk ret er kød eller fisk, glaseret i sojasauce, sukker og mirin?|Teriyaki
+Hvilken japansk ret er oksekød, løg og sojasauce, serveret over ris?|Gyudon
+Hvilken japansk ret er en krydret sauce med kød og grøntsager, serveret over ris?|Japansk karry
+Hvilken japansk sojasauce er klar og let saltet, lavet af sojabønner og hvede?|Shoyu
+Hvilken japansk tang bruges til bouillon?|Kombu
+Hvilken japansk ret er paneret svinekød, serveret over ris med æg?|Katsudon
+Hvilke japanske risskiver, ristet og krydret, serveres til te?|Senbei
+Hvilke japanske søde risbolde serveres på spyd, krydret med sukker?|Dango
+Hvilken japansk ret er en fisk-formet pandekage, fyldt med sødet bønnepuré?|Taiyaki
+Hvilken japansk ret er grillet kød, serveret med ris og suppe?|Yakiniku
+Hvilken japansk ret er tynde skiver kød, kogt i bouillon ved bordet?|Shabu-shabu
+Hvilken japansk ret er oksekød, grøntsager og tofu, kogt i en sød sojasauce?|Sukiyaki
+Hvilken kinesisk ret er and, stegt med sprød hud og serveret med pandekager og hoisinsauce?|Peking duck
+Hvilken kinesisk ret er kylling, peberfrugter og jordnødder, krydret med chili?|Kung pao chicken
+Hvilken kinesisk ret er en gryde med bouillon, hvor man koger kød og grøntsager ved bordet?|Hot pot
+Hvilken kinesisk ret består af nudler, stegt med grøntsager og kød i sojasauce?|Lo mein
+Hvilken kinesisk ret består af nudler, friteret med grøntsager og kød?|Chow mein
+Hvilken kinesisk ret består af ris, stegt med æg, grøntsager og kød?|Stegt ris
+Hvilke kinesiske forårsruller er tynde, friterede ruller fyldt med grøntsager og kød?|Spring rolls
+Hvilke kinesiske dampede brød er fyldt med kød og krydderier, serveret varm?|Baozi
+Hvilken kinesisk ret er en tynd risgrød, serveret med æg og kød?|Congee
+Hvilken kinesisk ret består af tofu, krydret med chili og Sichuan-peber?|Mapo tofu
+Hvilken kinesisk ret består af nudler, sesamolie og hakket svinekød, krydret med chili?|Dan dan noodles
+Hvilken kinesisk te, duftende af jasmin, brygges med grøn te?|Jasmin-te
+Hvilke kinesiske dumplings fyldes med kød og grøntsager, kogt i vand?|Jiaozi
+Hvilke kinesiske dumplings, fyldt med svinekød og rejer, serveres i suppe?|Huntun
+Hvilken kinesisk-amerikansk ret er kylling, krydret med chili og sukker, serveret med sesam?|General Tso's chicken
+Hvilken koreansk ret er ris og grøntsager, rullet i tang og skåret i stykker?|Kimbap
+Hvilke koreanske risruller er simret i en sød-skarp sauce, serveret varm?|Tteokbokki
+Hvilken koreansk ret er grillet svinebryst, serveret med kimchi og ris?|Samgyeopsal
+Hvilken koreansk ret består af søde kartoffelnudler, grøntsager og kød, krydret med sojasauce?|Japchae
+Hvilken koreansk suppe består af kimchi, svinekød og tofu, krydret med chili?|Kimchi jjigae
+Hvilken indisk ret er en krydret sauce med kød, grøntsager og ris, krydret med garam masala?|Indisk karry
+Hvilken indisk ret er kylling, marineret i yoghurt og krydderier, simret i en cremet tomatsauce med smør?|Butter chicken
+Hvilken indisk ret er ris, krydret med saffran og kød, lagdelt og bagt i en gryde?|Biryani
+Hvilke indiske små, trekantede kager er fyldt med kød eller grøntsager, friteret?|Samosa
+Hvilken indisk ret er en tynd pandekage af ris- og linse dej, fyldt med kartoffel?|Masala dosa
+Hvilken indisk drik er te, brygget med mælk, krydderier og sukker?|Chai
+Hvilken indisk ret er kylling, marineret i yoghurt, serveret i en cremet tomatsauce?|Tikka masala
+Hvilken indisk ret er spinatpuré med ost, krydret med krydderier?|Palak paneer
+Hvilken indisk ret er en samling af små retter, serveret på et stort fad?|Thali
+Hvilken indisk ret er en tynd pandekage af ris- og linse dej, serveret med karry?|Dosa
+Hvilken indisk ret er kylling, marineret i yoghurt og krydderier, grillet i en lerovn?|Tandoori chicken
+Hvilken thailandsk ret er en krydret karry med kylling og basilikum, lavet af grøn chili?|Grøn thailandsk karry
+Hvilken thailandsk ret er en sød, krydret karry med kød og kartoffel, inspireret af Persien?|Massaman curry
+Hvilken thailandsk suppe består af kokosmælk, kylling og galanga, serveret med citron?|Tom kha gai
+Hvilken thailandsk dessert består af klistret ris, kokosmælk og mango?|Mango sticky rice
+Hvilken thailandsk ret er kød på spyd, grillet og serveret med peanut sauce?|Satay
+Hvilken vietnamesisk sandwich er et baguette fyldt med pålæg, grøntsager og krydderier?|Banh mi
+Hvilke friske forårsruller fra Vietnam er rullet i ris-papir med grøntsager og rejer?|Vietnamesiske forårsruller
+Hvilken vietnamesisk ret er en sprød pandekage, fyldt med rejer og grøntsager?|Banh xeo
+Hvilken vietnamesisk ret er fisk, stegt med krydderier og serveret med ris?|Cha ca
+Hvilken vietnamesisk ret består af nudler, grillet svinekød og frugtsauce, serveret med urter?|Bun cha
+Hvilken indonesisk ret er ris, stegt med æg, grøntsager og kød, krydret med sojasauce?|Nasi goreng
+Hvilken indonesisk ret er en grøntsagssalat, serveret med peanut sauce og æg?|Gado-gado
+Hvilke indonesiske kødboller serveres i en klar bouillon med nudler?|Bakso
+Hvilken malaysisk ret er et fladt, lagdelt brød, serveret med karry?|Roti chanai
+Hvilken malaysisk suppe består af nudler, kokosmælk og krydderier, serveret med rejer?|Laksa
+Hvilken indonesisk suppe består af kylling, nudler og grøntsager, serveret med æg?|Soto ayam
+Hvilken malaysisk ret består af flade nudler, stegt med æg, grøntsager og kød?|Char kway teow
+Hvilken filippinsk ret er en hel gris, stegt i ovn, serveret med sauce?|Lechon
+Hvilken filippinsk suppe består af tamarind, fisk og grøntsager, serveret varm?|Sinigang
+Hvilken filippinsk ret består af nudler, krydret med kød og grøntsager, serveret med citron?|Pancit
+Hvilken filippinsk ret er oksekød og grøntsager, simret i en peanut sauce?|Kare-kare
+Hvilken mellemøstlig ret er små, friterede bolde af kikerter og krydderier, serveret i pitabrød?|Falafel
+Hvilken mellemøstlig ret består af kød på spyd, grillet over kul?|Shish kebab
+Hvilke mellemøstlige vindrueblade er fyldt med kød og ris, serveret i tomatsauce?|Dolma
+Hvilke mellemøstlige kødboller, fyldt med bulgur og krydderier, serveres varme?|Kibbeh
+Hvilken libanesisk ret er et fladt brød, toppet med ost og krydderier, bagt i ovn?|Manakish
+Hvilken mellemøstlig ret er en puré af aubergine, tahini og citron?|Babaganoush
+Hvilken mellemøstlig ret er kogte bønner, serveret med olivenolie og løg?|Foul medames
+Hvilken mexicansk ret er et majsfladbrød, fyldt med kød, grøntsager og sauce?|Taco
+Hvilken mexicansk ret er et tortilla, fyldt med ris, kød og grøntsager, rullet sammen?|Burrito
+Hvilken mexicansk ret er en tortilla, fyldt med kød og sauce, bagt i ovn?|Enchilada
+Hvilken mexicansk ret er majschips, toppet med ost, kød og grøntsager?|Nachos
+Hvilken mexicansk sauce består af tomat, chili, løg og koriander?|Salsa
+Hvilken mexicansk sauce er krydret og indeholder chokolade, serveret til fest?|Mole poblano
+Hvilken amerikansk ret er en kødbøf, serveret i et brød med ost og salat?|Hamburger
+Hvilken amerikansk ret er en pølse i brød, serveret med sennep og ketchup?|Hot dog
+Hvilken amerikansk ret er kylling, paneret og friteret, krydret med paprika?|Fried chicken
+Hvilken amerikansk ret er makaroni, serveret med ostesauce?|Mac and cheese
+Hvilke amerikanske kyllingelår serveres krydret med chili og serveret med ranch?|Buffalo wings
+Hvilken amerikansk ret er svinekød, grillet over kul og serveret med barbecue sauce?|BBQ ribs
+Hvilken amerikansk kage er en æblekage, serveret med vaniljeis?|Apple pie
+Hvilken amerikansk kage er en ostekage, bagt med flødeost og sukker?|Cheesecake
+Hvilke amerikanske pandekager serveres med sirup og smør?|Pancakes
+Hvilke amerikanske vafler serveres med sirup og smør?|Waffles
+Hvilken amerikansk ret består af oksekød, bønner og chili, serveret med ris?|Chili con carne
+Hvilken amerikansk suppe består af muslinger, kartoffel og fløde, serveret med brød?|Clam chowder
+Hvilken amerikansk sandwich er fyldt med oksekød, peberfrugter og ost, serveret i brød?|Philly cheesesteak
+Hvilken amerikansk ret er hakket kød og tomatsauce, serveret i brød?|Sloppy joe
+Hvilket amerikansk brød er lavet af majsmel, serveret til suppe?|Cornbread
+Hvilken amerikansk ret er ris, kylling og rejer, krydret med tomat og krydderier?|Jambalaya
+Hvilken amerikansk ret er svinekød, simret langsomt og serveret i brød med barbecue sauce?|Pulled pork
+Hvilken amerikansk ret er kattefisk, paneret og friteret, serveret med citron?|Fried catfish
+Hvilken amerikansk ret er kogte kålblade, serveret med flæsk?|Collard greens
+Hvilken amerikansk ret er kogt majskolbe, serveret med smør og salt?|Corn on the cob
+Hvilken amerikansk kage er en limekage, bagt med kondenseret mælk og æg?|Key lime pie
+Hvilken amerikansk kage er en lille, chokolade kage, bagt med kakao og smør?|Brownie
+Hvilken amerikansk dessert består af grahamkiks, chokolade og marshmallow, ristet over ild?|S'mores
+Hvilken amerikansk drik er en tyk isdrik, lavet af mælk og is?|Milkshake
+Hvilken amerikansk ret er krydret kylling, paneret og friteret, serveret med hot sauce?|Nashville hot chicken
+Hvilken canadisk kage er en lille tærte med smør, sukker og rosiner, bagt i ovn?|Butter tart
+Hvilken canadisk ret er røget oksekød, serveret i brød?|Montreal smoked meat
+Hvilken canadisk kage er et fladt brød, fyldt med nutella eller ost, serveret varm?|Beaver tail
+Hvilken canadisk kage er en lagkage med chokolade, kokos og custard?|Nanaimo bar
+Hvilken canadisk ret er en tærte med kød og grøntsager, bagt i ovn?|Tourtière
+Hvilken mexicansk ret er en sprød tortilla, toppet med kød, grøntsager og sauce?|Tostada
+Hvilken mexicansk ret er en tortilla, fyldt med ost og kød, bretet sammen og stegt?|Quesadilla
+Hvilke mexicanske ruller er tortilla, fyldt med kød og friteret?|Flautas
+Hvilken mexicansk ret er en peberfrugt, fyldt med kød og ost, serveret i sauce?|Chiles rellenos
+Hvilken mexicansk suppe består af majs, svinekød og krydderier, serveret med løg?|Pozole
+Hvilken mexicansk ret er majskolbe, krydret med ost, chili og lime?|Elote
+Hvilken mexicansk plante, hvis saft destilleres til tequila?|Agave
+Hvilke brasilianske bolde, lavet af tapiokamel og ost, bages til kaffen?|Pão de queijo
+Hvilken brasiliansk ret er fisk, simret i kokosmælk og krydderier, serveret med ris?|Moqueca
+Hvilken brasiliansk ret er grillet kød, serveret med ris og salat?|Churrasco
+Hvilken puertoricansk ret består af moset plantain, serveret med kød og sauce?|Mofongo
+Hvilke puertoricanske kager er fyldt med kød og grøntsager, pakket i bananblade?|Pasteles
+Hvilken venezuelansk ret består af ris, bønner, oksekød og plantain, serveret med ost?|Pabellón criollo
+Hvilken colombiansk suppe består af kartoffel, kylling og majs, serveret varm?|Ajiaco
+Hvilken latinamerikansk suppe består af kød, grøntsager og plantain, kogt i bouillon?|Sancocho
+Hvilken latinamerikansk ret er en sød sauce af mælk og sukker, serveret til dessert?|Dulce de leche
+Hvilke latinamerikanske kager er to småkager, fyldt med dulce de leche og dækket af kokos?|Alfajores
+Hvilken etiopisk ret er kylling, simret i en krydret sauce med berbere, serveret med injera?|Doro wat
+Hvilken etiopisk ret er en puré af kikærter, krydret med krydderier, serveret med injera?|Shiro
+Hvilken marokkansk suppe består af tomat, kikerter og linser, serveret under Ramadan?|Harira
+Hvilken vestafrikansk ret er kød, simret i peanut sauce og grøntsager?|Mafé
+Hvilken senegalesisk dessert består af ris, mælk og sukker, serveret kold?|Thiakry
+Hvilken vestafrikansk ret er ris, krydret med tomat og krydderier, serveret med kød?|Jollof rice
+Hvilke vestafrikanske små bolde, friteret og krydret med sukker, serveres til te?|Puff puff
+Hvilken nigeriansk ret er grillet kød, krydret med peanuts og krydderier, serveret varm?|Suya
+Hvilken sydafrikansk ret er en grøntsagssalat, krydret med tomat og krydderier?|Chakalaka
+Hvilken sydafrikansk ret er en samling af korn og bønner, kogt i vand?|Umngqusho
+Hvilken australsk kage er en svampet kage, dækket af chokolade og kokos?|Lamington
+Hvilken australsk kage er to chokolade kiks, fyldt med creme og dækket af chokolade?|Tim Tam
+Hvilken australsk kage er en hvid brød, toppet med icing og farvede strøssel?|Fairy bread
+Hvilket australsk brød er en rustikt brød, bagt over ild?|Damper
+Hvilken newzealandsk ret er en sandwich, fyldt med kød og grøntsager, serveret varm?|Pāmu pānini
+Hvilken newzealandsk drik er en sød drik med smag af passion og lime?|L&P
+Hvilket australsk kød, fra en pungdyr, serveres ofte grillet?|Kænguru
+Hvilken jamaicansk ret er en grøntsagsret, krydret med krydderier, serveret med ris?|Callaloo
+Hvilken caribisk ret er gedekød, krydret med karry og krydderier, serveret med ris?|Curry goat
+Hvilken caribisk ret er en stegt bananlignende frugt, serveret med kød og sauce?|Stegt plantain
+Hvilken boliviansk ret er en suppe af majs, kød og grøntsager, serveret varm?|Locro
+Hvilken caribisk spiritus destilleres af sukkerrør, ofte serveret i cocktails?|Rum
+Hvilken plante, hvis frugter bruges som krydderi og er skarpe, vokser i tropiske områder?|Chili
+Hvilket krydderi, lavet af tørrede peberfrugter, er rødt og mildt?|Paprika
+Hvilken krydderblanding, lavet af gurkemeje, koriander og spidskommen, bruges i indisk køkken?|Curry powder
+Hvilken krydderrod, frisk eller tørret, bruges i asiatisk køkken?|Ingefær
+Hvilken krydderløg, med stærk lugt, bruges i mange retter?|Hvidløg
+Hvilken grøntsag, med lag, bruges som base i mange saucer?|Løg
+Hvilken urt, grøn og frisk, bruges til pynt og smag?|Persille
+Hvilken urt, med frø, bruges i asiatisk og mexicansk køkken?|Koriander
+Hvilken urt, med små blade, bruges til supper og saucer?|Thymian
+Hvilken urt, med små blade, bruges til pizza og pasta?|Oregano
+Hvilken urt, med frisk aroma, bruges til te og desserter?|Mynte
+Hvilken grøntsag, med stængler og blade, bruges til supper og saucer?|Selleri
+Hvilken orange rodfrugt bruges til supper og salater?|Gulerødder
+Hvilken rodfrugt, vigtig for madpakken, bruges til kartoffelmos og frites?|Kartofler
+Hvilken grøntsag, grøn og sød, bruges til supper og salater?|Ærter
+Hvilken bælgfrugt, hvide eller brune, bruges til supper og gryderetter?|Bønner
+Hvilken bælgfrugt, rød eller brun, bruges til supper og salater?|Linser
+Hvilken bælgfrugt, rund og hård, bruges til hummus og falafel?|Kikærter
+Hvilken bælgfrugt, bruges til sojasauce og tofu?|Sojabønner
+Hvilket korn, vigtigt i asiatisk køkken, serveres med kød og grøntsager?|Ris
+Hvilket korn, vigtigt for brød og pasta, bruges til mel?|Hvede
+Hvilket korn, vigtigt for grød, bruges til mel og grød?|Havre
+Hvilket korn, vigtigt for tortilla, bruges til mel og frites?|Majs
+Hvilket stivelse, fra en rodfrugt, bruges til pudding og brød?|Tapioka
+Hvilken rød, saftig frugt, vigtig for sauce, bruges til salat?|Tomat
+Hvilken grøntsag, grøn og vandig, bruges til salat og pickle?|Agurk
+Hvilken grøntsag, rød, gul eller grøn, bruges til salat og karry?|Peberfrugter
+Hvilken grøntsag, grøn og busket, bruges til suppe og salat?|Broccoli
+Hvilken grøntsag, grøn og bladagtig, bruges til salat og suppe?|Spinat
+Hvilken grøntsag, grøn og bladagtig, bruges til sandwich?|Salat
+Hvilken frugt, rød eller grøn, bruges til kage og juice?|Æble
+Hvilken frugt, gul og sød, med en tynd skræl, bruges til dessert og juice?|Pære
+Hvilken frugt, orange og saftig, bruges til juice og dessert?|Appelsin
+Hvilken frugt, gul og sur, bruges til sauce og dessert?|Citron
+Hvilken frugt, grøn og sur, bruges til cocktails og mad?|Lime
+Hvilken frugt, gul og lang, bruges til dessert og smoothies?|Banan
+Hvilken frugt, orange og sød, med en tyk skræl, bruges til dessert og juice?|Mango
+Hvilken frugt, gul og duftende, bruges til dessert og juice?|Ananas
+Hvilken frugt, rund og sød, bruges til vin og dessert?|Drue
+Hvilket rødt bær, sød og saftig, bruges til dessert og grød?|Hindbær
+Hvilket mørkt bær, sød og saftig, bruges til dessert og syltetøj?|Brombær
+Hvilken frugt, gul og sød, med et sten, bruges til dessert og juice?|Fersken
+Hvilken frugt, orange og lille, bruges til dessert og juice?|Mandarin
+Hvilken frugt, hvid og saftig, bruges til mælk og dessert?|Kokosnød
+Hvilke nødder, brune og harde, med en rød inderside, bruges til kage og salat?|Valnødder
+Hvilke nødder, brune og harde, bruges til chokolade og kage?|Hasselnødder
+Hvilke nødder, hvide og bløde, bruges til karry og dessert?|Cashewnødder
+Hvilke frø, små og sorte, bruges til kage og brød?|Valmuefrø
+Hvilke kerner, små og gule, bruges til rugbrød og salat?|Solsikkekerner
+Hvilke kerner, små og lysegrønne, bruges til rugbrød og salat?|Græskarkerner
+Hvilken svamp, hvid og rund, bruges til suppe og salat?|Champignon
+Hvilken svamp, stor og brun, bruges til sandwich og suppe?|Portobello
+Hvilket krydderi, brunt og duftende, bruges til kartoffelmos og suppe?|Muskat
+Hvilket krydderi, grøn og duftende, bruges til snaps og fisk?|Fennikel
+Hvilket krydderi, lille og duftende, bruges til snaps og fisk?|Anis
+Hvilken rodfrugt, rød og sød, bruges til suppe og salat?|Rødbeder
+Hvilken grøntsag, grøn og krøllet, bruges til suppe og salat?|Grønkål
+Hvilken grøntsag, rød og rund, bruges til jul og salat?|Rødkål
+Hvilken sur grøntsag, grøn og tynd, bruges til kage og syltetøj?|Rabarber
+Hvilken grøntsag, grøn og hvid, bruges til suppe og salat?|Porrer
+Hvilket korn, vigtigt i Afrika, bruges til brød og mel?|Sorghum
+Hvilken frugt, grøn og duftende, bruges til juice og dessert?|Guava
+Hvilken frugt, stor og sød, bruges til dessert og juice?|Melon
+Hvilken frugt, stor og rød, bruges til dessert og juice?|Vandmelon
+Hvilken frugt, stor og grøn, bruges til dessert og juice?|Honningmelon
+Hvilke nødder, grønne og harde, bruges til dessert og salat?|Pistacienødder
+Hvilke nødder, brune og harde, fra Brasilien, bruges til kage og salat?|Paranødder
+Hvilke nødder, hvide og bløde, bruges til dessert og salat?|Macadamianødder
+Hvilke bælgfrugter, hvide og harde, bruges til karry og dessert?|Jordnødder
+Hvilken svamp, tynd og hvid, bruges til asiatisk køkken?|Enoki
+Hvilken svamp, stor og brun, bruges til asiatisk køkken?|Maitake
+Hvilken svamp, brun og duftende, bruges til suppe og salat?|Morel
+Hvilken urt, grøn og tynd, bruges til salat og suppe?|Purløg
+Hvilken hollandsk ost er gul, voksagtig og modnes i voks?|Gouda
+Hvilken hollandsk ost er rund, gul og dækket af rød voks?|Edam
+Hvilken schweizisk ost er hård, gul og har store huller?|Emmental
+Hvilken ost er blød, hvid og smurt på brød, lavet af fløde?|Flødeost
+Hvilken ost er blød, hvid og lavet af ostemasse og fløde?|Cottage cheese
+Hvilken tyk mælkedrik, fra fed mælk, bruges til sauce og dessert?|Fløde
+Hvilken tyk, sur mælkedrik, bruges til taco og suppe?|Sour cream
+Hvilken tynd, sur mælk, bruges til pandekager og brød?|Buttermilk
+Hvilken drik, fra ko, bruges til kaffe og mad?|Mælk
+Hvilken mad, fra en høne, bruges til pandekager og bagværk?|Æg
+Hvilken del af et æg er gul og bruges til sauce?|Æggeblomme
+Hvilken del af et æg er hvid og bruges til marengs?|Æggehvide
+Hvilket kød, fra ko, bruges til bøf og hakkebøf?|Oksekød
+Hvilket kød, fra gris, bruges til flæskesteg og pølser?|Svinekød
+Hvilket kød, fra kalv, bruges til schnitzel og bøf?|Kalvekød
+Hvilket kød, fra får, bruges til fårikål og pinnekjøtt?|Lam
+Hvilket kød, fra ged, bruges til karry og gryderetter?|Gedekød
+Hvilket kød, fra høne, bruges til suppe og karry?|Kylling
+Hvilket kød, fra en fugl med svømmefødder, bruges til jul?|And
+Hvilket kød, fra en hjort, bruges til gryderetter og salat?|Hjortekød
+Hvilket kød, fra et stort hjorte-dyr, bruges til gryderetter?|Elg
+Hvilket kød, fra en mindre hjort, bruges til gryderetter?|Dådyr
+Hvilket kød, fra hest, bruges til gryderetter?|Hestekød
+Hvilken hvid fisk, med sølv skæl, bruges til grill og sauce?|Ørred
+Hvilken hvid fisk, vigtig for dansk eksport, bruges til frikadeller?|Torsk
+Hvilken fisk, stor og blå, bruges til dåse og sushi?|Tunfisk
+Hvilket skaldyr, med arme, bruges til pasta og salat?|Blæksprutte
+Hvilket skaldyr, med rør, bruges til grill og salat?|Kalmare
+Hvilket svinekød, røget og saltet, bruges til morgenmad og sandwich?|Bacon
+Hvilket svinekød, røget og saltet, bruges til sandwich og salat?|Skinke
+Hvilken engelsk ost, lavet af ko-mælk, er hvid og mild, bruges til walnut whip?|Wensleydale
+Hvilken engelsk ost, lavet af ko-mælk, er hvid og smørret?|Lancashire
+Hvilken engelsk ost, lavet af ko-mælk, er gul og krydret?|Cheshire
+Hvilken walisisk ost, lavet af ko-mælk, er hvid og mild?|Caerphilly
+Hvilken irsk ost, lavet af ko-mælk, er hård og cheddar-lignende?|Dubliner
+Hvilken irsk blå ost, lavet af ko-mælk, er cremet og krydret?|Cashel Blue
+Hvilken hollandsk ost, lavet af ko-mælk, er rund og hvid, dækket af voks?|Leidse
+Hvilken hollandsk ost, lavet af ko-mælk, er gul og har store huller?|Maasdam
+Hvilken schweizisk ost, lavet af ko-mælk, er hård og krydret, med krydderier?|Appenzeller
+Hvilken schweizisk ost, lavet af ko-mælk, er hård og nøddeagtig, modnes i mange år?|Sbrinz
+Hvilken tysk ost, lavet af ko-mælk, er gul og krydret, med huller?|Tilsiter
+Hvilken tysk ost, lavet af ko-mælk, er blød og stærklugtende?|Limburger
+Hvilken italiensk ost, lavet af ko-mælk, er hård og nøddeagtig, bruges til pasta?|Asiago
+Hvilken italiensk ost, lavet af ko-mælk, er blød og cremet, med vask skorpe?|Taleggio
+Hvilken dansk pølse er fyldt med svineblod og krydderier, serveret varm?|Blodpølse
+Hvilken dansk pølse er fyldt med svinelever og krydderier, serveret varm?|Leverpølse
+Hvilken italiensk pølse er fyldt med svinekød og krydderier, røget?|Salami
+Hvilken italiensk skinke, fra Parma, er tørkuret og usaltet-røget, serveret i tynde skiver?|Prosciutto di Parma
+Hvilken fladfisk, hvid og rund, bruges til frikadeller og suppe?|Flyndre
+Hvilken fisk, stor og hvid, bruges til suppe og sauce?|Skrubbe
+Hvilken fisk, stor og fed, bruges til sushi og grill?|Hestemakrel
+Hvilken fisk, stor og fed, bruges til dåse og sushi?|Bonito
+Hvilken mælk kommer fra ko, bruges til kaffe og mad?|Komælk
+Hvilken mælk kommer fra får, bruges til ost og yogurt?|Fåremælk
+Hvilken mælk kommer fra ged, bruges til ost og yogurt?|Gedemælk
+Hvilken mælk kommer fra buffalo, bruges til mozzarella?|Buffalomælk
+Hvilken mælk kommer fra kamel, bruges til drikke og ost?|Kamelmælk
+Hvilket æg kommer fra en høne, bruges til pandekager og bagværk?|Høneæg
+Hvilket dyr, hvis kød bruges til schnitzel og bøf, kaldes et ungt kvæg?|Kalv
+Hvilket dyr, hvis kød bruges til flæskesteg og pølser, kaldes et svin?|Gris
+Hvilket dyr, hvis kød bruges til bøf og hakkebøf, kaldes et stort kvæg?|Ko
+Hvilket dyr, hvis kød bruges til fårikål og pinnekjøtt, kaldes et ulddyr?|Får
+Hvilket dyr, hvis kød bruges til karry og gryderetter?|Ged
+Hvilket dyr, hvis kød bruges til suppe og karry?|Høne
+Hvilket dyr, hvis kød bruges til gryderetter og salat?|Hjort
+Hvilken fladfisk, brun og hvid, bruges til grill og sauce?|Pighvar
+Hvilken ost, lavet af gedemælk, er hård og krydret, bruges til salat?|Gedost
+Hvilken ost, lavet af fåremælk, er blød og cremet, bruges til salat?|Fåreost
+Hvilken ost, lavet af buffalomælk, er blød og cremet, bruges til pizza?|Buffalomozzarella
+Hvilken ost, lavet af komælk, er hård og gul, bruges til pasta?|Parmesan
+Hvilken ost, lavet af fåremælk, er hård og krydret, bruges til pasta?|Pecorino
+Hvilken mælk kommer fra hest, bruges til drikke?|Hestemælk
+Hvilken fisk, lille og fed, bruges til dåse og salat?|Sardiner
+Hvilket dyr, hvis mælk bruges til mozzarella?|Buffalo
+Hvilket dyr, hvis mælk bruges til drikke og ost?|Kamel
+Hvilken fransk vinregion er kendt for rødvin af Pinot noir og hvidvin af Chardonnay?|Bourgogne
+Hvilken fransk region er kendt for mousserende vin?|Champagne
+Hvilken italiensk vinregion, fra Toscana, er kendt for rødvin af Sangiovese?|Chianti
+Hvilken portugisisk vinregion, i nordlige Portugal, er kendt for portvin?|Douro
+Hvilken tysk vinregion er kendt for Riesling og let sødme?|Mosel
+Hvilken tysk vinregion, langs en stor flod, er kendt for Riesling?|Rhin
+Hvilken tysk vinregion, i sydvest, er kendt for rødvin?|Baden
+Hvilken tysk vinregion, i vest, er kendt for rødvin?|Pfalz
+Hvilken tysk vinregion, mellem Rhinen og Mosel, er kendt for Riesling?|Nahe
+Hvilken fransk vinregion er kendt for hvidvin af Sauvignon Blanc?|Loire
+Hvilken fransk vinregion er kendt for rødvin af Syrah?|Rhône
+Hvilken fransk vinregion, langs Rhin, er kendt for hvidvin af Riesling?|Alsace
+Hvilken fransk vinregion er kendt for rosévin?|Provence
+Hvilken øltype er mørk, rig og brygget med ristet malt?|Stout
+Hvilken øltype er bitter og brygget med mange humle?|IPA
+Hvilken belgisk øltype er let og krydret, brygget med krydderier?|Saison
+Hvilken belgisk øltype brygges af munke i klostre?|Trappist
+Hvilken belgisk øltype er syrlig og brygget af vilde gær?|Lambic
+Hvilken tysk øltype er mørk og brygget med ristet malt?|Dunkel
+Hvilken tysk øltype er lys og let, brygget i Köln?|Kölsch
+Hvilken tysk øltype er syrlig og brygget med salt og koriander?|Gose
+Hvilken tysk øltype er stærk og brygget med meget malt?|Bock
+Hvilken tysk øltype er gylden og brygget til oktoberfest?|Märzen
+Hvilken spiritus destilleres af malt, ofte lagret i egetræsfade?|Whisky
+Hvilken whisky kommer fra Skotland, destilleret af malt?|Scotch
+Hvilken amerikansk whisky destilleres af majs, lagret i nye egetræsfade?|Bourbon
+Hvilken irsk whisky destilleres af malt, ofte i tre destillationer?|Irish whiskey
+Hvilken spiritus destilleres af korn, klar og neutral?|Vodka
+Hvilken fransk brandy, destilleres af druer og lagres i egetræsfade?|Cognac
+Hvilken spiritus destilleres af druer, lagret i egetræsfade?|Brandy
+Hvilken tyrkisk spiritus destilleres af druer, krydret med anis?|Rakı
+Hvilken tysk spiritus destilleres af frugter, ofte serveret kold?|Schnapps
+Hvilken spiritus, grøn og krydret med malurt, bliver uklar i vand?|Absinthe
+Hvilken italiensk kaffe, brygget under højt tryk, serveres i små kopper?|Espresso
+Hvilken italiensk kaffe er lavet af espresso, varm mælk og skummet mælk?|Cappuccino
+Hvilken kaffe er lavet af espresso og varm mælk, serveret i glas?|Latte
+Hvilken kaffe er lavet af espresso, chokolade og mælk?|Mocha
+Hvilken te, fermenteret og tørret, er stærk og brygget med mælk?|Sort te
+Hvilken te, tørret uden fermentering, er let og grøn?|Grøn te
+Hvilken te, lavet af urter og krydderier, er uden koffein?|Urte te
+Hvilken cocktail består af gin, Campari og sød vermouth, serveret over is?|Negroni
+Hvilken cocktail består af tequila, limejuice og triple sec, serveret med salt?|Margarita
+Hvilken cocktail består af rom, mynte, lime og sukker, serveret over is?|Mojito
+Hvilken cocktail består af rom, ananasjuice og kokosmælk, serveret kold?|Piña colada
+Hvilken cocktail består af vodka, tomatjuice og krydderier, serveret med citron?|Bloody Mary
+Hvilken cocktail består af flere spirituser, likør og cola, serveret kold?|Long Island iced tea
+Hvilken juice presses fra æbler, serveret kold?|Æblejuice
+Hvilken juice presses fra appelsiner, serveret kold?|Appelsinjuice
+Hvilken juice presses fra druer, serveret kold?|Druejuice
+Hvilken juice presses fra gulerødder, serveret kold?|Gulerodsjuice
+Hvilken juice presses fra tomater, serveret kold?|Tomatjuice
+Hvilken juice presses fra ananas, serveret kold?|Ananasjuice
+Hvilken juice presses fra mango, serveret kold?|Mango juice
+Hvilken juice presses fra hindbær, serveret kold?|Hindbærjuice
+Hvilken juice presses fra jordbær, serveret kold?|Jordbærjuice
+Hvilken juice presses fra citroner, serveret kold?|Citronjuice
+Hvilken juice presses fra limoner, serveret kold?|Limejuice
+Hvilken sød, kulsyreholdig drik med smag af citron serveres kold?|Limonade
+Hvilken kulsyreholdig drik med smag af quinine, bruges til gin?|Tonic
+Hvilken kulsyreholdig drik, uden smag, bruges til cocktails?|Seltzer
+Hvilken fransk hvidvin, fra Loire, laves af Sauvignon Blanc?|Sancerre
+Hvilken fransk hvidvin, fra Loire, er kendt for sin lette smag?|Pouilly-Fumé
+Hvilken fransk rødvin, fra Bordeaux, laves hovedsagelig af Merlot og er kendt for sin blødhed?|Saint-Émilion
+Hvilken fransk rødvin, fra Bordeaux, laves af Cabernet Sauvignon og er kendt for sin elegance?|Margaux
+Hvilken fransk rødvin, fra Bordeaux, laves af Cabernet Sauvignon og er kendt for både rød og hvid vin?|Graves
+Hvilken fransk rødvin, fra Bordeaux, laves af Cabernet Sauvignon og bruges som samlebetegnelse for en region?|Médoc
+Hvilken øltype er gylden og brygget med malt og humle?|Amber ale
+Hvilken øltype er brun og brygget med malt og humle?|Brown ale
+Hvilken øltype er stærk og brygget med malt, fra Skotland?|Scotch ale
+Hvilken belgisk øltype er mørk og brygget med malt og humle?|Dubbel
+Hvilken belgisk øltype er lys og brygget med malt og humle?|Tripel
+Hvilken belgisk øltype er hvid og brygget med hvede og koriander?|Witbier
+Hvilken øltype er brygget med frugter, ofte kirsebær?|Fruit beer
+Hvilken likør, fremstillet af appelsin, bruges til cocktails?|Triple sec
+Hvilken vin, krydret med urter, bruges til cocktails?|Vermouth
+Hvad kaldes det at brune kød hurtigt på høj varme, før det tilberedes?|Searing
+Hvad kaldes det at simre kød i ovn med væske, efter det er brunet?|Braising
+Hvad kaldes det at tilberede kød i ovn med tør varme?|Roasting
+Hvad kaldes det at tilberede mad over åben ild?|Grilling
+Hvad kaldes det at tilberede dej og fyld i ovn med tør varme?|Baking
+Hvad kaldes det at tilberede mad i varm olie?|Frying
+Hvad kaldes det at tilberede mad i dyb olie, helt nedsænket?|Deep frying
+Hvad kaldes det at tilberede mad hurtigt i lidt olie, rørt rundt?|Sautéing
+Hvad kaldes det at koge mad ved svag varme, under kogepunktet?|Simmering
+Hvad kaldes det at tilberede mad i væske ved svag varme, under kogepunktet?|Poaching
+Hvad kaldes det at tilberede mad over kogende vand, med damp?|Steaming
+Hvad kaldes det at simre kød og grøntsager i kraft, i en gryde?|Stewing
+Hvad kaldes det at lægge kød i krydderier og olie, før tilberedning?|Marinating
+Hvad kaldes den proces, hvor gær eller bakterier omdanner sukker til syre eller alkohol?|Fermentation
+Hvad kaldes det at konservere mad i eddike og krydderier?|Pickling
+Hvad kaldes det at tilberede mad over røg, fra træ?|Smoking
+Hvad kaldes det at konservere kød med salt og nitrit?|Curing
+Hvad kaldes det at konservere mad ved at fjerne vand?|Drying
+Hvad kaldes det at konservere mad ved at fryse det?|Freezing
+Hvad kaldes det at konservere mad i dåser, forseglet og opvarmet?|Canning
+Hvad kaldes det at blande to væsker, som olie og vand, til en sauce?|Emulsification
+Hvad kaldes den proces, hvor sukker bliver brunt og smager af karamel?|Caramelization
+Hvilket stof, fra kollagen, bruges til at gøre desserter faste?|Gelatin
+Hvilken mikroorganisme, bruges til at hæve dej?|Yeast
+Hvilken syre, fra mælk, giver yoghurt sin syre?|Lactic acid
+Hvilket brød, hævet med surdej, er syrligt og tæt?|Sourdough
+Hvilket brød, kogt og bagt, er rund og hul i midten?|Bagel
+Hvilken dej, hævet og strækket, bruges til pizza?|Pizza dough
+Hvilket brød, fladt og tyndt, bruges til tortilla og pitabrød?|Flatbread
+Hvilket mexicansk fladbrød, lavet af majsmel, bruges til tacos?|Tortilla
+Hvilket fladbrød, lavet af hvedemel, bruges til sandwich?|Pita
+Hvilket indisk fladbrød, lavet af hvedemel, serveres til karry?|Roti
+Hvilken kage, bagt med mel, sukker og æg, serveres til dessert?|Cake
+Hvilken kage, bagt med dej og fyld, serveres til dessert?|Pie
+Hvilken kage, lille og rund, bages i forme?|Muffin
+Hvilken kage, lille og rund, toppet med frosting, bages i forme?|Cupcake
+Hvilken kage, lille og flad, bages med mel og sukker?|Cookie
+Hvilken britisk småkage, lille og flad, bages med mel og sukker og ofte spises med te?|Biscuit
+Hvilket sødt produkt, lavet af kakao, serveres til dessert?|Chocolate
+Hvilket sødt produkt, lavet af sukker, serveres til snacks?|Candy
+Hvilket sødt produkt, lavet af sukker og smør, serveres til dessert?|Caramel
+Hvilket sødt produkt, lavet af sukker og smør, er hårdt og smager af karamel?|Toffee
+Hvilket sødt produkt, lavet af chokolade og mælk, er blødt og sødt?|Fudge
+Hvilket sødt produkt, lavet af sukker og æg, er blødt og luftigt?|Marshmallow
+Hvilket sødt produkt, lavet af sukker og gelatine, er blødt og farvet?|Jelly
+Hvilket sødt produkt, tygges og smager af sukker?|Gum
+Hvad kaldes det at piske æg og fløde til skum?|Whisking
+Hvad kaldes det at slå æg og sukker til skum?|Beating
+Hvad kaldes det at ælte dej med hænderne?|Kneading
+Hvad kaldes det at lade dej hæve, før bagning?|Proofing
+Hvad kaldes det at opvarme chokolade langsomt, før brug?|Tempering
+Hvad kaldes det at dække mad med glasur, før servering?|Glazing
+Hvad kaldes det at pynte mad med urter og citron, før servering?|Garnishing
+Hvad kaldes det at anrette mad på tallerkener, før servering?|Plating
+Hvilket næringsstof, fra kød og æg, bruges til at bygge muskler?|Protein
+Hvilket næringsstof, fra brød og ris, giver energi?|Carbohydrate
+Hvilket næringsstof, fra smør og olie, giver energi og smag?|Fat
+Hvilket næringsstof, fra frugt og grøntsager, hjælper kroppen?|Vitamin
+Hvilket næringsstof, fra salt og kød, hjælper kroppen?|Mineral
+Hvilket næringsstof, fra grøntsager og brød, hjælper fordøjelsen?|Fiber
+Hvilket krydderi, vigtigt for smag, bruges til mad?|Salt
+Hvilket sødt stof, fra sukkerroer, bruges til dessert?|Sugar
+Hvilket brød, bagt i en form, serveres til madpakken?|Loaf
+Hvilket brød, lille og rundt, serveres til suppe?|Roll
+Hvilket brød, lille og rundt, serveres til madpakken?|Bun
+Hvilket brød, lille og rundt, bages med mel og sukker, serveres til te?|Scone
+Hvilket brød, tyndt og fladt, bages på panden, serveres til morgenmad?|Pancake
+Hvilket bagværk, lagdelt med smør, serveres til kaffen?|Danish pastry
+Hvilken kage, fyldt med æbler og krydderier, bages i ovn?|Strudel
+Hvilket sødt produkt, lavet af lakrids, serveres til snacks?|Licorice
+Hvilket sødt produkt, lavet af bier, serveres til te og mad?|Honey
+Hvilket sødt produkt, lavet af frugt og sukker, serveres på brød?|Jam
+Hvad kaldes det at hakke mad med en kniv?|Chopping
+Hvad kaldes det at skære mad i små terninger?|Dicing
+Hvad kaldes det at skære mad i tynde skiver?|Slicing
+Hvad kaldes det at hakke mad meget fint?|Mince
+Hvad kaldes det at rive mad på et rivejern?|Grating
+Hvad kaldes det at rive mad i tynde strimler?|Shredding
+Hvad kaldes det at presse juice fra frugt?|Juicing
+Hvad kaldes det at purere mad til en blød masse?|Pureeing
+Hvad kaldes det at folde flødeskum ind i dej?|Folding
+Hvilket kemikalie, fra citron, giver mad syre?|Acid
+Hvilket kemikalie, fra natron, bruges til bagning?|Alkaline
+Hvilket kemikalie, fra kød, hjælper fordøjelsen?|Enzyme
+Hvilken mikroorganisme, bruges til fermentering?|Bacteria
+Hvilket brød, tyndt og sprødt, serveres til ost?|Cracker
+Hvilket brød, ristet og sprødt, serveres til morgenmad?|Toast
+Hvad kaldes det at veje og måle ingredienser, før bagning?|Measuring
+Hvad kaldes det at blande ingredienser sammen?|Mixing
+Hvad kaldes det at rulle dej ud med et kagerul?|Rolling
+Hvad kaldes det at skære mad med en kniv?|Cutting
+Hvad kaldes det at skrælle mad med en kniv?|Peeling
+Hvad kaldes det at krydre mad med salt og krydderier?|Seasoning
+Hvad kaldes det at smage mad, før servering?|Tasting
+Hvad kaldes det at servere mad på tallerkener?|Serving
+Hvilken britisk kok, kendt for sit temperament, har flere Michelin-stjerner?|Gordon Ramsay
+Hvilken britisk kok, kendt for 'Jamie at Home', har flere restauranter?|Jamie Oliver
+Hvilken fransk kok, kendt for flere Michelin-stjerner, har flere restauranter?|Alain Ducasse
+Hvilken spansk restaurant, drevet af Ferran Adrià, lukkede i 2011?|ElBulli
+Hvilken amerikansk restaurant, drevet af Thomas Keller, i Yountville, har tre Michelin-stjerner?|The French Laundry
+Hvilken britisk restaurant, drevet af Heston Blumenthal, har tre Michelin-stjerner?|Fat Duck
+Hvilken amerikansk restaurant, drevet af Eric Ripert, har tre Michelin-stjerner?|Le Bernardin
+Hvilken italiensk restaurant, drevet af Massimo Bottura, har tre Michelin-stjerner?|Osteria Francescana
+Hvilken japansk restaurant, drevet af Jiro Ono, har tre Michelin-stjerner?|Sukiyabashi Jiro
+Hvilken fransk kok, kendt for 'Le Cuisinier françois', udgav et værk i 1651?|La Varenne
+Hvilken britisk kok, kendt for 'The Art of Cookery', udgav et værk i 1747?|Hannah Glasse
+Hvilken britisk kok, kendt for 'Modern Cookery', udgav et værk i 1845?|Eliza Acton
+Hvad kaldes det at bestille mad fra en menu, efter valg?|À la carte
+Hvad kaldes det at bestille mad fra en fast menu, til en fast pris?|Table d'hôte
+Hvad kaldes det at tilberede mad med stor præcision og detaljer?|Haute cuisine
+Hvad kaldes det at tilberede mad med videnskab og teknik?|Molecular gastronomy
+Hvad kaldes det at servere mad, dyrket lokalt, på restauranten?|Farm to table
+Hvilken person tilbereder mad på en restaurant?|Chef
+Hvad kaldes det at skrive madlavning i en bog?|Cookbook
+Hvad kaldes det at give instruktioner til madlavning?|Recipe
+Hvad kaldes det at bruge mad til madlavning?|Ingredient
+Hvad kaldes det at liste mad på en restaurant?|Menu
+Hvad kaldes det sted, hvor mad serveres, og man betaler for maden?|Restaurant
+Hvad kaldes det at tilberede mad i et rum?|Kitchen
+Hvad kaldes det første måltid på dagen, før arbejde?|Morgenmad
+Hvad kaldes det måltid, der spises om midt på dagen?|Frokost
+Hvad kaldes det måltid, der spises om aftenen?|Aftensmad
+Hvad kaldes det at spise en lille portion mad, mellem måltider?|Snack
+Hvad kaldes det at spise en sen morgenmad, om søndagen?|Brunch
+Hvad kaldes det at måle energi, fra mad?|Calorie
+Hvad kaldes det at spise mad, efter en plan?|Diet
+Hvad kaldes det at spise mad, uden animalske produkter?|Vegan
+Hvad kaldes det at spise mad, uden kød?|Vegetarian
+Hvad kaldes det at spise mad, uden gluten?|Gluten-free
+Hvad kaldes det at dyrke mad, uden pesticider?|Organic
+Hvad kaldes det at spise mad, dyrket lokalt?|Local
+Hvad kaldes det at spise mad, serveret hurtigt?|Fast food
+Hvilken italiensk ret, opfundet i Napoli i 1889, er toppet med tomat og mozzarella og er verdens mest kendte fladbrødret?|Pizza
+Hvilken italiensk ret, lavet af mel og æg, er vigtig for italiensk køkken?|Pasta
+Hvilket brød, lavet af mel og vand, er vigtigt for madpakken?|Bread
+Hvilket mejeriprodukt, lavet af mælk, er vigtigt for madpakken?|Cheese
+Hvilken drik, lavet af druer, er vigtig for fransk køkken?|Wine
+Hvilken drik, brygget af malt og humle, er vigtig for tysk køkken?|Beer
+Hvilken drik, brygget af ristede bønner, er vigtig for morgenmad?|Coffee
+Hvilken drik, brygget af blade, er vigtig for morgenmad?|Tea
+Hvilket værktøj, med et skarpt blad, bruges til at skære mad?|Knife
+Hvilket værktøj, med tænder, bruges til at spise mad?|Fork
+Hvilket værktøj, med en skål, bruges til at spise mad?|Spoon
+Hvilket værktøj, fladt og rundt, bruges til at servere mad?|Plate
+Hvilket værktøj, dybt og rundt, bruges til at servere suppe?|Bowl
+Hvilket værktøj, dybt og med låg, bruges til at koge mad?|Pot
+Hvilket værktøj, fladt og med håndtag, bruges til at stege mad?|Pan
+Hvilket værktøj, varmt og lukket, bruges til at bage mad?|Oven
+Hvilket værktøj, varmt og åbent, bruges til at koge mad?|Stove
+Hvilket værktøj, koldt og lukket, bruges til at opbevare mad?|Refrigerator
+Hvilket værktøj, meget koldt og lukket, bruges til at fryse mad?|Freezer
+Hvilket værktøj, med knive, bruges til at purere mad?|Blender
+Hvilket værktøj, med piskere, bruges til at blande mad?|Mixer
+Hvilket værktøj, med tænder, bruges til at rive mad?|Grater
+Hvilket værktøj, med tråde, bruges til at piske æg?|Whisk
+Hvilket værktøj, rundt og langt, bruges til at rulle dej?|Rolling pin
+Hvilket værktøj, med mål, bruges til at måle ingredienser?|Measuring cup
+Hvilket værktøj, fladt og hårdt, bruges til at skære mad?|Cutting board
+Hvad kaldes det at angive datoen, hvor mad skal spises?|Expiry date
+Hvad kaldes det at blive syg af mad?|Food poisoning
+Hvad kaldes det at holde hænderne rene, før madlavning?|Hygiene
+Hvad kaldes det at overføre bakterier fra mad til mad?|Cross-contamination
+Hvad kaldes det at spise kød, uden tilberedning?|Raw meat
+Hvad kaldes det at spise kød, efter tilberedning?|Cooked meat
+Hvad kaldes det at måle varmen, i madlavning?|Temperature
+Hvad kaldes det at opbevare mad, i køleskab?|Storage
+Hvilken dessert, lavet af fløde og sukker, serveres kold?|Ice cream
+Hvilken dessert, lavet af frugt og sukker, serveres kold?|Sorbet
+Hvilken dessert, lavet af æg og mælk, serveres kold?|Custard
+Hvilken dessert, lavet af mel og mælk, serveres kold?|Pudding
+Hvilken kage, lavet af chokolade og kakao, serveres til dessert?|Chocolate cake
+Hvilken fransk kage, lavet af citron og sukker, serveres til dessert?|Lemon tart
+Hvilken amerikansk kage, lavet af kirsebær og sukker, serveres til dessert?|Cherry pie
+Hvilken kage, lavet af jordbær og sukker, serveres til dessert?|Strawberry cake
+Hvilken dessert, lavet af chokolade og æg, serveres kold?|Chocolate mousse
+Hvilken dessert, lavet af vanilje og fløde, serveres kold?|Vanilla ice cream
+Hvilken dessert, lavet af jordbær og fløde, serveres kold?|Strawberry ice cream
+Hvilken dessert, lavet af chokolade og fløde, serveres kold?|Chocolate ice cream
+Hvilken dessert, lavet af mango og sukker, serveres kold?|Mango sorbet
+Hvilken dessert, lavet af citron og sukker, serveres kold?|Lemon sorbet
+Hvilken dessert, lavet af jordbær og sukker, serveres kold?|Strawberry sorbet
+Hvilken dessert, lavet af chokolade og mælk, serveres kold?|Chocolate pudding
+Hvilken dessert, lavet af vanilje og mælk, serveres kold?|Vanilla pudding
+Hvilken ukrainsk suppe består af rødbeder, kartofler og kød, serveret med fløde?|Borscht
+Hvilke russiske dumplings fyldes med kød, serveret med eddike?|Pelmeni
+Hvilken russisk ret er grillet kød på spyd, serveret med løg?|Shashlik
+Hvilken russisk suppe består af kød, fisk og krydderier, serveret med citron?|Solyanka
+Hvilken russisk salat består af kartoffel, æg og pølse, serveret med mayonnaise?|Olivier salad
+Hvilke ukrainske dumplings fyldes med kartoffel eller ost, serveret med smør?|Vareniki
+Hvilken libanesisk ret er en samling af små retter, serveret til deling?|Mezze
+Hvilke libanesiske små kager er fyldt med spinat eller ost, bagt i ovn?|Fatayer
+Hvilken iransk ret er en gryderet med bønner, urter og kød, serveret med ris?|Ghormeh sabzi
+Hvilken iransk ret er and, simret i en sauce med granatæble og valnødder?|Fesenjan
+Hvilken iransk ret er en omelet, fyldt med grøntsager og krydderier, serveret med ris?|Kuku
+Hvilke afghanske dumplings fyldes med grøntsager, serveret med yoghurt?|Ashak
+Hvilken indisk ret er en suppe af linser, krydret med krydderier, serveret med ris?|Dal
+Hvilken kenyansk ret er en tyk grød af majsmel, serveret med kød og grøntsager?|Ugali
+Hvilken kenyansk ret er en gryderet med majs, bønner og ærter, serveret med ris?|Githeri
+Hvilken kenyansk ret er ris, krydret med krydderier, serveret med kød?|Pilau
+Hvilken kenyansk ret er et fladt brød, lavet af hvedemel, serveret til mad?|Chapati
+Hvilken egyptisk ret er friterede kikærte-kager, serveret i pitabrød?|Taamia
+Hvilken sauce består af æg, olie og citronsaft, serveret til sandwich?|Mayonnaise
+Hvilken sauce består af tomat, sukker og eddike, serveret til pommes frites?|Ketchup
+Hvilken sauce består af sennepsfrø og eddike, serveret til pølser?|Mustard
+Hvilken sauce består af peberrod og fløde, serveret til kød?|Horseradish sauce
+Hvilken fransk sauce består af æg, smør og estragon, serveret til bøf?|Béarnaise sauce
+Hvilken fransk sauce består af æg, smør og citronsaft, serveret til asparges?|Hollandaise sauce
+Hvilken fransk sauce består af hvidløg og mayonnaise, serveret til fisk?|Aioli
+Hvilken amerikansk suppe består af kylling, nudler og grøntsager, serveret varm?|Chicken noodle soup
+Hvilken suppe består af tomat, sukker og fløde, serveret varm?|Tomato soup
+Hvilken suppe består af græskar, løg og fløde, serveret varm?|Pumpkin soup
+Hvilken suppe består af fisk, kartoffel og fløde, serveret varm?|Fish soup
+Hvilken italiensk salat består af romainesalat, croutons og parmesan, serveret med dressing?|Caesar salad
+Hvilken amerikansk salat består af kylling, æg og bacon, serveret med dressing?|Cobb salad
+Hvilken salat består af blandede grøntsager, serveret med dressing?|Garden salad
+Hvilken salat består af blandede frugter, serveret med sukker?|Fruit salad
+Hvilken caribisk ret er saltet fisk, serveret med ris og grøntsager?|Saltfish
+Hvilken caribisk ret er en gryderet med fisk, kokosmælk og krydderier, serveret med ris?|Rundown
+Hvilken caribisk suppe består af kød, grøntsager og krydderier, serveret varm?|Pepperpot
+Hvilken peruviansk ret er majs, krydret med krydderier, pakket i majsblade?|Humita
+Hvilken peruviansk ret er oksekød, tomat og løg, stegt med pommes frites?|Lomo saltado
+Hvilke tyske nudler, lavet af æg og mel, serveres med kød og grøntsager?|Spätzle
+Hvilken italiensk sauce består af tomat, hvidløg og olivenolie, serveret til pasta?|Marinara sauce
+Hvilken italiensk sauce består af fløde, parmesan og smør, serveret til pasta?|Alfredo sauce
+Hvilken kage, lavet af æbler og sukker, serveres til dessert?|Apple cake
+Hvilken kage, lavet af banan og sukker, serveres til dessert?|Banana cake
+Hvilken kage, lavet af gulerødder og sukker, serveres til dessert?|Carrot cake
+Hvilken kage, lavet af appelsin og sukker, serveres til dessert?|Orange cake
+Hvilken ret er oksekød, stegt på panden, serveret med citron?|Steak
+Hvilken ret er oksekød, stegt i ovn, serveret med sovs?|Roast beef
+Hvilken ret er svinekød, stegt i ovn, serveret med sovs?|Roast pork
+Hvilken ret er kylling, stegt i ovn, serveret med sovs?|Roast chicken
+Hvilken ret er and, stegt i ovn, serveret med sovs?|Roast duck
+Hvilken ret er gås, stegt i ovn, serveret med sovs?|Roast goose
+Hvilken ret er kalkun, stegt i ovn, serveret med sovs?|Roast turkey
+Hvilken ret er en kartoffel, bagt i ovn, serveret med smør?|Baked potato
+Hvilken ret er kartoffelstænger, friteret, serveret med ketchup?|French fries
+Hvilken ret er kartoffel, moset med smør, serveret til kød?|Mashed potatoes
+Hvilken ret er brød, fyldt med ost, ristet på panden?|Grilled cheese
+Hvilken ret er kylling, grillet over ild, serveret med citron?|Grilled chicken
+Hvilken ret er fisk, bagt i ovn, serveret med citron?|Baked fish
+Hvilken ret er kylling, bagt i ovn, serveret med citron?|Baked chicken
+Hvilken ret er oksekød, bagt i ovn, serveret med citron?|Baked steak
+Hvilken ret er fisk, paneret og friteret, serveret med citron?|Fried fish
+Hvilken ret er oksekød, paneret og friteret, serveret med citron?|Fried steak
+Hvilken ret er grøntsager, dampet over kogende vand, serveret med smør?|Steamed vegetables
+Hvilken ret er grøntsager, ristet i ovn, serveret med smør?|Roasted vegetables
+Hvilken ret er grøntsager, friteret, serveret med citron?|Fried vegetables
+Hvilken ret er grøntsager, bagt i ovn, serveret med smør?|Baked vegetables
+Hvilken ret er grøntsager, kogt i vand, serveret med smør?|Boiled vegetables
+Hvilken ret er grøntsager, stegt hurtigt i olie, serveret med smør?|Sautéed vegetables
+Hvilken ret er kartoffel, kogt i vand, serveret med smør?|Boiled potatoes
+Hvilken ret er kartoffel, ristet i ovn, serveret med smør?|Roasted potatoes
+Hvilken kage, lavet af mango og sukker, serveres til dessert?|Mango cake
+Hvilken kage, lavet af ananas og sukker, serveres til dessert?|Pineapple cake
+Hvilken sauce består af smør og citronsaft, serveret til fisk?|Butter sauce
+Hvilken sauce består af ost og mælk, serveret til pasta?|Cheese sauce
+Hvilken sauce består af krydderier og kokosmælk, serveret til kød?|Curry sauce
+Hvilken sauce består af chili og tomat, serveret til kød?|Chili sauce
+Hvilken sauce består af peberfrugter og fløde, serveret til kød?|Pepper sauce
+Hvilken sauce består af sojabønner og hvede, serveret til asiatisk mad?|Soy sauce
+Hvilken britisk ret er paneret fisk og pommes frites, serveret med ærter?|Fish and chips
+Hvilken britisk ret er pølser og kartoffelmos, serveret med gravy?|Bangers and mash
+Hvilken britisk ret er hakket lam, toppet med kartoffelmos, bagt i ovn?|Shepherd's pie
+Hvilken britisk ret er oksekød og nyrer, bagt i dej, serveret med sovs?|Steak and kidney pudding
+Hvilken britisk ret er pølser, bagt i en pandekage dej, serveret med sovs?|Toad in the hole
+Hvilken britisk ret er rester af kartofler og kål, stegt på panden?|Bubble and squeak
+Hvilken skotsk ret er kartofler, løg og kød, simret i kraft?|Stovies
+Hvilken irsk ret er lam, kartofler og løg, simret i kraft?|Irish stew
+Hvilken irsk ret er kartoffelmos med løg, serveret med smør?|Champ
+Hvilken irsk ret er kartoffelklumper, fyldt med kød, serveret varm?|Boxty
+Hvilken dansk grød laves af jordbær, sukker og vand, serveret med flødeskum?|Rødgrød
+Hvilken hollandsk ret er oksekød, simret med løg og svesker, serveret med kartoffelmos?|Hachee
+Hvilket belgisk bagværk, tyndt og fladt, bages i jern, serveres med sukker?|Belgian waffle
+Hvilken luxembourgsk ret er svinekød, simret med løg og krydderier, serveret med kartoffelmos?|Judd mat Gards
+Hvilken cypriotisk ret er lam, bagt i ovn med kartoffel og krydderier?|Kleftiko
+Hvilken cypriotisk ret er oksekød, simret med løg og krydderier, serveret med ris?|Stifado
+Hvilke maltesiske små kager er fyldt med ærter, bagt i ovn?|Pastizzi
+Hvilken maltesisk ret er en puré af hvide bønner, serveret med brød?|Bigilla
+Hvilket maltesisk brød, fladt og tyndt, bruges til sandwich?|Ftira
+Hvilken finsk suppe består af svampe, fløde og krydderier, serveret varm?|Herkkusienikeitto
+Hvilken finsk ret er kartoffelmos, serveret med smør?|Perunamuusi
+Hvilket finsk bær, blåt og sød, bruges til dessert og syltetøj?|Mustikka
+Hvilken finsk drik er kaffe, brygget med mælk og sukker?|Kahvi
+Hvilket islandsk rugbrød, tæt og mørkt, bages i store forme?|Rugbrauð
+Hvilket kød, fra rensdyr, bruges til gryderetter?|Renvilt
+Hvilken britisk dessert er brød, smurt med smør, bagt med custard, serveret varm?|Bread and butter pudding
+Hvilken britisk kage er en svampet kage, fyldt med syltetøj og flødeskum?|Victoria sponge
+Hvilke britiske små brød, bages med mel og sukker, serveres til te?|Scones
+Hvilken italiensk pastafrorm er lange, runde nudler, ofte serveret med tomatsauce?|Spaghetti
+Hvilken italiensk pastafrorm er flade, lange nudler, ofte serveret med kødsauce?|Tagliatelle
+Hvilken italiensk pastafrorm er spirallignende nudler, ofte serveret med pesto?|Fusilli
+Hvilken italiensk pastafrorm er rørnudler skåret skråt, ofte serveret med tomatsauce?|Penne
+Hvilken italiensk pastafrorm er store, ribbede rørnudler, ofte serveret med kødsauce?|Rigatoni
+Hvilken italiensk pastafrorm er sløjfeformede nudler, ofte serveret med ost?|Farfalle
+Hvilken italiensk pastafrorm er flade nudler, ofte serveret med flødesauce?|Fettuccine
+Hvilken italiensk pastafrorm er hule nudler, ofte serveret med tomatsauce?|Bucatini
+Hvilken italiensk pastafrorm er meget tynde nudler, ofte serveret med skaldyr?|Capellini
+Hvilken italiensk pastafrorm er små, ringformede nudler, ofte serveret i suppe?|Anellini
+Hvilken italiensk pastafrorm er tværede, dobbelte nudler, ofte serveret med ost?|Gemelli
+Hvilken italiensk pastafrorm er stjerneformede nudler, ofte serveret i suppe?|Stelline
+Hvilken italiensk pastafrorm er ringformede nudler fyldt med kød, ofte serveret i bouillon?|Tortellini
+Hvilken italiensk pastafrorm er firmanede nudler fyldt med kød eller ost, ofte serveret med sauce?|Ravioli
+Hvilken italiensk pastafrorm er pudeformede nudler fyldt med kød, ofte serveret med sauce?|Agnolotti
+Hvilken ost er fransk hård ost fra Alperne, lavet af komælk, nøddeagtig?|Beaufort
+Hvilken ost er fransk blød ost fra Bourgogne, vasket i morkel, kraftig?|Époisses
+Hvilken ost er fransk blød ost fra Champagne, cremet og let krydret?|Chaource
+Hvilken ost er fransk ost fra Jura, blød i midten, serveret i æske?|Mont d'Or
+Hvilken ost er fransk lille, blød ost fra Isère, cremet?|Saint-Marcellin
+Hvilken ost er fransk ost fra Champagne, hård skorpe og blød kerne?|Langres
+Hvilken ost er fransk rød ost fra Normandiet, vasket i cider?|Livarot
+Hvilken ost er fransk ost fra Sancerre, blød og cremet?|Saligny
+Hvilken ost er fransk ost fra Provence, pakket i kastanieblade?|Banon
+Hvilken ost er fransk hård ost fra Auvergne, lavet af komælk?|Cantal
+Hvilken ost er spansk ost fra Menorca, hård og krydret?|Mahón
+Hvilken ost er spansk blå ost fra Asturien, kraftig og krydret?|Cabrales
+Hvilken ost er spansk ost fra Baskerlandet, lavet af fåremælk, røget?|Idiazabal
+Hvilken ost er portugisisk ost fra bjerge, lavet af fåremælk, blød?|Serra da Estrela
+Hvilken ost er tysk hård ost fra Allgäu, lavet af komælk?|Allgäuer Bergkäse
+Hvilken ost er tysk hård ost fra bjerge, nøddeagtig?|Bergkäse
+Hvilken ost er schweizisk ost fra Fribourg, cremet og krydret?|Vacherin Fribourgeois
+Hvilken ost er tysk blå ost fra Bayern, cremet?|Bavarian blue
+Hvilken drue bruges til rød drue til Bordeaux-vin, kraftig og tanninrig?|Cabernet Sauvignon
+Hvilken drue bruges til rød drue til Bordeaux-vin, blød og frugtrig?|Merlot
+Hvilken drue bruges til rød drue til Rhône-vin, frugtrig og let?|Grenache
+Hvilken drue bruges til rød drue til Rioja-vin, frugtrig og let garvet?|Tempranillo
+Hvilken drue bruges til rød drue til Barolo-vin, kraftig og tanninrig?|Nebbiolo
+Hvilken drue bruges til rød drue til piemontesisk vin, frugtrig og let?|Barbera
+Hvilken drue bruges til rød drue til Loire-vin, let og aromatisk?|Cabernet Franc
+Hvilken drue bruges til hvid drue til Rhône-vin, aromatisk og blød?|Viognier
+Hvilken drue bruges til hvid drue til Loire-vin, frisk og let sød?|Chenin Blanc
+Hvilken drue bruges til hvid drue til Alsace-vin, aromatisk og sød?|Gewürztraminer
+Hvilken drue bruges til rød drue til Rhône-vin, kraftig og krydret?|Mourvèdre
+Hvilken drue bruges til hvid drue til Alsace-vin, frugtrig og let?|Pinot Gris
+Hvilken drue bruges til hvid drue til Bourgogne-vin, frisk og let?|Aligoté
+Hvilken drue bruges til rød drue til Beaujolais-vin, let og frugtrig?|Gamay
+Hvilken drue bruges til rød drue til syditaliensk vin, kraftig og tanninrig?|Aglianico
+Hvilken øltype er tysk hvedeøl med bananaroma, brygget med gær?|Hefeweizen
+Hvilken øltype er tysk øl, syrlig og lys, brygget med vildgær?|Berliner Weisse
+Hvilken øltype er belgisk rød øl, syrlig og frugtrig, brygget med vildgær?|Flanders red ale
+Hvilken øltype er engelsk øl, bitter og let, brygget med humle?|English bitter
+Hvilken øltype er engelsk øl, mørk og sød, brygget med malt?|Mild ale
+Hvilken øltype er mørk øl brygget med havre, cremet og let?|Oatmeal stout
+Hvilken øltype er mørk øl brygget med ristet malt, fyldig?|Brown porter
+Hvilken øltype er belgisk øl, mørk og krydret, brygget med malt?|Belgian dubbel
+Hvilken ret er italiensk ret med muslinger, hvidløg og chili?|Spaghetti alle vongole
+Hvilken ret er italiensk ret med aubergine, tomat og ricotta?|Pasta alla norma
+Hvilken ret er italiensk ret med guanciale, tomat og pecorino?|Pasta amatriciana
+Hvilken ret er italiensk ret med tomat, chili og hvidløg?|Pasta arrabbiata
+Hvilken ret er italiensk ret med kalveskank, simret i hvidvin?|Ossobuco
+Hvilken ret er italiensk ret med artiskokker, citron og persille?|Carciofi alla romana
+Hvilken ret er fransk gryderet med oksekød, grøntsager og bouillon?|Pot-au-feu
+Hvilken ret er fransk ret med kylling, stegt i ovn med krydderier?|Poulet rôti
+Hvilken ret er fransk ret med oksekød, simret i rødvin med løg?|Bœuf bourguignon
+Hvilken ret er spansk ret med hvide bønner, flæsk og krydderier?|Fabada asturiana
+Hvilken ret er spansk gryderet med kød, grøntsager og kikærter?|Cocido madrileño
+Hvilken ret er portugisisk sandwich med kød, ost og sauce?|Francesinha
+Hvilken ret er portugisisk sandwich med svinekød, krydret med krydderier?|Bifana
+Hvilken ret er græsk ret med pasta, kød og bechamel, gratineret?|Pastitsio
+Hvilken ret er tyrkisk fladbrød med krydret kød, serveret med grøntsager?|Lahmacun
+Hvilken ret er tyrkiske små dumplings fyldt med kød, serveret med yoghurt?|Mantı
+Hvilken ret er dansk grød af sur frugt, sukker og vand, med flødeskum?|Æblegrød
+Hvilken ret er dansk hvidt brød med chokolade, serveret til kaffen?|Chokoladebrød
+Hvilken ret er danske små, runde brød med honning?|Honningboller
+Hvilken ret er danske små, runde brød med mandler?|Mandelboller
+Hvilken ret er danske små, runde brød med syltetøj?|Syltetøjsboller
+Hvilken ret er danske små, runde brød med ost?|Osteboller
+Hvilken ret er danske små, runde brød med skinke?|Skinkeboller
+Hvilken ret er danske små, runde brød med løg?|Løgbrød
+Hvilken ret er danske små, runde brød med hvidløg?|Hvidløgsbrød
+Hvilket vitamin findes i fed fisk og sollys?|D-vitamin
+Hvilket vitamin findes i grønne grøntsager som spinat?|K-vitamin
+Hvilket mineral findes i mælk og ost og styrker knoglerne?|Calcium
+Hvilket mineral findes i bananer og hjælper musklerne?|Kalium
+Hvilket mineral findes i salt og regulerer væskebalancen?|Natrium
+Hvilket mineral findes i fisk og hjælper skjoldbruskkirtlen?|Jod
+Hvilket vitamin findes i æg og lever og hjælper synet?|A-vitamin
+Hvilket vitamin findes i kød og æg og hjælper immunforsvaret?|B12-vitamin
+Hvilket vitamin findes i grønne grøntsager og hjælper energistofskiftet?|B2-vitamin
+Hvilket næringsstof findes i brød, ris og pasta og giver energi?|Kulhydrater
+Hvilket næringsstof findes i smør, ost og olie og giver energi?|Fedt
+Hvilket næringsstof findes i frugt og grøntsager og hjælper fordøjelsen?|Kostfibre
+Hvilket stof findes i kaffe og te og giver energi?|Koffein
+Hvilket stof findes i vin og øl og giver rus?|Alkohol
+Hvilket stof findes i kød og æg og bruges til at bygge muskler?|Aminosyrer
+Hvilken sort te stammer fra Assam i Indien, brygget med mælk?|Assam-te
+Hvilken sort te stammer fra Darjeeling i Indien, brygget sort?|Darjeeling-te
+Hvilken te er hvid, lavet af unge blade, brygget let?|Hvid te
+Hvilken te er brygget med hibiscus, rød og sød?|Hibiscus-te
+Hvilken te er brygget med mynte, frisk og kølende?|Mint-te
+Hvilken te er brygget med gurkemeje, gul og krydret?|Gurkemeje-te
+Hvilken te er brygget med ingefær, varm og krydret?|Ingefær-te
+Hvilken te er brygget med citron, sur og frisk?|Citron-te
+Hvilken te er brygget med appelsin, sød og frugtrig?|Appelsin-te
+Hvilken te er brygget med jordbær, sød og frugtrig?|Jordbær-te
+Hvilken kaffe er filtreret gennem papir, serveret sort?|Filtreret kaffe
+Hvilken kaffe er brygget i en fransk presse, serveret sort?|French press
+Hvilken kaffe er brygget med en dripper, serveret sort?|Dripper-kaffe
+Hvilken kaffe er brygget med en moka-pot, serveret sort?|Moka-kaffe
+Hvilken kaffe er brygget med en siphon, serveret sort?|Siphon-kaffe
+Hvilket oksekød, fra ribbenene, er marmorert og saftigt?|Ribeye
+Hvilket oksekød, fra ryggen, er magert og saftigt?|Sirloin
+Hvilket oksekød, fra mørbraden, er det mest møre?|Filet
+Hvilket oksekød, fra brystet, er fedt og saftigt?|T-bone
+Hvilket oksekød, fra benet, er magert og bruges til bøf?|Oksefilet
+Hvilket oksekød, fra halsen, er magert og bruges til gryderetter?|Oksehals
+Hvilket svinekød, fra mørbraden, er magert og saftigt?|Svine mørbrad
+Hvilket svinekød, fra nakken, er fedt og saftigt?|Svine nakke
+Hvilket svinekød, fra ribbenene, er fedt og saftigt?|Svine ribben
+Hvilket lam, fra mørbraden, er magert og saftigt?|Lammemørbrad
+Hvilket lam, fra benet, er magert og saftigt?|Lammeben
+Hvilket kalvekød, fra mørbraden, er magert og saftigt?|Kalvemørbrad
+Hvilket kalvekød, fra benet, er magert og saftigt?|Kalveben
+Hvilket kyllingekød, fra brystet, er magert og saftigt?|Kyllingebryst
+Hvilket kyllingekød, fra låret, er fedt og saftigt?|Kyllingelår
+Hvilket oksekød, fra benet, er magert og bruges til hakkebøf?|Hakket oksekød
+Hvilket svinekød, fra benet, er magert og bruges til frikadeller?|Hakket svinekød
+Hvilket oksekød, fra ribbenene, er marmorert og saftigt, serveret med citron?|Ribeye steak
+Hvilket oksekød, fra ryggen, er magert og saftigt, serveret med citron?|Sirloin steak
+Hvilket oksekød, fra mørbraden, er det mest møre, serveret med citron?|Filet steak
+Hvilken fladfisk, stor og hvid, bruges til grill og sauce?|Helmand
+Hvilket fransk brød er tykt og rustikt, bagt i store forme?|Pain de campagne
+Hvilken armensk ret er grillet kød på spyd, serveret med grøntsager?|Khorovats
+Hvilken kasakhisk ret er oksekød, serveret med grøntsager og bouillon?|Besbarmak
+Hvilken mongolsk ret er dampede dumplings fyldt med kød?|Buuz
+Hvilken srilankisk ret er hakket grøntsager og kød, serveret med ris?|Kottu
+Hvilken pakistansk ret er oksekød, simret i sauce, serveret med ris?|Nihari
+Hvilken costaricansk ret er en tallerken med ris, bønner og kød?|Casado
+Hvilken nicaraguansk ret er ris med bønner, krydret med krydderier?|Gallo pinto
+Hvilken honduransk ret er en tortilla fyldt med bønner og ost?|Baleadas
+Hvilken salvadoransk ret er en tyk pandekage fyldt med kød og grøntsager?|Pupusas
+Hvilken guatemalansk ret er en gryderet med kød, grøntsager og krydderier?|Pepian
+Hvilken dominikansk ret er en tallerken med ris, bønner og kød?|La Bandera
+Hvilken jamaicansk ret er krydret kylling, grillet med krydderier?|Jerk chicken
+Hvilken barbadisk ret er majs, serveret med fisk og grøntsager?|Cou-cou
+Hvilken nigeriansk ret er en suppe af egusi-frø, serveret med ris?|Egusi soup
+Hvilken ghanesisk ret er ris, krydret med tomat og krydderier, serveret med fisk?|Waakye
+Hvilken senegalesisk ret er fisk, krydret med krydderier, serveret med ris?|Thieboudienne
+Hvilken malisk ret er en gryderet med kød og krydderier, serveret med ris?|Tjampou
+Hvilken burkinsk ret er en tyk grød af majsmel, serveret med kød?|Tô
+Hvilken sudansk ret er en tyk grød af durummel, serveret med kød?|Asida
+Hvilken etiopisk ret er rå oksekød, krydret med krydderier, serveret med injera?|Kitfo
+Hvilken somalisk ret er fladbrød lavet af mel og vand, serveret med te?|Canjeero
+Hvilken ugandisk ret er plantain, kogt i vand, serveret med kød?|Matoke
+Hvilken rwandisk ret er kål, serveret med kød og ris?|Isombe
+Hvilken angolansk ret er oksekød, krydret med krydderier, serveret med ris?|Moamba
+Hvilken sydafrikansk ret er en brød med kød, serveret med sauce?|Bunny chow
+Hvilken madagaskisk ret er kød, simret med grøntsager, serveret med ris?|Romazava
+Hvilken mauritisk ret er en fladbrød fyldt med kikærter, serveret med sauce?|Dholl puri
+Hvilken albansk ret er en tærte fyldt med kød eller grøntsager, bagt i ovn?|Byrek
+Hvilken nordmakedonsk ret er bønner, serveret med kød og grøntsager?|Tavče-gravče
+Hvilken montenegrinsk ret er kartoffel, serveret med smør og salt?|Kačamak
+Hvilken serbisk ret er en krydret sauce af peberfrugter og tomat?|Ajvar
+Hvilken kroatisk ret er en tærte fyldt med kød, bagt i ovn?|Štrukli
+Hvilken slovensk ret er en gryderet med kød og grøntsager, serveret med ris?|Prežganica
+Hvilken slovakisk ret er dumplings fyldt med ost, serveret med bacon?|Bryndzové halušky
+Hvilken bulgarsk ret er en salat med tomat, agurk og ost?|Shopska salad
+Hvilken lettisk ret er rugbrød, bagt i store forme, serveret til mad?|Rupja maize
+Hvilken hviderussisk ret er kartoffelklumper, serveret med smør og løg?|Draniki
+Hvilket krydderi eller urt er krydderi fra Middelhavet, brugt til karry og krydderier?|Korianderfrø
+Hvilket krydderi eller urt er krydderi fra Asien, brugt til karry og krydderier?|Fenugreek
+Hvilket krydderi eller urt er krydderi fra orkideer, brugt til dessert?|Vanilje
+Hvilket krydderi eller urt er gult krydderi fra rodfrugt, brugt til farve?|Kurkuma
+Hvilket krydderi eller urt er krydderrod brugt i thailandsk mad?|Galanga
+Hvilket krydderi eller urt er blade brugt til supper og gryderetter?|Laurbærblade
+Hvilken frugt er rød frugt med hår, fra Indonesien?|Rambutan
+Hvilken frugt er brun frugt med sød kerne, fra Kina?|Longan
+Hvilken grøntsag er kinesisk grøntsag med hvide stængler og grønne blade?|Bok choy
+Hvilket korn, nød eller frø er korn vigtigt for tortilla og mel, brugt til mel?|Amarant
+Hvilken fisk er hvid fisk, brugt til fisk og chips?|Haddock
+Hvilket køkkenredskab er værktøj med skarpe blade, brugt til at skære grøntsager i tynde skiver?|Mandoline
+Hvilket køkkenredskab er værktøj med fine tænder, brugt til at rive citrus?|Microplane
+Hvilket køkkenredskab er værktøj med skarpt blad, brugt til at skære mad?|Kniv
+Hvilket køkkenredskab er værktøj med tænder, brugt til at spise mad?|Gaffel
+Hvilket køkkenredskab er fladt, rundt værktøj brugt til at servere mad?|Tallerken
+Hvilket køkkenredskab er dybt, rundt værktøj brugt til at servere suppe?|Skål
+Hvilket køkkenredskab er dybt værktøj med låg, brugt til at koge mad?|Gryde
+Hvilket køkkenredskab er fladt værktøj med håndtag, brugt til at stege mad?|Pande
+Hvilket køkkenredskab er varmt, lukket værktøj brugt til at bage mad?|Ovn
+Hvilket køkkenredskab er varmt, åbent værktøj brugt til at koge mad?|Kogeplade
+Hvilket køkkenredskab er koldt, lukket værktøj brugt til at opbevare mad?|Køleskab
+Hvilket køkkenredskab er meget koldt, lukket værktøj brugt til at fryse mad?|Fryser
+Hvilket køkkenredskab er værktøj med tråde, brugt til at piske æg?|Piskeris
+Hvilket køkkenredskab er rundt, langt værktøj brugt til at rulle dej?|Kagerul
+Hvilket køkkenredskab er værktøj med mål, brugt til at måle ingredienser?|Målebæger
+Hvilket køkkenredskab er fladt, hårdt værktøj brugt til at skære mad?|Skærebræt
+Hvilket vitamin er vitamin brugt til energistofskifte, findes i kød og brød?|B1-vitamin
+Hvilket vitamin er vitamin brugt til energistofskifte, findes i kød og fisk?|B3-vitamin
+Hvilket vitamin er vitamin brugt til immunforsvaret, findes i kød og æg?|B6-vitamin
+Hvilket vitamin er vitamin brugt til celler, findes i grønne grøntsager?|B9-vitamin
+Hvilket vitamin er vitamin brugt til hud og hår, findes i nødder og olie?|E-vitamin
+Hvilken japansk ret er fermenterede sojabønner, brugt til sauce og suppe?|Miso
+Hvilken amerikansk dressing består af mayonnaise, æg og krydderier, serveret til salat?|Ranch dressing
+Hvilken italiensk dressing består af parmesan, hvidløg og olivenolie, serveret til salat?|Caesar dressing
+Hvilken fransk ost fra Champagne, lavet af ko- og gedemælk, er blød?|Chabichou
+Hvilken fransk ost fra Normandiet, lavet af komælk, er blød og vasket?|Livaro
+Hvilken fransk rødvin, fra Bourgogne, laves af Pinot noir og er kendt for elegance?|Pommard
+Hvilken fransk hvidvin, fra Bourgogne, laves af Chardonnay og er kendt for cremethed?|Meursault
+Hvilken tysk øltype er lys og let, brygget med hvede?|Helles
+Hvilken fransk kage er en rund kage med vaniljecreme og mandler?|Saint-Honoré
+Hvilken frugt er kendt for at have fem punkter og bruges til dessert?|Starfruit
+Hvilket korn er vigtigt i Afrika og brugt til brød og grød?|Millet
+Hvilken nød er stor og brun, brugt til kage og dessert?|Chestnut
+Hvilken italiensk pastafrorm fra Sicilien er rørnudler, ofte serveret med tomatsauce?|Ziti
+Hvilket vitamin eller mineral er mineral findes i fisk og hjælper immunforsvaret?|Selen
+Hvilket vitamin eller mineral er vitamin brugt til energistofskifte, findes i kød og æg?|B5-vitamin
+Hvilket vitamin eller mineral er vitamin brugt til hud og hår, findes i æg og fisk?|B7-vitamin
+Hvilken person leder køkkenet på en restaurant?|Chef de cuisine
+Hvilken person er næstkommanderende i køkkenet?|Sous chef
+Hvilken person er lærling i køkkenet?|Commis
+Hvilken person bager brød og kager i køkkenet?|Boulanger
+Hvilken person laver desserter i køkkenet?|Pâtissier
+Hvilken person tager imod gæster på en restaurant?|Værtinde
+Hvilken fødevaregruppe indeholder æbler, appelsiner og bananer?|Frugt
+Hvilken fødevaregruppe indeholder gulerødder, kartofler og broccoli?|Grøntsager
+Hvilken fødevaregruppe indeholder brød, ris og pasta?|Korn
+Hvilken fødevaregruppe indeholder mælk, ost og yoghurt?|Mejeriprodukter
+Hvilken fødevaregruppe indeholder kød, fisk og æg?|Proteinrige fødevarer
+Hvilket land er kendt for sushi og ramen?|Japan
+Hvilket land er kendt for pizza og pasta?|Italien
+Hvilket land er kendt for croissant og baguette?|Frankrig
+Hvilket land er kendt for paella og tapas?|Spanien
+Hvilket land er kendt for portvin og bacalhau?|Portugal
+Hvilket land er kendt for pierogi og żurek?|Polen
+Hvilket land er kendt for svíčková og trdelník?|Tjekkiet
+Hvilket land er kendt for goulash og paprikash?|Ungarn
+Hvilket land er kendt for sarmale?|Rumænien
+Hvilket land er kendt for kebab og pide?|Tyrkiet
+Hvilket land er kendt for pommes frites og carbonade?|Belgien
+Hvilket land er kendt for fish and chips og shepherd's pie?|Storbritannien
+Hvilket land er kendt for soda bread og irish stew?|Irland
+Hvilket land er kendt for pinnekjøtt og lutefisk?|Norge
+Hvilket land er kendt for köttbullar og surströmming?|Sverige
+Hvilket land er kendt for karjalanpiirakka og mämmi?|Finland
+Hvilket land er kendt for hákarl og skyr?|Island
+Hvilket land er kendt for skeripikjøt og graskager?|Færøerne
+Hvilket land er kendt for mattak og suaasat?|Grønland
+Hvilket land er kendt for smørrebrød og rugbrød?|Danmark
+Hvilket land er kendt for hamburger og hot dog?|USA
+Hvilket land er kendt for poutine og butter tart?|Canada
+Hvilket land er kendt for ropa vieja?|Cuba
+Hvilket land er kendt for ceviche og lomo saltado?|Peru
+Hvilket land er kendt for pabellón criollo og hallacas?|Venezuela
+Hvilket land er kendt for ajiaco?|Colombia
+Hvilket land er kendt for chivito?|Uruguay
+Hvilket land er kendt for pastel de choclo?|Chile
+Hvilket land er kendt for pavlova og vegemite?|Australien
+Hvilket land er kendt for hangi og pāmu pānini?|New Zealand
+Hvilket land er kendt for kimchi og bibimbap?|Korea
+Hvilket land er kendt for biryani og naan?|Indien
+Hvilket land er kendt for rendang og nasi goreng?|Indonesien
+Hvilket land er kendt for laksa og nasi lemak?|Malaysia
+Hvilket land er kendt for lechon og sinigang?|Filippinerne
+Hvilket land er kendt for tagine og couscous?|Marokko
+Hvilket land er kendt for koshari?|Egypten
+Hvilket land er kendt for ugali og nyama choma?|Kenya
+Hvilket land er kendt for bobotie og biltong?|Sydafrika
+Hvilket land er kendt for falafel og hummus?|Libanon
+Hvilket land er kendt for ghormeh sabzi og fesenjan?|Iran
+Hvilket land er kendt for ashak og kabuli pulao?|Afghanistan
+Hvilket land er kendt for nihari?|Pakistan
+Hvilket land er kendt for dal bhat?|Nepal
+Hvilket land er kendt for khorovats?|Armenien
+Hvilket land er kendt for pilaf?|Aserbajdsjan
+Hvilket land er kendt for besbarmak?|Kasakhstan
+Hvilket land er kendt for buuz?|Mongoliet
+Hvilket land er kendt for amok?|Cambodja
+Hvilket land er kendt for lap?|Laos
+Hvilket land er kendt for mohinga?|Myanmar
+Hvilket land er kendt for casado?|Costa Rica
+Hvilket land er kendt for gallo pinto?|Nicaragua
+Hvilket land er kendt for baleadas?|Honduras
+Hvilket land er kendt for pupusas?|El Salvador
+Hvilket land er kendt for pepian?|Guatemala
+Hvilket land er kendt for la bandera?|Dominikanske Republik
+Hvilket land er kendt for jerk chicken?|Jamaica
+Hvilket land er kendt for doubles?|Trinidad
+Hvilket land er kendt for cou-cou?|Barbados
+Hvilket land er kendt for egusi soup?|Nigeria
+Hvilket land er kendt for waakye?|Ghana
+Hvilket land er kendt for thieboudienne?|Senegal
+Hvilket land er kendt for tjampou?|Mali
+Hvilket land er kendt for tô?|Burkina Faso
+Hvilket land er kendt for asida?|Sudan
+Hvilket land er kendt for canjeero?|Somalien
+Hvilket land er kendt for matoke?|Uganda
+Hvilket land er kendt for isombe?|Rwanda
+Hvilket land er kendt for moamba?|Angola
+Hvilket land er kendt for nsima?|Zambia
+Hvilket land er kendt for sadza?|Zimbabwe
+Hvilket land er kendt for romazava?|Madagaskar
+Hvilket land er kendt for dholl puri?|Mauritius
+Hvilket land er kendt for byrek?|Albanien
+Hvilket land er kendt for tavče-gravče?|Nordmakedonien
+Hvilket land er kendt for kačamak?|Montenegro
+Hvilket land er kendt for ćevapi?|Bosnien
+Hvilket land er kendt for ajvar?|Serbien
+Hvilket land er kendt for štrukli?|Kroatien
+Hvilket land er kendt for prežganica?|Slovenien
+Hvilket land er kendt for bryndzové halušky?|Slovakiet
+Hvilket land er kendt for shopska salad?|Bulgarien
+Hvilket land er kendt for mulgikukkel?|Estland
+Hvilket land er kendt for rupja maize?|Letland
+Hvilket land er kendt for cepelinai?|Litauen
+Hvilket land er kendt for draniki?|Hviderusland
+I hvilken by stammer pizza fra?|Napoli
+I hvilken by stammer bouillabaisse fra?|Marseille
+I hvilken by stammer bolognese sauce fra?|Bologna
+I hvilken by stammer parmesan fra?|Parma
+I hvilken by er Carlsberg bryggeri grundlagt?|København
+I hvilken by er Tuborg bryggeri grundlagt?|Rungsted
+I hvilken by er Ringnes bryggeri grundlagt?|Kristiania
+I hvilken by er ElBulli restaurant beliggende?|Calella
+I hvilken by er The French Laundry beliggende?|Yountville
+I hvilken by er Fat Duck beliggende?|Bray
+I hvilken by er Le Bernardin beliggende?|New York
+I hvilken by er Sukiyabashi Jiro beliggende?|Tokyo
+I hvilken by stammer paella fra?|Valencia
+I hvilket år blev Tuborg grundlagt?|1886
+I hvilket år blev Ringnes grundlagt?|1876
+I hvilket år blev Danbo udviklet?|1897
+I hvilket år blev Pizza Margherita opfundet?|1889
+I hvilket år blev 'Mastering the Art of French Cooking' udgivet?|1961
+I hvilket år blev 'The Physiology of Taste' udgivet?|1825
+I hvilket år blev 'Le Cuisinier françois' udgivet?|1651
+I hvilket år blev 'The Art of Cookery' udgivet?|1747
+I hvilket år blev 'Modern Cookery' udgivet?|1845
+I hvilket år lukkede ElBulli?|2011
+Hvilket islandsk øl brygges i Reykjavik?|Eistnaflug
+Hvilken tyrkisk krydderblanding består af krydderier og urter?|Baharat
+Hvilken bog skrev Julia Child om fransk madlavning?|Mastering the Art of French Cooking
+Hvilken bog udgav Brillat-Savarin i 1825 om smag?|The Physiology of Taste
+Hvilken bog udgav La Varenne i 1651 om fransk madlavning?|Le Cuisinier françois
+Hvilken bog udgav Hannah Glasse i 1747 om madlavning?|The Art of Cookery
+Hvilken bog udgav Eliza Acton i 1845 om madlavning?|Modern Cookery
+Hvilken fest serveres flæskesteg til i Danmark?|Jul
+Hvilken fødevare er rig på C-vitamin?|Citrusfrugter
+Hvilken fødevare er rig på protein?|Kød og æg
+Hvilken fødevare er rig på calcium?|Mælk og ost
+Hvilken fødevare er rig på jern?|Rødt kød
+Hvilken fødevare er rig på fiber?|Grøntsager og brød
+Hvilken fødevare er rig på omega-3?|Fed fisk
+Hvilken fødevare er rig på kalium?|Bananer
+Hvilken fødevare er rig på vitamin D?|Fed fisk og sollys
+Hvilken fødevare er rig på vitamin K?|Grønne grøntsager
+Hvilken ret er lavet af kød?|Kødret
+Hvilken ret er lavet af fisk?|Fiskeret
+Hvilken ret er lavet af grøntsager?|Grøntsagsret
+Hvilken ret er lavet af kartofler?|Kartoffelret
+Hvilken ret er lavet af ris?|Risret
+Hvilken ret er lavet af pasta?|Pastaret
+Hvilken ret er lavet af æg?|Ægret
+Hvilken ret er lavet af ost?|Ostreret
+Hvilken vin er kendt for at være rød og bruges til fest?|Rødvin
+Hvilken dessert er kendt for at være lavet af fløde og sukker?|Is
+Hvilken suppe er kendt for at være lavet af grøntsager og vand?|Grøntsagssuppe
+Hvilken salat er kendt for at være lavet af blandede grøntsager?|Grøntsagssalat
+Hvilken sauce er kendt for at være lavet af tomat og sukker?|Tomatsauce
+Hvilken type mad er lavet af kød og grøntsager, simret i kraft?|Gryderet
+Hvilken type mad er lavet af kød, stegt på panden?|Stegt mad
+Hvilken type mad er lavet af kød, bagt i ovn?|Bagt mad
+Hvilken type mad er lavet af kød, grillet over ild?|Grillet mad
+Hvilken type mad er lavet af kød, kogt i vand?|Kogt mad
+Hvilken type mad er lavet af kød, dampet over kogende vand?|Dampet mad
+Hvilken type mad er lavet af kød, friteret i olie?|Friteret mad
+Hvilken type mad er lavet af kød, marineret i krydderier?|Marineret mad
+Hvilken type mad er lavet af kød, fermenteret?|Fermenteret mad
+Hvilken type mad er lavet af kød, konserveret i dåser?|Dåsemad
+Hvilken type mad er lavet af kød, røget over træ?|Røget mad
+Hvilken type mad er lavet af kød, tørret?|Tørret mad
+Hvilken type mad er lavet af kød, frosset?|Frosset mad
+Hvilken type mad er lavet af kød, syltet i eddike?|Syltet mad
+Hvilken type mad er lavet af kød, sødet med sukker?|Sødet mad
+Hvilken type mad er lavet af kød, surt med eddike?|Sur mad
+Hvilken type mad er lavet af kød, krydret med krydderier?|Krydret mad
+Hvilken type mad er lavet af kød, kølet?|Kølet mad
+Hvilken type mad er lavet af kød, varm?|Varm mad
+Hvilken type mad er lavet af grøntsager og krydderier, serveret varm?|Grøntsagsgryderet
+Hvilken type mad er lavet af fisk og grøntsager, stegt på panden?|Stegt fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, bagt i ovn?|Bagt fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, grillet over ild?|Grillet fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, kogt i vand?|Kogt fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, dampet over kogende vand?|Dampet fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, friteret i olie?|Friteret fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, marineret i krydderier?|Marineret fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, fermenteret?|Fermenteret fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, konserveret i dåser?|Dåsefiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, røget over træ?|Røget fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, tørret?|Tørret fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, frosset?|Frosset fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, syltet i eddike?|Syltet fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, sødet med sukker?|Sødet fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, kølet?|Kølet fiskegryderet
+Hvilken type mad er lavet af fisk og grøntsager, varm?|Varm fiskegryderet
+Hvilken type mad er lavet af grøntsager, stegt og krydderier?|Stegt grøntsagerret
+Hvilken type mad er lavet af grøntsager, bagt og krydderier?|Bagt grøntsagerret
+Hvilken type mad er lavet af grøntsager, grillet og krydderier?|Grillet grøntsagerret
+Hvilken type mad er lavet af grøntsager, kogt og krydderier?|Kogt grøntsagerret
+Hvilken type mad er lavet af grøntsager, dampet og krydderier?|Dampet grøntsagerret
+Hvilken type mad er lavet af grøntsager, friteret og krydderier?|Friteret grøntsagerret
+Hvilken type mad er lavet af grøntsager, fermenteret og krydderier?|Fermenteret grøntsagerret
+Hvilken type mad er lavet af grøntsager, røget og krydderier?|Røget grøntsagerret
+Hvilken type mad er lavet af grøntsager, tørret og krydderier?|Tørret grøntsagerret
+Hvilken type mad er lavet af grøntsager, frosset og krydderier?|Frosset grøntsagerret
+Hvilken type mad er lavet af grøntsager, syltet og krydderier?|Syltet grøntsagerret
+Hvilken type mad er lavet af grøntsager, sødet og krydderier?|Sødet grøntsagerret
+Hvilken type mad er lavet af grøntsager, sur og krydderier?|Sur grøntsagerret
+Hvilken type mad er lavet af grøntsager, krydret og krydderier?|Krydret grøntsagerret
+Hvilken type mad er lavet af grøntsager, kølet og krydderier?|Kølet grøntsagerret
+Hvilken type mad er lavet af kartofler, stegt og krydderier?|Stegt kartoflerret
+Hvilken type mad er lavet af kartofler, bagt og krydderier?|Bagt kartoflerret
+Hvilken type mad er lavet af kartofler, grillet og krydderier?|Grillet kartoflerret
+Hvilken type mad er lavet af kartofler, kogt og krydderier?|Kogt kartoflerret
+Hvilken type mad er lavet af kartofler, dampet og krydderier?|Dampet kartoflerret
+Hvilken type mad er lavet af kartofler, friteret og krydderier?|Friteret kartoflerret
+Hvilken type mad er lavet af kartofler, marineret og krydderier?|Marineret kartoflerret
+Hvilken type mad er lavet af kartofler, fermenteret og krydderier?|Fermenteret kartoflerret
+Hvilken type mad er lavet af kartofler, røget og krydderier?|Røget kartoflerret
+Hvilken type mad er lavet af kartofler, tørret og krydderier?|Tørret kartoflerret
+Hvilken type mad er lavet af kartofler, frosset og krydderier?|Frosset kartoflerret
+Hvilken type mad er lavet af kartofler, syltet og krydderier?|Syltet kartoflerret
+Hvilken type mad er lavet af kartofler, sødet og krydderier?|Sødet kartoflerret
+Hvilken type mad er lavet af kartofler, sur og krydderier?|Sur kartoflerret
+Hvilken type mad er lavet af kartofler, krydret og krydderier?|Krydret kartoflerret
+Hvilken type mad er lavet af kartofler, kølet og krydderier?|Kølet kartoflerret
+Hvilken type mad er lavet af kartofler, varm og krydderier?|Varm kartoflerret
+Hvilken type mad er lavet af ris, stegt og krydderier?|Stegt risret
+Hvilken type mad er lavet af ris, bagt og krydderier?|Bagt risret
+Hvilken type mad er lavet af ris, grillet og krydderier?|Grillet risret
+Hvilken type mad er lavet af ris, kogt og krydderier?|Kogt risret
+Hvilken type mad er lavet af ris, dampet og krydderier?|Dampet risret
+Hvilken type mad er lavet af ris, friteret og krydderier?|Friteret risret
+Hvilken type mad er lavet af ris, marineret og krydderier?|Marineret risret
+Hvilken type mad er lavet af ris, fermenteret og krydderier?|Fermenteret risret
+Hvilken type mad er lavet af ris, røget og krydderier?|Røget risret
+Hvilken type mad er lavet af ris, tørret og krydderier?|Tørret risret
+Hvilken type mad er lavet af ris, frosset og krydderier?|Frosset risret
+Hvilken type mad er lavet af ris, syltet og krydderier?|Syltet risret
+Hvilken type mad er lavet af ris, sødet og krydderier?|Sødet risret
+Hvilken type mad er lavet af ris, sur og krydderier?|Sur risret
+Hvilken type mad er lavet af ris, krydret og krydderier?|Krydret risret
+Hvilken type mad er lavet af ris, kølet og krydderier?|Kølet risret
+Hvilken type mad er lavet af ris, varm og krydderier?|Varm risret
+Hvilken type mad er lavet af pasta, stegt og krydderier?|Stegt pastaret
+Hvilken type mad er lavet af pasta, bagt og krydderier?|Bagt pastaret
+Hvilken type mad er lavet af pasta, grillet og krydderier?|Grillet pastaret
+Hvilken type mad er lavet af pasta, kogt og krydderier?|Kogt pastaret
+Hvilken type mad er lavet af pasta, dampet og krydderier?|Dampet pastaret
+Hvilken type mad er lavet af pasta, friteret og krydderier?|Friteret pastaret
+Hvilken type mad er lavet af pasta, marineret og krydderier?|Marineret pastaret
+Hvilken type mad er lavet af pasta, fermenteret og krydderier?|Fermenteret pastaret
+Hvilken type mad er lavet af pasta, røget og krydderier?|Røget pastaret
+Hvilken type mad er lavet af pasta, tørret og krydderier?|Tørret pastaret
+Hvilken type mad er lavet af pasta, frosset og krydderier?|Frosset pastaret
+Hvilken type mad er lavet af pasta, syltet og krydderier?|Syltet pastaret
+Hvilken type mad er lavet af pasta, sødet og krydderier?|Sødet pastaret
+Hvilken type mad er lavet af pasta, sur og krydderier?|Sur pastaret
+Hvilken type mad er lavet af pasta, krydret og krydderier?|Krydret pastaret
+Hvilken type mad er lavet af pasta, kølet og krydderier?|Kølet pastaret
+Hvilken type mad er lavet af pasta, varm og krydderier?|Varm pastaret
+Hvilken type mad er lavet af æg, stegt og krydderier?|Stegt ægret
+Hvilken type mad er lavet af æg, bagt og krydderier?|Bagt ægret
+Hvilken type mad er lavet af æg, grillet og krydderier?|Grillet ægret
+Hvilken type mad er lavet af æg, kogt og krydderier?|Kogt ægret
+Hvilken type mad er lavet af æg, dampet og krydderier?|Dampet ægret
+Hvilken type mad er lavet af æg, friteret og krydderier?|Friteret ægret
+Hvilken type mad er lavet af æg, marineret og krydderier?|Marineret ægret
+Hvilken type mad er lavet af æg, fermenteret og krydderier?|Fermenteret ægret
+Hvilken type mad er lavet af æg, røget og krydderier?|Røget ægret
+Hvilken type mad er lavet af æg, tørret og krydderier?|Tørret ægret
+Hvilken type mad er lavet af æg, frosset og krydderier?|Frosset ægret
+Hvilken type mad er lavet af æg, syltet og krydderier?|Syltet ægret
+Hvilken type mad er lavet af æg, sødet og krydderier?|Sødet ægret
+Hvilken type mad er lavet af æg, sur og krydderier?|Sur ægret
+Hvilken type mad er lavet af æg, krydret og krydderier?|Krydret ægret
+Hvilken type mad er lavet af æg, kølet og krydderier?|Kølet ægret
+Hvilken type mad er lavet af æg, varm og krydderier?|Varm ægret
+Hvilken type mad er lavet af ost, stegt og krydderier?|Stegt ostret
+Hvilken type mad er lavet af ost, bagt og krydderier?|Bagt ostret
+Hvilken type mad er lavet af ost, grillet og krydderier?|Grillet ostret
