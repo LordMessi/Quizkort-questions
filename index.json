@@ -28,9 +28,9 @@
    "game": "seks",
    "category": "Kunst og litteratur",
    "file": "questions/seks/kunst-og-litteratur.txt",
-   "count": 2395,
-   "sha256": "436ce75b8629c888e9b02f20c8ee4d0caaf5866c2762862489a0e989333f2e79",
-   "updated": "2026-12-29T14:16:55Z"
+   "count": 3444,
+   "sha256": "485c5af8f96e4b6a329fdc2dd0a1acbc3f0f289ff0b29b5767f0387c5460fcf6",
+   "updated": "2026-12-30T12:09:16Z"
   },
   {
    "game": "seks",
@@ -92,9 +92,9 @@
    "game": "fire",
    "category": "Kunst",
    "file": "questions/fire/kunst.txt",
-   "count": 1148,
-   "sha256": "01920d0949325e40ffd5651d3302cda9817032449a9167e98bd60f7148270b5a",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 2200,
+   "sha256": "4210050647987187f8a778e4c8721f14cd1c66ec9be1ed3e3ab1adb6c6c2895e",
+   "updated": "2026-12-30T12:09:16Z"
   },
   {
    "game": "fire",

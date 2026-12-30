@@ -1,0 +1,1501 @@
+#fire|Kunst
+Hvem malede 'Mona Lisa'?|Leonardo da Vinci
+Hvem malede 'Den sidste nadver'?|Leonardo da Vinci
+Hvem malede 'Dame med hermelin'?|Leonardo da Vinci
+Hvem malede 'Den vitruvianske mand'?|Leonardo da Vinci
+Hvem malede 'Salvator Mundi'?|Leonardo da Vinci
+Hvem malede 'Madonna i granen'?|Leonardo da Vinci
+Hvem skabte 'Skabelsen af Adam' på det Sixtinske Kapels loft?|Michelangelo
+Hvem malede loftet i det Sixtinske Kapel?|Michelangelo
+Hvem skabte skulpturen 'David' i Firenze?|Michelangelo
+Hvem skabte skulpturen 'Pietà' i Peterskirken?|Michelangelo
+Hvem skabte skulpturen 'Moses'?|Michelangelo
+Hvem malede 'Primavera'?|Sandro Botticelli
+Hvem skabte 'Venus' fødsel' fra 1484-86?|Sandro Botticelli
+Hvem malede 'De tre nåder'?|Sandro Botticelli
+Hvem malede 'Skibet af sjælene'?|Sandro Botticelli
+Hvem malede 'Adam og Eva' i Brancacci-kapellet?|Masaccio
+Hvem malede 'Den hellige treenighed' i Santa Maria Novella?|Masaccio
+Hvem malede 'Madonna og barn med Johannes og to engle'?|Masaccio
+Hvem malede 'Kristi dåb' i Santa Maria Novella?|Masaccio
+Hvem malede 'Madonna del Magnificat'?|Fra Angelico
+Hvem malede 'Skabelsen af himlen' i klostret San Marco?|Fra Angelico
+Hvem malede 'Madonna og barn' i San Marco-klostret?|Fra Angelico
+Hvem malede 'Den store Madonna og barn'?|Rafael
+Hvem malede 'Madonna Sixtina'?|Rafael
+Hvem malede 'Madonna della Sedia'?|Rafael
+Hvem malede 'Skolen for Athen'?|Rafael
+Hvem malede 'Parnas'?|Rafael
+Hvem malede 'Portræt af Baldassarre Castiglione'?|Rafael
+Hvem malede 'Venus af Urbino'?|Tizian
+Hvem malede 'Bacchus og Ariadne'?|Tizian
+Hvem malede 'Danae'?|Tizian
+Hvem malede 'Jupiter og Europa'?|Tizian
+Hvem malede 'La Tempesta'?|Giorgione
+Hvem malede 'Den sovende Venus' fra 1510?|Giorgione
+Hvem malede 'Pastorale' fra 1508?|Giorgione
+Hvem malede 'Madonna og barn med to helgener'?|Giovanni Bellini
+Hvem malede 'Kristi dåb' fra 1508-10?|Giovanni Bellini
+Hvem malede 'Den døde Kristus' fra 1468-69?|Andrea Mantegna
+Hvem malede 'Klagesang over den døde Kristus'?|Andrea Mantegna
+Hvem malede 'Pallas Athene og Centauren'?|Andrea Mantegna
+Hvem malede 'San Zeno-altertavlen'?|Andrea Mantegna
+Hvem malede 'Jupiter og Io'?|Correggio
+Hvem malede 'Danae' fra 1530-31?|Correggio
+Hvem malede 'Leda og svanen'?|Correggio
+Hvem malede 'Kristi dåb' fra 1529?|Correggio
+Hvem malede 'Madonna med lang hals'?|Parmigianino
+Hvem malede 'Den hellige familie' fra 1528?|Parmigianino
+Hvem malede 'Eleonora af Toledo'?|Bronzino
+Hvem malede 'Cosimo I de' Medici'?|Bronzino
+Hvem malede 'Venus og Amor' fra 1555?|Bronzino
+Hvem malede 'Jesus bærer korset'?|Pontormo
+Hvem malede 'Den korsfæstede Kristus' fra 1510-14?|Andrea Mantegna
+Hvem malede 'Madonna og barn' fra 1460?|Andrea Mantegna
+Hvem malede 'Den hellige familie' fra 1505-06?|Andrea Mantegna
+Hvem malede 'Lamentation over Kristus' i 1470'erne?|Andrea Mantegna
+Hvem malede 'Madonna og barn' fra 1525?|Correggio
+Hvem malede 'Den hellige familie' fra 1520?|Correggio
+Hvem malede 'Portræt af en ung mand' fra 1530?|Parmigianino
+Hvem malede 'S. Maria del Quartiere'?|Parmigianino
+Hvem malede 'Madonna og barn' fra 1530?|Parmigianino
+Hvem malede 'Portræt af en ung mand' fra 1530'erne?|Bronzino
+Hvem malede 'Selvportræt med smykke' fra 1535-40?|Bronzino
+Hvem malede 'Den døde Kristus med engle'?|Bronzino
+Hvem malede 'Madonna og barn' fra 1530'erne?|Bronzino
+Hvem malede 'Portræt af en ung mand' fra 1520'erne?|Rosso Fiorentino
+Hvem malede 'Madonna og barn' fra 1520'erne?|Rosso Fiorentino
+Hvem malede 'Den korsfæstede Kristus' fra 1525?|Rosso Fiorentino
+Hvem malede 'Den hellige familie' fra 1520?|Rosso Fiorentino
+Hvem malede 'Venus' fødsel' med Zefyr og Flora?|Sandro Botticelli
+Hvem malede 'De syv dødssynder' fra 1490-95?|Sandro Botticelli
+Hvem malede 'Annunciation' fra 1489?|Sandro Botticelli
+Hvem malede 'Madonna og barn' fra 1470?|Sandro Botticelli
+Hvem malede 'Kristi dåb' i Santa Maria Novella fra 1440?|Masolino da Panicale
+Hvem malede 'Arnolfini-brylluppet' med spejlet i baggrunden?|Jan van Eyck
+Hvem malede 'Madonna med barn' fra 1430'erne?|Jan van Eyck
+Hvem skabte træsnittet af et næsehorn i 1515?|Albrecht Dürer
+Hvem malede 'Adam og Eva' fra 1507?|Albrecht Dürer
+Hvem malede 'Melankoli I' fra 1514?|Albrecht Dürer
+Hvem malede 'Den store passion' som træsnitserie?|Albrecht Dürer
+Hvem malede 'Portræt af en ung mand med pelshat' fra 1526?|Albrecht Dürer
+Hvem malede 'De fire riddere' fra 1514?|Albrecht Dürer
+Hvem malede 'Selvportræt' fra 1500?|Albrecht Dürer
+Hvem malede 'Jomfru Maria med barn' fra 1500?|Albrecht Dürer
+Hvem malede 'Madonna og barn med Johannes og to engle' fra 1440?|Rogier van der Weyden
+Hvem malede 'Kristi lidelseshistorie' som altertavle?|Rogier van der Weyden
+Hvem malede 'Den pietà' fra 1450?|Rogier van der Weyden
+Hvem malede 'Portræt af en ung kvinde' fra 1435?|Rogier van der Weyden
+Hvem malede 'Jomfru Marias kroning' fra 1445?|Rogier van der Weyden
+Hvem malede 'Dødens triumf' fra 1562-63?|Pieter Bruegel den ældre
+Hvem malede 'Jægerne i sneen' fra 1565?|Pieter Bruegel den ældre
+Hvem malede 'De blindes procesion' fra 1568?|Pieter Bruegel den ældre
+Hvem malede 'Tårnet til Babel' fra 1563-64?|Pieter Bruegel den ældre
+Hvem malede 'De tre døde' fra 1562?|Pieter Bruegel den ældre
+Hvem malede 'Lysternes have' som triptykon?|Hieronymus Bosch
+Hvem malede 'De syv dødssynder og de fire sidste ting' fra 1510?|Hieronymus Bosch
+Hvem malede 'Skabelsen af Adam' fra 1490'erne?|Hieronymus Bosch
+Hvem malede 'Helvedes kornmark' fra 1500?|Hieronymus Bosch
+Hvem malede 'Portræt af en ung mand' fra 1520'erne?|Lucas Cranach den ældre
+Hvem malede 'Venus på pelsen' fra 1520'erne?|Lucas Cranach den ældre
+Hvem malede 'Adam og Eva' fra 1520'erne?|Lucas Cranach den ældre
+Hvem malede 'Den hellige familie' fra 1520'erne?|Lucas Cranach den ældre
+Hvem malede 'Portræt af en ung kvinde' fra 1520'erne?|Lucas Cranach den ældre
+Hvem malede 'Venus og Amor' fra 1540?|Lucas Cranach den ældre
+Hvem malede 'Adam og Eva' fra 1530'erne?|Lucas Cranach den ældre
+Hvem malede 'Portræt af Frederik den Vise' fra 1519?|Lucas Cranach den ældre
+Hvem malede 'Den hellige familie med Johannes' fra 1520?|Lucas Cranach den ældre
+Hvem malede 'Portræt af en ung mand' fra 1518?|Lucas Cranach den ældre
+Hvem malede 'Ambassadørerne' med det forvrængede dødningehoved?|Hans Holbein den yngre
+Hvem malede 'Portræt af Thomas More' fra 1527?|Hans Holbein den yngre
+Hvem malede 'Portræt af Erasmus' fra 1530'erne?|Hans Holbein den yngre
+Hvem malede 'Portræt af Henrik 8.' fra 1537-39?|Hans Holbein den yngre
+Hvem malede 'Dødningehovedet' på Ambassadørernes bord?|Hans Holbein den yngre
+Hvem malede 'Portræt af Katarina af Aragonien' fra 1526-27?|Hans Holbein den yngre
+Hvem malede 'Madonna og barn' fra 1470?|Hans Memling
+Hvem malede 'Portræt af en ung kvinde' fra 1470?|Hans Memling
+Hvem malede 'Den døde Kristus' fra 1460'erne?|Hans Memling
+Hvem malede 'David med Goliats hoved' fra 1609-10?|Caravaggio
+Hvem malede 'Judit skærer Holofernes' hoved af' i 1599?|Caravaggio
+Hvem malede 'Salome med Johannes' hoved' i 1609?|Caravaggio
+Hvem malede 'Den hellige familie med Skt. Johannes' i 1603?|Caravaggio
+Hvem malede 'Håndspilleren' fra 1595?|Caravaggio
+Hvem malede 'Nattevagten' i 1642?|Rembrandt
+Hvem malede 'Den anatomilektion' i 1632?|Rembrandt
+Hvem malede 'Bathseba ved badet' i 1654?|Rembrandt
+Hvem malede 'Jupiter og Danae' i 1630?|Rembrandt
+Hvem malede 'Selvportræt' i 1669?|Rembrandt
+Hvem malede 'Samson og Delila' fra 1609-10?|Peter Paul Rubens
+Hvem malede 'Venus og Adonis' fra 1615?|Peter Paul Rubens
+Hvem malede 'Den syge Herkules' fra 1605-07?|Peter Paul Rubens
+Hvem malede 'De fire årstider' fra 1616-17?|Peter Paul Rubens
+Hvem malede 'Prometheus' fra 1611-12?|Peter Paul Rubens
+Hvem malede 'Las Meninas' i 1656?|Diego Velázquez
+Hvem malede 'Portræt af pave Innocens 10.' i 1650?|Diego Velázquez
+Hvem malede 'Portræt af Diego Velázquez' i 1650?|Diego Velázquez
+Hvem malede 'Kristus på korset' i 1632?|Diego Velázquez
+Hvem malede 'Melkerinden' i 1658?|Johannes Vermeer
+Hvem malede 'Pigen ved klaviet' fra 1670-72?|Johannes Vermeer
+Hvem malede 'Den lille gade' fra 1657-58?|Johannes Vermeer
+Hvem malede 'Astronomen' i 1668?|Johannes Vermeer
+Hvem malede 'Geografen' i 1669?|Johannes Vermeer
+Hvem malede 'Kunstmaleren' fra 1666-67?|Johannes Vermeer
+Hvem malede 'Pigen med perleøren' i 1665?|Johannes Vermeer
+Hvem malede 'Udsigt fra huset på Delft' fra 1660-61?|Johannes Vermeer
+Hvem skabte 'Apollo og Daphne' fra 1622-25?|Gian Lorenzo Bernini
+Hvem skabte 'Ecstasy of St. Teresa' fra 1647-52?|Gian Lorenzo Bernini
+Hvem skabte 'Springvandet med de fire floder' fra 1648-51?|Gian Lorenzo Bernini
+Hvem skabte 'David' fra 1623-24?|Gian Lorenzo Bernini
+Hvem skabte 'Aeneas, Anchises og Ascanius' fra 1618-19?|Gian Lorenzo Bernini
+Hvem skabte 'Bysten af pave Urban 8.' fra 1632?|Gian Lorenzo Bernini
+Hvem skabte 'David' i bronze fra 1440'erne?|Donatello
+Hvem skabte 'Judith og Holofernes' fra 1457-66?|Donatello
+Hvem skabte 'Gattamelata' i bronze fra 1445-53?|Donatello
+Hvem skabte 'Perseus' i bronze fra 1545-55?|Benvenuto Cellini
+Hvem skabte 'Saltcelleren' i 1543?|Benvenuto Cellini
+Hvem skabte 'Putto' fra 1470'erne?|Andrea del Verrocchio
+Hvem skabte 'David' fra 1469-72?|Andrea del Verrocchio
+Hvem malede 'Flagellation' fra 1455-60?|Piero della Francesca
+Hvem malede 'Opstandelsen' fra 1463-66?|Piero della Francesca
+Hvem malede 'Portræt af Federigo Montefeltro' fra 1470'erne?|Piero della Francesca
+Hvem malede 'Kristi dåb' fra 1450?|Piero della Francesca
+Hvem malede 'Begravelsen af grev Orgaz' fra 1586-90?|El Greco
+Hvem malede 'Udsigt over Toledo' fra 1596-99?|El Greco
+Hvem malede 'Laokoon' fra 1610-14?|El Greco
+Hvem malede 'Kristus bærer korset' fra 1579?|El Greco
+Hvem malede 'Sidste nadver' fra 1592-94?|Tintoretto
+Hvem malede 'Paradiset' fra 1593-99?|Tintoretto
+Hvem malede 'Korsfæstelsen' fra 1588?|Tintoretto
+Hvem malede 'Susanna og de to ældste' fra 1555-57?|Tintoretto
+Hvem malede 'Brylluppet i Kana' i 1563?|Paolo Veronese
+Hvem malede 'Familien Darius ved Alexander den Stores fødder' fra 1565-67?|Paolo Veronese
+Hvem malede 'Moses' opfindelse' fra 1575?|Paolo Veronese
+Hvem malede 'Aurora' fra 1614?|Guido Reni
+Hvem malede 'Kristi bebudelse' fra 1608?|Guido Reni
+Hvem malede 'Kvinden på bænken' fra 1583-85?|Annibale Carracci
+Hvem malede 'Døden af Hyacinthus' fra 1585?|Annibale Carracci
+Hvem malede 'Lovspilleren' fra 1590'erne?|Annibale Carracci
+Hvem malede 'Voldtægten af Dinah' fra 1621?|Guercino
+Hvem malede 'Skt. Frans i ekstase' fra 1622?|Guercino
+Hvem malede 'Begravelsen' fra 1616-18?|Guercino
+Hvem malede 'Judith dræber Holofernes' fra 1612-13?|Artemisia Gentileschi
+Hvem malede 'Susanna og de to ældste' fra 1610?|Artemisia Gentileschi
+Hvem malede 'Selvportræt som malekunstens allegori' fra 1638-39?|Artemisia Gentileschi
+Hvem malede 'Jael og Sisera' fra 1620?|Artemisia Gentileschi
+Hvem malede 'Kristus ved Emmaus' fra 1554?|Sofonisba Anguissola
+Hvem malede 'Selvportræt' fra 1554?|Sofonisba Anguissola
+Hvem malede 'Den hellige familie med Johannes' fra 1510?|Tizian
+Hvem malede 'Den hellige familie med Maria Magdalene' fra 1510?|Tizian
+Hvem malede 'Allegori over kærligheden' fra 1515-20?|Tizian
+Hvem malede 'Æneas og Dido' fra 1558-59?|Tizian
+Hvem malede 'Festen på landet' fra 1720?|Jean-Antoine Watteau
+Hvem malede 'Mejeriet' fra 1721?|Jean-Antoine Watteau
+Hvem malede 'Sjælenes flugt' fra 1718-19?|Jean-Antoine Watteau
+Hvem malede 'Den lille pariser' fra 1716?|Jean-Antoine Watteau
+Hvem malede 'Den syge kokotte' fra 1707?|Jean-Antoine Watteau
+Hvem malede 'Hyacinten' fra 1717?|Jean-Antoine Watteau
+Hvem malede 'Mars og Venus' fra 1725?|François Boucher
+Hvem malede 'Bacchanal' fra 1730?|François Boucher
+Hvem malede 'Psyche' fra 1750?|François Boucher
+Hvem malede 'Venus og Amor' fra 1734?|François Boucher
+Hvem malede 'Hyacinten' fra 1730?|François Boucher
+Hvem malede 'The Swing' fra 1767?|Jean-Honoré Fragonard
+Hvem malede 'Jomfru Marias fødsel' fra 1763?|Jean-Honoré Fragonard
+Hvem malede 'Kærlighedens forår' fra 1775?|Jean-Honoré Fragonard
+Hvem malede 'Landsbybruden' fra 1770?|Jean-Honoré Fragonard
+Hvem malede 'Den forelskede herde' fra 1768?|Jean-Honoré Fragonard
+Hvem malede 'Portræt af Mrs. Siddons' fra 1785?|Thomas Gainsborough
+Hvem malede 'Den blinde man' fra 1783?|Thomas Gainsborough
+Hvem malede 'Portræt af Georgiana, hertuginde af Devonshire' fra 1783?|Thomas Gainsborough
+Hvem malede 'En lille pige' fra 1775?|Thomas Gainsborough
+Hvem malede 'Portræt af Moses Griffith' fra 1781?|Thomas Gainsborough
+Hvem malede 'Portræt af Sir Joshua Reynolds' fra 1776?|Thomas Gainsborough
+Hvem malede 'Portræt af George III' fra 1772?|Joshua Reynolds
+Hvem malede 'Portræt af Mrs. Mary Robinson' fra 1787?|Joshua Reynolds
+Hvem malede 'Portræt af Oliver Goldsmith' fra 1779?|Joshua Reynolds
+Hvem malede 'Portræt af Sarah Siddons' fra 1785?|Joshua Reynolds
+Hvem malede 'Portræt af Charlotte of Mecklenburg-Strelitz' fra 1766?|Joshua Reynolds
+Hvem malede 'Edsvorne fra Horatiernes familie' i 1784?|Jacques-Louis David
+Hvem malede 'Brutus' fra 1789?|Jacques-Louis David
+Hvem malede 'Sabinerkvindernes indgriben' fra 1798-99?|Jacques-Louis David
+Hvem malede 'Napoleon krydser Alperne' fra 1801?|Jacques-Louis David
+Hvem malede 'Psyke og Amor' fra 1817?|Jacques-Louis David
+Hvem malede 'Den hellige families indvigning af Napoleon' fra 1805-07?|Jacques-Louis David
+Hvem malede 'Den nøgne Maja' fra 1793-1800?|Francisco Goya
+Hvem malede 'Den klædte Maja' fra 1798-1800?|Francisco Goya
+Hvem malede 'Den 2. maj 1808' fra 1814?|Francisco Goya
+Hvem malede 'Saturn der æder sit barn' fra 1820-23?|Francisco Goya
+Hvem malede 'Hunden' fra 1820-23?|Francisco Goya
+Hvem malede 'Heksenes sabbat' fra 1820-23?|Francisco Goya
+Hvem malede 'Portræt af hertugen af Wellington' fra 1819?|Francisco Goya
+Hvem malede 'Portræt af hertuginden af Alba' fra 1795?|Francisco Goya
+Hvem malede 'Karl 4. og hans familie' fra 1800-01?|Francisco Goya
+Hvem malede 'De sorte malerier' direkte på væggene i sit hus?|Francisco Goya
+Hvem malede 'Tømmerflåden Medusa' fra 1818-19?|Théodore Géricault
+Hvem malede 'Krigsheste' fra 1817?|Théodore Géricault
+Hvem malede 'Sindets forvirring' fra 1822?|Théodore Géricault
+Hvem malede 'Jagthunden' fra 1812?|Théodore Géricault
+Hvem malede 'Friheden fører folket' i 1830?|Eugène Delacroix
+Hvem malede 'Døden af Sardanapalus' fra 1846?|Eugène Delacroix
+Hvem malede 'Kvinder fra Algier' fra 1834?|Eugène Delacroix
+Hvem malede 'Grækenland ved Missolunghis ruiner' fra 1826?|Eugène Delacroix
+Hvem malede 'Løvejagten' fra 1855?|Eugène Delacroix
+Hvem malede 'Massakren på Chios' fra 1824?|Eugène Delacroix
+Hvem malede 'Den kampberede Temeraire' fra 1839?|J.M.W. Turner
+Hvem malede 'Snestormen' fra 1842?|J.M.W. Turner
+Hvem malede 'Træleskibet' fra 1840?|J.M.W. Turner
+Hvem malede 'Brændingen af Underhuset' fra 1835?|J.M.W. Turner
+Hvem malede 'Kulbærerne' fra 1839?|J.M.W. Turner
+Hvem malede 'Søen' fra 1818?|John Constable
+Hvem malede 'Indvielsen af Waterloo Bro' fra 1832?|John Constable
+Hvem malede 'Den hvide hest' fra 1819?|John Constable
+Hvem malede 'Dedham-dalen' fra 1821?|John Constable
+Hvem malede 'Vandrer over tågen' fra 1818?|Caspar David Friedrich
+Hvem malede 'Munken ved havet' fra 1808-10?|Caspar David Friedrich
+Hvem malede 'Klosteret i egeskoven' fra 1809-10?|Caspar David Friedrich
+Hvem malede 'Isihavet' fra 1822-24?|Caspar David Friedrich
+Hvem malede 'Korset i bjergene' fra 1807-08?|Caspar David Friedrich
+Hvem malede 'Den store odalisk' fra 1814?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Det tyrkiske bad' fra 1862?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Kilden' fra 1856?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Oedipus ved vejkrydsene' fra 1864?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Karl 8.s indtog i Rom' fra 1824?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Baderinden fra Valpinçon' fra 1808?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Kunstneren og hans model' fra 1823?|François Gérard
+Hvem malede 'Kejser Claudius' død' fra 1802?|François Gérard
+Hvem malede 'Psyke og Amor' fra 1798?|François Gérard
+Hvem malede 'Napoleon på tronen' fra 1806?|Jean-Auguste-Dominique Ingres
+Hvem malede 'Dødens triumf' fra 1810?|Jacques-Louis David
+Hvem malede 'Den 3. maj 1808' fra 1814?|Francisco Goya
+Hvem malede 'Kolossen' fra 1808-12?|Francisco Goya
+Hvem malede 'Heksenes sabbat' fra 1823?|Francisco Goya
+Hvem malede 'Familien til Infante Don Luis' fra 1800?|Francisco Goya
+Hvem malede 'Begravelsen i Ornans' fra 1849-50?|Gustave Courbet
+Hvem malede 'Bølgen' fra 1869-70?|Gustave Courbet
+Hvem malede 'Kunstnerens atelier' fra 1848?|Gustave Courbet
+Hvem malede 'Stenbruddet' fra 1849-50?|Gustave Courbet
+Hvem malede 'Loue-flodens kilde' fra 1868?|Gustave Courbet
+Hvem malede 'Sædemanden' fra 1850?|Jean-François Millet
+Hvem malede 'Englen' fra 1857-59?|Jean-François Millet
+Hvem malede 'Kornrøsterne' fra 1857?|Jean-François Millet
+Hvem malede 'Kartoffelhøsten' fra 1853-55?|Jean-François Millet
+Hvem malede 'Manden med hakken' fra 1850?|Jean-François Millet
+Hvem malede 'Danserinder i pink' fra 1876?|Edgar Degas
+Hvem malede 'Samleren af tryk' fra 1866?|Edgar Degas
+Hvem malede 'Balletklassen' fra 1874?|Edgar Degas
+Hvem malede 'En kvinde i bad' fra 1885?|Edgar Degas
+Hvem malede 'Vaskekvinden' fra 1873?|Edgar Degas
+Hvem malede 'Danserinder ved stangen' fra 1877?|Edgar Degas
+Hvem malede 'Stjernen' fra 1878?|Edgar Degas
+Hvem malede 'Solopgang' fra 1872?|Claude Monet
+Hvem malede 'Høststakke' fra 1890-91?|Claude Monet
+Hvem malede 'Poppeltræer' fra 1891?|Claude Monet
+Hvem malede 'Åkander' fra 1919?|Claude Monet
+Hvem malede 'Rouen-katedralen' fra 1893-94?|Claude Monet
+Hvem malede 'Den japanske bro' fra 1899?|Claude Monet
+Hvem malede 'Gare Saint-Lazare' fra 1877?|Claude Monet
+Hvem malede 'Dans på Moulin de la Galette' fra 1876?|Pierre-Auguste Renoir
+Hvem malede 'Frokosten på båden' fra 1881?|Pierre-Auguste Renoir
+Hvem malede 'Kvinde med parasol' fra 1875?|Pierre-Auguste Renoir
+Hvem malede 'Paraplyerne' fra 1881-86?|Pierre-Auguste Renoir
+Hvem malede 'Pige med vandkande' fra 1876?|Pierre-Auguste Renoir
+Hvem malede 'Fru Charpentier og hendes børn' fra 1878?|Pierre-Auguste Renoir
+Hvem malede 'Boulevard Montmartre om natten' fra 1897?|Camille Pissarro
+Hvem malede 'Høst ved Eragny' fra 1890?|Camille Pissarro
+Hvem malede 'Pont-Neuf' fra 1899?|Camille Pissarro
+Hvem malede 'Landsbyvej i Arles' fra 1888?|Camille Pissarro
+Hvem malede 'Den lille pige med halmhat' fra 1886?|Berthe Morisot
+Hvem malede 'Sommerfuglejagten' fra 1874?|Berthe Morisot
+Hvem malede 'Den unge pige, der læser' fra 1877?|Berthe Morisot
+Hvem malede 'På altanen' fra 1880?|Berthe Morisot
+Hvem malede 'Landsbyvejen i Marly' fra 1876?|Alfred Sisley
+Hvem malede 'Broen ved Poissy' fra 1873?|Alfred Sisley
+Hvem malede 'Floden ved Port-Marly' fra 1876?|Alfred Sisley
+Hvem malede 'Vejen til Hampton Court' fra 1874?|Alfred Sisley
+Hvem malede 'Pariser gade; regnvejr' fra 1877?|Gustave Caillebotte
+Hvem malede 'Gulvskraberne' fra 1875?|Gustave Caillebotte
+Hvem malede 'Pont de l'Europe' fra 1876?|Gustave Caillebotte
+Hvem malede 'Den unge mand ved vinduet' fra 1876?|Gustave Caillebotte
+Hvem malede 'Stranden ved Trouville' fra 1865?|Eugène Boudin
+Hvem malede 'Stranden ved Villerville' fra 1880'erne?|Eugène Boudin
+Hvem malede 'Nordkysten' fra 1870'erne?|Eugène Boudin
+Hvem malede 'Stranden ved Deauville' fra 1870'erne?|Eugène Boudin
+Hvem malede 'En båd på stranden' fra 1860'erne?|Eugène Boudin
+Hvem malede 'Stjerneklar nat' fra 1889?|Vincent van Gogh
+Hvem malede 'Solsikker' fra 1888-89?|Vincent van Gogh
+Hvem malede 'Café-terrasse på pladsen' fra 1888?|Vincent van Gogh
+Hvem malede 'Hvedemark med cypresser' fra 1889?|Vincent van Gogh
+Hvem malede 'Portræt af Dr. Gachet' fra 1890?|Vincent van Gogh
+Hvem malede 'Irisskov' fra 1889?|Vincent van Gogh
+Hvem malede 'De kartspillende mænd' fra 1890?|Paul Cézanne
+Hvem malede 'Store badehuset' fra 1880'erne?|Paul Cézanne
+Hvem malede 'Mont Sainte-Victoire' fra 1902-06?|Paul Cézanne
+Hvem malede 'Æbler og appelsiner' fra 1890?|Paul Cézanne
+Hvem malede 'Sovesal på Auvers' fra 1890?|Vincent van Gogh
+Hvem malede 'Portræt af Joseph Roulin' fra 1889?|Vincent van Gogh
+Hvem malede 'Den gamle træsko' fra 1885?|Vincent van Gogh
+Hvem malede 'Hvedemark med krager' fra 1890?|Vincent van Gogh
+Hvem malede 'Havet ved Saintes-Maries' fra 1888?|Vincent van Gogh
+Hvem malede 'Skræddersvendens atelier' fra 1888?|Vincent van Gogh
+Hvem malede 'Den gulvfejande kvinde' fra 1889?|Vincent van Gogh
+Hvem malede 'Børnehaven' fra 1890?|Paul Cézanne
+Hvem malede 'De store bønder' fra 1880'erne?|Paul Cézanne
+Hvem malede 'Mont Sainte-Victoire' fra 1904-06?|Paul Cézanne
+Hvem malede 'Æbler og pærer' fra 1890?|Paul Cézanne
+Hvem malede 'Landskab med bønder' fra 1900?|Paul Cézanne
+Hvem malede 'Skovlandskab' fra 1890?|Paul Cézanne
+Hvem malede 'Tahiti-landskab' fra 1891?|Paul Gauguin
+Hvem malede 'Fra havet' fra 1892?|Paul Gauguin
+Hvem malede 'Hvor vi drikker' fra 1892?|Paul Gauguin
+Hvem malede 'De to søstre' fra 1891?|Paul Gauguin
+Hvem malede 'Vision efter prædiken' fra 1888?|Paul Gauguin
+Hvem malede 'Mænd og kvinder' fra 1892?|Paul Gauguin
+Hvem malede 'Sommerdag på øen La Grande Jatte' fra 1884-86?|Georges Seurat
+Hvem malede 'Cirkulet' fra 1890-91?|Georges Seurat
+Hvem malede 'Landsby' fra 1883?|Georges Seurat
+Hvem malede 'Badere på Asnières' fra 1884?|Georges Seurat
+Hvem malede 'En søndag eftermiddag på øen' fra 1884-86?|Georges Seurat
+Hvem malede 'Moulin de la Galette' fra 1889?|Georges Seurat
+Hvem malede 'Et balletfrøken' fra 1888?|Henri de Toulouse-Lautrec
+Hvem malede 'Moulin Rouge' fra 1892?|Henri de Toulouse-Lautrec
+Hvem malede 'La Goulue' fra 1891-92?|Henri de Toulouse-Lautrec
+Hvem malede 'Denne kvinde' fra 1894?|Henri de Toulouse-Lautrec
+Hvem malede 'Atelieret i Cité Falguière' fra 1885?|Henri de Toulouse-Lautrec
+Hvem malede 'Danserinderne' fra 1890?|Henri de Toulouse-Lautrec
+Hvem malede 'Skrik' fra 1893?|Edvard Munch
+Hvem malede 'Madonna' fra 1894-95?|Edvard Munch
+Hvem malede 'Kys' fra 1895?|Edvard Munch
+Hvem malede 'Pigen på broen' fra 1901?|Edvard Munch
+Hvem malede 'Melankoli' fra 1896?|Edvard Munch
+Hvem malede 'Sol' fra 1911?|Edvard Munch
+Hvem malede 'Vintergade' fra 1893?|Edvard Munch
+Hvem malede 'Åttende etage' fra 1889?|Edvard Munch
+Hvem malede 'Dødsrådet' fra 1893?|Edvard Munch
+Hvem malede 'Sommervinded' fra 1889?|Edvard Munch
+Hvem malede 'Kærlighed og smerte' fra 1893-95?|Edvard Munch
+Hvem skabte 'Livets Frise' i Vigeland-parken i Oslo?|Gustav Vigeland
+Hvem skabte 'Monolitten' i Vigeland-parken?|Gustav Vigeland
+Hvem skabte 'Alfheim' i Vigeland-parken?|Gustav Vigeland
+Hvem malede 'Kalevala' landskaberne fra 1890'erne?|Akseli Gallen-Kallela
+Hvem malede 'Lemminkäinen' fra 1891?|Akseli Gallen-Kallela
+Hvem malede 'Kullervo' fra 1899?|Akseli Gallen-Kallela
+Hvem malede 'Selvportræt' fra 1893?|Akseli Gallen-Kallela
+Hvem malede 'Vinterlandskab' fra 1900?|Akseli Gallen-Kallela
+Hvem malede 'Landsbybruden' fra 1894?|Akseli Gallen-Kallela
+Hvem malede 'Vinter i Finland' fra 1894?|Akseli Gallen-Kallela
+Hvem malede 'Hjemkomsten' fra 1893?|Akseli Gallen-Kallela
+Hvem malede 'Vinterlandskab' fra 1899?|Akseli Gallen-Kallela
+Hvem malede 'Kalevala' fra 1891?|Akseli Gallen-Kallela
+Hvem malede 'Den lille pige' fra 1894?|Akseli Gallen-Kallela
+Hvem malede 'Portræt af en ung kvinde' fra 1893?|Akseli Gallen-Kallela
+I hvilket år blev Leonardo da Vinci født?|1452
+I hvilket år blev Michelangelo født?|1475
+I hvilket år blev Rafael født?|1483
+I hvilket år blev Sandro Botticelli født?|1445
+I hvilket år blev Albrecht Dürer født?|1471
+I hvilket år blev Pieter Bruegel den ældre født?|1525
+I hvilket år blev Rembrandt født?|1606
+I hvilket år blev Peter Paul Rubens født?|1577
+I hvilket år blev Diego Velázquez født?|1599
+I hvilket år blev Johannes Vermeer født?|1632
+I hvilket år blev Gian Lorenzo Bernini født?|1598
+I hvilket år blev Caravaggio født?|1571
+I hvilket år blev Francisco Goya født?|1746
+I hvilket år blev J.M.W. Turner født?|1775
+I hvilket år blev John Constable født?|1776
+I hvilket år blev Caspar David Friedrich født?|1774
+I hvilket år blev Jacques-Louis David født?|1748
+I hvilket år blev Eugène Delacroix født?|1798
+I hvilket år blev Théodore Géricault født?|1791
+I hvilket år blev Claude Monet født?|1840
+I hvilket år blev Pierre-Auguste Renoir født?|1841
+I hvilket år blev Edgar Degas født?|1834
+I hvilket år blev Vincent van Gogh født?|1853
+I hvilket år blev Paul Cézanne født?|1839
+I hvilket år blev Paul Gauguin født?|1848
+I hvilket år blev Georges Seurat født?|1859
+I hvilket år blev Henri de Toulouse-Lautrec født?|1864
+I hvilket år blev Edvard Munch født?|1863
+I hvilket år blev Gustav Klimt født?|1862
+I hvilket år blev Pablo Picasso født?|1881
+I hvilket år blev Henri Matisse født?|1869
+I hvilket år blev Wassily Kandinsky født?|1866
+I hvilket år blev Marcel Duchamp født?|1887
+I hvilket år blev Andy Warhol født?|1928
+I hvilket år blev Jackson Pollock født?|1912
+I hvilket år blev Mark Rothko født?|1903
+I hvilket år blev Damien Hirst født?|1965
+I hvilket år blev Yayoi Kusama født?|1929
+I hvilket år blev Louise Bourgeois født?|1911
+I hvilket år blev Alberto Giacometti født?|1901
+I hvilket år blev Henry Moore født?|1898
+I hvilket år blev Alexander Calder født?|1898
+I hvilket år blev Auguste Rodin født?|1840
+I hvilket år blev Bertel Thorvaldsen født?|1770
+I hvilket år blev Gustav Vigeland født?|1864
+I hvilket år blev C.W. Eckersberg født?|1783
+I hvilket år blev Christen Købke født?|1810
+I hvilket år blev Johan Thomas Lundbye født?|1818
+I hvilket år blev P.C. Skovgaard født?|1817
+I hvilket år blev Vilhelm Hammershøi født?|1864
+I hvilket år blev P.S. Krøyer født?|1858
+I hvilket år blev Anna Ancher født?|1859
+I hvilket år blev Michael Ancher født?|1859
+I hvilket år blev Viggo Johansen født?|1851
+I hvilket år blev Akseli Gallen-Kallela født?|1865
+I hvilket år blev Anders Zorn født?|1860
+I hvilket år blev Carl Larsson født?|1853
+I hvilket år blev Albert Edelfelt født?|1854
+I hvilket år blev Harald Sohlberg født?|1869
+I hvilket år blev Theodor Kittelsen født?|1857
+I hvilket år blev Jóhannes Kjarval født?|1889
+I hvilket år blev Erró født?|1935
+I hvilket år blev Jean-Auguste-Dominique Ingres født?|1780
+I hvilket år blev Gustave Courbet født?|1819
+I hvilket år blev Jean-François Millet født?|1814
+I hvilket år blev Camille Pissarro født?|1830
+I hvilket år blev Berthe Morisot født?|1841
+I hvilket år blev Alfred Sisley født?|1839
+I hvilket år blev Gustave Caillebotte født?|1848
+I hvilket år blev Eugène Boudin født?|1824
+I hvilket år blev Donatello født?|1386
+I hvilket år blev Benvenuto Cellini født?|1500
+I hvilket år blev Piero della Francesca født?|1415
+I hvilket år blev El Greco født?|1541
+I hvilket år blev Tintoretto født?|1518
+I hvilket år blev Paolo Veronese født?|1528
+I hvilket år blev Artemisia Gentileschi født?|1593
+I hvilket år blev Sofonisba Anguissola født?|1532
+I hvilket år blev Guido Reni født?|1575
+I hvilket år blev Annibale Carracci født?|1560
+I hvilket år blev Guercino født?|1591
+I hvilket år blev Jean-Antoine Watteau født?|1684
+I hvilket år blev François Boucher født?|1703
+I hvilket år blev Jean-Honoré Fragonard født?|1732
+I hvilket år blev Thomas Gainsborough født?|1727
+I hvilket år blev Joshua Reynolds født?|1723
+I hvilket år blev Hans Holbein den yngre født?|1497
+I hvilket år blev Lucas Cranach den ældre født?|1472
+I hvilket år blev Hugo van der Goes født?|1445
+I hvilket år blev Hans Memling født?|1435
+I hvilket år blev Rogier van der Weyden født?|1399
+I hvilket år blev Jan van Eyck født?|1385
+I hvilket år blev Giovanni Bellini født?|1430
+I hvilket år blev Andrea Mantegna født?|1431
+I hvilket år blev Correggio født?|1489
+I hvilket år blev Parmigianino født?|1503
+I hvilket år blev Bronzino født?|1503
+I hvilket år blev Pontormo født?|1494
+I hvilket år blev Masaccio født?|1401
+I hvilket år blev Fra Angelico født?|1395
+I hvilket år blev Giorgione født?|1477
+I hvilket år blev Hieronymus Bosch født?|1450
+I hvilket år døde Leonardo da Vinci?|1519
+I hvilket år døde Michelangelo?|1564
+I hvilket år døde Rafael?|1520
+I hvilket år døde Sandro Botticelli?|1510
+I hvilket år døde Albrecht Dürer?|1528
+I hvilket år døde Pieter Bruegel den ældre?|1569
+I hvilket år døde Rembrandt?|1669
+I hvilket år døde Peter Paul Rubens?|1640
+I hvilket år døde Diego Velázquez?|1660
+I hvilket år døde Johannes Vermeer?|1675
+I hvilket år døde Gian Lorenzo Bernini?|1680
+I hvilket år døde Caravaggio?|1610
+I hvilket år døde Francisco Goya?|1828
+I hvilket år døde J.M.W. Turner?|1851
+I hvilket år døde John Constable?|1837
+I hvilket år døde Caspar David Friedrich?|1840
+I hvilket år døde Jacques-Louis David?|1825
+I hvilket år døde Eugène Delacroix?|1863
+I hvilket år døde Théodore Géricault?|1824
+I hvilket år døde Claude Monet?|1926
+I hvilket år døde Pierre-Auguste Renoir?|1919
+I hvilket år døde Edgar Degas?|1917
+I hvilket år døde Vincent van Gogh?|1890
+I hvilket år døde Paul Cézanne?|1906
+I hvilket år døde Paul Gauguin?|1903
+I hvilket år døde Georges Seurat?|1891
+I hvilket år døde Henri de Toulouse-Lautrec?|1901
+I hvilket år døde Edvard Munch?|1944
+I hvilket år døde Gustav Klimt?|1918
+I hvilket år døde Pablo Picasso?|1973
+I hvilket år døde Henri Matisse?|1954
+I hvilket år døde Wassily Kandinsky?|1944
+I hvilket år døde Marcel Duchamp?|1969
+I hvilket år døde Andy Warhol?|1987
+I hvilket år døde Jackson Pollock?|1956
+I hvilket år døde Mark Rothko?|1970
+I hvilket år døde Louise Bourgeois?|2010
+I hvilket år døde Alberto Giacometti?|1966
+I hvilket år døde Henry Moore?|1986
+I hvilket år døde Alexander Calder?|1976
+I hvilket år døde Auguste Rodin?|1917
+I hvilket år døde Bertel Thorvaldsen?|1844
+I hvilket år døde Gustav Vigeland?|1943
+I hvilket år døde C.W. Eckersberg?|1866
+I hvilket år døde Christen Købke?|1848
+I hvilket år døde Johan Thomas Lundbye?|1848
+I hvilket år døde P.C. Skovgaard?|1875
+I hvilket år døde Vilhelm Hammershøi?|1916
+I hvilket år døde P.S. Krøyer?|1908
+I hvilket år døde Anna Ancher?|1935
+I hvilket år døde Michael Ancher?|1927
+I hvilket år døde Viggo Johansen?|1935
+I hvilket år døde Akseli Gallen-Kallela?|1931
+I hvilket år døde Anders Zorn?|1920
+I hvilket år døde Carl Larsson?|1919
+I hvilket år døde Albert Edelfelt?|1905
+I hvilket år døde Harald Sohlberg?|1918
+I hvilket år døde Theodor Kittelsen?|1914
+I hvilket år døde Jóhannes Kjarval?|1982
+I hvilket år døde Jean-Auguste-Dominique Ingres?|1867
+I hvilket år døde Gustave Courbet?|1877
+I hvilket år døde Jean-François Millet?|1875
+I hvilket år døde Camille Pissarro?|1903
+I hvilket år døde Berthe Morisot?|1895
+I hvilket år døde Alfred Sisley?|1899
+I hvilket år døde Gustave Caillebotte?|1894
+I hvilket år døde Eugène Boudin?|1898
+I hvilket år døde Donatello?|1466
+I hvilket år døde Benvenuto Cellini?|1571
+I hvilket år døde Piero della Francesca?|1492
+I hvilket år døde El Greco?|1614
+I hvilket år døde Tintoretto?|1594
+I hvilket år døde Paolo Veronese?|1588
+I hvilket år døde Artemisia Gentileschi?|1656
+I hvilket år døde Sofonisba Anguissola?|1626
+I hvilket år døde Guido Reni?|1642
+I hvilket år døde Annibale Carracci?|1609
+I hvilket år døde Guercino?|1666
+I hvilket år døde Jean-Antoine Watteau?|1721
+I hvilket år døde François Boucher?|1770
+I hvilket år døde Jean-Honoré Fragonard?|1806
+I hvilket år døde Thomas Gainsborough?|1788
+I hvilket år døde Joshua Reynolds?|1792
+I hvilket år døde Hans Holbein den yngre?|1543
+I hvilket år døde Lucas Cranach den ældre?|1553
+I hvilket år døde Hugo van der Goes?|1482
+I hvilket år døde Hans Memling?|1494
+I hvilket år døde Rogier van der Weyden?|1464
+I hvilket år døde Jan van Eyck?|1441
+I hvilket år døde Giovanni Bellini?|1516
+I hvilket år døde Andrea Mantegna?|1506
+I hvilket år døde Correggio?|1534
+I hvilket år døde Parmigianino?|1540
+I hvilket år døde Bronzino?|1572
+I hvilket år døde Pontormo?|1557
+I hvilket år døde Masaccio?|1428
+I hvilket år døde Fra Angelico?|1455
+I hvilket år døde Giorgione?|1510
+I hvilket år døde Hieronymus Bosch?|1516
+Hvilken nationalitet havde Leonardo da Vinci?|Italiensk
+Hvilken nationalitet havde Michelangelo?|Italiensk
+Hvilken nationalitet havde Rafael?|Italiensk
+Hvilken nationalitet havde Sandro Botticelli?|Italiensk
+Hvilken nationalitet havde Albrecht Dürer?|Tysk
+Hvilken nationalitet havde Pieter Bruegel den ældre?|Flemmisk
+Hvilken nationalitet havde Rembrandt?|Hollandsk
+Hvilken nationalitet havde Peter Paul Rubens?|Flemmisk
+Hvilken nationalitet havde Diego Velázquez?|Spansk
+Hvilken nationalitet havde Johannes Vermeer?|Hollandsk
+Hvilken nationalitet havde Gian Lorenzo Bernini?|Italiensk
+Hvilken nationalitet havde Caravaggio?|Italiensk
+Hvilken nationalitet havde Francisco Goya?|Spansk
+Hvilken nationalitet havde J.M.W. Turner?|Engelsk
+Hvilken nationalitet havde John Constable?|Engelsk
+Hvilken nationalitet havde Caspar David Friedrich?|Tysk
+Hvilken nationalitet havde Jacques-Louis David?|Fransk
+Hvilken nationalitet havde Eugène Delacroix?|Fransk
+Hvilken nationalitet havde Théodore Géricault?|Fransk
+Hvilken nationalitet havde Claude Monet?|Fransk
+Hvilken nationalitet havde Pierre-Auguste Renoir?|Fransk
+Hvilken nationalitet havde Edgar Degas?|Fransk
+Hvilken nationalitet havde Vincent van Gogh?|Hollandsk
+Hvilken nationalitet havde Paul Cézanne?|Fransk
+Hvilken nationalitet havde Paul Gauguin?|Fransk
+Hvilken nationalitet havde Georges Seurat?|Fransk
+Hvilken nationalitet havde Henri de Toulouse-Lautrec?|Fransk
+Hvilken nationalitet havde Edvard Munch?|Norsk
+Hvilken nationalitet havde Gustav Klimt?|Østrigsk
+Hvilken nationalitet havde Pablo Picasso?|Spansk
+Hvilken nationalitet havde Henri Matisse?|Fransk
+Hvilken nationalitet havde Wassily Kandinsky?|Russisk
+Hvilken nationalitet havde Marcel Duchamp?|Fransk
+Hvilken nationalitet havde Andy Warhol?|Amerikansk
+Hvilken nationalitet havde Jackson Pollock?|Amerikansk
+Hvilken nationalitet havde Mark Rothko?|Amerikansk
+Hvilken nationalitet havde Damien Hirst?|Engelsk
+Hvilken nationalitet havde Yayoi Kusama?|Japansk
+Hvilken nationalitet havde Louise Bourgeois?|Fransk
+Hvilken nationalitet havde Alberto Giacometti?|Schweizisk
+Hvilken nationalitet havde Henry Moore?|Engelsk
+Hvilken nationalitet havde Alexander Calder?|Amerikansk
+Hvilken nationalitet havde Auguste Rodin?|Fransk
+Hvilken nationalitet havde Bertel Thorvaldsen?|Dansk
+Hvilken nationalitet havde Gustav Vigeland?|Norsk
+Hvilken nationalitet havde C.W. Eckersberg?|Dansk
+Hvilken nationalitet havde Christen Købke?|Dansk
+Hvilken nationalitet havde Johan Thomas Lundbye?|Dansk
+Hvilken nationalitet havde P.C. Skovgaard?|Dansk
+Hvilken nationalitet havde Vilhelm Hammershøi?|Dansk
+Hvilken nationalitet havde P.S. Krøyer?|Dansk
+Hvilken nationalitet havde Anna Ancher?|Dansk
+Hvilken nationalitet havde Michael Ancher?|Dansk
+Hvilken nationalitet havde Viggo Johansen?|Dansk
+Hvilken nationalitet havde Akseli Gallen-Kallela?|Finsk
+Hvilken nationalitet havde Anders Zorn?|Svensk
+Hvilken nationalitet havde Carl Larsson?|Svensk
+Hvilken nationalitet havde Albert Edelfelt?|Finsk
+Hvilken nationalitet havde Harald Sohlberg?|Norsk
+Hvilken nationalitet havde Theodor Kittelsen?|Norsk
+Hvilken nationalitet havde Jóhannes Kjarval?|Islandsk
+Hvilken nationalitet havde Erró?|Islandsk
+Hvilken nationalitet havde Jean-Auguste-Dominique Ingres?|Fransk
+Hvilken nationalitet havde Gustave Courbet?|Fransk
+Hvilken nationalitet havde Jean-François Millet?|Fransk
+Hvilken nationalitet havde Camille Pissarro?|Fransk
+Hvilken nationalitet havde Berthe Morisot?|Fransk
+Hvilken nationalitet havde Alfred Sisley?|Fransk
+Hvilken nationalitet havde Gustave Caillebotte?|Fransk
+Hvilken nationalitet havde Eugène Boudin?|Fransk
+Hvilken nationalitet havde Donatello?|Italiensk
+Hvilken nationalitet havde Benvenuto Cellini?|Italiensk
+Hvilken nationalitet havde Piero della Francesca?|Italiensk
+Hvilken nationalitet havde El Greco?|Gresk
+Hvilken nationalitet havde Tintoretto?|Italiensk
+Hvilken nationalitet havde Paolo Veronese?|Italiensk
+Hvilken nationalitet havde Artemisia Gentileschi?|Italiensk
+Hvilken nationalitet havde Sofonisba Anguissola?|Italiensk
+Hvilken nationalitet havde Guido Reni?|Italiensk
+Hvilken nationalitet havde Annibale Carracci?|Italiensk
+Hvilken nationalitet havde Guercino?|Italiensk
+Hvilken nationalitet havde Jean-Antoine Watteau?|Fransk
+Hvilken nationalitet havde François Boucher?|Fransk
+Hvilken nationalitet havde Jean-Honoré Fragonard?|Fransk
+Hvilken nationalitet havde Thomas Gainsborough?|Engelsk
+Hvilken nationalitet havde Joshua Reynolds?|Engelsk
+Hvilken nationalitet havde Hans Holbein den yngre?|Tysk
+Hvilken nationalitet havde Lucas Cranach den ældre?|Tysk
+Hvilken nationalitet havde Hugo van der Goes?|Flemmisk
+Hvilken nationalitet havde Hans Memling?|Flemmisk
+Hvilken nationalitet havde Rogier van der Weyden?|Flemmisk
+Hvilken nationalitet havde Jan van Eyck?|Flemmisk
+Hvilken nationalitet havde Giovanni Bellini?|Italiensk
+Hvilken nationalitet havde Andrea Mantegna?|Italiensk
+Hvilken nationalitet havde Correggio?|Italiensk
+Hvilken nationalitet havde Parmigianino?|Italiensk
+Hvilken nationalitet havde Bronzino?|Italiensk
+Hvilken nationalitet havde Pontormo?|Italiensk
+Hvilken nationalitet havde Masaccio?|Italiensk
+Hvilken nationalitet havde Fra Angelico?|Italiensk
+Hvilken nationalitet havde Giorgione?|Italiensk
+Hvilken nationalitet havde Hieronymus Bosch?|Flemmisk
+Hvad kaldes maleteknikken, hvor pigmentet blandes med æggeblomme?|Tempera
+Hvad kaldes maling med pigment bundet i voks, som varmes op?|Enkaustik
+Hvad kaldes vægmaling med pigment rørt op i vand på våd gips?|Fresco
+Hvad kaldes den italienske teknik med bløde, slørede overgange?|Sfumato
+Hvad kaldes brugen af skarpe lys-mørke kontraster for dramatisk virkning?|Chiaroscuro
+Hvad kaldes den barokke variant med meget mørk baggrund og lys figur?|Tenebrismo
+Hvad kaldes maling i gråtoner uden farve?|Grisaille
+Hvad kaldes teknikken med små farveprikker i impressionismen?|Pointillisme
+Hvad kaldes teknikken med synlige, tykke malestreger?|Impasto
+Hvad kaldes maling i det fri direkte efter naturen?|Plein air
+Hvad kaldes indsamling af små papir- og billedklip i et værk?|Kollage
+Hvad kaldes et fotografisk billede sammensat af flere dele?|Fotocollage
+Hvad kaldes teknikken med at tegne i graveringsplade med en nål?|Tørnål
+Hvad kaldes kobbertryk med etsning i syre?|Etsning
+Hvad kaldes kobbertryk med pulveriseret harpiks og syre?|Aquatint
+Hvad kaldes trætryk fra en udskåret træplanke?|Træsnit
+Hvad kaldes trætryk fra et tyndt træbræt?|Træstik
+Hvad kaldes stentryk fra en flad sten?|Litografi
+Hvad kaldes gravure med en skarp nål i metal?|Stik
+Hvad kaldes gravure hvor man graveres i pladen med en nål?|Stik
+Hvad kaldes teknikken med at male på en flad overflade med olie?|Oliemaling
+Hvem malede 'Guernica' fra 1937?|Pablo Picasso
+Hvem malede 'De tre musikere' fra 1921?|Pablo Picasso
+Hvem malede 'Kvinde med en guitar' fra 1913?|Pablo Picasso
+Hvem malede 'Les Demoiselles d'Avignon' fra 1907?|Pablo Picasso
+I hvilket år blev Georges Braque født?|1882
+I hvilket år døde Georges Braque?|1963
+Hvilken nationalitet havde Georges Braque?|Fransk
+I hvilket år blev Kazimir Malevich født?|1878
+I hvilket år døde Kazimir Malevich?|1935
+Hvilken nationalitet havde Kazimir Malevich?|Russisk
+I hvilket år blev Piet Mondrian født?|1872
+I hvilket år døde Piet Mondrian?|1944
+Hvilken nationalitet havde Piet Mondrian?|Hollandsk
+I hvilket år blev Marc Chagall født?|1887
+I hvilket år døde Marc Chagall?|1985
+Hvilken nationalitet havde Marc Chagall?|Russisk
+I hvilket år blev Amedeo Modigliani født?|1884
+I hvilket år døde Amedeo Modigliani?|1920
+Hvilken nationalitet havde Amedeo Modigliani?|Italiensk
+I hvilket år blev Robert Delaunay født?|1885
+I hvilket år døde Robert Delaunay?|1941
+Hvilken nationalitet havde Robert Delaunay?|Fransk
+I hvilket år blev Fernand Léger født?|1881
+I hvilket år døde Fernand Léger?|1955
+Hvilken nationalitet havde Fernand Léger?|Fransk
+I hvilket år blev Max Ernst født?|1891
+I hvilket år døde Max Ernst?|1976
+Hvilken nationalitet havde Max Ernst?|Tysk
+I hvilket år blev René Magritte født?|1898
+I hvilket år døde René Magritte?|1967
+Hvilken nationalitet havde René Magritte?|Belgisk
+I hvilket år blev Joan Miró født?|1893
+I hvilket år døde Joan Miró?|1983
+Hvilken nationalitet havde Joan Miró?|Spansk
+I hvilket år blev Salvador Dalí født?|1904
+I hvilket år døde Salvador Dalí?|1989
+Hvilken nationalitet havde Salvador Dalí?|Spansk
+I hvilket år blev Frida Kahlo født?|1907
+I hvilket år døde Frida Kahlo?|1954
+Hvilken nationalitet havde Frida Kahlo?|Mexicansk
+I hvilket år blev Diego Rivera født?|1876
+I hvilket år døde Diego Rivera?|1957
+Hvilken nationalitet havde Diego Rivera?|Mexicansk
+I hvilket år blev Willem de Kooning født?|1904
+I hvilket år døde Willem de Kooning?|1997
+Hvilken nationalitet havde Willem de Kooning?|Hollandsk
+I hvilket år blev Barnett Newman født?|1905
+I hvilket år døde Barnett Newman?|1970
+Hvilken nationalitet havde Barnett Newman?|Amerikansk
+I hvilket år blev Roy Lichtenstein født?|1923
+I hvilket år døde Roy Lichtenstein?|2009
+Hvilken nationalitet havde Roy Lichtenstein?|Amerikansk
+I hvilket år blev Robert Rauschenberg født?|1925
+I hvilket år døde Robert Rauschenberg?|2008
+Hvilken nationalitet havde Robert Rauschenberg?|Amerikansk
+I hvilket år blev Jasper Johns født?|1930
+Hvilken nationalitet havde Jasper Johns?|Amerikansk
+I hvilket år blev Frank Stella født?|1936
+Hvilken nationalitet havde Frank Stella?|Amerikansk
+I hvilket år blev Francis Bacon født?|1909
+I hvilket år døde Francis Bacon?|1992
+Hvilken nationalitet havde Francis Bacon?|Irsk-britisk
+I hvilket år blev David Hockney født?|1937
+Hvilken nationalitet havde David Hockney?|Engelsk
+I hvilket år blev Jeff Koons født?|1955
+Hvilken nationalitet havde Jeff Koons?|Amerikansk
+I hvilket år blev Tracey Emin født?|1963
+Hvilken nationalitet havde Tracey Emin?|Engelsk
+I hvilket år blev Yoko Ono født?|1933
+Hvilken nationalitet havde Yoko Ono?|Japansk
+I hvilket år blev Constantin Brâncuși født?|1876
+I hvilket år døde Constantin Brâncuși?|1967
+Hvilken nationalitet havde Constantin Brâncuși?|Rumænsk
+I hvilket år blev Barbara Hepworth født?|1903
+I hvilket år døde Barbara Hepworth?|1975
+Hvilken nationalitet havde Barbara Hepworth?|Engelsk
+I hvilket år blev David Smith født?|1906
+I hvilket år døde David Smith?|1965
+Hvilken nationalitet havde David Smith?|Amerikansk
+I hvilket år blev Isamu Noguchi født?|1904
+I hvilket år døde Isamu Noguchi?|2002
+Hvilken nationalitet havde Isamu Noguchi?|Japansk
+I hvilket år blev Louise Nevelson født?|1899
+I hvilket år døde Louise Nevelson?|1988
+Hvilken nationalitet havde Louise Nevelson?|Ukrainsk
+I hvilket år blev Donald Judd født?|1928
+I hvilket år døde Donald Judd?|1994
+Hvilken nationalitet havde Donald Judd?|Amerikansk
+I hvilket år blev Dan Flavin født?|1933
+I hvilket år døde Dan Flavin?|1996
+Hvilken nationalitet havde Dan Flavin?|Amerikansk
+I hvilket år blev Sol LeWitt født?|1928
+I hvilket år døde Sol LeWitt?|2007
+Hvilken nationalitet havde Sol LeWitt?|Amerikansk
+I hvilket år blev Asger Jorn født?|1914
+I hvilket år døde Asger Jorn?|1972
+Hvilken nationalitet havde Asger Jorn?|Dansk
+I hvilket år blev Ejler Bille født?|1908
+I hvilket år døde Ejler Bille?|2003
+Hvilken nationalitet havde Ejler Bille?|Dansk
+I hvilket år blev Richard Mortensen født?|1910
+I hvilket år døde Richard Mortensen?|1993
+Hvilken nationalitet havde Richard Mortensen?|Dansk
+I hvilket år blev Carl-Henning Pedersen født?|1918
+I hvilket år døde Carl-Henning Pedersen?|2007
+Hvilken nationalitet havde Carl-Henning Pedersen?|Dansk
+I hvilket år blev Vilhelm Bjerke-Petersen født?|1896
+I hvilket år døde Vilhelm Bjerke-Petersen?|1976
+Hvilken nationalitet havde Vilhelm Bjerke-Petersen?|Dansk
+I hvilket år blev Oluf Ring født?|1893
+I hvilket år døde Oluf Ring?|1966
+Hvilken nationalitet havde Oluf Ring?|Dansk
+I hvilket år blev Harald Giersing født?|1893
+I hvilket år døde Harald Giersing?|1942
+Hvilken nationalitet havde Harald Giersing?|Dansk
+I hvilket år blev J.F. Willumsen født?|1863
+I hvilket år døde J.F. Willumsen?|1935
+Hvilken nationalitet havde J.F. Willumsen?|Dansk
+I hvilket år blev Svend Hammershøi født?|1872
+I hvilket år døde Svend Hammershøi?|1937
+Hvilken nationalitet havde Svend Hammershøi?|Dansk
+I hvilket år blev Per Kirkeby født?|1938
+I hvilket år døde Per Kirkeby?|2018
+Hvilken nationalitet havde Per Kirkeby?|Dansk
+I hvilket år blev Tal R født?|1967
+Hvilken nationalitet havde Tal R?|Dansk
+I hvilket år blev Olafur Eliasson født?|1967
+Hvilken nationalitet havde Olafur Eliasson?|Islandsk
+I hvilket år blev Danh Vo født?|1975
+Hvilken nationalitet havde Danh Vo?|Dansk
+I hvilket år blev Ejner S. Christensen født?|1915
+I hvilket år døde Ejner S. Christensen?|2003
+Hvilken nationalitet havde Ejner S. Christensen?|Dansk
+I hvilket år blev Prince Eugen født?|1865
+I hvilket år døde Prince Eugen?|1947
+Hvilken nationalitet havde Prince Eugen?|Svensk
+I hvilket år blev Ernst Josephson født?|1851
+I hvilket år døde Ernst Josephson?|1906
+Hvilken nationalitet havde Ernst Josephson?|Svensk
+I hvilket år blev Bruno Liljefors født?|1860
+I hvilket år døde Bruno Liljefors?|1939
+Hvilken nationalitet havde Bruno Liljefors?|Svensk
+I hvilket år blev Eero Järnefelt født?|1863
+I hvilket år døde Eero Järnefelt?|1937
+Hvilken nationalitet havde Eero Järnefelt?|Finsk
+I hvilket år blev Tyko Sallinen født?|1888
+I hvilket år døde Tyko Sallinen?|1959
+Hvilken nationalitet havde Tyko Sallinen?|Finsk
+I hvilket år blev Väinö Aaltonen født?|1892
+I hvilket år døde Väinö Aaltonen?|1965
+Hvilken nationalitet havde Väinö Aaltonen?|Finsk
+I hvilket år blev Harriet Backer født?|1845
+I hvilket år døde Harriet Backer?|1932
+Hvilken nationalitet havde Harriet Backer?|Norsk
+I hvilket år blev Kitty Kielland født?|1859
+I hvilket år døde Kitty Kielland?|1944
+Hvilken nationalitet havde Kitty Kielland?|Norsk
+I hvilket år blev Skúli Sveinsson født?|1922
+I hvilket år døde Skúli Sveinsson?|2010
+Hvilken nationalitet havde Skúli Sveinsson?|Islandsk
+I hvilket år blev Finn Juhl født?|1912
+I hvilket år døde Finn Juhl?|1989
+Hvilken nationalitet havde Finn Juhl?|Dansk
+I hvilket år blev Arne Jacobsen født?|1902
+I hvilket år døde Arne Jacobsen?|1971
+Hvilken nationalitet havde Arne Jacobsen?|Dansk
+I hvilket år blev Poul Henningsen født?|1894
+I hvilket år døde Poul Henningsen?|1967
+Hvilken nationalitet havde Poul Henningsen?|Dansk
+I hvilket år blev Henri Cartier-Bresson født?|1908
+I hvilket år døde Henri Cartier-Bresson?|2004
+Hvilken nationalitet havde Henri Cartier-Bresson?|Fransk
+I hvilket år blev Ansel Adams født?|1902
+I hvilket år døde Ansel Adams?|1984
+Hvilken nationalitet havde Ansel Adams?|Amerikansk
+I hvilket år blev Irving Penn født?|1915
+I hvilket år døde Irving Penn?|2009
+Hvilken nationalitet havde Irving Penn?|Amerikansk
+I hvilket år blev Richard Avedon født?|1923
+I hvilket år døde Richard Avedon?|2004
+Hvilken nationalitet havde Richard Avedon?|Amerikansk
+I hvilket år blev Robert Doisneau født?|1914
+I hvilket år døde Robert Doisneau?|1994
+Hvilken nationalitet havde Robert Doisneau?|Fransk
+I hvilket år blev Diane Arbus født?|1923
+I hvilket år døde Diane Arbus?|1971
+Hvilken nationalitet havde Diane Arbus?|Amerikansk
+I hvilket år blev Walker Evans født?|1903
+I hvilket år døde Walker Evans?|1975
+Hvilken nationalitet havde Walker Evans?|Amerikansk
+I hvilket år blev Dorothea Lange født?|1895
+I hvilket år døde Dorothea Lange?|1965
+Hvilken nationalitet havde Dorothea Lange?|Amerikansk
+I hvilket år blev Man Ray født?|1890
+I hvilket år døde Man Ray?|1976
+Hvilken nationalitet havde Man Ray?|Amerikansk
+I hvilket år blev László Moholy-Nagy født?|1895
+I hvilket år døde László Moholy-Nagy?|1946
+Hvilken nationalitet havde László Moholy-Nagy?|Ungarsk
+I hvilket år blev Jacob A. Riis født?|1849
+I hvilket år døde Jacob A. Riis?|1914
+Hvilken nationalitet havde Jacob A. Riis?|Dansk
+I hvilket år blev Sebastião Salgado født?|1944
+Hvilken nationalitet havde Sebastião Salgado?|Brasiliansk
+I hvilket år blev Cindy Sherman født?|1954
+Hvilken nationalitet havde Cindy Sherman?|Amerikansk
+I hvilket år blev Nan Goldin født?|1953
+Hvilken nationalitet havde Nan Goldin?|Amerikansk
+I hvilket år blev Richard Prince født?|1949
+Hvilken nationalitet havde Richard Prince?|Amerikansk
+I hvilket år blev Bill Brandt født?|1904
+I hvilket år døde Bill Brandt?|1984
+Hvilken nationalitet havde Bill Brandt?|Tysk
+I hvilket år blev Willy Ronis født?|1910
+I hvilket år døde Willy Ronis?|2009
+Hvilken nationalitet havde Willy Ronis?|Fransk
+I hvilket år blev Ernst Haas født?|1921
+I hvilket år døde Ernst Haas?|1986
+Hvilken nationalitet havde Ernst Haas?|Østrigsk
+I hvilket år blev Hiroshi Sugimoto født?|1948
+Hvilken nationalitet havde Hiroshi Sugimoto?|Japansk
+I hvilket år blev Nobuyoshi Araki født?|1940
+Hvilken nationalitet havde Nobuyoshi Araki?|Japansk
+I hvilket år blev Yngve Serger født?|1929
+I hvilket år døde Yngve Serger?|2002
+Hvilken nationalitet havde Yngve Serger?|Svensk
+I hvilket år blev Bent Petersen født?|1922
+I hvilket år døde Bent Petersen?|1979
+Hvilken nationalitet havde Bent Petersen?|Dansk
+I hvilket år blev Edvard Wehnert-Lund født?|1910
+I hvilket år døde Edvard Wehnert-Lund?|1988
+Hvilken nationalitet havde Edvard Wehnert-Lund?|Dansk
+I hvilket år blev Keld Norgaard født?|1914
+I hvilket år døde Keld Norgaard?|1971
+Hvilken nationalitet havde Keld Norgaard?|Dansk
+Hvilken retning forbindes Picasso og Braque med fra 1907-14?|Kubismen
+Hvilken retning forbindes Matisse og Derain med i 1905?|Fauvisme
+Hvilken retning forbindes Kandinsky og Marc med i München?|Det blå rytter
+Hvilken retning forbindes Mondrian med fra 1917?|Neoplasticisme
+Hvilken retning forbindes Duchamp og 'Fountain' med?|Dada
+Hvilken retning forbindes Dalí og Magritte med?|Surrealismen
+Hvilken retning forbindes Miró med?|Surrealismen
+Hvilken retning forbindes Ernst med?|Surrealismen
+Hvilken retning forbindes Pollock og de Kooning med?|Abstrakt ekspressionisme
+Hvilken retning forbindes Rothko og Newman med?|Abstrakt ekspressionisme
+Hvilken retning forbindes Warhol og Lichtenstein med?|Pop art
+Hvilken retning forbindes Victor Vasarely med?|Op art
+Hvilken retning forbindes Donald Judd og Dan Flavin med?|Minimalisme
+Hvilken retning forbindes Sol LeWitt med?|Konceptkunst
+Hvilken retning forbindes Klimt med?|Wiener secession
+Hvilken retning forbindes Alphonse Mucha med?|Art nouveau
+Hvilken retning forbindes Gauguin og Van Gogh med efter 1886?|Postimpressionisme
+Hvilken retning forbindes Seurat og Signac med?|Neoimpressionisme
+Hvilken retning forbindes Courbet og Millet med?|Realismen
+Hvilken retning forbindes Degas og Monet med?|Impressionismen
+Hvilken retning forbindes Ingres og David med?|Neoklassicismen
+Hvilken retning forbindes Delacroix og Géricault med?|Romantikken
+Hvilken retning forbindes Watteau og Boucher med?|Rokoko
+Hvilken retning forbindes Caravaggio og Rembrandt med?|Barokken
+Hvilken retning forbindes Bernini og Borromini med?|Barokken
+Hvilken retning forbindes Leonardo og Michelangelo med?|Den italienske renæssance
+Hvilken retning forbindes Jan van Eyck og Dürer med?|Den nordlige renæssance
+Hvilken retning forbindes Rubens og Van Dyck med?|Den flamske barok
+Hvilken retning forbindes Vermeer med?|Den hollandske guldalder
+Hvilken retning forbindes Asger Jorn og Ejler Bille med?|COBRA
+Hvilken retning forbindes Richard Mortensen med?|Den danske ekspressionisme
+Hvilken retning forbindes Carl-Henning Pedersen med?|Den danske ekspressionisme
+Hvilken retning forbindes Vilhelm Bjerke-Petersen med?|Den danske ekspressionisme
+Hvilken retning forbindes Chagall med?|Modernismen
+Hvilken retning forbindes Modigliani med?|Expressionismen
+Hvilken retning forbindes Léger med?|Kubismen
+Hvilken retning forbindes Delaunay med?|Orfismen
+Hvilken retning forbindes Rauschenberg med?|Neo-dada
+Hvilken retning forbindes Jasper Johns med?|Pop art
+Hvilken retning forbindes Frank Stella med?|Minimalisme
+Hvilken retning forbindes Francis Bacon med?|Expressionismen
+Hvilken retning forbindes David Hockney med?|Pop art
+Hvilken retning forbindes Jeff Koons med?|Postmodernismen
+Hvilken retning forbindes Tracey Emin med?|Britart
+Hvilken retning forbindes Yoko Ono med?|Fluxus
+Hvilken retning forbindes Brâncuși med?|Modern skulptur
+Hvilken retning forbindes Barbara Hepworth med?|Modern skulptur
+Hvilken retning forbindes David Smith med?|Abstrakt ekspressionisme
+Hvilken retning forbindes Isamu Noguchi med?|Modern skulptur
+Hvilken retning forbindes Louise Nevelson med?|Assemblage
+Hvilken retning forbindes Mondrian med før 1917?|Kubismen
+Hvilken retning forbindes Malevich med før Suprematismen?|Kubofuturisme
+Hvilken retning forbindes Kandinsky med før Det blå rytter?|Expressionismen
+Hvilken retning forbindes Matisse med før fauvisme?|Impressionismen
+Hvilken retning forbindes Picasso med før kubisme?|Postimpressionisme
+Hvilken retning forbindes Cézanne med?|Postimpressionisme
+Hvilken retning forbindes Gauguin med?|Symbolismen
+Hvilken retning forbindes Toulouse-Lautrec med?|Postimpressionisme
+Hvilken retning forbindes Klimt med i Wien?|Wiener secession
+Hvilken retning forbindes Mucha med i Paris?|Art nouveau
+Hvilken retning forbindes Gauguin med i Tahiti?|Postimpressionisme
+Hvilken retning forbindes Seurat med i Paris?|Neoimpressionisme
+Hvilken retning forbindes Courbet med i Frankrig?|Realismen
+Hvilken retning forbindes Millet med i Frankrig?|Realismen
+Hvilken retning forbindes Degas med i Paris?|Impressionismen
+Hvilken retning forbindes Monet med i Giverny?|Impressionismen
+Hvilken retning forbindes Ingres med i Paris?|Neoklassicismen
+Hvilken retning forbindes David med i Paris?|Neoklassicismen
+Hvilken retning forbindes Delacroix med i Paris?|Romantikken
+Hvilken retning forbindes Géricault med i Paris?|Romantikken
+Hvilken retning forbindes Watteau med i Paris?|Rokoko
+Hvilken retning forbindes Boucher med i Paris?|Rokoko
+Hvilken retning forbindes Caravaggio med i Rom?|Barokken
+Hvilken retning forbindes Rembrandt med i Amsterdam?|Den hollandske guldalder
+Hvilken retning forbindes Bernini med i Rom?|Barokken
+Hvilken retning forbindes Leonardo med i Firenze?|Den italienske renæssance
+Hvilken retning forbindes Michelangelo med i Rom?|Den italienske renæssance
+Hvilken retning forbindes Jan van Eyck med i Flandern?|Den nordlige renæssance
+Hvilken retning forbindes Dürer med i Nürnberg?|Den nordlige renæssance
+Hvilken retning forbindes Rubens med i Antwerpen?|Den flamske barok
+Hvilken retning forbindes Van Dyck med i Antwerpen?|Den flamske barok
+Hvilken retning forbindes Vermeer med i Delft?|Den hollandske guldalder
+Hvilken retning forbindes Asger Jorn med i Silkeborg?|COBRA
+Hvilken retning forbindes Ejler Bille med i København?|COBRA
+Hvilken retning forbindes Richard Mortensen med i København?|Den danske ekspressionisme
+Hvilken retning forbindes Carl-Henning Pedersen med i København?|Den danske ekspressionisme
+Hvilken retning forbindes Vilhelm Bjerke-Petersen med i København?|Den danske ekspressionisme
+Hvilken retning forbindes Chagall med i Paris?|Modernismen
+Hvilken retning forbindes Modigliani med i Paris?|Expressionismen
+Hvilken retning forbindes Léger med i Paris?|Kubismen
+Hvilken retning forbindes Delaunay med i Paris?|Orfismen
+Hvilken retning forbindes Rauschenberg med i New York?|Neo-dada
+Hvilken retning forbindes Jasper Johns med i New York?|Pop art
+Hvilken retning forbindes Frank Stella med i New York?|Minimalisme
+Hvilken retning forbindes Francis Bacon med i London?|Expressionismen
+Hvilken retning forbindes David Hockney med i London?|Pop art
+Hvilken retning forbindes Jeff Koons med i New York?|Postmodernismen
+Hvilken retning forbindes Tracey Emin med i London?|Britart
+Hvilken retning forbindes Yoko Ono med i New York?|Fluxus
+Hvilken retning forbindes Brâncuși med i Paris?|Modern skulptur
+Hvilken retning forbindes Barbara Hepworth med i London?|Modern skulptur
+Hvilken retning forbindes David Smith med i New York?|Abstrakt ekspressionisme
+Hvilken retning forbindes Isamu Noguchi med i New York?|Modern skulptur
+Hvilken retning forbindes Louise Nevelson med i New York?|Assemblage
+Hvor hænger 'Mona Lisa' i dag?|Louvre i Paris
+Hvor hænger 'Guernica' i dag?|Museo Reina Sofía i Madrid
+Hvor hænger 'Skrik' i dag?|MUNCH i Oslo
+Hvor hænger 'Nattevagten' af Rembrandt i dag?|Rijksmuseum i Amsterdam
+Hvor hænger 'Pigen med perleøren' i dag?|Mauritshuis i Haag
+Hvor hænger 'Las Meninas' i dag?|Museo del Prado i Madrid
+Hvor hænger 'Venus af Urbino' i dag?|Uffizi i Firenze
+Hvor hænger 'Primavera' i dag?|Uffizi i Firenze
+Hvor står Michelangelos 'David' i dag?|Galleria dell'Accademia i Firenze
+Hvor hænger 'Den sidste nadver' i dag?|Santa Maria delle Grazie i Milano
+Hvor hænger 'Kysset' af Klimt i dag?|Belvedere i Wien
+Hvor hænger 'Stjerneklar nat' i dag?|MoMA i New York
+Hvor hænger 'Solsikker' fra Van Gogh i dag?|Van Gogh-museet i Amsterdam
+Hvor hænger 'Café-terrasse på pladsen' i dag?|Van Gogh-museet i Amsterdam
+Hvor hænger 'Les Demoiselles d'Avignon' i dag?|MoMA i New York
+Hvor hænger 'Kvinde med parasol' i dag?|National Gallery i London
+Hvor hænger 'Solopgang' af Monet i dag?|Musée d'Orsay i Paris
+Hvor hænger 'Den 3. maj 1808' i dag?|Museo del Prado i Madrid
+Hvor hænger 'Den nøgne Maja' i dag?|Museo del Prado i Madrid
+Hvor hænger 'Tømmerflåden Medusa' i dag?|Louvre i Paris
+Hvor hænger 'Friheden fører folket' i dag?|Louvre i Paris
+Hvor hænger 'Den kampberede Temeraire' i dag?|National Gallery i London
+Hvor hænger 'Haywain' i dag?|National Gallery i London
+Hvor hænger 'Vandrer over tågen' i dag?|Gemäldegalerie i Dresden
+Hvor hænger 'Madonna' af Munch i dag?|MUNCH i Oslo
+Hvor hænger 'Åkanderne' af Monet i dag?|Musée de l'Orangerie i Paris
+Hvor hænger 'De kartspillende mænd' i dag?|Musée d'Orsay i Paris
+Hvor hænger 'De store badehuse' i dag?|Musée d'Orsay i Paris
+Hvor hænger 'Kys' af Munch i dag?|MUNCH i Oslo
+Hvor hænger 'Melankoli' af Munch i dag?|Nasjonalmuseet i Oslo
+Hvor hænger 'Sol' af Munch i dag?|MUNCH i Oslo
+Hvor hænger 'Vintergade' af Munch i dag?|MUNCH i Oslo
+Hvor hænger 'Dødsrådet' af Munch i dag?|MUNCH i Oslo
+Hvor hænger 'Pigen på broen' af Munch i dag?|MUNCH i Oslo
+Hvilket museum i København rummer 'Stranden ved Svanemøllen'?|Statens Museum for Kunst
+Hvilket museum i København rummer 'Fårebesætning på vej til fæ'?|Statens Museum for Kunst
+Hvilket museum i København rummer 'Udsigt over Store Kongensgade'?|Statens Museum for Kunst
+Hvilket museum i København rummer 'Svendtog i København'?|Statens Museum for Kunst
+Hvilket museum i København rummer 'Lysets Fyrste'?|Statens Museum for Kunst
+Hvilket museum i København rummer 'Et interiør fra Strandgade'?|Statens Museum for Kunst
+Hvilket museum i København rummer 'Solskin i den blå stue'?|Skagens Museum
+Hvilket museum i Skagen rummer 'Sommeraften på Skagens Strand'?|Skagens Museum
+Hvilket museum i København rummer 'Jason med det gyldne skind'?|Thorvaldsens Museum
+Hvilket museum i Humlebæk rummer moderne kunst fra hele verden?|Louisiana
+I hvilket år åbnede Louisiana i Humlebæk?|1958
+Hvilket museum i København rummer Glyptoteket?|Ny Carlsberg Glyptotek
+I hvilket år åbnede Ny Carlsberg Glyptotek?|1897
+Hvilket museum i København rummer 'Davids Samling'?|Davids Samling
+Hvilket museum i Aarhus rummer 'ARoS'?|ARoS i Aarhus
+Hvilket museum i København rummer 'Kunstakademiets festsal'?|Kunstakademiet (Charlottenborg)
+Hvem malede 'Portræt af Adele Bloch-Bauer I' fra 1907?|Gustav Klimt
+Hvem malede 'Judith' fra 1907-08?|Gustav Klimt
+Hvem malede 'Livets træ' fra 1909?|Gustav Klimt
+Hvem malede 'Danae' fra 1907?|Gustav Klimt
+Hvem malede 'Døden og livet' fra 1911?|Gustav Klimt
+Hvem malede 'Håb II' fra 1907?|Gustav Klimt
+Hvem malede 'Portræt af Emilie Flöge' fra 1902?|Gustav Klimt
+Hvem malede 'Kvindens tre aldre' fra 1905?|Gustav Klimt
+Hvem malede 'Landskab' fra 1903?|Gustav Klimt
+Hvem malede 'Portræt af Elisabeth Bachofen-Eichendorff' fra 1907?|Gustav Klimt
+Hvem malede 'Kysset' fra 1897?|Alphonse Mucha
+Hvem malede 'Job' fra 1896-97?|Alphonse Mucha
+Hvem malede 'Stjernetegnet' fra 1897?|Alphonse Mucha
+Hvem malede 'Det slaviske epos' fra 1912-26?|Alphonse Mucha
+Hvem malede 'Amphitrite' fra 1901?|Alphonse Mucha
+Hvem malede 'Portræt af Karl 1.' fra 1635?|Anthony van Dyck
+Hvem malede 'Portræt af Henrietta Maria' fra 1635?|Anthony van Dyck
+Hvem malede 'Skt. Martin og tiggeren' fra 1619?|Anthony van Dyck
+Hvem malede 'Den kampberede side' fra 1623?|Anthony van Dyck
+Hvem malede 'Portræt af Sir Thomas Wentworth' fra 1637?|Anthony van Dyck
+I hvilket år blev Anthony van Dyck født?|1599
+I hvilket år døde Anthony van Dyck?|1641
+Hvilken nationalitet havde Anthony van Dyck?|Flemmisk
+I hvilket år blev Alphonse Mucha født?|1860
+I hvilket år døde Alphonse Mucha?|1939
+Hvilken nationalitet havde Alphonse Mucha?|Tjekkisk
+I hvilket år blev Victor Vasarely født?|1906
+I hvilket år døde Victor Vasarely?|1997
+Hvilken nationalitet havde Victor Vasarely?|Ungarsk
+I hvilket år blev Robert Motherwell født?|1915
+I hvilket år døde Robert Motherwell?|1991
+Hvilken nationalitet havde Robert Motherwell?|Amerikansk
+I hvilket år blev Marisol Escobar født?|1930
+I hvilket år døde Marisol Escobar?|2016
+Hvilken nationalitet havde Marisol Escobar?|Amerikansk
+I hvilket år blev Claes Oldenburg født?|1929
+Hvilken nationalitet havde Claes Oldenburg?|Amerikansk
+I hvilket år blev George Segal født?|1923
+I hvilket år døde George Segal?|2000
+Hvilken nationalitet havde George Segal?|Amerikansk
+I hvilket år blev Takis født?|1925
+I hvilket år døde Takis?|2019
+Hvilken nationalitet havde Takis?|Græsk
+I hvilket år blev Arman født?|1928
+I hvilket år døde Arman?|2005
+Hvilken nationalitet havde Arman?|Fransk
+I hvilket år blev Yves Klein født?|1928
+I hvilket år døde Yves Klein?|1962
+Hvilken nationalitet havde Yves Klein?|Fransk
+I hvilket år blev Piero Manzoni født?|1939
+I hvilket år døde Piero Manzoni?|1963
+Hvilken nationalitet havde Piero Manzoni?|Italiensk
+I hvilket år blev Lucio Fontana født?|1899
+I hvilket år døde Lucio Fontana?|1968
+Hvilken nationalitet havde Lucio Fontana?|Italiensk
+I hvilket år blev Emil Nolde født?|1867
+I hvilket år døde Emil Nolde?|1956
+Hvilken nationalitet havde Emil Nolde?|Tysk
+I hvilket år blev Erich Heckel født?|1883
+I hvilket år døde Erich Heckel?|1970
+Hvilken nationalitet havde Erich Heckel?|Tysk
+I hvilket år blev Karl Schmidt-Rottluff født?|1884
+I hvilket år døde Karl Schmidt-Rottluff?|1976
+Hvilken nationalitet havde Karl Schmidt-Rottluff?|Tysk
+I hvilket år blev Franz Marc født?|1880
+I hvilket år døde Franz Marc?|1916
+Hvilken nationalitet havde Franz Marc?|Tysk
+I hvilket år blev August Macke født?|1887
+I hvilket år døde August Macke?|1914
+Hvilken nationalitet havde August Macke?|Tysk
+I hvilket år blev Paul Klee født?|1879
+I hvilket år døde Paul Klee?|1940
+Hvilken nationalitet havde Paul Klee?|Schweizisk
+I hvilket år blev Lyonel Feininger født?|1871
+I hvilket år døde Lyonel Feininger?|1956
+Hvilken nationalitet havde Lyonel Feininger?|Amerikansk
+I hvilket år blev Alexei von Jawlensky født?|1864
+I hvilket år døde Alexei von Jawlensky?|1941
+Hvilken nationalitet havde Alexei von Jawlensky?|Russisk
+I hvilket år blev Gabriele Münter født?|1877
+I hvilket år døde Gabriele Münter?|1962
+Hvilken nationalitet havde Gabriele Münter?|Tysk
+I hvilket år blev Lovis Corinth født?|1858
+I hvilket år døde Lovis Corinth?|1925
+Hvilken nationalitet havde Lovis Corinth?|Tysk
+I hvilket år blev Max Liebermann født?|1847
+I hvilket år døde Max Liebermann?|1935
+Hvilken nationalitet havde Max Liebermann?|Tysk
+Hvem malede 'Den røde hus' fra 1909?|Emil Nolde
+Hvem malede 'Bøgegrenen' fra 1912?|Emil Nolde
+Hvem malede 'Skt. Vitus-dansen' fra 1910?|Emil Nolde
+Hvem malede 'Faldende åkande' fra 1910?|Erich Heckel
+Hvem malede 'Selvportræt' fra 1914?|Erich Heckel
+Hvem malede 'Tyske kvinder' fra 1909?|Karl Schmidt-Rottluff
+Hvem malede 'Blå hest' fra 1913?|Franz Marc
+Hvem malede 'Gule heste' fra 1911?|Franz Marc
+Hvem malede 'Livets kilde' fra 1912?|Franz Marc
+Hvem malede 'Død og liv' fra 1914?|Franz Marc
+Hvem malede 'Blå hest og blå fåre' fra 1911?|Franz Marc
+Hvem malede 'Den legende fugl' fra 1921?|Paul Klee
+Hvem malede 'Den hvide by' fra 1930?|Paul Klee
+Hvem malede 'Udsigt over Kassel' fra 1934?|Lyonel Feininger
+Hvem malede 'Portræt af en ung kvinde' fra 1934?|Alexei von Jawlensky
+Hvem malede 'Portræt af en ung kvinde' fra 1909?|Gabriele Münter
+Hvem malede 'Selvportræt' fra 1910?|Lovis Corinth
+Hvem malede 'Portræt af Max Liebermann' fra 1911?|Lovis Corinth
+Hvem malede 'Portræt af en ung kvinde' fra 1900?|Max Liebermann
+I hvilket år blev Édouard Manet født?|1832
+I hvilket år døde Édouard Manet?|1883
+Hvilken nationalitet havde Édouard Manet?|Fransk
+I hvilket år blev John Singer Sargent født?|1856
+I hvilket år døde John Singer Sargent?|1925
+Hvilken nationalitet havde John Singer Sargent?|Amerikansk
+I hvilket år blev Joaquín Sorolla født?|1863
+I hvilket år døde Joaquín Sorolla?|1923
+Hvilken nationalitet havde Joaquín Sorolla?|Spansk
+I hvilket år blev Mary Cassatt født?|1844
+I hvilket år døde Mary Cassatt?|1926
+Hvilken nationalitet havde Mary Cassatt?|Amerikansk
+I hvilket år blev Édouard Vuillard født?|1868
+I hvilket år døde Édouard Vuillard?|1950
+Hvilken nationalitet havde Édouard Vuillard?|Fransk
+I hvilket år blev Maurice Denis født?|1870
+I hvilket år døde Maurice Denis?|1943
+Hvilken nationalitet havde Maurice Denis?|Fransk
+I hvilket år blev Théo van Rysselberghe født?|1862
+I hvilket år døde Théo van Rysselberghe?|1926
+Hvilken nationalitet havde Théo van Rysselberghe?|Belgisk
+I hvilket år blev Fernand Khnopff født?|1858
+I hvilket år døde Fernand Khnopff?|1921
+Hvilken nationalitet havde Fernand Khnopff?|Belgisk
+I hvilket år blev Henri Fantin-Latour født?|1836
+I hvilket år døde Henri Fantin-Latour?|1904
+Hvilken nationalitet havde Henri Fantin-Latour?|Fransk
+I hvilket år blev James Tissot født?|1836
+I hvilket år døde James Tissot?|1902
+Hvilken nationalitet havde James Tissot?|Fransk
+I hvilket år blev William-Adolphe Bouguereau født?|1825
+I hvilket år døde William-Adolphe Bouguereau?|1905
+Hvilken nationalitet havde William-Adolphe Bouguereau?|Fransk
+I hvilket år blev Lawrence Alma-Tadema født?|1836
+I hvilket år døde Lawrence Alma-Tadema?|1912
+Hvilken nationalitet havde Lawrence Alma-Tadema?|Hollandsk
+I hvilket år blev John William Waterhouse født?|1849
+I hvilket år døde John William Waterhouse?|1917
+Hvilken nationalitet havde John William Waterhouse?|Engelsk
+I hvilket år blev Dante Gabriel Rossetti født?|1828
+I hvilket år døde Dante Gabriel Rossetti?|1882
+Hvilken nationalitet havde Dante Gabriel Rossetti?|Engelsk
+I hvilket år blev Edward Burne-Jones født?|1833
+I hvilket år døde Edward Burne-Jones?|1898
+Hvilken nationalitet havde Edward Burne-Jones?|Engelsk
+I hvilket år blev Aubrey Beardsley født?|1872
+I hvilket år døde Aubrey Beardsley?|1898
+Hvilken nationalitet havde Aubrey Beardsley?|Engelsk
+I hvilket år blev Charles Rennie Mackintosh født?|1868
+I hvilket år døde Charles Rennie Mackintosh?|1928
+Hvilken nationalitet havde Charles Rennie Mackintosh?|Skotsk
+I hvilket år blev Harry Clarke født?|1886
+I hvilket år døde Harry Clarke?|1931
+Hvilken nationalitet havde Harry Clarke?|Irsk
+I hvilket år blev Lilla Cabot Perry født?|1868
+I hvilket år døde Lilla Cabot Perry?|1950
+Hvilken nationalitet havde Lilla Cabot Perry?|Amerikansk
+I hvilket år blev Georges Lemmen født?|1865
+I hvilket år døde Georges Lemmen?|1916
+Hvilken nationalitet havde Georges Lemmen?|Belgisk
+I hvilket år blev Gustave Moreau født?|1826
+I hvilket år døde Gustave Moreau?|1898
+Hvilken nationalitet havde Gustave Moreau?|Fransk
+I hvilket år blev Odilon Redon født?|1840
+I hvilket år døde Odilon Redon?|1916
+Hvilken nationalitet havde Odilon Redon?|Fransk
+I hvilket år blev Henri Rousseau født?|1844
+I hvilket år døde Henri Rousseau?|1910
+Hvilken nationalitet havde Henri Rousseau?|Fransk
+I hvilket år blev Paul Signac født?|1863
+I hvilket år døde Paul Signac?|1935
+Hvilken nationalitet havde Paul Signac?|Fransk
+I hvilket år blev Maurice de Vlaminck født?|1876
+I hvilket år døde Maurice de Vlaminck?|1958
+Hvilken nationalitet havde Maurice de Vlaminck?|Fransk
+I hvilket år blev André Derain født?|1880
+I hvilket år døde André Derain?|1954
+Hvilken nationalitet havde André Derain?|Fransk
+I hvilket år blev Raoul Dufy født?|1877
+I hvilket år døde Raoul Dufy?|1953
+Hvilken nationalitet havde Raoul Dufy?|Fransk
+I hvilket år blev Albert Marquet født?|1875
+I hvilket år døde Albert Marquet?|1947
+Hvilken nationalitet havde Albert Marquet?|Fransk
+I hvilket år blev Maurice Utrillo født?|1883
+I hvilket år døde Maurice Utrillo?|1955
+Hvilken nationalitet havde Maurice Utrillo?|Fransk
+I hvilket år blev Juan Gris født?|1887
+I hvilket år døde Juan Gris?|1927
+Hvilken nationalitet havde Juan Gris?|Spansk
+I hvilket år blev Georges Rouault født?|1871
+I hvilket år døde Georges Rouault?|1958
+Hvilken nationalitet havde Georges Rouault?|Fransk
+I hvilket år blev Chaïm Soutine født?|1893
+I hvilket år døde Chaïm Soutine?|1943
+Hvilken nationalitet havde Chaïm Soutine?|Litauisk
+I hvilket år blev Tsuguharu Foujita født?|1886
+I hvilket år døde Tsuguharu Foujita?|1968
+Hvilken nationalitet havde Tsuguharu Foujita?|Japansk
+I hvilket år blev Kees van Dongen født?|1877
+I hvilket år døde Kees van Dongen?|1962
+Hvilken nationalitet havde Kees van Dongen?|Hollandsk
+I hvilket år blev Suzanne Valadon født?|1865
+I hvilket år døde Suzanne Valadon?|1942
+Hvilken nationalitet havde Suzanne Valadon?|Fransk
+I hvilket år blev Marie Laurencin født?|1883
+I hvilket år døde Marie Laurencin?|1973
+Hvilken nationalitet havde Marie Laurencin?|Fransk
+I hvilket år blev Tamara de Lempicka født?|1898
+I hvilket år døde Tamara de Lempicka?|1986
+Hvilken nationalitet havde Tamara de Lempicka?|Polsk
+I hvilket år blev Sophie Taeuber-Arp født?|1889
+I hvilket år døde Sophie Taeuber-Arp?|1940
+Hvilken nationalitet havde Sophie Taeuber-Arp?|Schweizisk
+I hvilket år blev Theo van Doesburg født?|1883
+I hvilket år døde Theo van Doesburg?|1931
+Hvilken nationalitet havde Theo van Doesburg?|Hollandsk
+I hvilket år blev Georges Vantongerloo født?|1886
+I hvilket år døde Georges Vantongerloo?|1965
+Hvilken nationalitet havde Georges Vantongerloo?|Belgisk
+I hvilket år blev Bart van der Leck født?|1876
+I hvilket år døde Bart van der Leck?|1958
+Hvilken nationalitet havde Bart van der Leck?|Hollandsk
+I hvilket år blev El Lissitzky født?|1890
+I hvilket år døde El Lissitzky?|1941
+Hvilken nationalitet havde El Lissitzky?|Russisk
+I hvilket år blev Aleksandr Rodchenko født?|1891
+I hvilket år døde Aleksandr Rodchenko?|1956
+Hvilken nationalitet havde Aleksandr Rodchenko?|Russisk
+I hvilket år blev Varvara Stepanova født?|1894
+I hvilket år døde Varvara Stepanova?|1958
+Hvilken nationalitet havde Varvara Stepanova?|Russisk
+I hvilket år blev Olga Rozanova født?|1886
+I hvilket år døde Olga Rozanova?|1918
+Hvilken nationalitet havde Olga Rozanova?|Russisk
+I hvilket år blev Natalia Goncharova født?|1881
+I hvilket år døde Natalia Goncharova?|1962
+Hvilken nationalitet havde Natalia Goncharova?|Russisk
+I hvilket år blev Mikhail Larionov født?|1881
+I hvilket år døde Mikhail Larionov?|1964
+Hvilken nationalitet havde Mikhail Larionov?|Russisk
+I hvilket år blev Ivan Kliun født?|1879
+I hvilket år døde Ivan Kliun?|1956
+Hvilken nationalitet havde Ivan Kliun?|Russisk
+I hvilket år blev Anders Bundgaard født?|1872
+I hvilket år døde Anders Bundgaard?|1953
+Hvilken nationalitet havde Anders Bundgaard?|Dansk
+I hvilket år blev Thorvald Bindesbøll født?|1848
+I hvilket år døde Thorvald Bindesbøll?|1908
+Hvilken nationalitet havde Thorvald Bindesbøll?|Dansk
+I hvilket år blev Vilhelm Dahlerup født?|1839
+I hvilket år døde Vilhelm Dahlerup?|1909
+Hvilken nationalitet havde Vilhelm Dahlerup?|Dansk
+I hvilket år blev Henrik Steffens født?|1856
+I hvilket år døde Henrik Steffens?|1923
+Hvilken nationalitet havde Henrik Steffens?|Dansk
+I hvilket år blev Edvard Eriksen født?|1876
+I hvilket år døde Edvard Eriksen?|1928
+Hvilken nationalitet havde Edvard Eriksen?|Dansk
+I hvilket år blev Svend Wiig Hansen født?|1935
+Hvilken nationalitet havde Svend Wiig Hansen?|Dansk
+I hvilket år blev Michael Elmgreen født?|1961
+Hvilken nationalitet havde Michael Elmgreen?|Dansk
+I hvilket år blev Ingar Dragset født?|1967
+Hvilken nationalitet havde Ingar Dragset?|Norsk
+I hvilket år blev Elsebeth Hedegaard født?|1897
+I hvilket år døde Elsebeth Hedegaard?|1964
+Hvilken nationalitet havde Elsebeth Hedegaard?|Dansk
+I hvilket år blev Anne Østerbye født?|1939
+Hvilken nationalitet havde Anne Østerbye?|Dansk
+I hvilket år blev Poul Gorsøe født?|1939
+Hvilken nationalitet havde Poul Gorsøe?|Dansk
+I hvilket år blev Finn Nielsen født?|1914
+I hvilket år døde Finn Nielsen?|1986
+Hvilken nationalitet havde Finn Nielsen?|Dansk
+I hvilket år blev Jørgen Sonnergaard født?|1924
+I hvilket år døde Jørgen Sonnergaard?|2009
+Hvilken nationalitet havde Jørgen Sonnergaard?|Dansk
+I hvilket år blev Hokusai født?|1760
+I hvilket år døde Hokusai?|1849
+Hvilken nationalitet havde Hokusai?|Japansk
+I hvilket år blev Hiroshige født?|1797
+I hvilket år døde Hiroshige?|1858
+Hvilken nationalitet havde Hiroshige?|Japansk
+I hvilket år blev Katsushika Hokusai født?|1760
+I hvilket år blev James McNeill Whistler født?|1834
+I hvilket år døde James McNeill Whistler?|1903
+Hvilken nationalitet havde James McNeill Whistler?|Amerikansk
+I hvilket år blev Thomas Eakins født?|1844
+I hvilket år døde Thomas Eakins?|1916
+Hvilken nationalitet havde Thomas Eakins?|Amerikansk
+I hvilket år blev Winslow Homer født?|1836
+I hvilket år døde Winslow Homer?|1910
+Hvilken nationalitet havde Winslow Homer?|Amerikansk
+I hvilket år blev Childe Hassam født?|1859
+I hvilket år døde Childe Hassam?|1935
+Hvilken nationalitet havde Childe Hassam?|Amerikansk
+I hvilket år blev Edward Hopper født?|1882
+I hvilket år døde Edward Hopper?|1967
+Hvilken nationalitet havde Edward Hopper?|Amerikansk
+I hvilket år blev Grant Wood født?|1891
+I hvilket år døde Grant Wood?|1942
+Hvilken nationalitet havde Grant Wood?|Amerikansk
+I hvilket år blev Norman Rockwell født?|1894
+I hvilket år døde Norman Rockwell?|1978
+Hvilken nationalitet havde Norman Rockwell?|Amerikansk
+I hvilket år blev Georgia O'Keeffe født?|1887
+I hvilket år døde Georgia O'Keeffe?|1986
+Hvilken nationalitet havde Georgia O'Keeffe?|Amerikansk
+I hvilket år blev Marsden Hartley født?|1877
+I hvilket år døde Marsden Hartley?|1943
+Hvilken nationalitet havde Marsden Hartley?|Amerikansk
+I hvilket år blev Joseph Stella født?|1877
+I hvilket år døde Joseph Stella?|1946
+Hvilken nationalitet havde Joseph Stella?|Amerikansk
+I hvilket år blev Arthur Dove født?|1880
+I hvilket år døde Arthur Dove?|1946
+Hvilken nationalitet havde Arthur Dove?|Amerikansk
+I hvilket år blev Stuart Davis født?|1892
+I hvilket år døde Stuart Davis?|1964
+Hvilken nationalitet havde Stuart Davis?|Amerikansk
+I hvilket år blev Milton Avery født?|1873
+I hvilket år døde Milton Avery?|1965
+Hvilken nationalitet havde Milton Avery?|Amerikansk
+I hvilket år blev Ben Shahn født?|1893
+I hvilket år døde Ben Shahn?|1969
+Hvilken nationalitet havde Ben Shahn?|Amerikansk
+I hvilket år blev Jacob Lawrence født?|1917
+I hvilket år døde Jacob Lawrence?|2000
+Hvilken nationalitet havde Jacob Lawrence?|Amerikansk
+I hvilket år blev Romare Bearden født?|1912
+I hvilket år døde Romare Bearden?|1988
+Hvilken nationalitet havde Romare Bearden?|Amerikansk
+I hvilket år blev Alma Thomas født?|1891
+I hvilket år døde Alma Thomas?|1978
+Hvilken nationalitet havde Alma Thomas?|Amerikansk
+I hvilket år blev Horace Pippin født?|1888
+I hvilket år døde Horace Pippin?|1946
+Hvilken nationalitet havde Horace Pippin?|Amerikansk
+I hvilket år blev Lois Mailou Jones født?|1905
+I hvilket år døde Lois Mailou Jones?|1998
+Hvilken nationalitet havde Lois Mailou Jones?|Amerikansk
+I hvilket år blev Kitagawa Utamaro født?|1753
+I hvilket år døde Kitagawa Utamaro?|1806
+Hvilken nationalitet havde Kitagawa Utamaro?|Japansk
+I hvilket år blev Takashi Murakami født?|1962
+Hvilken nationalitet havde Takashi Murakami?|Japansk
+I hvilket år blev Ai Weiwei født?|1957
+Hvilken nationalitet havde Ai Weiwei?|Kinesisk
+I hvilket år blev Yue Minjun født?|1963
+Hvilken nationalitet havde Yue Minjun?|Kinesisk
+I hvilket år blev Zhang Xiaogang født?|1958
+Hvilken nationalitet havde Zhang Xiaogang?|Kinesisk
+I hvilket år blev Zao Wou-Ki født?|1921
+I hvilket år døde Zao Wou-Ki?|2013
+Hvilken nationalitet havde Zao Wou-Ki?|Kinesisk
+I hvilket år blev M.F. Husain født?|1915
+I hvilket år døde M.F. Husain?|2011
+Hvilken nationalitet havde M.F. Husain?|Indisk
+I hvilket år blev S.H. Raza født?|1922
+I hvilket år døde S.H. Raza?|2016
+Hvilken nationalitet havde S.H. Raza?|Indisk
+I hvilket år blev Tyeb Mehta født?|1925
+I hvilket år døde Tyeb Mehta?|1993
+Hvilken nationalitet havde Tyeb Mehta?|Indisk
+I hvilket år blev Akbar Padamsee født?|1927
+I hvilket år døde Akbar Padamsee?|2014
+Hvilken nationalitet havde Akbar Padamsee?|Indisk
+I hvilket år blev Jamini Roy født?|1887
+I hvilket år døde Jamini Roy?|1972
+Hvilken nationalitet havde Jamini Roy?|Indisk
+I hvilket år blev Baya Mahieddine født?|1925
+I hvilket år døde Baya Mahieddine?|1981
+Hvilken nationalitet havde Baya Mahieddine?|Algerisk
+I hvilket år blev Ben Enwonwu født?|1921
+I hvilket år døde Ben Enwonwu?|1994
+Hvilken nationalitet havde Ben Enwonwu?|Nigeriansk
+I hvilket år blev Ibrahim El-Salahi født?|1930
+Hvilken nationalitet havde Ibrahim El-Salahi?|Sudanesisk
+I hvilket år blev Demas Nwoko født?|1935
+Hvilken nationalitet havde Demas Nwoko?|Nigeriansk
+I hvilket år blev Shintaro Okamoto født?|1911
+I hvilket år døde Shintaro Okamoto?|1971
+Hvilken nationalitet havde Shintaro Okamoto?|Japansk
+I hvilket år blev Taro Okamoto født?|1911
+I hvilket år døde Taro Okamoto?|1996
+Hvilken nationalitet havde Taro Okamoto?|Japansk
+I hvilket år blev Vivan Sundaram født?|1933
+I hvilket år døde Vivan Sundaram?|2024
+Hvilken nationalitet havde Vivan Sundaram?|Indisk
+Hvilken nationalitet havde Nalini Malani?|Indisk
