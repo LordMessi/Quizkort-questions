@@ -2031,6 +2031,563 @@ Hvilken farve har midterfeltet i bueskydning, som giver flest point?|Gul (guld)
 Hvilken olympisk bådklasse sejlede Jesper Bank til guld i 1992 og 2000?|Soling
 Hvilken sportsgren kan man udøve i klasserne "Finnjolle" og "49er"?|Sejlsport
 Hvilken englænder blev PDC-verdensmester i dart i januar 2023?|Michael Smith
+I hvilken uruguayansk by blev VM-finalen i 1930 spillet?|Montevideo
+Hvilket land vandt VM i 1934 på hjemmebane?|Italien
+Hvilket land var vært for VM i 1942?|Ingen — aflyst pga. Anden Verdenskrig
+Hvilket land vandt EM i 1972 på hjemmebane?|Vesttyskland
+Hvilket land vandt EM i 1976 efter straffesparkskonkurrence?|Tjekkoslovakiet
+Hvilket land vandt EM i 1984 på hjemmebane?|Frankrig
+Hvilket land vandt EM i 1996 i Wembley-finalen?|Tyskland
+Hvilket år vandt England første gang et EM?|1968
+Hvilket år vandt Spanien første gang et EM?|1964
+Hvilket år vandt Holland første gang et EM?|1988
+Hvilket år vandt Sovjetunionen sit første EM?|1960
+Hvilket år vandt Tjekkoslovakiet sit første EM?|1976
+Hvilket år vandt Portugal sit første EM?|2016
+Hvilket land vandt Copa América i 2019?|Brasilien
+Hvilket land vandt Copa América i 2015?|Chile
+Hvilket land vandt Copa América i 2011?|Uruguay
+Hvilket land vandt Copa América i 2001?|Colombia
+Hvilket land vandt Copa América i 1979?|Paraguay
+Hvilket land vandt Copa América i 1975?|Peru
+Hvilken spiller vandt Ballon d'Or i 1957?|Alfredo Di Stéfano
+Hvilken spiller vandt Ballon d'Or i 1958?|Raymond Kopa
+Hvilken spiller vandt Ballon d'Or i 1960?|Luis Suárez
+Hvilken spiller vandt Ballon d'Or i 1961?|Omar Sívori
+Hvilken spiller vandt Ballon d'Or i 1962?|Josef Masopust
+Hvilken spiller vandt Ballon d'Or i 1963?|Lev Yashin
+Hvilken spiller vandt Ballon d'Or i 1964?|Denis Law
+Hvilken spiller vandt Ballon d'Or i 1965?|Eusébio
+Hvilken spiller vandt Ballon d'Or i 1966?|Bobby Charlton
+Hvilken spiller vandt Ballon d'Or i 1967?|Flórián Albert
+Hvilken spiller vandt Ballon d'Or i 1968?|George Best
+Hvilken spiller vandt Ballon d'Or i 1969?|Gianni Rivera
+Hvilken spiller vandt Ballon d'Or i 1970?|Gerd Müller
+Hvilken spiller vandt Ballon d'Or i 1971?|Johan Cruyff
+Hvilken spiller vandt Ballon d'Or i 1972?|Franz Beckenbauer
+Hvilken spiller vandt Ballon d'Or i 1975?|Oleg Blokhin
+Hvilken spiller vandt Ballon d'Or i 1978?|Kevin Keegan
+Hvilken spiller vandt Ballon d'Or i 1980?|Karl-Heinz Rummenigge
+Hvilken spiller vandt Ballon d'Or i 1982?|Paolo Rossi
+Hvilken spiller vandt Ballon d'Or i 1983?|Michel Platini
+Hvilken spiller vandt Ballon d'Or i 1986?|Igor Belanov
+Hvilken spiller vandt Ballon d'Or i 1987?|Ruud Gullit
+Hvilken spiller vandt Ballon d'Or i 1988?|Marco van Basten
+Hvilken spiller vandt Ballon d'Or i 1990?|Lothar Matthäus
+Hvilken spiller vandt Ballon d'Or i 1991?|Jean-Pierre Papin
+Hvilken spiller vandt Ballon d'Or i 1993?|Roberto Baggio
+Hvilken spiller vandt Ballon d'Or i 1994?|Hristo Stoichkov
+Hvilken spiller vandt Ballon d'Or i 1996?|Matthias Sammer
+Hvilken spiller vandt Ballon d'Or i 1997?|Ronaldo
+Hvilken spiller vandt Ballon d'Or i 1998?|Zinédine Zidane
+Hvilken spiller vandt Ballon d'Or i 1999?|Rivaldo
+Hvilken spiller vandt Ballon d'Or i 2000?|Luís Figo
+Hvilken spiller vandt Ballon d'Or i 2003?|Pavel Nedvěd
+Hvilken spiller vandt Ballon d'Or i 2004?|Andriy Shevchenko
+Hvilken spiller vandt Ballon d'Or i 2005?|Ronaldinho
+Hvilken spiller vandt Ballon d'Or i 2007?|Kaká
+Hvilken spiller vandt Ballon d'Or i 2008?|Cristiano Ronaldo
+Hvilken spiller vandt Ballon d'Or i 2009?|Lionel Messi
+Hvilken spiller vandt Ballon d'Or i 2018?|Luka Modrić
+Hvilken spiller vandt Ballon d'Or i 2022?|Karim Benzema
+Hvilken spiller vandt Ballon d'Or i 2023?|Erling Haaland
+Hvilken spiller vandt Ballon d'Or i 2024?|Rodri
+Hvem vandt Tour de France i 1904?|Henri Cornet
+Hvem vandt Tour de France i 1905?|Louis Trousselier
+Hvem vandt Tour de France i 1906?|René Pottier
+Hvem vandt Tour de France i 1907?|Lucien Petit-Breton
+Hvem vandt Tour de France i 1909?|François Faber
+Hvem vandt Tour de France i 1910?|Octave Lapize
+Hvem vandt Tour de France i 1911?|Gustave Garrigou
+Hvem vandt Tour de France i 1912?|Odile Defraye
+Hvem vandt Tour de France i 1913?|Philippe Thys
+Hvem vandt Tour de France i 1919?|Firmin Lambot
+Hvem vandt Tour de France i 1921?|Léon Scieur
+Hvem vandt Tour de France i 1923?|Henri Pélissier
+Hvem vandt Tour de France i 1924?|Ottavio Bottecchia
+Hvem vandt Tour de France i 1926?|Lucien Buysse
+Hvem vandt Tour de France i 1927?|Nicolas Frantz
+Hvem vandt Tour de France i 1929?|Maurice De Waele
+Hvem vandt Tour de France i 1930?|André Leducq
+Hvem vandt Tour de France i 1931?|Antonin Magne
+Hvem vandt Tour de France i 1933?|Georges Speicher
+Hvem vandt Tour de France i 1935?|Romain Maes
+Hvem vandt Tour de France i 1936?|Sylvère Maes
+Hvem vandt Tour de France i 1937?|Roger Lapébie
+Hvem vandt Tour de France i 1938?|Gino Bartali
+Hvem vandt Tour de France i 1947?|Jean Robic
+Hvem vandt Tour de France i 1949?|Fausto Coppi
+Hvem vandt Tour de France i 1950?|Ferdi Kübler
+Hvem vandt Tour de France i 1951?|Hugo Koblet
+Hvem vandt Tour de France i 1953?|Louison Bobet
+Hvem vandt Tour de France i 1956?|Roger Walkowiak
+Hvem vandt Tour de France i 1958?|Charly Gaul
+Hvem vandt Tour de France i 1959?|Federico Bahamontes
+Hvem vandt Tour de France i 1960?|Gastone Nencini
+Hvem vandt Tour de France i 1965?|Felice Gimondi
+Hvem vandt Tour de France i 1966?|Lucien Aimar
+Hvem vandt Tour de France i 1967?|Roger Pingeon
+Hvem vandt Tour de France i 1968?|Jan Janssen
+Hvem vandt Tour de France i 1969?|Eddy Merckx
+Hvem vandt Tour de France i 1973?|Luis Ocaña
+Hvem vandt Tour de France i 1975?|Bernard Thévenet
+Hvem vandt Tour de France i 1976?|Lucien Van Impe
+Hvem vandt Tour de France i 1978?|Bernard Hinault
+Hvem vandt Tour de France i 1980?|Joop Zoetemelk
+Hvem vandt Tour de France i 1983?|Laurent Fignon
+Hvem vandt Tour de France i 1986?|Greg LeMond
+Hvem vandt Tour de France i 1987?|Stephen Roche
+Hvem vandt Tour de France i 1988?|Pedro Delgado
+Hvem vandt Tour de France i 1991?|Miguel Induráin
+Hvem vandt Tour de France i 1997?|Jan Ullrich
+Hvem vandt Tour de France i 1998?|Marco Pantani
+Hvem vandt Tour de France i 2006?|Óscar Pereiro
+Hvem vandt Tour de France i 2007?|Alberto Contador
+Hvem vandt Tour de France i 2008?|Carlos Sastre
+Hvem vandt Tour de France i 2010?|Andy Schleck
+Hvem vandt Tour de France i 2011?|Cadel Evans
+Hvem vandt Tour de France i 2012?|Bradley Wiggins
+Hvem vandt Tour de France i 2013?|Chris Froome
+Hvem vandt Tour de France i 2018?|Geraint Thomas
+Hvem vandt Tour de France i 2019?|Egan Bernal
+Hvem vandt Tour de France i 2020?|Tadej Pogačar
+Hvor mange etaper var der i det første Tour de France i 1903?|15
+Hvilket år blev Tour de France aflyst første gang grundet krig?|1915
+Hvilket hold vandt Europa Cuppen eller Champions League i sæsonen 1955–56?|Real Madrid
+Hvilket hold vandt Premier League i sæsonen 1992–93?|Manchester United
+Hvilket hold vandt Premier League i sæsonen 1994–95?|Blackburn Rovers
+Hvilket hold vandt Premier League i sæsonen 1997–98?|Arsenal
+Hvilket hold vandt Premier League i sæsonen 2004–05?|Chelsea
+Hvilket hold vandt Premier League i sæsonen 2011–12?|Manchester City
+Hvilket hold vandt Premier League i sæsonen 2015–16?|Leicester City
+Hvilket hold vandt Premier League i sæsonen 2019–20?|Liverpool
+Hvilket år vandt Liverpool første gang Premier League?|2020
+I hvilket år blev fodboldklubben Inter stiftet?|1908
+I hvilket år blev fodboldklubben AC Milan stiftet?|1899
+I hvilket år blev fodboldklubben Manchester United stiftet?|1878
+I hvilket år blev fodboldklubben Arsenal stiftet?|1886
+I hvilket år blev fodboldklubben Celtic stiftet?|1888
+I hvilket år blev fodboldklubben Rangers stiftet?|1872
+I hvilket år blev fodboldklubben Ajax stiftet?|1894
+I hvilket år blev fodboldklubben Porto stiftet?|1893
+I hvilket år blev fodboldklubben Newcastle United stiftet?|1881
+I hvilket år blev fodboldklubben Sheffield United stiftet?|1857
+I hvilket år blev fodboldklubben Sunderland stiftet?|1879
+I hvilket år blev fodboldklubben Nottingham Forest stiftet?|1865
+I hvilket år blev fodboldklubben Napoli stiftet?|1926
+I hvilket år blev fodboldklubben Roma stiftet?|1927
+I hvilket år blev fodboldklubben Atletico Madrid stiftet?|1903
+I hvilket år blev fodboldklubben Bilbao stiftet?|1898
+I hvilket år blev fodboldklubben Olympique Lyon stiftet?|1950
+I hvilket år blev fodboldklubben Hamburger SV stiftet?|1887
+I hvilket år blev fodboldklubben Schalke 04 stiftet?|1904
+I hvilket år blev fodboldklubben Eintracht Frankfurt stiftet?|1895
+I hvilket år blev fodboldklubben Borussia Mönchengladbach stiftet?|1900
+I hvilket år blev fodboldklubben Dinamo Zagreb stiftet?|1945
+I hvilket år blev fodboldklubben Spartak Moskva stiftet?|1936
+I hvilket år blev fodboldklubben CSKA Moskva stiftet?|1928
+I hvilket år blev fodboldklubben Hibernian stiftet?|1875
+I hvilket år blev fodboldklubben Hearts stiftet?|1867
+Hvem var verdensmester i Formel 1 i 1950?|Giuseppe Farina
+Hvem var verdensmester i Formel 1 i 1951?|Juan Manuel Fangio
+Hvem var verdensmester i Formel 1 i 1952?|Alberto Ascari
+Hvem var verdensmester i Formel 1 i 1958?|Mike Hawthorn
+Hvem var verdensmester i Formel 1 i 1959?|Jack Brabham
+Hvem var verdensmester i Formel 1 i 1961?|Phil Hill
+Hvem var verdensmester i Formel 1 i 1962?|Graham Hill
+Hvem var verdensmester i Formel 1 i 1963?|Jim Clark
+Hvem var verdensmester i Formel 1 i 1964?|John Surtees
+Hvem var verdensmester i Formel 1 i 1967?|Denny Hulme
+Hvem var verdensmester i Formel 1 i 1969?|Jackie Stewart
+Hvem var verdensmester i Formel 1 i 1972?|Emerson Fittipaldi
+Hvem var verdensmester i Formel 1 i 1975?|Niki Lauda
+Hvem var verdensmester i Formel 1 i 1976?|James Hunt
+Hvem var verdensmester i Formel 1 i 1979?|Jody Scheckter
+Hvem var verdensmester i Formel 1 i 1980?|Alan Jones
+Hvem var verdensmester i Formel 1 i 1982?|Keke Rosberg
+Hvem var verdensmester i Formel 1 i 1985?|Alain Prost
+Hvem var verdensmester i Formel 1 i 1988?|Ayrton Senna
+Hvem var verdensmester i Formel 1 i 1992?|Nigel Mansell
+Hvem var verdensmester i Formel 1 i 1994?|Michael Schumacher
+Hvem var verdensmester i Formel 1 i 1996?|Damon Hill
+Hvem var verdensmester i Formel 1 i 1997?|Jacques Villeneuve
+Hvem var verdensmester i Formel 1 i 1998?|Mika Häkkinen
+Hvem var verdensmester i Formel 1 i 2005?|Fernando Alonso
+Hvem var verdensmester i Formel 1 i 2007?|Kimi Räikkönen
+Hvem var verdensmester i Formel 1 i 2008?|Lewis Hamilton
+Hvem var verdensmester i Formel 1 i 2010?|Sebastian Vettel
+Hvem var verdensmester i Formel 1 i 2016?|Nico Rosberg
+Hvem var verdensmester i Formel 1 i 2021?|Max Verstappen
+Hvilken kører vandt fem Formel 1-titler i træk fra 2000 til 2004?|Michael Schumacher
+Hvilken kører vandt fire Formel 1-titler i træk fra 2021 til 2024?|Max Verstappen
+Hvilken kører vandt syv Formel 1-titler frem til 2020?|Lewis Hamilton
+Hvilken kører vandt fem Formel 1-titler frem til 1957?|Juan Manuel Fangio
+Hvilken kører vandt tre Formel 1-titler frem til 1993?|Alain Prost
+Hvilken kører vandt to Formel 1-titler frem til 1974?|Emerson Fittipaldi
+Hvilken by var vært for sommer-OL i 1896?|Athen
+Hvilken by var vært for sommer-OL i 1900?|Paris
+Hvilken by var vært for sommer-OL i 1904?|St. Louis
+Hvilken by var vært for sommer-OL i 1908?|London
+Hvilken by var vært for sommer-OL i 1912?|Stockholm
+Hvilken by var vært for sommer-OL i 1920?|Antwerpen
+Hvilken by var vært for sommer-OL i 1928?|Amsterdam
+Hvilken by var vært for sommer-OL i 1932?|Los Angeles
+Hvilken by var vært for sommer-OL i 1936?|Berlin
+Hvilken by var vært for sommer-OL i 1956?|Melbourne
+Hvilken by var vært for sommer-OL i 1960?|Rom
+Hvilken by var vært for sommer-OL i 1964?|Tokyo
+Hvilken by var vært for sommer-OL i 1968?|Mexico City
+Hvilken by var vært for sommer-OL i 1972?|München
+Hvilken by var vært for sommer-OL i 1980?|Moskva
+Hvilken by var vært for sommer-OL i 1988?|Seoul
+Hvilken by var vært for sommer-OL i 1996?|Atlanta
+Hvilken by var vært for sommer-OL i 2016?|Rio de Janeiro
+Hvilken by var vært for vinter-OL i 1928?|St. Moritz
+Hvilken by var vært for vinter-OL i 1932?|Lake Placid
+Hvilken by var vært for vinter-OL i 1936?|Garmisch-Partenkirchen
+Hvilken by var vært for vinter-OL i 1952?|Oslo
+Hvilken by var vært for vinter-OL i 1956?|Cortina d'Ampezzo
+Hvilken by var vært for vinter-OL i 1960?|Squaw Valley
+Hvilken by var vært for vinter-OL i 1992?|Albertville
+Hvilken by var vært for vinter-OL i 1998?|Nagano
+Hvilken by var vært for vinter-OL i 2002?|Salt Lake City
+Hvilken by var vært for vinter-OL i 2006?|Torino
+Hvilken by var vært for vinter-OL i 2010?|Vancouver
+Hvilken by var vært for vinter-OL i 2014?|Sochi
+Hvilken by var vært for vinter-OL i 2018?|Pyeongchang
+Hvilke to byer var vært for sommer-OL i 1956?|Melbourne og Stockholm
+Hvilket år blev sommer-OL i Tokyo udskudt til?|2021
+Hvilket land var vært for sommer-OL i 1936?|Tyskland
+Hvilket land var vært for vinter-OL i 1984?|Jugoslavien
+Hvilket hold vandt La Liga i sæsonen 1940–41?|Atlético Madrid
+Hvilket hold vandt La Liga i sæsonen 1941–42?|Valencia
+Hvilket hold vandt La Liga i sæsonen 1942–43?|Athletic Bilbao
+Hvilket hold vandt La Liga i sæsonen 1944–45?|Barcelona
+Hvilket hold vandt La Liga i sæsonen 1945–46?|Sevilla
+Hvilket hold vandt La Liga i sæsonen 1953–54?|Real Madrid
+Hvilket hold vandt La Liga i sæsonen 1980–81?|Real Sociedad
+Hvilket hold vandt La Liga i sæsonen 1999–2000?|Deportivo La Coruña
+Hvilket hold vandt Bundesligaen i sæsonen 1963–64?|1. FC Köln
+Hvilket hold vandt Bundesligaen i sæsonen 1964–65?|Werder Bremen
+Hvilket hold vandt Bundesligaen i sæsonen 1965–66?|1860 München
+Hvilket hold vandt Bundesligaen i sæsonen 1966–67?|Eintracht Braunschweig
+Hvilket hold vandt Bundesligaen i sæsonen 1967–68?|1. FC Nürnberg
+Hvilket hold vandt Bundesligaen i sæsonen 1968–69?|Bayern München
+Hvilket hold vandt Bundesligaen i sæsonen 1969–70?|Borussia Mönchengladbach
+Hvilket hold vandt Bundesligaen i sæsonen 1978–79?|Hamburger SV
+Hvilket hold vandt Bundesligaen i sæsonen 1983–84?|VfB Stuttgart
+Hvilket hold vandt Bundesligaen i sæsonen 1990–91?|1. FC Kaiserslautern
+Hvilket hold vandt Bundesligaen i sæsonen 1994–95?|Borussia Dortmund
+Hvilket hold vandt Bundesligaen i sæsonen 2008–09?|VfL Wolfsburg
+Hvilket hold vandt Bundesligaen i sæsonen 2023–24?|Bayer Leverkusen
+Hvilket hold vandt Serie A i sæsonen 1932–33?|Juventus
+Hvilket hold vandt Serie A i sæsonen 1935–36?|Bologna
+Hvilket hold vandt Serie A i sæsonen 1937–38?|Inter
+Hvilket hold vandt Serie A i sæsonen 1941–42?|Roma
+Hvilket hold vandt Serie A i sæsonen 1942–43?|Torino
+Hvilket hold vandt Serie A i sæsonen 1950–51?|AC Milan
+Hvilket hold vandt Serie A i sæsonen 1955–56?|Fiorentina
+Hvilket hold vandt Serie A i sæsonen 1969–70?|Cagliari
+Hvilket hold vandt Serie A i sæsonen 1973–74?|Lazio
+Hvilket hold vandt Serie A i sæsonen 1984–85?|Hellas Verona
+Hvilket hold vandt Serie A i sæsonen 1986–87?|Napoli
+Hvilket hold vandt Serie A i sæsonen 1990–91?|Sampdoria
+Hvor mange spillere er der på banen for hvert hold i håndbold?|7
+Hvor lang tid varer en håndboldkamp for herrer?|60 minutter
+Hvor mange meter er målet i håndbold?|3 x 2 meter
+Hvor mange sekunder må en spiller holde bolden i håndbold?|3 sekunder
+Hvilket dansk klubhold vandt Champions League i håndbold for herrer i 2023?|Kolding IF
+Hvilket dansk klubhold vandt Champions League i håndbold for kvinder i 2024?|Odense Håndbold
+Hvilken håndboldspiller vandt VM i 1995 med Danmark?|Morten Soubak
+Hvilken håndboldspiller vandt VM i 2007 med Danmark?|Mikkel Hansen
+Hvilket år blev håndbold første gang olympisk for kvinder?|1976
+Hvilket land vandt kvindernes første OL i håndbold i 1976?|Ungarn
+Hvilket land vandt OL-guld i herrehåndbold i 1976?|Polen
+Hvilket land vandt OL-guld i herrehåndbold i 1980?|Sovjetunionen
+Hvilket land vandt OL-guld i herrehåndbold i 1984?|Jugoslavien
+Hvilket land vandt OL-guld i herrehåndbold i 1992?|Unified Team
+Hvilket land vandt OL-guld i herrehåndbold i 1996?|Kroatien
+Hvilket land vandt OL-guld i herrehåndbold i 2000?|Rusland
+Hvilket land vandt OL-guld i herrehåndbold i 2004?|Sverige
+Hvilket land vandt OL-guld i herrehåndbold i 2008?|Frankrig
+Hvilket land vandt OL-guld i kvindehåndbold i 1980?|Tjekkoslovakiet
+Hvilket land vandt OL-guld i kvindehåndbold i 1992?|Norge
+Hvilket land vandt EM i herrehåndbold i 2002?|Danmark
+Hvilket land vandt EM i herrehåndbold i 2022?|Ungarn
+Hvilket land vandt EM i kvindehåndbold i 2012?|Montenegro
+Hvilken dansker vandt VM i badminton for herrer i 1995?|Morten Frost
+Hvilken dansker vandt VM i badminton for herrer i 1999?|Poul-Erik Høyer Larsen
+Hvilken dansker vandt VM i badminton for herrer i 2001?|Peter Gade
+Hvilken dansker vandt VM i badminton for herrer i 1991?|Thomas Lund
+Hvem vandt OL-guld i badminton for herrer i 1992?|Alan Budikuson
+Hvem vandt OL-guld i badminton for herrer i 2004?|Taufik Hidayat
+Hvem vandt OL-guld i badminton for herrer i 2008?|Lee Chong Wei
+Hvem vandt OL-guld i badminton for herrer i 2012?|Lin Dan
+Hvem vandt OL-guld i badminton for herrer i 2016?|Chen Long
+Hvem vandt OL-guld i badminton for kvinder i 1992?|Susi Susanti
+Hvem vandt OL-guld i badminton for kvinder i 2000?|Zhang Ning
+Hvem vandt OL-guld i badminton for kvinder i 2012?|Li Xuerui
+Hvem vandt OL-guld i badminton for kvinder i 2020?|Chen Yufei
+Hvem vandt OL-guld i badminton for kvinder i 2024?|An Se-young
+Hvor lang er en badmintonbane på den længste led?|13,40 meter
+Hvor mange point skal der til at vinde et sæt i badminton?|21 point
+Hvor mange Grand Slam-titler vandt Roger Federer i alt?|20
+Hvor mange Grand Slam-titler vandt Rafael Nadal i alt?|22
+Hvor mange Grand Slam-titler havde Novak Djokovic vundet frem til 2023?|24
+Hvor mange Grand Slam-titler vandt Pete Sampras i alt?|14
+Hvor mange Grand Slam-titler vandt Andre Agassi i alt?|8
+Hvor mange Grand Slam-titler vandt Björn Borg i alt?|11
+Hvor mange Grand Slam-titler vandt Serena Williams i alt?|23
+Hvor mange Grand Slam-titler vandt Martina Navratilova i alt?|18
+Hvor mange Grand Slam-titler vandt John McEnroe i alt?|7
+I hvilket år blev Wimbledon første gang afholdt?|1877
+I hvilket år blev US Open første gang afholdt?|1881
+I hvilket år blev Australian Open første gang afholdt?|1905
+I hvilket år blev French Open første gang afholdt?|1891
+Hvem vandt Wimbledon for herrer i 2019?|Roger Federer
+Hvem vandt Wimbledon for herrer i 2021?|Novak Djokovic
+Hvem vandt Wimbledon for herrer i 2022?|Carlos Alcaraz
+Hvem vandt US Open for herrer i 2019?|Rafael Nadal
+Hvem vandt US Open for herrer i 2023?|Novak Djokovic
+Hvem vandt US Open for herrer i 2024?|Carlos Alcaraz
+Hvem vandt Australian Open for herrer i 2024?|Jannik Sinner
+Hvem blev første danske WTA-nummer 1 i 2010?|Caroline Wozniacki
+Hvor mange major-titler vandt Tiger Woods i alt?|15
+Hvor mange Masters-turneringer vandt Tiger Woods?|5
+Hvor mange Masters-turneringer vandt Jack Nicklaus?|3
+Hvilken dansker var Ryder Cup-kaptajn i 2023?|Thomas Bjørn
+Hvilket hold vandt Ryder Cup i 2023 i Rom?|Europa
+Hvilket hold vandt Ryder Cup i 2021?|USA
+Hvilket år blev Ryder Cup første gang afholdt?|1927
+Hvilken golfturnering spilles i Augusta?|The Masters
+Hvad kaldes et golfslag under par på et hul?|Birdie
+Hvad kaldes et golfslag over par på et hul?|Bogey
+Hvor mange major-turneringer er der i golf?|4
+Hvilken golfspiller vandt US Open i 2011?|Rory McIlroy
+Hvilken golfspiller vandt PGA Championship i 2015?|Rory McIlroy
+Hvem vandt OL-guld på 100 meter for herrer i 1968?|Jim Hines
+Hvem vandt OL-guld på 100 meter for herrer i 1972?|Valery Borzov
+Hvem vandt OL-guld på 100 meter for herrer i 1976?|Don Quarrie
+Hvem vandt OL-guld på 100 meter for herrer i 1980?|Allan Wells
+Hvem vandt OL-guld på 100 meter for herrer i 1988?|Carl Lewis
+Hvem vandt OL-guld på 100 meter for herrer i 1996?|Donovan Bailey
+Hvem vandt OL-guld på 100 meter for herrer i 2000?|Maurice Greene
+Hvem vandt OL-guld på 100 meter for herrer i 2004?|Justin Gatlin
+Hvem vandt OL-guld på 100 meter for herrer i 2008?|Usain Bolt
+Hvem vandt OL-guld på 100 meter for herrer i 2020?|Marcell Jacobs
+Hvem vandt OL-guld på 100 meter for herrer i 2024?|Noah Lyles
+Hvem vandt OL-guld på 200 meter for herrer i 2020?|Andre De Grasse
+Hvem vandt OL-guld på 200 meter for herrer i 2024?|Letsile Tebogo
+Hvem vandt OL-guld i maraton for herrer i 1908?|Johnny Hayes
+Hvem vandt OL-guld i maraton for herrer i 1912?|Hannes Kolehmainen
+Hvem vandt OL-guld i maraton for herrer i 1924?|Albin Stenroos
+Hvem vandt OL-guld i maraton for herrer i 1936?|Sohn Kee-chung
+Hvem vandt OL-guld i maraton for herrer i 1948?|Delfo Cabrera
+Hvem vandt OL-guld i maraton for herrer i 1956?|John Landy
+Hvem vandt OL-guld i maraton for herrer i 1964?|Abebe Bikila
+Hvem vandt OL-guld i maraton for herrer i 1968?|Mamo Wolde
+Hvem vandt OL-guld i maraton for herrer i 1972?|Frank Shorter
+Hvem vandt OL-guld i maraton for herrer i 1976?|Waldemar Cierpinski
+Hvem vandt OL-guld i maraton for herrer i 1984?|Carlos Lopes
+Hvem vandt OL-guld i maraton for herrer i 1988?|Gelindo Bordin
+Hvem vandt OL-guld i maraton for herrer i 1992?|Hwang Young-cho
+Hvem vandt OL-guld i maraton for herrer i 1996?|Josia Thugwane
+Hvem vandt OL-guld i maraton for herrer i 2000?|Gezahegne Abera
+Hvem vandt OL-guld i maraton for herrer i 2004?|Stefano Baldini
+Hvem vandt OL-guld i maraton for herrer i 2008?|Samuel Wanjiru
+Hvem vandt OL-guld i maraton for herrer i 2012?|Stephen Kiprotich
+Hvem vandt OL-guld i maraton for herrer i 2016?|Eliud Kipchoge
+Hvem vandt OL-guld i maraton for herrer i 2024?|Tamirat Tola
+Hvem vandt OL-guld på 110 meter hæk for herrer i 2016?|Omar McLeod
+Hvem vandt OL-guld i tiatlon for herrer i 2008?|Ashton Eaton
+Hvem vandt OL-guld i tiatlon for herrer i 2020?|Niklas Kaul
+Hvem vandt OL-guld i tiatlon for herrer i 2024?|Markus Rooth
+Hvem vandt OL-guld på 100 meter for kvinder i 2008?|Shelly-Ann Fraser
+Hvem vandt OL-guld på 100 meter for kvinder i 2024?|Julien Alfred
+Hvem vandt OL-guld i maraton for kvinder i 2016?|Jemima Sumgong
+Hvem vandt OL-guld i maraton for kvinder i 2020?|Peres Jepchirchir
+Hvem vandt OL-guld i maraton for kvinder i 2024?|Sifan Hassan
+Hvem vandt OL-guld i spydkast for kvinder i 2024?|Haruka Kitaguchi
+Hvem vandt OL-guld i kuglestød for herrer i 2024?|Ryan Crouser
+Hvem vandt OL-guld i stangspring for herrer i 2024?|Mondo Duplantis
+Hvem vandt OL-guld på 400 meter hæk for herrer i 2024?|Rai Benjamin
+Hvem vandt OL-guld på 800 meter for herrer i 2024?|Marco Arop
+Hvem vandt OL-guld på 1500 meter for kvinder i 2024?|Jessica Hull
+Hvem vandt OL-guld i 3000 meter forhindringer for kvinder i 2024?|Beatrice Chebet
+Hvem vandt OL-guld på 200 meter fri for kvinder i 2016?|Katie Ledecky
+Hvilken svømmer satte verdensrekord på 50 meter fri i 2017 med 21,13?|Sarah Sjöström
+Hvilken danske svømmer blev verdensmester på 200 meter bryst i 2011?|Rikke Møller Pedersen
+Hvilken danske svømmer tog VM-sølv på 800 meter fri i 2011?|Lotte Friis
+Hvem vandt OL-guld på 200 meter fri for herrer i 2000?|Ian Thorpe
+Hvilken svømmer vandt fire OL-guld ved OL i 2008 som 41-årig?|Dara Torres
+Hvor mange OL-guld vandt Bjørn Dæhlie i alt?|12
+Hvilken alpinstjerne vandt tre OL-guld ved OL i 1968?|Jean-Claude Killy
+Hvilken skøjteløber vandt OL-guld på 5000 meter i 2006, 2010 og 2014?|Sven Kramer
+Hvilken skøjteløber vandt OL-guld i kunstskøjtløb for herrer i 2014 og 2018?|Yuzuru Hanyu
+Hvilken skøjteløber vandt OL-guld i kunstskøjtløb for herrer i 2022?|Nathan Chen
+Hvilket land vandt OL-guld i ishockey for herrer i 2010?|Canada
+Hvem vandt den første NBA-mesterskab i 1947?|Philadelphia Warriors
+Hvor mange NBA-mesterskaber vandt Michael Jordan med Chicago?|6
+Hvor mange NBA-mesterskaber vandt Bill Russell med Boston?|11
+Hvor mange point scorede Kareem Abdul-Jabbar i alt i NBA?|38.387
+I hvilket år blev trepointsslaglinjen indført i NBA?|1979
+Hvilket hold vandt NBA i 1984?|Los Angeles Lakers
+Hvilket hold vandt NBA i 1996?|Chicago Bulls
+Hvilket hold vandt NBA i 2011?|Dallas Mavericks
+Hvilket hold vandt NBA i 2016?|Cleveland Cavaliers
+Hvilket hold vandt NBA i 2022?|Golden State Warriors
+Hvilket hold vandt NBA i 2023?|Denver Nuggets
+Hvilket hold vandt NBA i 2024?|Boston Celtics
+Hvilken spiller vandt tre Super Bowls frem til 2024?|Patrick Mahomes
+I hvilket år blev den første Super Bowl spillet?|1967
+Hvilket land vandt rugby-VM i 1987?|New Zealand
+Hvem vandt VM i dart i 2024?|Luke Littler
+Hvem vandt VM i snooker i 2024?|Mark Selby
+Hvem vandt VM i snooker i 2001?|Ronnie O'Sullivan
+Hvilken bokser vandt tungvægtsmesterskabet første gang i 1964?|Muhammad Ali
+Hvilken bokser vandt tungvægtsmesterskabet som 45-årig i 1994?|George Foreman
+I hvilket år skiftede Cassius Clay navn til Muhammad Ali?|1965
+Hvem vandt skak-VM i 1972?|Bobby Fischer
+Hvem vandt skak-VM i 2023?|Ding Liren
+Hvem blev den yngste skak-verdensmester i 2024?|Gukesh Dommaraju
+I hvilket år mødte Garry Kasparov Deep Blue?|1997
+Hvilket land vandt det første Cricket World Cup i 1975?|West Indies
+Hvilket land vandt Cricket World Cup i 2007?|Australien
+Hvor mange homeruns slog Babe Ruth i alt?|714
+I hvilket år blev den første World Series spillet?|1903
+I hvilket år blev Ironman Hawaii første gang afholdt?|1978
+Hvem vandt OL-guld i 49er-sejlads for herrer i 2016?|Peter Burling
+Hvor mange sekunder varer en periode i ishockey?|20 minutter
+Hvor mange sæt spilles der højst i en volleyballkamp?|5
+Hvor mange sekunder er en NBA-spillers skuduret?|24 sekunder
+Hvilket land vandt VM i fodbold i 1958?|Brasilien
+Hvilket land vandt VM i fodbold i 1978?|Argentina
+Hvilket land vandt VM i fodbold i 1998?|Frankrig
+Hvilket land vandt VM i fodbold i 2014?|Tyskland
+Hvilket land var vært for VM i fodbold i 1954?|Schweiz
+Hvilket land var vært for VM i fodbold i 1970?|Mexico
+Hvilket land var vært for VM i fodbold i 1974?|Vesttyskland
+Hvilket land var vært for VM i fodbold i 1990?|Italien
+Hvilket land var vært for VM i fodbold i 1994?|USA
+Hvilket land var vært for VM i fodbold i 2002?|Japan og Sydkorea
+Hvilket land var vært for VM i fodbold i 2010?|Sydafrika
+Hvilket land var vært for VM i fodbold i 2018?|Rusland
+Hvilket land vandt EM i fodbold i 1968?|Italien
+Hvilket land vandt EM i fodbold i 2016?|Portugal
+Hvilket hold vandt Ligue 1 i sæsonen 2012–2013?|Paris Saint-Germain
+Hvilket hold vandt Ligue 1 i sæsonen 2016–17?|Monaco
+Hvilket hold vandt Eredivisie i sæsonen 2020–21?|Ajax
+Hvilket hold vandt Eredivisie i sæsonen 2021–22?|PSV
+Hvilket hold vandt Eredivisie i sæsonen 2022–23?|Feyenoord
+Hvilket hold vandt Scottish Premiership i sæsonen 2019–20?|Rangers
+Hvilket hold vandt Scottish Premiership i sæsonen 2021–22?|Celtic
+Hvilket hold vandt Superligaen i sæsonen 2022–23?|FC København
+I hvilket år blev Parken åbnet?|1992
+I hvilket år blev DBU stiftet?|1889
+I hvilket år blev AaB stiftet?|1885
+I hvilket år blev Odense Boldklub stiftet?|1899
+Hvem vandt Paris–Roubaix i 2021?|Mads Pedersen
+Hvem vandt Milano–San Remo i 2020?|Mads Pedersen
+Hvem vandt Giro d'Italia i 2019?|Primoz Roglic
+Hvem vandt Giro d'Italia i 2020?|Tao Geoghegan Hart
+Hvem vandt Giro d'Italia i 2022?|Remco Evenepoel
+Hvem vandt Giro d'Italia i 2023?|Geraint Thomas
+Hvem vandt Giro d'Italia i 2024?|Tadej Pogačar
+Hvem vandt Vuelta a España i 2019?|Primoz Roglic
+Hvem vandt Vuelta a España i 2021?|Enric Mas
+Hvem vandt Vuelta a España i 2022?|Remco Evenepoel
+Hvilken spiller scorede 16 mål ved VM-slutrunder i alt?|Miroslav Klose
+Hvilken spiller scorede 6 mål ved VM i 1986?|Gary Lineker
+I hvilket år blev Cristiano Ronaldo første spiller med 100 landskampsmål?|2021
+Hvor mange Champions League-titler havde Real Madrid vundet frem til 2024?|15
+Hvor mange Europa Cup- eller Champions League-titler har AC Milan vundet i alt?|7
+Hvor mange Europa Cup- eller Champions League-titler har Bayern München vundet i alt?|6
+Hvor mange Champions League-titler har Barcelona vundet i alt?|5
+Hvor mange Europa Cup- eller Champions League-titler har Manchester United vundet i alt?|3
+Hvor mange Europa Cup-titler har Ajax vundet i alt?|4
+I hvilket år blev Old Trafford åbnet?|1910
+I hvilket år blev Anfield åbnet?|1884
+I hvilket år blev det nye Wembley åbnet?|2007
+I hvilket år blev Emirates Stadium åbnet?|2006
+I hvilket år blev Football League grundlagt?|1888
+I hvilket år blev Serie A grundlagt?|1929
+I hvilket år blev Eredivisie grundlagt?|1956
+Hvad kaldes Arsenals tilhængere i flertal?|The Gunners
+Hvad kaldes Chelseas tilhængere i flertal?|The Blues
+Hvad kaldes Tottenham Hotspurs tilhængere i flertal?|The Lilywhites
+Hvad kaldes Celtics tilhængere i flertal?|The Bhoys
+Hvad kaldes Rangers' tilhængere i flertal?|The Gers
+Hvad kaldes Arsenals ubesejrede sæson i 2003–04?|The Invincibles
+Hvilket land vandt volleyball-VM for herrer i 2014?|Polen
+Hvilken skihopper vandt VM i skihop i 2018 på normalbakke?|Kamil Stoch
+Hvilken alpinskier vandt World Cup-samlet for kvinder i 2014?|Mikaela Shiffrin
+Hvilken skiskytter vandt fire OL-guld ved OL i 2010?|Magdalena Neuner
+Hvilket hold vandt Ligue 1 i sæsonen 2003–2004?|Lyon
+Hvilket hold vandt Ligue 1 i sæsonen 2008–2009?|Bordeaux
+Hvilket hold vandt Ligue 1 i sæsonen 2009–2010?|Marseille
+Hvilket hold vandt Ligue 1 i sæsonen 2010–2011?|Lille
+Hvilket hold vandt Ligue 1 i sæsonen 2011–2012?|Montpellier
+Hvilket konstruktørhold vandt Formel 1 i 2010?|Red Bull Racing
+Hvilket konstruktørhold vandt Formel 1 i 2014?|Mercedes
+Hvilket konstruktørhold vandt Formel 1 i 2024?|McLaren
+Hvem var verdensmester i MotoGP i 1992?|Mick Doohan
+Hvem var verdensmester i MotoGP i 2001?|Valentino Rossi
+Hvem var verdensmester i MotoGP i 2006?|Nicky Hayden
+Hvem var verdensmester i MotoGP i 2007?|Casey Stoner
+Hvem var verdensmester i MotoGP i 2010?|Jorge Lorenzo
+Hvem var verdensmester i MotoGP i 2014?|Marc Márquez
+Hvem var verdensmester i MotoGP i 2020?|Joan Mir
+Hvem var verdensmester i MotoGP i 2021?|Fabio Quartararo
+Hvem var verdensmester i rally i 1996?|Tommi Mäkinen
+Hvem var verdensmester i rally i 2004?|Sébastien Loeb
+Hvem var verdensmester i rally i 2013?|Sébastien Ogier
+Hvilken tennisspiller vandt French Open for kvinder i 2021?|Jelena Ostapenko
+Hvilken tennisspiller vandt Wimbledon for kvinder i 2021?|Ashleigh Barty
+Hvilken tennisspiller vandt Wimbledon for kvinder i 2022?|Elena Rybakina
+Hvilken tennisspiller vandt Wimbledon for kvinder i 2023?|Markéta Vondroušová
+Hvilken tennisspiller vandt Wimbledon for kvinder i 2024?|Barbora Krejčíková
+Hvilken tennisspiller vandt Australian Open for kvinder i 2023?|Aryna Sabalenka
+Hvilken tennisspiller vandt Australian Open for kvinder i 2025?|Madison Keys
+Hvor mange Grand Slam-titler vandt Maria Sharapova i alt?|5
+Hvem vandt Masters i golf i 2002?|Tiger Woods
+Hvem vandt Masters i golf i 2022?|Scottie Scheffler
+Hvem vandt Masters i golf i 2023?|Jon Rahm
+Hvem vandt US Open i golf i 2018?|Brooks Koepka
+Hvem vandt US Open i golf i 2021?|Jon Rahm
+Hvem vandt US Open i golf i 2023?|Wyndham Clark
+Hvem vandt US Open i golf i 2024?|Bryson DeChambeau
+Hvilken løber satte verdensrekord i maraton med 2:01:09 i 2022?|Eliud Kipchoge
+Hvilken løber satte verdensrekord på 5000 meter med 12:37,35 i 2008?|Kenenisa Bekele
+Hvilken sprinter satte verdensrekord på 400 meter med 43,18 i 1996?|Michael Johnson
+Hvilken stanghopper satte verdensrekord med 6,25 meter i 2024?|Mondo Duplantis
+Hvilken løber satte verdensrekord på 1500 meter med 3:26,00 i 1998?|Hicham El Guerrouj
+Hvilken svømmer vandt OL-guld på 100 meter fri for herrer i 2012?|Nathan Adrian
+Hvilket år vandt Danmark første gang OL-guld i håndbold for kvinder?|2004
+Hvilket land vandt guld i kvindehåndbold ved OL i 2004?|Danmark
+Hvilken svømmer vandt OL-guld på 200 meter butterfly for kvinder i 2020?|Maggie Mac Neil
+Hvilken svømmer vandt OL-guld på 50 meter fri for herrer i 2024?|Caleb Dressel
+Hvilken svømmer vandt OL-guld på 200 meter bryst for kvinder i 2024?|Kate Douglass
+Hvilket land vandt herre-VM i håndbold i 1954?|Sverige
+Hvilket land vandt herre-VM i håndbold i 1961?|Rumænien
+Hvilket land vandt herre-VM i håndbold i 1967?|Tjekkoslovakiet
+Hvilket land vandt herre-VM i håndbold i 1978?|Vesttyskland
+Hvilket land vandt herre-VM i håndbold i 1982?|Sovjetunionen
+Hvilket land vandt herre-VM i håndbold i 1986?|Jugoslavien
+Hvilket land vandt herre-VM i håndbold i 1993?|Rusland
+Hvilket land vandt herre-VM i håndbold i 1995?|Frankrig
+Hvilket land vandt herre-VM i håndbold i 2003?|Kroatien
+Hvilket land vandt herre-VM i håndbold i 2005?|Spanien
+Hvilket land vandt herre-VM i håndbold i 2021?|Danmark
+Hvilket land vandt kvinde-VM i håndbold i 1971?|Østtyskland
+Hvilket land vandt kvinde-VM i håndbold i 2013?|Brasilien
+Hvilket land vandt kvinde-VM i håndbold i 2019?|Holland
+Hvilket hold vandt Thomas Cup i 1984?|Indonesien
+Hvilket hold vandt Thomas Cup i 1986?|Kina
+Hvilket hold vandt Thomas Cup i 1992?|Malaysia
+Hvilket hold vandt Thomas Cup i 2014?|Japan
+Hvilket hold vandt Thomas Cup i 2016?|Danmark
+Hvilket hold vandt Thomas Cup i 2022?|Indien
+Hvilket hold vandt Sudirman Cup i 1991?|Sydkorea
 Hvilken amerikaner blev verdensmester i skak i 1972 efter en kamp i Reykjavik?|Bobby Fischer
 Hvad hed det spil af Elizabeth Magie fra 1904, der regnes som forløberen for Monopoly?|The Landlord's Game
 Hvem skabte Tetris i Sovjetunionen i 1984?|Aleksej Pazjitnov
