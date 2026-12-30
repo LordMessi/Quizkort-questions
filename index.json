@@ -180,9 +180,9 @@
    "game": "fire",
    "category": "Sprog",
    "file": "questions/fire/sprog.txt",
-   "count": 1040,
-   "sha256": "61ac95c17c729e26b808bfca0dd4e72175d94c7f95e9095670887b7f997deff5",
-   "updated": "2026-12-29T14:16:55Z"
+   "count": 2029,
+   "sha256": "d1739c5a8e98a9ee8ed0e1a8daad89abc05d4220639b0689dec864aa6317f81c",
+   "updated": "2026-12-30T21:34:08Z"
   },
   {
    "game": "fire",
