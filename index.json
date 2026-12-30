@@ -44,9 +44,9 @@
    "game": "seks",
    "category": "Sport og fritid",
    "file": "questions/seks/sport-og-fritid.txt",
-   "count": 2209,
-   "sha256": "dfb2e751028fc1c118a90354d955bee3dae557502e4312fe290caf5b11a7acea",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 2892,
+   "sha256": "526bb572e7b1ad898d311a8a1de8a9714ae374ca2cb0471febbb65f2db5e7de3",
+   "updated": "2026-12-30T20:35:54Z"
   },
   {
    "game": "fire",
@@ -188,9 +188,9 @@
    "game": "fire",
    "category": "Spil",
    "file": "questions/fire/spil.txt",
-   "count": 1035,
-   "sha256": "782e50948bf0906fc5626b29f746d8669fe40e0da3337c87e76fc69eaacff008",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 1718,
+   "sha256": "ab6be6c9937f84d240342b11db7e91928d0fff29524c9e37a84d5f2e5eb21f97",
+   "updated": "2026-12-30T20:35:54Z"
   },
   {
    "game": "fire",
