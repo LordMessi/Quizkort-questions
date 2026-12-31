@@ -1,0 +1,1501 @@
+#fire|Krop og sundhed
+Hvad hedder benet, der danner bagvæggen af kraniet og bærer navnet occiput?|Os occipitale
+Hvad hedder benet, der danner siderne af kraniet og rummer høreorganerne?|Os temporale
+Hvad hedder det ben i kraniet, der ligger under øjenhulerne og danner næsehulen bagved?|Os sphenoidale
+Hvad hedder det lille, luftfyldte ben mellem øjenhulerne i kraniet?|Os ethmoidale
+Hvad hedder knoglen, der danner overkæben og bærer de øverste tænder?|Maxilla
+Hvad hedder den ene, bevægelige knogle i kraniet, der bærer underkæbtænderne?|Mandibula
+Hvad hedder det ben, der danner det ydre hjørne af øjenhulens væg?|Os zygomaticum
+Hvad hedder de to små knogler, der danner næsens spidse ramme?|Os nasale
+Hvad hedder den plovformede knogle bag i næsehulen?|Vomer
+Hvad hedder den nederste af de tre knoglede næsemuslinger i næsehulen?|Concha nasalis inferior
+Hvad hedder kravebenet, der forbinder brystbenet med skulderbladet?|Clavicula
+Hvad hedder skulderbladet, der ligger fladt på brystkassens side?|Scapula
+Hvad hedder overarmsbenet mellem skulderleddet og albueleddet?|Humerus
+Hvad hedder det albueben, der danner albueleddets bagudstående spids?|Ulna
+Hvad hedder strålebenet, der ligger på håndleddets tommelside?|Radius
+Hvad hedder håndledsknoglen, der danner håndleddets tommeside og ligner en båd?|Scaphoid (os scaphoideum)
+Hvad hedder håndledsknoglen på lillefingersiden, der kaldes månebenet?|Lunate (os lunatum)
+Hvad hedder den håndledsknogle, der kaldes trekanten?|Triquetrum (os triquetrum)
+Hvad hedder håndryggsknoglen, der danner tommelfingerryggen?|Metacarpale I
+Hvad hedder lårbenet, kroppens største og stærkeste knogle?|Femur
+Hvad hedder skinnebenet, der ligger på inder­siden af underbenet?|Tibia
+Hvad hedder ferskelbenet, det tynde ben bag skinnebenet?|Fibula
+Hvad hedder knæskallen, der sidder foran knæleddet?|Patella
+Hvad hedder hælen, kroppens største fodknogle?|Calcaneus
+Hvad hedder fodens sprinkelben, der artikulerer med underbenets knogler?|Talus
+Hvad hedder de fem lange knogler i fodsålen, der svarer til håndens metacarpaler?|Metatarsaler
+Hvad hedder de små knogler i fingre og tæer, der danner fingerleddene?|Phalanger
+Hvad hedder den første hvirvel, der sidder direkte under kraniet?|Atlas (C1)
+Hvad hedder den anden hvirvel, der har en tandformet udspænding til atlas?|Axis (C2)
+Hvad hedder korsbenet, der forbinder lænden med bækkenet?|Sacrum
+Hvad hedder halebenet, den sammenvoksede rest af halehvirvler?|Coccyx
+Hvad hedder brystbenet, der forbinder ribbenbruskene foran?|Sternum
+Hvad hedder ribbenets forreste, bruskede ende, der forbinder ribbenet med brystbenet?|Costae brusk (cartilago costalis)
+Hvad hedder den øverste del af brystbenet, hvor kravebenene sætter sig fast?|Manubrium sterni
+Hvad hedder den store knogle i bækkenet, der danner bækkenets sidevæg?|Os ilium
+Hvad hedder bækkenets nederste knogle, der danner sædeknoglen bagtil?|Os ischium
+Hvad hedder bækkenets forreste knogle, hvor skamlæberne sidder?|Os pubis
+Hvad hedder de syv øverste hvirvler i rygsøjlen?|Hals­hvirvler
+Hvad hedder de tolv hvirvler i brystdelen af rygsøjlen?|Bryst­hvirvler
+Hvad hedder de fem hvirvler i lænden?|Lændehvirvler
+Hvad hedder hvirvelens bagudragende udspænding, der danner ryggen mellem hvirvlerne?|Processus spinosus
+Hvad hedder hvirvelens sideudspændinger, der forbinder hvirvlerne?|Processus transversus
+Hvad hedder de to knogler i øret, der kaldes hammer og ambolt?|Malleus og incus
+Hvad hedder den tredje og mindste knogle i mellemøret?|Stapes (stigbøjlen)
+Hvad hedder knoglen, der danner den hårde gane foran og rummer fortænderne?|Maxilla (overkæbe)
+Hvad hedder benet, der danner pandens fremspring foran?|Os frontale
+Hvad hedder det ben, der danner siderne og toppen af kraniet og kaldes issbenet?|Os parietale
+Hvad hedder den knogle, der danner kæbeknoglen nederst i ansigtet?|Mandibula (underkæbe)
+Hvad hedder det ben, der danner ydervæggen af næsehulen og tårekanalen?|Os lacrimale
+Hvilke knogler danner øjenhulens bund bag kindbenet og overkæben?|Os zygomaticum og maxilla
+Hvad hedder den lange knogle i overarmen, der bærer delta­musklens ansættelse?|Humerus
+Hvad hedder det tynde ben på underarmens lillefingerside?|Ulna
+Hvad hedder håndledsknoglen, der kaldes ærtebenet?|Pisiforme (os pisiforme)
+Hvad hedder håndledsknoglen, der kaldes bådbensnaboen og ligger på tommelsiden?|Trapecium (os trapezium)
+Hvad hedder håndledsknoglen, der ligger på lillefingersiden og kaldes trekanten?|Triquetrum
+Hvad hedder fodens indre knogle, der ligger mellem sprinkelbenet og kileknoglerne?|Os naviculare
+Hvad hedder fodens knogle, der danner tårodens fæste og kaldes kilebenet?|Cuneiforme
+Hvad hedder den knogle, der danner fodsålen og bærer vægt ved hælen?|Calcaneus (hælben)
+Hvad hedder den knogle, der forbinder skinnebenet med foden?|Talus (sprinkelben)
+Hvad hedder de knogler, der danner rygsøjlens hvirvler bagved de indre organer?|Hvirvler (vertebrae)
+Hvad hedder den knogle, der danner brystkassens front og kaldes brystbenet?|Sternum
+Hvad hedder ribbenene, der er forbundet med brystbenet via brusk?|Vere ribben (costae verae)
+Hvad hedder ribbenene, der deles om en fælles bruskforbindelse til brystbenet?|Falske ribben (costae spuriae)
+Hvad hedder ribbenene, der ikke når frem til brystbenet?|Flydende ribben (costae fluitantes)
+Hvad hedder bækkenets samlede knogle, der danner bægeret til hofteleddet?|Hofteben (os coxae)
+Hvad hedder hofteleddets dybe skål, der modtager lårbenets hoved?|Acetabulum
+Hvad hedder den fremspringende del af lårbenets øvre ende?|Trochanter major
+Hvad hedder skinnebenets fremstående knude foran knæet?|Tuberculum tibiae
+Hvad hedder den knogle, der danner albueleddets indre spids?|Epicondylus medialis
+Hvad hedder den fremspringende knogle bag albueleddet?|Olecranon
+Hvad hedder benet, der danner kraniet bag øjet og rummer synsnervekanalen?|Os sphenoidale
+Hvad hedder de luftfyldte rum i pandebenet bag pande­huden?|Frontalbihuler
+Hvad hedder de luftfyldte rum i kæben over kindtænderne?|Kæbebihuler (sinus maxillaris)
+Hvad hedder den knogle, der danner næsens bagerste del og er V-formet?|Vomer
+Hvad hedder den knogle, der danner øjenhulens indre væg?|Os ethmoidale
+Hvad hedder den knogle, der danner hvirvelsøjlen i nakken?|Hals­hvirvler (C1-C7)
+Hvad hedder den knogle, der danner hvirvelsøjlen i brystet?|Bryst­hvirvler (T1-T12)
+Hvad hedder den knogle, der danner hvirvelsøjlen i lænden?|Lændehvirvler (L1-L5)
+Hvad hedder den knogle, der danner bækkenets bund og kaldes halebenet?|Coccyx
+Hvad hedder den knogle, der danner bækkenets forside og kaldes skamben?|Os pubis
+Hvad hedder den knogle, der danner bækkenets bagside og kaldes sædeben?|Os ischium
+Hvad hedder den knogle, der danner bækkenets øverste del og kaldes hofteben?|Os ilium
+Hvad hedder knoglen i hånden, der danner tommelfingerens grundled?|Metacarpale I
+Hvad hedder knoglen i hånden, der danner pegefingerens grundled?|Metacarpale II
+Hvad hedder knoglen i hånden, der danner langfingeren grundled?|Metacarpale III
+Hvad hedder knoglen i hånden, der danner ringfingeren grundled?|Metacarpale IV
+Hvad hedder knoglen i hånden, der danner lillefingeren grundled?|Metacarpale V
+Hvad hedder knoglen i foden, der danner storetåens grundled?|Metatarsale I
+Hvad hedder knoglen i foden, der danner anden tås grundled?|Metatarsale II
+Hvad hedder knoglen i foden, der danner tredje tås grundled?|Metatarsale III
+Hvad hedder knoglen i foden, der danner fjerde tås grundled?|Metatarsale IV
+Hvad hedder knoglen i foden, der danner lille tås grundled?|Metatarsale V
+Hvad hedder den knogle, der danner tommelfingerens yderled?|Phalanx distalis pollicis
+Hvad hedder den knogle, der danner tommelfingerens mellemled?|Phalanx proximalis pollicis
+Hvad hedder den knogle, der danner pegefingerens grundled?|Phalanx proximalis II
+Hvad hedder den knogle, der danner langfingeren mellemled?|Phalanx media III
+Hvad hedder den knogle, der danner ringfingeren yderled?|Phalanx distalis IV
+Hvad hedder den knogle, der danner lillefingeren grundled?|Phalanx proximalis V
+Hvad hedder den knogle, der danner storetåens yderled?|Phalanx distalis hallucis
+Hvad hedder den knogle, der danner storetåens grundled?|Phalanx proximalis hallucis
+Hvad hedder den knogle, der danner anden tås mellemled?|Phalanx media II
+Hvad hedder den knogle, der danner fjerde tås yderled?|Phalanx distalis IV (fod)
+Hvad hedder led­fladen, der danner skulderleddets dybe ledskål?|Cavitas glenoidalis
+Hvad hedder leddet mellem overarmsbenet og skulderbladet?|Articulatio humeri (skulderled)
+Hvad hedder leddet mellem lårbenet og hoftebenet?|Articulatio coxae (hofteled)
+Hvad hedder leddet mellem skinnebenet og lårbenet?|Articulatio genus (knæled)
+Hvad hedder leddet mellem overarmsbenet og underarmsknoglerne?|Albueled (articulatio cubiti)
+Hvad hedder leddet mellem håndledsknoglerne og metacarpalerne?|Carpometacarpalled
+Hvad hedder leddet mellem underbenet og sprinkelbenet?|Ankelled (articulatio talocruralis)
+Hvad hedder leddet mellem atlas og axis, der tillader hovedet at vende?|Atlas-axis-leddet (rotationsled)
+Hvad hedder leddet mellem underkæben og tinningbenet?|Temporomandibulært led
+Hvad hedder leddet mellem fingrenes phalanger?|Fingerled (interphalangealled)
+Hvad hedder leddet mellem tæernes phalanger?|Tåled (interphalangealled)
+Hvad hedder den lille led­skål i hofteleddet, der danner bækkenets hule?|Acetabulum
+Hvad hedder den brusk, der danner knæleddets indvendige skive?|Meniscus medialis
+Hvad hedder den brusk, der danner knæleddets udvendige skive?|Meniscus lateralis
+Hvad hedder den forreste korsbånd i knæleddet, der forhindrer lårbenet i at glide bagud?|Ligamentum cruciatum anterius
+Hvad hedder det bagerste korsbånd i knæleddet?|Ligamentum cruciatum posterius
+Hvad hedder senen, der forbinder musklen med knoglen?|Sene (tendo)
+Hvad hedder det led­bånd, der forbinder to knogler i et led?|Ledbånd (ligamentum)
+Hvad hedder den væskefyldte hinde omkring et led, der smører leddet?|Ledkapsel (capsula articularis)
+Hvad hedder den brusk, der dækker ledfladerne og beskytter knoglen?|Ledbrusk (cartilago articularis)
+Hvad hedder det gummi­lignende væv, der danner mellemleddenes skiver i rygsøjlen?|Ledskiver (discus intervertebralis)
+Hvad hedder den lille væske­pose ved senen, der dæmper gnidning?|Senehinde / bursa
+Hvad hedder senen, der forbinder kalvemusklen med hælen og kan blive betændt?|Achillessenen
+Hvad hedder senen, der forbinder læg­musklen med hælbensknoglen?|Achillessenen
+Hvad hedder musklen, der løfter overarmen ud til siden og danner skulderen runding?|Deltamusklen (m. deltoideus)
+Hvad hedder den store rygmuskel, der trækker armen bagud og nedad?|Latissimus dorsi (store rygmuskel)
+Hvad hedder den muskel på brystets forside, der trækker armen fremad og nedad?|Pectoralis major (store brystmuskel)
+Hvad hedder den mindre brystmuskel under den store?|Pectoralis minor (lille brystmuskel)
+Hvad hedder den flade muskel på maven, der flader maven og ligner en rektangel?|Rectus abdominis (rette mavemuskel)
+Hvad hedder den skrå muskel på mavens sider, der ligner en skrå søm?|M. obliquus externus abdominis
+Hvad hedder den indre skrå mavemuskel under den ydre?|M. obliquus internus abdominis
+Hvad hedder den dybe mavemuskel, der danner maven bag?|M. transversus abdominis
+Hvad hedder de fire muskler, der danner lårets forside og strakker knæet?|Quadriceps femoris (firehovede lårmuskel)
+Hvad hedder den øverste af quadriceps musklerne, der løber fra lårbenets fremspring?|Rectus femoris
+Hvad hedder lårets indre forsidemuskel, der danner inder­siden af låret?|Vastus medialis
+Hvad hedder lårets ydre forsidemuskel, der danner yder­siden af låret?|Vastus lateralis
+Hvad hedder den dybe forsidemuskel i låret, der ligger mellem de andre?|Vastus intermedius
+Hvad hedder de tre muskler på baglåret, der bøjer knæet?|Hamstrings (bagråde lårmuskler)
+Hvad hedder den baglårsmuskel, der løber fra bækkenet til skinnebenet?|Semitendinosus
+Hvad hedder den baglårsmuskel, der løber fra bækkenet til skinnebenets indre?|Semimembranosus
+Hvad hedder den baglårsmuskel, der danner lårbenets yderkant og bøjer knæet?|Biceps femoris
+Hvad hedder den muskel, der danner læggens kalv og løfter hælen?|Gastrocnemius (kalvemuskel)
+Hvad hedder den dybe lægmuskel under kalvemusklen, der løfter foden?|Soleus (dyb lægmuskel)
+Hvad hedder den muskel på underbenets forside, der løfter foden og tæerne?|Tibialis anterior
+Hvad hedder den muskel på underbenets yderside, der vender foden udad?|Peroneus longus (fibularis longus)
+Hvad hedder den muskel på overarmens forside, der bøjer albueleddet og har to hoveder?|Biceps brachii
+Hvad hedder den muskel på overarmens bagside, der strakker albueleddet?|Triceps brachii
+Hvad hedder den muskel under biceps, der bøjer albueleddet dybt?|Brachialis
+Hvad hedder den muskel på underarmens tommeside, der bøjer albueleddet?|Brachioradialis
+Hvad hedder den muskel, der drejer underarmen, så håndfladen vender nedad?|Pronator teres
+Hvad hedder den muskel, der drejer underarmen, så håndfladen vender opad?|Supinator
+Hvad hedder den muskel på håndryggens indside, der bøjer håndleddet mod tommesiden?|Flexor carpi radialis
+Hvad hedder den muskel på håndryggens lillefingerside, der bøjer håndleddet udad?|Flexor carpi ulnaris
+Hvad hedder den muskel, der strækker fingrene og ligger på underarmens bagside?|Extensor digitorum
+Hvad hedder den store hofte­muskel, der strækker hoften og løfter bagdelen?|Gluteus maximus
+Hvad hedder den mellemste hofte­muskel, der løfter hoften udad?|Gluteus medius
+Hvad hedder den mindste hofte­muskel, der ligger dybt under de andre?|Gluteus minimus
+Hvad hedder den lange muskel, der løber fra bækkenet over inderlåret til skinnebenet?|Sartorius (skræddersidens muskel)
+Hvad hedder den hofte­muskel, der bøjer hoften og løfter benet fremad?|Iliopsoas
+Hvad hedder den store muskel, der adskiller bryst og mave og hjælper med vejrtrækningen?|Mellemgulv (diaphragma)
+Hvad hedder de muskler mellem ribbenene, der hjælper med vejrtrækningen?|Intercostale muskler
+Hvad hedder den muskel, der tygger og sidder på kæbens yderside?|Masseter (tugemusklen)
+Hvad hedder den muskel på pandens forside, der løfter brynene?|Frontalis
+Hvad hedder den muskel omkring øjet, der lukker øjenlågene?|Orbicularis oculi
+Hvad hedder den muskel omkring munden, der lukker læberne?|Orbicularis oris
+Hvad hedder den muskel på kinden, der trækker mundvigen op og ud?|Zygomaticus major
+Hvad hedder den muskel i nakken, der løfter hovedet og drejer det?|M. sternocleidomastoideus
+Hvad hedder den muskel i ryggen, der strækker og bøjer rygsøjlen langs hvirvlerne?|Erector spinae
+Hvad hedder den dybe muskel langs rygsøjlen, der stabiliserer hvirvlerne?|Multifidus
+Hvad hedder den muskel på underarmens forside, der bøjer fingrene?|Flexor digitorum superficialis
+Hvad hedder den dybe muskel på underarmens forside, der bøjer fingrene kraftigt?|Flexor digitorum profundus
+Hvad hedder den muskel på underarmens bagside, der strækker tommelfingeren?|Extensor pollicis longus
+Hvad hedder den muskel på overarmens inderside, der bøjer albueleddet?|Coracobrachialis
+Hvad hedder den muskel på brystets øvre del, der løfter skulderbladet?|M. levator scapulae
+Hvad hedder den muskel i skulderen, der danner rotator­mansjetten og løfter armen?|Supraspinatus
+Hvad hedder rotator­mansjettens muskel under supraspinatus, der roterer armen udad?|Infraspinatus
+Hvad hedder rotator­mansjettens muskel på skulderbladets bagside, der roterer armen?|Teres minor
+Hvad hedder rotator­mansjettens muskel på skulderbladets forside, der roterer armen indad?|Subscapularis
+Hvad hedder den nerve, der forsyner håndens tommeside og kan prikke ved sove­armen?|N. medianus
+Hvad hedder den nerve, der forsyner lillefinger og ringfinger og kan prikke i 'søvnlås'?|N. ulnaris
+Hvad hedder den nerve, der forsyner håndryggen og strakker albueleddet?|N. radialis
+Hvad hedder den nerve, der forsyner overarmens inderside og biceps?|N. musculocutaneus
+Hvad hedder den nerve, der forsyner skulderen og danner axillær­forgreningen?|N. axillaris
+Hvad hedder den nerve, der forsyner læggen og foden og kaldes fibularis?|N. peroneus communis (fibularis communis)
+Hvad hedder den nerve, der forsyner underbenets forside?|N. fibularis profundus
+Hvad hedder den nerve, der forsyner lårets forside og inder­side?|N. femoralis
+Hvad hedder den nerve, der forsyner inderlåret og hofteleddets inderside?|N. obturatorius
+Hvad hedder den nerve, der forsyner mellemgulvet og kaldes diafragmanerven?|N. phrenicus
+Hvad hedder den tiende kranienerv, der vandrer gennem bryst og mave?|Vagus (n. vagus, X)
+Hvad hedder den syvende kranienerv, der styrer ansigtsmusklerne?|Facialis (n. facialis, VII)
+Hvad hedder den femte kranienerv, der har tre hovedgrene til ansigt og tygning?|Trigeminus (n. trigeminus, V)
+Hvad hedder den anden kranienerv, der fører syns­indtryk til hjernen?|Opticus (n. opticus, II)
+Hvad hedder den første kranienerv, der fører lugt­indtryk til hjernen?|Olfactorius (n. olfactorius, I)
+Hvad hedder den tredje kranienerv, der bevæger øjet og åbner øjenlåget?|Oculomotorus (n. oculomotorus, III)
+Hvad hedder den fjerde kranienerv, der drejer øjet nedad og indad?|Trochlearis (n. trochlearis, IV)
+Hvad hedder den sjette kranienerv, der bevæger øjet udad?|Abducens (n. abducens, VI)
+Hvad hedder den ottende kranienerv, der fører hørelse og balance?|Vestibulocochlearis (n. vestibulocochlearis, VIII)
+Hvad hedder den niende kranienerv, der forsyner svælget og smagssansen bagtil?|Glossopharyngeus (n. glossopharyngeus, IX)
+Hvad hedder den ellevte kranienerv, der hjælper med at vende hovedet og løfte skulderen?|Accessorius (n. accessorius, XI)
+Hvad hedder den tolvte kranienerv, der styrer tungen?|Hypoglossus (n. hypoglossus, XII)
+Hvad hedder den nerve, der forsyner armen og hænderne fra rygmarven?|Armplexus (plexus brachialis)
+Hvad hedder den nerve, der forsyner benene fra rygmarven?|Benplexus (plexus lumbosacralis)
+Hvad hedder den nerve, der forsyner mellemgulvet fra nakkehvirvlerne?|N. phrenicus (C3-C5)
+Hvad hedder den nerve, der forsyner huden på overarmen og kaldes hudnerven?|N. cutaneus lateralis brachii
+Hvad hedder den nerve, der forsyner hånden og kaldes håndfladenerven?|N. medianus (håndfladen)
+Hvad hedder den nerve, der forsyner underarmen og kaldes underarmenerven?|N. ulnaris (underarm)
+Hvad hedder den nerve, der forsyner læggen og kaldes lægnerven?|N. suralis
+Hvad hedder den nerve, der forsyner foden og kaldes fodenerven?|N. plantaris
+Hvad hedder den nerve, der forsyner underbenets forside og kaldes underbenerven?|N. peroneus profundus (fibularis profundus)
+Hvad hedder den nerve, der forsyner underbenets bagside og kaldes dyb nerven?|N. tibialis (dyb)
+Hvad hedder den nerve, der forsyner hofte­leddet og kaldes hofte­nerven?|N. femoralis (hofte)
+Hvad hedder den nerve, der forsyner inderlåret og kaldes inder­nerven?|N. obturatorius (inderlår)
+Hvad hedder den nerve, der forsyner ballen og kaldes ballenerven?|N. gluteus superior
+Hvad hedder den nerve, der forsyner baglåret og kaldes baglårsnerven?|N. ischiadicus (sciatica)
+Hvad kaldes hjertets sammentrækning, der pumper blodet ud i karrene?|Systole
+Hvad kaldes hjertets afslapning, hvor kamrene fyldes med blod?|Diastole
+Hvad hedder den fase i hjerteslaget, hvor kamrene pumper blodet ud?|Ventrikelsystole
+Hvad hedder den fase, hvor forkamrene trækker sig sammen og fylder kamrene?|Atriesystole
+Hvor mange hjertekamre er der i et menneskehjerte?|Fire
+Hvilken del af hjertet modtager blod fra lungerne?|Venstre forhjerte
+Hvilken del af hjertet pumper blodet til lungerne?|Højre hjertekammer
+Hvilken del af hjertet pumper blodet ud i aorta?|Venstre hjertekammer
+Hvilken klap forhindrer blodet i at strømme tilbage fra venstre kammer til venstre forhjerte?|Mitralklappen
+Hvilken klap forhindrer blodet i at strømme tilbage fra højre kammer til højre forhjerte?|Trikuspidal­klappen
+Hvilken klap lukker aorta, når venstre kammer slapper af?|Aortaklappen
+Hvilken klap lukker lunge­arterien, når højre kammer slapper af?|Lunge­klappen
+Hvilken sinusknude er hjertets pacemaker?|Nodus sinoatrialis
+Hvilken knude sender det elektriske signal fra forkamrene til kamrene?|Nodus atrioventricularis
+Hvilket bundt fører signalet fra AV-knuden til kamrenes muskulatur?|His' bundt
+Hvilke fibre fører det elektriske signal ud til kamrenes muskulatur?|Purkinjefibre
+Hvad kaldes den elektriske over­ledning, der viser hjertets rytme på et EKG?|Elektrokardiogram (EKG)
+Hvilket kar fører blodet fra venstre hjertekammer til hele kroppen?|Aorta
+Hvilket kar fører blodet fra højre hjertekammer til lungerne?|Arteria pulmonalis
+Hvilket kar fører iltet blod fra lungerne til venstre forhjerte?|Vena pulmonalis
+Hvilket kar fører blodet fra kroppen tilbage til højre forhjerte?|Vena cava
+Hvilken pulsåre forsyner hjertet selv med blod?|Koronar­arterierne
+Hvilken pulsåre forsyner hjernen med blod fra halsen?|Arteria carotis
+Hvilken pulsåre forsyner armen med blod fra skulderen?|Arteria brachialis
+Hvilken pulsåre forsyner låret med blod fra lysken?|Arteria femoralis
+Hvilken pulsåre forsyner underbenet bag knæet?|Arteria poplitea
+Hvilken vene fører blodet fra benet til hjertet?|Vena femoralis
+Hvilken vene fører blodet fra armen til hjertet?|Vena brachialis
+Hvad kaldes de små blodkar, hvor blodet udveksler ilt og næringsstoffer med vævet?|Kapillærer
+Hvad er den normale puls for en voksen i hvile, ca.?|60-100 slag pr. minut
+Hvad er den normale systoliske blodtryk­værdi for en voksen, ca.?|120 mmHg
+Hvad er den normale diastoliske blodtryk­værdi for en voksen, ca.?|80 mmHg
+Hvor mange blodtyper findes der i ABO-systemet?|Fire
+Hvilken blodtype kaldes universaldonor i ABO- og Rh-systemet?|O Rh-negativ
+Hvilken blodtype kaldes universalmodtager i ABO- og Rh-systemet?|AB Rh-positiv
+Hvad kaldes den røde farvestof i blodet, der binder ilt?|Hæmoglobin
+Hvad kaldes de røde blodlegemer, der transporterer ilt?|Erytrocytter
+Hvad kaldes de hvide blodlegemer, der bekæmper infektioner?|Leukocytter
+Hvad kaldes de små blod­celler, der hjælper med at stoppe blødninger?|Trombocytter (blodplader)
+Hvad kaldes den flydende del af blodet, der indeholder antistoffer og næringsstoffer?|Plasma
+Hvor længe lever et rødt blodlegeme i gennemsnit, ca.?|Ca. 120 dage
+Hvilket organ producerer de fleste blodlegemer hos voksne?|Rød knoglemarv
+Hvilket organ lagrer blod og filtrerer gamle røde blodlegemer?|Milten
+Hvilket organ modner T-celler i barndommen?|Thymus
+Hvilken hvidelegeme producerer antistoffer?|Plasma­cellen
+Hvilken hvidelegeme æder bakterier ved fagocytose?|Neutrofille granulocytter
+Hvilken hvidelegeme reagerer stærkt på allergener og frigiver histamin?|Basofille granulocytter
+Hvilken hvidelegeme er stor, æder døde celler og producerer cytokiner?|Makrofag
+Hvad kaldes de hvidelegemer, der hjælper andre immunceller?|T-hjælperceller
+Hvad kaldes de hvidelegemer, der dræber virus­inficerede celler?|Cytotoksiske T-celler
+Hvad kaldes de celler, der producerer antistoffer efter modning af B-celler?|Plasma­celler
+Hvad kaldes det, som immun­systemet genkender som fremmed?|Antigen
+Hvad kaldes det protein, som immun­systemet producerer mod et antigen?|Antistof (immunoglobulin)
+Hvilket antistof er det mest almindelige i blodet?|IgG
+Hvilket antistof findes især i slim­hinden og modermælk?|IgA
+Hvilket antistof er det første, der dannes ved en infektion?|IgM
+Hvilket antistof er forbundet med allergier?|IgE
+Hvilket antistof overføres fra mor til foster gennem moderkagen?|IgG
+Hvad kaldes en træning af immun­systemet med et svækket eller dræbt patogen?|Vaccination
+Hvad kaldes den beskyttelse, immun­systemet husker efter vaccination eller sygdom?|Immunologisk hukommelse
+Hvad kaldes den del af immunsystemet, der reagerer hurtigt uden at genkende patogenet specifikt?|Medfødt immunforsvar
+Hvad kaldes den del af immunsystemet, der producerer specifikke antistoffer?|Erhvervet immunforsvar
+Hvad kaldes de celler, der producerer antistoffer i lymfeknuderne?|B-lymfocytter
+Hvad kaldes de celler, der modnes i thymus?|T-lymfocytter
+Hvad kaldes de celler, der æder døde celler og fremmede stoffer?|Makrofager
+Hvad kaldes de celler, der frigiver histamin ved allergi?|Mastceller
+Hvad kaldes de små hvidelegemer, der indeholder enzymer mod parasitter?|Eosinofille granulocytter
+Hvad kaldes de hvidelegemer, der er store og æder bakterier?|Monocytter
+Hvad kaldes blodets koagulations­protein, der omdannes til fibrin?|Fibrinogen
+Hvad kaldes enzymet, der omdanner fibrinogen til fibrin ved koagulation?|Thrombin
+Hvad kaldes den første fase af koagulationen, hvor blodet danner et fibrinnet?|Koagulations­kaskaden
+Hvad kaldes den del af blodet, der danner et gitter over et sår?|Fibrinnet
+Hvad kaldes det, der sker, når blodkarret trækker sig sammen ved blødning?|Vasokonstriktion
+Hvad kaldes det, der sker, når blodkarret udvider sig?|Vasodilation
+Hvad kaldes blodets evne til at størkne?|Koagulabilitet
+Hvad kaldes det stof i leveren, der hjælper med at transportere fedt?|Lipoproteiner
+Hvad kaldes de små fedt­partikler, der transporterer kolesterol i blodet?|Lipoproteiner
+Hvad kaldes de fedt­partikler, der transporterer kolesterol fra leveren til vævet?|LDL (low-density lipoprotein)
+Hvad kaldes de fedt­partikler, der transporterer kolesterol tilbage til leveren?|HDL (high-density lipoprotein)
+Hvad kaldes den sygdom, hvor kolesterol ophobes i arterierne?|Aterosklerose
+Hvad kaldes blod­prop i en arterie, der blokerer blodtilførslen?|Trombose
+Hvad kaldes en blod­prop, der løsriver sig og rejser med blodet?|Emboli
+Hvad kaldes hjertesvigt, hvor hjertet ikke kan pumpe nok blod?|Hjertesvigt (cardiac failure)
+Hvad kaldes akut manglende blodtilførsel til hjertemusklen?|Myokardieinfarkt
+Hvad kaldes blod­prop i hjernen, der forårsager slagtilfælde?|Hjerne­infarkt (apopleksi)
+Hvad kaldes højere blodtryk end normalt over lang tid?|Hypertension (forhøjet blodtryk)
+Hvad kaldes lavt blodtryk, der giver svimmelhed ved rejsning?|Hypotension (lavt blodtryk)
+Hvad kaldes rytmeforstyrrelse i hjertet?|Arytmie
+Hvad kaldes den almindeligste hjerterytmeforstyrrelse, hvor forkamrene flimrer?|Forhjerteflimren (atrial fibrillation)
+Hvad kaldes hjertets normale rytme, der starter i sinusknuden?|Sinusrytme
+Hvad kaldes den elektriske aktivitet i hjertet, der måles med elektroder?|EKG (elektrokardiogram)
+Hvad kaldes den smerte i brystet, der stråler til armen ved manglende blodtilførsel?|Angina pectoris
+Hvad kaldes lækage af luft ind i pleurarummet, så en lunge kollapser?|Pneumothorax
+Hvad kaldes den betændelse i lungerne, hvor alveolerne fyldes med væske?|Pneumoni (lunge­betændelse)
+Hvad kaldes den kroniske lunge­sygdom, hvor luftvejene indsnævres ved rygning?|KOL
+Hvad kaldes den allergiske lunge­sygdom, hvor bronkierne trækker sig sammen?|Astma
+Hvad kaldes den muskel, der adskiller brystet fra maven?|Mellemgulv (diaphragma)
+Hvad kaldes luftrøret, der fører luft fra struben til lungerne?|Trachea
+Hvad kaldes luftrørets første forgrening til hver lunge?|Hoved­bronkie
+Hvad kaldes de små luft­sække, hvor gasudvekslingen finder sted?|Alveoler
+Hvad kaldes de små luft­rør, der fører luft til alveolerne?|Bronkioler
+Hvad kaldes slimhinden, der dækker lungerne?|Pleurahinde
+Hvad kaldes rummet mellem de to pleurahinder?|Pleurarum
+Hvad kaldes den knogle, der danner brystkassens front?|Brystben (sternum)
+Hvad kaldes de knogler, der danner brystkassens sider?|Ribben (costae)
+Hvad kaldes den membran, der dækker struben og luftrøret?|Strube­dæksel (epiglottis)
+Hvad kaldes den del af luftvejene, der producerer stemme?|Strube (larynx)
+Hvad kaldes stemmebåndene, der vibrerer ved talen?|Stembånd (plica vocalis)
+Hvad kaldes den luft, der indåndes og udåndes i hvile?|Vejrtrækning (respiration)
+Hvad kaldes den normale vejrtrækningsfrekvens for en voksen, ca.?|12-16 vejrtrækninger pr. minut
+Hvad kaldes den gas, der transporteres fra lungerne til vævet?|Ilt (O2)
+Hvad kaldes den gas, der transporteres fra vævet til lungerne?|Kuldioxid (CO2)
+Hvad kaldes den pH-værdi i blodet, ca.?|7,35-7,45
+Hvad kaldes den syre, der dannes i vævet ved forbrænding?|Karbonsyre
+Hvad kaldes den proces, hvor cellerne bruger ilt til at frigøre energi?|Oxidativ fosforylering
+Hvad kaldes den proces, hvor cellerne producerer energi uden ilt?|Glykolyse
+Hvad kaldes det molekyle, der bærer energi i cellen?|ATP (adenosintrifosfat)
+Hvad kaldes den proces, hvor glucose nedbrydes i cellen?|Glykolyse
+Hvad kaldes den proces, hvor glucose omdannes til fedt?|Lipogenese
+Hvad kaldes den proces, hvor fedt omdannes til energi?|Beta­oxidation
+Hvad kaldes den proces, hvor protein nedbrydes til aminosyrer?|Proteolyse
+Hvad kaldes den proces, hvor aminosyrer dannes til nye proteiner?|Protein­syntese
+Hvad kaldes den proces, hvor DNA kopieres?|Replikation
+Hvad kaldes den proces, hvor DNA læses til mRNA?|Transskription
+Hvad kaldes den proces, hvor mRNA oversættes til protein?|Translation
+Hvad kaldes den proces, hvor cellen deler sig?|Mitose
+Hvad kaldes den proces, hvor kønsceller dannes?|Meiose
+Hvad kaldes den proces, hvor en celle dør programmeret?|Apoptose
+Hvad kaldes den proces, hvor cellen svulmer og brister?|Nekrose
+Hvad kaldes den proces, hvor vævet vokser og heler?|Regenerering
+Hvad kaldes den proces, hvor vævet erstattes af arvæv?|Fibrose
+Hvilket organ filtrerer blodet og danner urin?|Nyrerne
+Hvad kaldes nyrens mikroskopiske filtrationsenhed?|Nephron
+Hvad kaldes det klase af kapillærer i nephronet, der filtrerer blodet?|Glomerulus
+Hvad kaldes kapslen omkring glomerulus, der opsamler filtratet?|Bowmans kapsel
+Hvad kaldes nephronets første rør, hvor størstedelen af glukosen genoptages?|Proximalt tubulus
+Hvad kaldes nephronets sløjfe, der regulerer salt- og vandbalance?|Henles sløjfe
+Hvad kaldes nephronets rør, hvor ADH virker og vand genoptages?|Distale tubulus og samle­kanaler
+Hvad kaldes røret, der fører urin fra nyren til blæren?|Ureter
+Hvad kaldes blæren, der lagrer urinen?|Urin­blære (vesica urinaria)
+Hvad kaldes røret, der fører urin ud af kroppen?|Uretra
+Hvilket hormon mindsker vandudskillelsen fra nyrerne?|ADH (vasopressin)
+Hvilket hormon fra binyrebarken holder på natrium og vand i nyrerne?|Aldosteron
+Hvilket hormon stimulerer produktionen af røde blodlegemer i knoglemarven?|Erythropoietin
+Hvilket organ producerer galde og lagrer glykogen?|Lever
+Hvilket organ lagrer galden mellem måltiderne?|Galde­blære
+Hvilket organ producerer insulin og glukagon?|Bugspytkirtlen (pancreas)
+Hvilken del af bugspytkirtlen producerer hormoner i øerne?|Langerhans øer
+Hvilket enzym nedbryder fedt i bugspytkirtlens saft?|Lipase
+Hvilket enzym nedbryder stivelse i bugspytkirtlens saft?|Amylase
+Hvilket enzym nedbryder proteiner i bugspytkirtlens saft?|Trypsin
+Hvilket enzym nedbryder proteiner i maven ved lav pH?|Pepsin
+Hvilken syre produceres i mavesaften?|Saltsyre (HCl)
+Hvilket organ producerer mavesaft og slim?|Mavesækken (mave)
+Hvilket rør fører mad fra munden til mavesækken?|Spiserøret (oesophagus)
+Hvilken del af tarmen ligger først efter mavesækken?|Duodenum (tolv­fingertarm)
+Hvilken del af tyndtarmen følger duodenum?|Jejunum
+Hvilken del af tyndtarmen ender ved tyktarmen?|Ileum
+Hvilken del af tyktarmen stiger op langs højre side af maven?|Colon ascendens
+Hvilken del af tyktarmen løber tværs over maven?|Colon transversum
+Hvilken del af tyktarmen løber ned langs venstre side?|Colon descendens
+Hvilken del af tyktarmen bugter sig før endetarmen?|Colon sigmoideum
+Hvad kaldes den sidste del af tarmen før endetarmen?|Endetarm (rectum)
+Hvad kaldes de små fingerlignende fremspring i tyndtarmen, der øger optagelse?|Villi (tarm­villi)
+Hvad kaldes de små blodkar i villierne, der optager fedt?|Laktimaler
+Hvilket organ producerer enzymer til fordøjelse i mundhulen?|Spytkirtler
+Hvilket enzym i spyttet nedbryder stivelse?|Salivary amylase (ptyalin)
+Hvilket organ producerer slim til luftvejene og beskytter dem?|Næse­ og svælgslimhinde
+Hvilket organ i halsen producerer slim og hjælper med at beskytte luftvejene?|Mandlen (tonsil)
+Hvilket organ i halsen fanger bakterier ved indgangen til luftvejene?|Mandlen (tonsil)
+Hvor mange blivende tænder har en voksen typisk?|32
+Hvilke tænder bruges primært til at bide mad over?|Fortænder (incisivi)
+Hvilke tænder bruges til at rive mad i stykker?|Hundetænder (canini)
+Hvilke tænder bruges til at male mad med flader?|Kindtænder (præmolarer og molarer)
+Hvilke tænder bryder typisk frem sidst i ungdomsårene?|Visdomstænder (tredje molarer)
+Hvilket lag danner tanden hårde ydre beskyttelse?|Emalje
+Hvilket lag under emaljen danner tanden hovedmasse?|Dentin
+Hvilket væv inde i tanden indeholder nerve og blodkar?|Pulpa (tandnerv)
+Hvilket væv holder tandroden fast i tandkødet?|Parodontium
+Hvad kaldes de midlertidige tænder hos børn?|Mælketænder
+Hvilket organ danner den første del af fordøjelseskanalen?|Mundhulen
+Hvilket organ former maden til en bold og smager den?|Tungen (lingua)
+Hvilket organ danner stemmen ved at vibrere?|Struben (larynx)
+Hvad kaldes den lille klap, der lukker luftrøret ved synkning?|Epiglottis (strube­dæksel)
+Hvad kaldes de to stemmebånd, der vibrerer ved talen?|Vocale plicaer (stembånd)
+Hvilket organ danner den første forgrening af luftrøret til lungerne?|Hoved­bronki
+Hvor mange lapper har højre lunge?|Tre
+Hvor mange lapper har venstre lunge?|To
+Hvad kaldes den yderste membran, der dækker hver lunge?|Pleurahinde
+Hvad kaldes den sygdom, hvor luft lækker ind i pleura­rummet?|Pneumothorax
+Hvad kaldes den proces, hvor ilt diffunderer fra alveoler til kapillærer?|Gasudveksling (diffusion)
+Hvad kaldes den proces, hvor mellemgulvet trækker sig ned ved indånding?|Inspiration
+Hvad kaldes den proces, hvor luft strømmer ud af lungerne?|Exspiration
+Hvad kaldes en pludselig mangel på ilt i vævet?|Hypoksi
+Hvad kaldes en forhøjet koncentration af kuldioxid i blodet?|Hyperkapni
+Hvad kaldes en for lav koncentration af kuldioxid i blodet?|Hypokapni
+Hvad kaldes stop i vejrtrækningen?|Apnø
+Hvad kaldes dyb og hurtig vejrtrækning?|Hyperpnø
+Hvad kaldes leverens store højre og venstre afdelinger?|Leverlapper
+Hvilket stof lagrer leveren glucose som?|Glykogen
+Hvilket stof producerer leveren til at nedbryde fedt i tarmen?|Galde
+Hvilket organ neutraliserer giftstoffer i blodet?|Lever
+Hvilket organ producerer albumin, der binder væske i blodet?|Lever
+Hvilket organ producerer koagulations­faktorer?|Lever
+Hvilket organ lagrer jern og fedt?|Lever
+Hvilket organ i bughulen lagrer galdens, når den ikke bruges?|Galde­blære
+Hvilket organ producerer enzymer til fordøjelse af fedt, kulhydrat og protein?|Bugspytkirtlen
+Hvilket organ i halsen producerer skjoldbruskkirtelhormoner?|Skjoldbruskkirtlen
+Hvilket organ i halsen producerer calcitonin?|Skjoldbruskkirtlen
+Hvilket organ bag skjoldbruskkirtlen producerer parathyreoideahormon?|Parathyreoidea
+Hvilket organ over nyrerne producerer cortisol og aldosteron?|Binyrebark
+Hvilket organ inde i binyrerne producerer adrenalin?|Binyremarv
+Hvilket organ under hjernen producerer væksthormon?|Hypofyse
+Hvilket organ i hjernen producerer melatonin?|Koglekirtlen
+Hvilket organ i kroppen producerer testosteron hos mænd?|Testikler
+Hvilket organ producerer østrogen hos kvinder?|Æggestokke
+Hvilket organ producerer progesteron under graviditet?|Æggestokke og placenta
+Hvilket organ producerer oxytocin under fødsel?|Hypofyse (bag­hypofyse)
+Hvilket organ producerer prolaktin til mælke­produktion?|Hypofyse
+Hvilket organ producerer ADH til vandbalance?|Hypofyse (bag­hypofyse)
+Hvilket organ producerer ACTH til binyrebark­stimulering?|Hypofyse
+Hvilket organ producerer TSH til skjoldbruskkirtel­stimulering?|Hypofyse
+Hvilket organ producerer FSH og LH til køns­organer?|Hypofyse
+Hvilket organ producerer thyroxin og triiodthyronin?|Skjoldbruskkirtlen
+Hvilket organ producerer insulin til blodsukker­kontrol?|Bugspytkirtlen
+Hvilket organ producerer glukagon til blodsukker­stigning?|Bugspytkirtlen
+Hvilket organ producerer erythropoietin til røde blodlegemer?|Nyrerne
+Hvilket organ producerer renin til blodtryk­kontrol?|Nyrerne
+Hvilke celler producerer prostaglandiner fra membranlipider?|Vævsceller (f.eks. makrofager)
+Hvilke celler frigiver histamin ved allergi?|Mastceller og basofiler
+Hvilke celler producerer cytokiner ved inflammation?|Immun­celler
+Hvilke celler producerer interferoner ved virusinfektion?|Inficerede celler og immun­celler
+Hvilke celler producerer antistoffer?|Plasma­celler
+Hvilke celler producerer antistoffer i slim­hinden?|B-lymfocytter
+Hvilket organ producerer blodlegemer hos voksne?|Rød knoglemarv
+Hvilket organ producerer blodplader?|Knoglemarv (megakaryocytter)
+Hvilket organ producerer lymfe­celler?|Lymfe­væv og knoglemarv
+Hvilket organ producerer T-celler?|Thymus
+Hvilket organ producerer B-celler?|Knoglemarv
+Hvilket organ producerer monocytter?|Knoglemarv
+Hvilket organ producerer neutrofiler?|Knoglemarv
+Hvilket organ producerer eosinofiler?|Knoglemarv
+Hvilket organ producerer basofiler?|Knoglemarv
+Hvilket organ producerer lymfocytter?|Knoglemarv og lymfe­væv
+Hvilket organ producerer hvide blodlegemer?|Knoglemarv og lymfe­væv
+Hvilket hormon fra bugspytkirtlen sænker blodsukkeret?|Insulin
+Hvilket hormon fra skjoldbruskkirtlen regulerer stofskiftet?|Thyroxin (T4) og triiodthyronin (T3)
+Hvilket stof i føden er nødvendigt for skjoldbruskkirtelhormonernes dannelse?|Jod
+Hvilket hormon fra parathyreoidea hæver blodets calcium?|Parathyreoideahormon (PTH)
+Hvilket hormon fra skjoldbruskkirtlen sænker blodets calcium?|Calcitonin
+Hvilket hormon fra binyrebarken regulerer salt- og vandbalancen?|Aldosteron
+Hvilket hormon fra binyrebarken frigives ved stress og hæver blodsukkeret?|Cortisol
+Hvilket hormon fra binyremarven giver kamp- eller flugtreaktion?|Adrenalin
+Hvilket hormon fra binyremarven virker sammen med adrenalin?|Noradrenalin
+Hvilket hormon fra hypofysens baglob producerer vandbalance?|ADH (vasopressin)
+Hvilket hormon fra hypofysens forlob stimulerer binyrebarken?|ACTH
+Hvilket hormon fra hypofysens forlob stimulerer skjoldbruskkirtlen?|TSH
+Hvilket hormon fra hypofysens forlob stimulerer æggestokke og testikler?|FSH og LH
+Hvilket hormon fra hypofysens forlob stimulerer vækst hos børn?|Væksthormon (GH)
+Hvilket hormon fra hypofysens forlob stimulerer mælkedannelse?|Prolaktin
+Hvilket hormon fra hypofysens baglob stimulerer sammentrækning af livmoderen?|Oxytocin
+Hvilket hormon fra testiklerne stimulerer mandlig udvikling?|Testosteron
+Hvilket hormon fra æggestokkene stimulerer kvindelig udvikling?|Østrogen
+Hvilket hormon fra æggestokkene forbereder livmoderen på graviditet?|Progesteron
+Hvilket hormon fra koglekirtlen regulerer døgnrytmen?|Melatonin
+Hvilke hormoner fra fedtvæv og mave signalerer appetit og mæthed?|Leptin og ghrelin
+Hvilket hormon fra maven signalerer sult?|Ghrelin
+Hvilket hormon fra fedtvævet signalerer mæthed?|Leptin
+Hvilket hormon fra tarmen signalerer mæthed efter måltid?|GLP-1
+Hvilket hormon fra bugspytkirtlen hæver blodsukkeret ved lavt niveau?|Glukagon
+Hvilket hormon fra bugspytkirtlen hæmmer mavesaft?|Somatostatin
+Hvilket hormon fra hypothalamus hæmmer væksthormonet?|Somatostatin
+Hvilket hormon fra hypothalamus hæmmer prolaktin?|Dopamin
+Hvilket hormon fra hypofysens forlob stimulerer køns­organerne?|FSH og LH
+Hvilket hormon fra hypofysens forlob stimulerer vækst?|GH (væksthormon)
+Hvilket hormon fra hypofysens baglob styrer vandbalance?|ADH
+Hvilket hormon fra hypofysens baglob styrer fødsel?|Oxytocin
+Hvilket hormon fra binyrebarken styrer saltbalance?|Aldosteron
+Hvilket hormon fra binyrebarken styrer stress?|Cortisol
+Hvilket hormon fra binyremarven styrer kamp-flugt?|Adrenalin
+Hvilket hormon fra binyremarven styrer blodtryk?|Noradrenalin
+Hvilket hormon fra skjoldbruskkirtlen styrer stofskifte?|Thyroxin
+Hvilket hormon fra skjoldbruskkirtlen styrer calcium?|Calcitonin
+Hvilket hormon fra parathyreoidea styrer calcium?|PTH
+Hvilket hormon fra testiklerne styrer mandlig udvikling?|Testosteron
+Hvilket hormon fra æggestokkene styrer kvindelig udvikling?|Østrogen
+Hvilket hormon fra æggestokkene styrer livmoderen?|Progesteron
+Hvilket hormon fra koglekirtlen styrer døgnrytme?|Melatonin
+Hvilket hormon fra bugspytkirtlen styrer blodsukker ned?|Insulin
+Hvilket hormon fra bugspytkirtlen styrer blodsukker op?|Glukagon
+Hvilket hormon fra maven styrer sult?|Ghrelin
+Hvilket hormon fra fedtvævet styrer mæthed?|Leptin
+Hvilket hormon fra tarmen styrer mæthed?|GLP-1
+Hvad kaldes den nervecelle, der sender signaler i hjernen?|Neuron
+Hvad kaldes den del af nervecellen, der modtager signaler?|Dendrit
+Hvad kaldes den del af nervecellen, der sender signaler videre?|Axon
+Hvad kaldes den forbindelse mellem to nerveceller, hvor signalet sendes?|Synapse
+Hvilket stof sender signalet over synapsen i mange nerveceller?|Acetylcholin
+Hvilket signalstof hæmmer nervesignaler og beroliger hjernen?|GABA
+Hvilket signalstof er hjernens vigtigste exciterende transmitter?|Glutamat
+Hvilket signalstof er forbundet med belønning og bevægelse?|Dopamin
+Hvilket signalstof er forbundet med humør og søvn?|Serotonin
+Hvilket signalstof er forbundet med kamp- og flugtreaktion?|Noradrenalin
+Hvilket signalstof er forbundet med smertehæmning?|Endorfiner
+Hvilket signalstof frigives ved allergi fra mastceller?|Histamin
+Hvad kaldes de langvarige signaler, der går langs nervefibre?|Nervesignaler (aktionspotentialer)
+Hvad kaldes den beskyttende hinde omkring axoner, der fremskynder signalet?|Myelin (Schwann-celler)
+Hvad kaldes nervens del mellem to myelin­segmenter, hvor signalet springer videre?|Ranviers knude
+Hvad kaldes den samling af nerveceller, der styrer autonom funktion?|Hjernestammen
+Hvad kaldes den del af hjernen, der styrer balance og koordination?|Lille­hjerne (cerebellum)
+Hvad kaldes den del af hjernen, der styrer hukommelse og læring?|Hippocampus
+Hvad kaldes den del af hjernen, der styrer følelser og frygt?|Amygdala
+Hvad kaldes den del af hjernen, der styrer syn?|Occipitallappen
+Hvad kaldes den del af hjernen, der styrer hørelse?|Temporallappen
+Hvad kaldes den del af hjernen, der styrer sansning?|Parietallappen
+Hvad kaldes den del af hjernen, der styrer planlægning og motorik?|Frontallappen
+Hvad kaldes den del af hjernen, der styrer taleproduktion?|Broca-området
+Hvad kaldes den del af hjernen, der styrer tales forståelse?|Wernicke-området
+Hvad kaldes den del af hjernen, der styrer sult, tørst og temperatur?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer døgnrytmen?|Hypothalamus (SCN)
+Hvad kaldes den del af hjernen, der styrer hormoner?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer opmærksomhed?|Reticulær formation
+Hvad kaldes den del af hjernen, der styrer vågenhed?|Reticulær formation
+Hvad kaldes den del af hjernen, der styrer vejrtrækning?|Medulla oblongata
+Hvad kaldes den del af hjernen, der styrer hjerteslag?|Medulla oblongata
+Hvad kaldes den del af hjernen, der styrer blodtryk?|Medulla oblongata
+Hvad kaldes den del af hjernen, der styrer fordøjelse?|Medulla oblongata
+Hvad kaldes den del af hjernen, der styrer kirtler?|Hypothalamus
+Hvad kaldes den nervebundt, der løber ned gennem rygsøjlen?|Rygmarv (medulla spinalis)
+Hvad kaldes den del af nervesystemet, der styrer hjerteslag og vejrtrækning automatisk?|Det autonome nervesystem
+Hvad kaldes den del af det autonome nervesystem, der aktiveres ved stress?|Det sympatiske nervesystem
+Hvad kaldes den del af det autonome nervesystem, der aktiveres ved hvile?|Det parasympatiske nervesystem
+Hvad kaldes den hurtige, ufrivillige reaktion på en stimulus?|Refleks
+Hvad kaldes refleksen, hvor benet sparker frem, når knæet tæres?|Knærefleks (patellarrefleks)
+Hvad kaldes refleksen, hvor øjet blinker ved berøring?|Blinkrefleks
+Hvad kaldes refleksen, hvor pupillen trækker sig sammen i lys?|Pupillerefleks
+Hvad kaldes refleksen, hvor barnet griber fat med hånden?|Grebrefleks
+Hvad kaldes refleksen, hvor barnet trækker benet til sig ved berøring?|Mororeflex (Moro-refleks)
+Hvad kaldes den fase af søvnen, hvor hjernen er aktiv og drømme opstår?|REM-søvn
+Hvad kaldes de dybe søvnfaser, hvor kroppen restituerer?|NREM-søvn (dyb søvn)
+Hvad kaldes den søvnfase, hvor musklerne er afslappede og øjnene bevæger sig?|REM-søvn
+Hvad kaldes den søvnfase, hvor kroppen er i dyb hvile?|Dyb søvn (stadium 3-4 NREM)
+Hvad kaldes den søvnfase, hvor man først falder i søvn?|Let søvn (stadium 1-2 NREM)
+Hvad kaldes den korttidshukommelse, der holder oplysninger kort tid?|Korttidshukommelse
+Hvad kaldes den langtidshukommelse, der holder oplysninger længe?|Langtidshukommelse
+Hvad kaldes hukommelsen for fakta og begivenheder?|Deklarativ hukommelse
+Hvad kaldes hukommelsen for færdigheder og vaner?|Procedural hukommelse
+Hvad kaldes hukommelsen for følelser?|Emotionel hukommelse
+Hvad kaldes hukommelsen for rum og navigation?|Rumlig hukommelse
+Hvad kaldes hukommelsen for ansigter?|Ansigts­hukommelse
+Hvad kaldes hukommelsen for navne?|Navne­hukommelse
+Hvad kaldes hukommelsen for ord?|Ord­hukommelse
+Hvad kaldes hukommelsen for billeder?|Billed­hukommelse
+Hvad kaldes hukommelsen for lyde?|Lyd­hukommelse
+Hvad kaldes hukommelsen for dufte?|Duft­hukommelse
+Hvad kaldes hukommelsen for smag?|Smags­hukommelse
+Hvilken bakterie forårsager kighoste?|Bordetella pertussis
+Hvilken bakterie forårsager salmonellainfektion med diarré?|Salmonella (enterica)
+Hvilken bakterie forårsager meningokoksygdom?|Neisseria meningitidis
+Hvilken bakterie forårsager lungebetændelse hos voksne ofte?|Streptococcus pneumoniae
+Hvilken bakterie forårsager Lyme-sygdom overført af flåter?|Borrelia burgdorferi
+Hvilken bakterie forårsager gangræn med gasdannelse?|Clostridium perfringens
+Hvilken bakterie forårsager hudinfektionen stafylokokker?|Staphylococcus aureus
+Hvilken bakterie forårsager streptokokangina?|Streptococcus pyogenes
+Hvilken bakterie forårsager urinvejsinfektion hyppigst?|Escherichia coli
+Hvilken bakterie forårsager mavebetændelse med blodig diarré?|Shigella
+Hvilken bakterie forårsager madforgiftning med opkast og diarré?|Campylobacter jejuni
+Hvilken bakterie forårsager legionærsyge?|Legionella pneumophila
+Hvilken bakterie forårsager cat scratch-sygdom?|Bartonella henselae
+Hvilken bakterie forårsager lepra (spedalskhed)?|Mycobacterium leprae
+Hvilken bakterie forårsager difterisom lignende halsbetændelse?|Corynebacterium diphtheriae
+Hvilken bakterie forårsager stafylokokhudbetændelse?|Staphylococcus aureus
+Hvilken bakterie forårsager streptokokhudbetændelse?|Streptococcus pyogenes
+Hvilken bakterie forårsager blodforgiftning ved årebetændelse?|Staphylococcus aureus
+Hvilken bakterie forårsager sepsis?|Staphylococcus aureus / Streptococcus pyogenes
+Hvilken bakterie forårsager lungesygdommen tuberkulose?|Mycobacterium tuberculosis
+Hvilken bakterie forårsager knogletuberkulose?|Mycobacterium tuberculosis
+Hvilken bakterie forårsager mave­tuberkulose?|Mycobacterium tuberculosis
+Hvilken bakterie forårsager urin­tuberkulose?|Mycobacterium tuberculosis
+Hvilken bakterie forårsager hjerne­tuberkulose?|Mycobacterium tuberculosis
+Hvilken bakterie forårsager øje­tuberkulose?|Mycobacterium tuberculosis
+Hvilken bakterie forårsager hud­tuberkulose?|Mycobacterium tuberculosis
+Hvilken virus forårsager rubéola (tysk mæslinger)?|Rubéola­virus
+Hvilken virus forårsager forkølelse ofte?|Rhinovirus
+Hvilken virus forårsager hepatit A?|Hepatitis A-virus
+Hvilken virus forårsager hepatit B?|Hepatitis B-virus
+Hvilken virus forårsager hepatit C?|Hepatitis C-virus
+Hvilken virus forårsager HIV-sygdom?|HIV (humant immundefektvirus)
+Hvilken virus forårsager herpes i munden?|HSV-1 (herpes simplex 1)
+Hvilken parasit forårsager malaria?|Plasmodium
+Hvilken art af Plasmodium forårsager den alvorligste form af malaria i tropikerne?|Plasmodium falciparum
+Hvilken art af Plasmodium forårsager malaria med 72 timers febermønster?|Plasmodium malariae
+Hvilken art af Plasmodium forårsager malaria med 48 timers febermønster?|Plasmodium vivax
+Hvilken parasit forårsager skistosomiasis?|Schistosoma
+Hvilken parasit forårsager giardiasis i tarmen?|Giardia lamblia
+Hvilken parasit forårsager amøbe­diarré?|Entamoeba histolytica
+Hvilken parasit forårsager cryptosporidiosis i tarmen?|Cryptosporidium
+Hvilken orm forårsager enterobiasis (børneorm)?|Enterobius vermicularis
+Hvilken orm forårsager ascariasis?|Ascaris lumbricoides
+Hvilken orm forårsager trichinosis?|Trichinella spiralis
+Hvilken orm forårsager echinokokkose?|Echinococcus
+Hvilken orm forårsager fascioliasis?|Fasciola hepatica
+Hvilken orm forårsager ankylostomiasis?|Necator americanus
+Hvilken orm forårsager strongyloidiasis?|Strongyloides stercoralis
+Hvilken protozo forårsager trypanosomiasis (sovesyge)?|Trypanosoma brucei
+Hvilken protozo forårsager leishmaniasis?|Leishmania
+Hvilken svamp forårsager ringorm på huden?|Trichophyton (dermatofyt)
+Hvilken svamp forårsager candidiasis i skeden?|Candida albicans
+Hvilken svamp forårsager hud­infektionen fodsvamp?|Trichophyton rubrum
+Hvilken svamp forårsager lungesygdommen aspergillose?|Aspergillus
+Hvilken svamp forårsager hudsygdommen tinea?|Dermatofyt
+Hvilken svamp forårsager neglesvamp?|Trichophyton
+Hvilken svamp forårsager munden hvidt plet (oral trøske)?|Candida albicans
+Hvilken sygdom skyldes mangel på insulin hos type 1-diabetikere?|Diabetes type 1
+Hvilken sygdom skyldes insulin­resistens hos type 2-diabetikere?|Diabetes type 2
+Hvilken sygdom skyldes for højt blodsukker over lang tid?|Diabetes mellitus
+Hvilken sygdom skyldes for højt blodsukker?|Hyperglykæmi
+Hvilken sygdom skyldes for lavt calcium i blodet?|Hypokalcæmi
+Hvilken sygdom skyldes for højt calcium i blodet?|Hyperkalcæmi
+Hvilken sygdom skyldes for lavt jern i blodet?|Jernmangel­anæmi
+Hvilken sygdom skyldes for højt jern i kroppen?|Hæmokromatose
+Hvilken sygdom skyldes for lavt vitamin B12?|Perniciøs anæmi (B12-mangel)
+Hvilken sygdom skyldes for lavt folat?|Folatmangel­anæmi
+Hvilken sygdom skyldes for højt urinsyre i blodet?|Urin­syre­gigt
+Hvilken sygdom skyldes urinsyrekrystaller i led?|Urin­syre­gigt
+Hvilken sygdom skyldes slidgigt i led?|Artrose (slidgigt)
+Hvilken sygdom skyldes auto­immun betændelse i led?|Reumatoid artrit
+Hvilken sygdom skyldes auto­immun betændelse i tarmen?|Crohns sygdom og ulcerøs colitis
+Hvilken sygdom skyldes forstyrret skjoldbruskkirtel med for meget hormon?|Hypertyreose
+Hvilken sygdom skyldes for lidt skjoldbruskkirtelhormon?|Hypothyreose
+Hvilken sygdom skyldes for meget væksthormon hos voksne?|Akromegali
+Hvilken sygdom skyldes for lidt væksthormon hos børn?|Væksthormonmangel (dwarfisme)
+Hvilken sygdom skyldes for meget cortisol?|Cushings syndrom
+Hvilken sygdom skyldes auto­immun ødelæggelse af bugspytkirtel­betacellerne?|Diabetes type 1
+Hvilken sygdom skyldes insulin­resistens og relativ insulinmangel?|Diabetes type 2
+Hvilken sygdom skyldes forhøjet blodtryk over lang tid?|Hypertension
+Hvilken sygdom skyldes åreforkalkning i krans­arterierne?|Koronar hjertesygdom
+Hvilken sygdom skyldes akut blod­prop i hjertemusklen?|Myokardieinfarkt (hjerte­anfald)
+Hvilken sygdom skyldes akut blod­prop i hjernen?|Hjerne­infarkt (apopleksi)
+Hvilken sygdom skyldes forsnævring af luftvejene ved allergi?|Astma
+Hvilken kronisk lunge­sygdom skyldes primært rygning og luftvejs­skade?|KOL
+Hvilken sygdom skyldes for lavt hæmoglobin i blodet?|Anæmi
+Hvilken sygdom skyldes for højt kolesterol og fedtstoffer?|Hyperlipidæmi
+Hvilken sygdom skyldes forhøjet blodsukker?|Hyperglykæmi
+Hvilken sygdom skyldes for lavt blodtryk ved rejsning?|Orto­statisk hypotension
+Hvilken sygdom skyldes for højt blodtryk i lungerne?|Lunge­hypertension
+Hvilken sygdom skyldes forhøjet blodtryk i arterierne?|Arteri­hypertension
+Hvilken tilstand opstår, når blodtrykket i lunge­arterierne er forhøjet?|Lunge­hypertension
+Hvilken autoimmun sygdom ødelægger myelin i centralnervesystemet?|Multipel sklerose
+Hvilken autoimmun sygdom angriber led og giver smerte og hævelse?|Reumatoid artrit
+Hvilken autoimmun sygdom angriber tyndtarmen og skyldes gluten?|Cøliaki
+Hvilken autoimmun sygdom angriber skjoldbruskkirtlen og giver forhøjet stofskifte?|Graves sygdom
+Hvilken autoimmun sygdom angriber skjoldbruskkirtlen og giver for lavt stofskifte?|Hashimotos sygdom
+Hvilken autoimmun sygdom angriber røde blodlegemer?|Autoimmun hæmolytisk anæmi
+Hvilken autoimmun sygdom angriber bugspytkirtlen?|Diabetes type 1
+Hvilken autoimmun sygdom angriber leveren?|Autoimmun hepatitis
+Hvilken autoimmun sygdom angriber nyrerne med nyresvigt?|Lupus nefritis (SLE)
+Hvilken autoimmun sygdom angriber huden med udslæt og smerter?|Systemisk lupus erythematosus (SLE)
+Hvilken neurologisk sygdom skyldes tab af dopaminproducerende nerveceller?|Parkinsons sygdom
+Hvilken neurologisk sygdom skyldes amyloidplaques i hjernen?|Alzheimers sygdom
+Hvilken neurologisk sygdom skyldes gentagne anfald?|Epilepsi
+Hvilken neurologisk sygdom skyldes gentagne hovedpineanfald?|Migræne
+Hvilken neurologisk sygdom skyldes forstyrret søvn og muskelafslapning?|Narcolepsi
+Hvilken neurologisk sygdom skyldes betændelse i hjernens overflade?|Meningitis
+Hvilken neurologisk sygdom skyldes betændelse i hjernens væv?|Encephalitis
+Hvilken neurologisk sygdom skyldes beskadigelse af nerverne i arme og ben?|Polyneuropati
+Hvilken neurologisk sygdom skyldes forstyrret signal mellem nerve og muskel?|Myastenia gravis
+Hvilken neurologisk sygdom skyldes forstyrret balance og gang?|Cerebellar ataksi
+Hvilken neurologisk sygdom skyldes forstyrret hukommelse og tænkning?|Demens
+Hvilken neurologisk sygdom skyldes forstyrret tale?|Afasie
+Hvilken neurologisk sygdom skyldes forstyrret syn?|Optisk neuritis
+Hvilken neurologisk sygdom skyldes forstyrret hørelse?|Hørelse­tab (sensorineural)
+Hvilken neurologisk sygdom skyldes forstyrret lugt?|Anosmi
+Hvilken neurologisk sygdom skyldes forstyrret smag?|Dysgeusi
+Hvilken neurologisk sygdom skyldes forstyrret berøring?|Numbness / paræstesi
+Hvilken neurologisk sygdom skyldes forstyrret smerte?|Neuropatisk smerte
+Hvilken neurologisk sygdom skyldes forstyrret bevægelse?|Parkinsons sygdom
+Hvilken neurologisk sygdom skyldes forstyrret muskelstyrke?|Muskel­svækkelse (myopati)
+Hvilken neurologisk sygdom skyldes forstyrret muskeltonus?|Dystoni
+Hvilken neurologisk sygdom skyldes forstyrret reflekser?|Hyperrefleksi
+Hvilken neurologisk sygdom skyldes forstyrret gang?|Gangsygdom (gait disorder)
+Hvilken neurologisk sygdom skyldes forstyrret balance?|Svimmelhed (vertigo)
+Hvilken neurologisk sygdom skyldes forstyrret opmærksomhed?|ADHD
+Hvilken neurologisk sygdom skyldes forstyrret hyperaktivitet?|ADHD
+Hvilken neurologisk sygdom skyldes forstyrret impulsivitet?|ADHD
+Hvilken neurologisk sygdom skyldes forstyrret koncentration?|ADHD
+Hvilken neurologisk sygdom skyldes forstyrret hukommelse?|Demens
+Hvilken neurologisk sygdom skyldes forstyrret tænkning?|Demens
+Hvilken neurologisk sygdom skyldes forstyrret følelser?|Depression
+Hvilken neurologisk sygdom skyldes forstyrret humør?|Bipolar lidelse
+Hvilken neurologisk sygdom skyldes forstyrret angst?|Generaliseret angstlidelse
+Hvilken neurologisk sygdom skyldes forstyrret frygt?|Paniklidelse
+Hvilken neurologisk sygdom skyldes forstyrret stress?|Posttraumatisk stress (PTSD)
+Hvilken kræftform opstår i melanocytter i huden?|Melanom
+Hvilken kræftform opstår i basal­cellers lag i huden?|Basalcelle­carcinom
+Hvilken kræftform opstår i squamøse celler i huden?|Plate­epitel­carcinom (squamøst cellecarcinom)
+Hvilken kræftform opstår i brystets kirtelvæv?|Bryst­kræft
+Hvilken kræftform opstår i prostata?|Prostata­kræft
+Hvilken kræftform opstår i tyk­tarmen?|Tyktarms­kræft (kolorektal kræft)
+Hvilken kræftform opstår i lungerne?|Lunge­kræft
+Hvilken kræftform opstår i leveren?|Lever­kræft (hepatocellulært carcinom)
+Hvilken kræftform opstår i nyrerne?|Nyre­kræft
+Hvilken kræftform opstår i blodet og knoglemarven?|Leukæmi
+Hvilken kræftform opstår i lymfesystemet?|Lymfom
+Hvilken kræftform opstår i skjoldbruskkirtlen?|Skjoldbruskkirtel­kræft
+Hvilken kræftform opstår i bugspytkirtlen?|Bugspytkirtel­kræft
+Hvilken kræftform opstår i æggestokkene?|Æggestok­kræft
+Hvilken kræftform opstår i livmoderen?|Livmoder­kræft
+Hvilken kræftform opstår i halsen?|Hals­kræft
+Hvilken kræftform opstår i struben?|Strube­kræft
+Hvilken kræftform opstår i spiserøret?|Spiserørs­kræft
+Hvilken kræftform opstår i mavesækken?|Mave­kræft
+Hvilken kræftform opstår i hjernen?|Hjerne­kræft (gliom)
+Hvilken kræftform opstår i knoglerne?|Knoglesvulst (osteosarkom)
+Hvilken sygdom skyldes tab af knoglemasse med alder?|Osteoporose
+Hvilken knoglesygdom er en ondartet knoglesvulst, der hyppigst rammer unge?|Osteosarkom
+Hvilken sygdom skyldes knogle­brud ved minimal belastning?|Osteoporose
+Hvilken sygdom skyldes betændelse i knoglen?|Osteomyelitis
+Hvilken sygdom skyldes betændelse i led­brusken?|Artrose
+Hvilken sygdom skyldes betændelse i senen?|Tendinitis
+Hvilken sygdom skyldes betændelse i ledbåndet?|Ligament­betændelse (ligamentitis)
+Hvilken sygdom skyldes betændelse i bursa?|Bursitis
+Hvilken sygdom skyldes betændelse i huden?|Dermatitis
+Hvilken sygdom skyldes betændelse i øjet?|Conjunctivitis (øjenbetændelse)
+Hvilken sygdom skyldes betændelse i øret?|Otitis media
+Hvilken sygdom skyldes betændelse i mellemøret?|Otitis media
+Hvilken sygdom skyldes betændelse i indre øre og balanceorgan?|Labyrinthitis
+Hvilken sygdom skyldes betændelse i halsen?|Pharyngitis
+Hvilken sygdom skyldes betændelse i mandlen?|Tonsillitis
+Hvilken sygdom skyldes betændelse i bihulen?|Sinusitis
+Hvilken sygdom skyldes betændelse i luftrøret?|Tracheitis
+Hvilken sygdom skyldes betændelse i bronkierne?|Bronchitis
+Hvilken sygdom skyldes betændelse i lungerne?|Pneumoni
+Hvilken sygdom skyldes betændelse i hjertet?|Myocarditis
+Hvilken sygdom skyldes betændelse i hjertemusklen?|Myocarditis
+Hvilken sygdom skyldes betændelse i hjertemembranen?|Pericarditis
+Hvilken sygdom skyldes betændelse i lever?|Hepatitis
+Hvilken sygdom skyldes betændelse i galdeblære?|Cholecystitis
+Hvilken sygdom skyldes betændelse i bugspytkirtel?|Pankreatitis
+Hvilken sygdom skyldes betændelse i nyre?|Pyelonefritis
+Hvilken sygdom skyldes betændelse i blære?|Cystitis
+Hvilken sygdom skyldes betændelse i urinveje?|Urin­vejsinfektion (UTI)
+Hvilken sygdom skyldes betændelse i tarmen?|Enteritis
+Hvilken sygdom skyldes betændelse i tyktarm?|Colitis
+Hvilken sygdom skyldes betændelse i mave?|Gastritis
+Hvilket vitamin er nødvendigt for synet og findes i gulerødder?|Vitamin A (retinol)
+Hvilket vitamin forhindrer skørbug ved at støtte bindevæv?|Vitamin C (ascorbinsyre)
+Hvilket vitamin er nødvendigt for blodets koagulation?|Vitamin K
+Hvilket vitamin hjælper med at optage calcium i knogler?|Vitamin D
+Hvilket B-vitamin forhindrer beriberi?|Vitamin B1 (thiamin)
+Hvilket B-vitamin forhindrer pellagra?|Vitamin B3 (niacin)
+Hvilket B-vitamin er nødvendigt for røde blodlegemer?|Vitamin B12 (cobalamin)
+Hvilket B-vitamin er nødvendigt for fostrets nerve­rør?|Folat (vitamin B9)
+Hvilket B-vitamin er nødvendigt for energi­stofskiftet og findes i kød?|Vitamin B2 (riboflavin)
+Hvilket B-vitamin er nødvendigt for hud og hår og findes i æg?|Vitamin B5 (pantothensyre)
+Hvilket B-vitamin er nødvendigt for nervesystemet og findes i fisk?|Vitamin B6 (pyridoxin)
+Hvilket vitamin er fedtopløseligt og beskytter celler mod oxidation?|Vitamin E
+Hvilket fedtopløseligt vitamin findes i lever og æggeblomme?|Vitamin A
+Hvilket vand­opløseligt vitamin findes i citrusfrugter?|Vitamin C
+Hvilket vitamin dannes i huden ved sollys?|Vitamin D
+Hvilket vitamin findes i grønne blade og hjælper koagulation?|Vitamin K
+Hvilket vitamin findes i mejeriprodukter og er vigtigt for synet?|Vitamin A
+Hvilket vitamin findes i fisk og er vigtigt for knogler?|Vitamin D
+Hvilket vitamin findes i kornprodukter og er vigtigt for nervesystemet?|Vitamin B1
+Hvilket vitamin findes i kød og er vigtigt for røde blodlegemer?|Vitamin B12
+Hvilket vitamin findes i grønne blade og er vigtigt for fostret?|Folat
+Hvilket mineral er vigtigt for knogler og tænder?|Calcium
+Hvilket mineral er vigtigt for hæmoglobin og ilttransport?|Jern
+Hvilket mineral er vigtigt for skjoldbruskkirtelhormoner?|Jod
+Hvilket mineral er vigtigt for nerve­s og muskel­funktion?|Kalium
+Hvilket mineral er vigtigt for væskebalance og blodtryk?|Natrium
+Hvilket mineral er vigtigt for enzymer og smag?|Zink
+Hvilket mineral er vigtigt for knogler og energi­stofskifte?|Fosfor
+Hvilket mineral er vigtigt for muskler og nerver?|Magnesium
+Hvilket mineral er vigtigt for antioxidanter og skjoldbruskkirtlen?|Selen
+Hvilket mineral er vigtigt for blodkar og nervesystem?|Kobber
+Hvilket mineral er vigtigt for enzymer i kroppen?|Mangan
+Hvilket mineral er vigtigt for skjoldbruskkirtlen og sto­fskiftet?|Jod
+Hvilket mineral er vigtigt for musklerne og hjælper med at holde på vand?|Kalium
+Hvilket mineral er vigtigt for knoglerne og hjælper med at holde på calcium?|Magnesium
+Hvilket mineral er vigtigt for blodets koagulation?|Calcium
+Hvilken dansk fødevare er kendt for sit høje indhold af fiber?|Rugbrød
+Hvilken dansk fødevare indeholder meget calcium og findes i glas?|Mælk
+Hvilken dansk ret består traditionelt af brød med pålæg og pynt?|Smørrebrød
+Hvilken dansk ret består af stegt svinekød, persillesovs og kartofler?|Stegt flæsk med persillesovs
+Hvilken dansk ret består af bønner og pølser?|Bønner med pølse
+Hvilken dansk ret består af æg og kartofler i ovn?|Æggekage
+Hvilken dansk ret består af fiskefars og kartoffel?|Fiskefrikadeller
+Hvilken dansk ret består af kødfars og kartoffel?|Kødfrikadeller
+Hvilken dansk ret består af kartoffelmos og fløde?|Kartoffelmos
+Hvilken dansk ret består af fisksuppe med fløde?|Fisksuppe
+Hvilken dansk ret består af grøntsagssuppe?|Grøntsagssuppe
+Hvilken dansk ret består af kødsuppe?|Kødsuppe
+Hvilken dansk ret består af flæskesteg med kartoffel?|Flæskesteg
+Hvilken dansk fødevare indeholder omega-3-fedtsyrer?|Fedt fisk (laks, makrel)
+Hvilken fødevare indeholder meget vitamin C?|Citrusfrugter (appelsiner)
+Hvilken fødevare indeholder meget vitamin K?|Grønne blade (spinat)
+Hvilken fødevare indeholder meget jern?|Rødt kød og bønner
+Hvilken fødevare indeholder meget calcium?|Mejeriprodukter
+Hvilken fødevare indeholder meget kalium?|Bananer og kartoffel
+Hvilken fødevare indeholder meget magnesium?|Nødder og fuldkornsprodukter
+Hvilken fødevare indeholder meget zink?|Østers og kød
+Hvilken fødevare indeholder meget selen?|Paranødder
+Hvilken fødevare indeholder meget kobber?|Østers og lever
+Hvilken fødevare indeholder meget mangan?|Grønne blade og nødder
+Hvilken fødevare indeholder meget folat?|Grønne blade og bønner
+Hvilken fødevare indeholder meget vitamin B12?|Kød og mejeriprodukter
+Hvilken fødevare indeholder meget vitamin D?|Fedt fisk og sollys
+Hvilken fødevare indeholder meget vitamin A?|Lever og gulerødder
+Hvilken fødevare indeholder meget vitamin E?|Nødder og vegetabilske olier
+Hvilken fødevare indeholder meget fiber?|Fuldkornsprodukter og grøntsager
+Hvilken fødevare indeholder meget protein?|Kød, fisk, æg og bønner
+Hvilken fødevare indeholder meget kulhydrat?|Brød, pasta og ris
+Hvilken fødevare indeholder meget fedt?|Smør, ost og olie
+Hvilken fødevare indeholder meget sukker?|Sodavand og slik
+Hvilken fødevare indeholder meget salt?|Bearbejdet kød og chips
+Hvilken fødevare indeholder meget vand?|Agurk og vandmelon
+Hvilken fødevare indeholder meget C-vitamin?|Citrusfrugter
+Hvilken fødevare indeholder meget D-vitamin?|Fedt fisk
+Hvilken fødevare indeholder meget A-vitamin?|Lever
+Hvilken fødevare indeholder meget E-vitamin?|Nødder
+Hvilken fødevare indeholder meget K-vitamin?|Spinat
+Hvilken fødevare indeholder meget B1-vitamin?|Kornprodukter og kød
+Hvilken fødevare indeholder meget B2-vitamin?|Mejeriprodukter og kød
+Hvilken fødevare indeholder meget B3-vitamin?|Kød og fisk
+Hvilken fødevare indeholder meget B5-vitamin?|Æg og kød
+Hvilken fødevare indeholder meget B6-vitamin?|Fisk og kød
+Hvilken fødevare indeholder meget B9-vitamin?|Grønne blade
+Hvilken fødevare indeholder meget B12-vitamin?|Kød og mejeri
+Hvilken fødevare indeholder meget calcium?|Mælk
+Hvilken fødevare indeholder meget jern?|Rødt kød
+Hvilken fødevare indeholder meget jod?|Salt og tang
+Hvilken fødevare indeholder meget kalium?|Banan
+Hvilken fødevare indeholder meget natrium?|Salt
+Hvilken fødevare indeholder meget fosfor?|Kød og mejeri
+I hvilket år åbnede Rigshospitalet i København?|1757
+Hvilken dansk institution blev grundlagt i 1902 og arbejder med smitsomme sygdomme?|Statens Serum Institut
+Hvilken dansk læge modtog Nobelprisen i 1903 for lysbehandling?|Niels Ryberg Finsen
+Hvilken dansk bakteriolog opfandt Gram-farvningen i 1884?|Hans Christian Gram
+Hvilken dansk fysiolog modtog Nobelprisen i 1920 for kapillærundersøgelser?|August Krogh
+Hvilken dansk forsker beskrev Bohr-effekten for hæmoglobins iltbinding?|Christian Bohr
+Hvilken dansk forsker opdagede vitamin K i København i 1929?|Søren Peder Dam
+I hvilket år fik en person første gang insulinbehandling mod diabetes?|1922
+Hvilket dansk firma havde oprindelse i Nordisk Insulinlaboratorium?|Novo Nordisk
+Hvilket dansk hospital er Danmarks største og kaldes Riget?|Rigshospitalet
+Hvilken dansk sundhedsmyndighed udfører risikovurderinger og vaccinationsprogrammer?|Sundhedsstyrelsen
+Hvilket dansk sundhedstelefonsnummer er kendt for rådgivning?|1818
+Hvilket dansk nødnummer gælder for hele EU?|112
+Hvilken nordisk hovedstad huser Karolinska Institutet?|Stockholm
+I hvilket år blev Karolinska Institutet grundlagt?|1810
+Hvilken dansk by huser Statens Serum Institut?|København
+Hvilken dansk by huser Rigshospitalet?|København
+Hvilken dansk by huser Danmarks første universitet?|København
+Hvilken dansk læge opdagede Gram-farvningen?|Hans Christian Gram
+Hvilken dansk læge modtog Nobelprisen for lysbehandling?|Niels Ryberg Finsen
+Hvilken dansk læge modtog Nobelprisen for kapillærundersøgelser?|August Krogh
+Hvilken dansk forsker opdagede vitamin K?|Søren Peder Dam
+Hvilken dansk forsker beskrev Bohr-effekten?|Christian Bohr
+Hvilken dansk institution grundlagdes i 1902?|Statens Serum Institut
+Hvilket hospital åbnede i 1757?|Rigshospitalet
+Hvilket hospital er Danmarks største?|Rigshospitalet
+Hvilken nordisk by er Karolinska Institutets by?|Stockholm
+Hvilken nordisk by er Danmarks største?|København
+Hvilken nordisk by er Sveriges største?|Stockholm
+Hvilken nordisk by er Norges største?|Oslo
+Hvilken nordisk by er Finlands største?|Helsingfors
+Hvilken nordisk by er Islands største?|Reykjavik
+Hvilken nordisk by er Danmarks hovedstad?|København
+Hvilken nordisk by er Sveriges hovedstad?|Stockholm
+Hvilken nordisk by er Norges hovedstad?|Oslo
+Hvilken nordisk by er Finlands hovedstad?|Helsingfors
+Hvilken nordisk by er Islands hovedstad?|Reykjavik
+Hvilken dansk region var ansvarlig for sundhed efter 2007?|Regionerne
+Hvor mange danske regioner er der efter 2007?|Fem
+Hvilken dansk sundhedsordning er finansieret af skatter?|Offentligt sundhedsvæsen
+Hvilken dansk sundhedstjeneste er gratis for borgerne?|Almen læge­behandling (sygesikring)
+Hvilken dansk sundhedsordning dækker vaccinationer?|Vaccinationsprogrammet
+Hvilken dansk sundhedsordning dækker børns vaccinationer?|Børnevaccinationsprogrammet
+Hvilken dansk vaccination tilbydes til personer over 65 år mod influenza?|Influenza­vaccination
+Hvilken dansk sundhedsordning dækker rejsevaccinationer?|Rejsevaccination
+Hvilken dansk sundhedsordning dækker influenza­vaccinationer?|Influenza­vaccination
+Hvilken dansk sundhedsordning dækker HPV-vaccinationer?|HPV-vaccination
+Hvilken dansk sundhedsordning dækker COVID-vaccinationer?|COVID-vaccination
+Hvilken dansk sundhedsordning dækker stivkrampe­vaccinationer?|Stivkrampe­vaccination
+Hvilket pigment i huden giver farve og beskytter mod UV?|Melanin
+Hvilket protein i hud og negle er hårdt og hornlignende?|Keratin
+Hvilket lag i huden er det yderste og danner hudens overflade?|Over­huden (epidermis)
+Hvilket lag i huden ligger under overhuden og indeholder fedtceller?|Under­huden (subcutis)
+Hvilket lag i huden indeholder blodkar og nerve­ender?|Læder­huden (dermis)
+Hvilket organ i huden producerer sved?|Svedkirtler
+Hvilket organ i huden producerer talg?|Talgkirtler
+Hvilket organ i huden danner hårene?|Hårsække
+Hvilket organ i øjet danner den klare frontlinse?|Hornhinde (cornea)
+Hvilket organ i øjet danner den elastiske linse, der fokuserer?|Krystallinlinse (lens)
+Hvilket organ i øjet danner den farvede iris?|Regnbue­hinde (iris)
+Hvilket organ i øjet danner det sorte hul midt i iris?|Pupil
+Hvilket organ i øjet danner nethinden?|Nethinde (retina)
+Hvilket organ i øjet danner de lysfølsomme celler?|Stænger og tapper
+Hvilket organ i øjet danner de farve­følsomme celler?|Tapper
+Hvilket organ i øjet danner de lys­følsomme celler?|Stænger
+Hvilket organ i øjet danner det skarpe synspunkt?|Macula lutea (gul plet)
+Hvilket organ i øjet danner det centrale synspunkt?|Fovea centralis
+Hvilket organ i øjet danner den indre væske?|Glasslegeme (vitreous)
+Hvilket organ i øjet danner den ydre væske?|Vandkammere
+Hvilket organ i øjet danner blodkarrene?|Årehinde (choroidea)
+Hvilket organ i øret danner trommehinden?|Tromme­hinde (tympanisk membran)
+Hvilket organ i øret danner hammeren?|Malleus
+Hvilket organ i øret danner ambolten?|Incus
+Hvilket organ i øret danner stigbøjlen?|Stapes
+Hvilket organ i øret danner hørelse?|Cochlea (hvirvelgang)
+Hvilket organ i øret danner balance?|Halvcirkelformede kanaler
+Hvilket organ i næsen danner lugt­epitelet?|Lugt­epitel
+Hvilket organ i munden danner smag­knopperne?|Smag­knopper
+Hvilket organ i huden danner smerte­ender?|Nerve­ender (nociceptorer)
+Hvilket organ i huden danner temperatur­ender?|Temperatur­receptorer
+Hvilket organ i huden danner tryk­ender?|Mekanoreceptorer
+Hvilket organ i huden danner vibration­ender?|Pacini­legemer
+Hvilket organ i huden danner berøring­ender?|Meissner­legemer
+Hvilket organ i huden danner kulde­ender?|Kulde­receptorer
+Hvad er forholdet mellem brystkompressioner og indblæsninger i grundlæggende genoplivning?|30 kompressioner til 2 indblæsninger
+Hvad kaldes hjertestarter, der giver stød til hjertet?|Defibrillator (AED)
+Hvad kaldes førstehjælp ved akut allergisk reaktion med adrenalin?|Adrenalin­auto­pen
+Hvad kaldes førstehjælp ved blødning, hvor man trykker på såret?|Tryk på såret
+Hvad kaldes førstehjælp ved forbrænding med koldt vand?|Køling med køligt vand
+Hvad kaldes førstehjælp ved bevidstløs person, der trækker vejret?|Stabil sideleje
+Hvad kaldes førstehjælp ved bristet sår?|Bandage og tryk
+Hvad kaldes førstehjælp ved over­varme?|Køling og væske
+Hvad kaldes førstehjælp ved under­køling?|Opvarmning og tørt tøj
+Hvad kaldes førstehjælp ved hjerte­anfald?|Ring 112 og hjertestarter
+Hvad kaldes førstehjælp ved slagtilfælde?|Ring 112
+Hvad kaldes førstehjælp ved kramper?|Løsn stramme beklædninger og beskyt hovedet
+Hvad kaldes førstehjælp ved bristet knogle?|Stabilisér og ring 112
+Hvad kaldes førstehjælp ved øjen­skade?|Dæk øjet og ring læge
+Hvad kaldes førstehjælp ved tand­tab?|Opbevar tanden i mælk og ring tandlæge
+Hvad kaldes førstehjælp ved forgiftning?|Ring Giftlinien
+Hvad kaldes søvn, hvor hjernen drømmer?|REM-søvn
+Hvad kaldes søvn, hvor kroppen restituerer dybt?|Dyb NREM-søvn
+Hvad kaldes søvnforstyrrelse med snorken og pauser i vejrtrækningen?|Søvnapnø
+Hvad kaldes søvnforstyrrelse med uforklarlig træthed om dagen?|Hypersomni
+Hvad kaldes søvnforstyrrelse med trang til at sove om dagen?|Narcolepsi
+Hvad kaldes søvnforstyrrelse med mareridt?|Mareridtslidelse
+Hvad kaldes søvnforstyrrelse med søvnløshed?|Insomni
+Hvad kaldes søvnforstyrrelse med søvn­vandring?|Søvn­vandring (somnambulisme)
+Hvad kaldes søvnforstyrrelse med tandslibning?|Bruxisme
+Hvad kaldes mental sundhed med vedvarende tristhed?|Depression
+Hvad kaldes mental sundhed med overdreven bekymring?|Angstlidelse
+Hvad kaldes mental sundhed med frygt for sociale situationer?|Social angst
+Hvad kaldes mental sundhed med panikanfald?|Paniklidelse
+Hvad kaldes mental sundhed med posttraumatisk stress?|PTSD
+Hvad kaldes træning med vægte for at øge styrke?|Styrketræning
+Hvad kaldes den befrugtede ægcelle, der begynder at dele sig?|Zygote
+Hvad kaldes den tidlige embryonale fase med tre lag?|Gastrulation
+Hvad kaldes fosterets udvikling i livmoderen?|Fostertilstand
+Hvad kaldes organet, der forbinder foster og mor?|Moderkage (placenta)
+Hvad kaldes organet, der producerer sæd?|Testikler
+Hvad kaldes organet, der producerer æg?|Æggestokke
+Hvad kaldes organet, der modner sæden og kaldes bitestikel?|Epididymis (bitestikel)
+Hvad kaldes organet, der transporterer sæden?|Sædrøret (vas deferens)
+Hvad kaldes organet, der transporterer ægget?|Æggeleder (ovidukt)
+Hvad kaldes organet, der bærer fosteret?|Livmoder (uterus)
+Hvad kaldes organet, der fører ægget til livmoderen?|Æggeleder
+Hvad kaldes den månedlige blødning fra livmoderen?|Menstruation
+Hvad kaldes frigivelsen af et modent æg?|Ægløsning (ovulation)
+Hvad kaldes den periode, hvor kvinden kan blive gravid?|Fertilt vindue
+Hvad kaldes den tid, hvor fosteret er i livmoderen?|Graviditet
+Hvor mange måneder varer en normal graviditet, ca.?|Ni måneder
+Hvad kaldes den første fase af fosterudviklingen?|Embryonal fase
+Hvad kaldes den senere fase af fosterudviklingen?|Fetal fase
+Hvad kaldes den proces, hvor barnet fødes?|Fødsel
+Hvad kaldes den proces, hvor moderen producerer mælk?|Laktation
+Hvad kaldes den første mælk efter fødsel?|Kolostrum
+Hvad kaldes den periode, hvor barnet vokser og lærer?|Barndom
+Hvad kaldes den periode, hvor barnet vokser hurtigt?|Pubertet
+Hvad kaldes den periode, hvor kroppen ældes?|Alderdom
+Hvad kaldes den proces, hvor kroppen ældes?|Alderdom (aging)
+Hvad kaldes den proces, hvor barnet lærer at gå?|Motorisk udvikling
+Hvad kaldes den proces, hvor barnet lærer at tale?|Sproglig udvikling
+Hvad kaldes den proces, hvor barnet lærer at tænke?|Kognitiv udvikling
+Hvad kaldes den proces, hvor barnet lærer at føle?|Emotionel udvikling
+Hvor mange sæt kromosomer har et menneske?|To (diploid)
+Hvor mange X-kromosomer har en kvinde typisk?|To
+Hvor mange X-kromosomer har en mand typisk?|Et
+Hvor mange Y-kromosomer har en mand typisk?|Et
+Hvor mange Y-kromosomer har en kvinde typisk?|Ingen
+Hvad kaldes den genetiske enhed, der koder for et protein?|Gen
+Hvad kaldes den molekyle, der bærer genetisk information?|DNA
+Hvad kaldes den molekyle, der kopieres fra DNA til protein­syntese?|mRNA
+Hvad kaldes den celle, der deler sig til to identiske celler?|Mitose
+Hvad kaldes den celle, der deler sig til fire kønsceller?|Meiose
+Hvad kaldes den genetiske variation, der kan forårsage sygdom?|Mutation
+Hvad kaldes den genetiske variation, der ændrer et enkelt base­par?|Punkt­mutation
+Hvad kaldes den genetiske variation, der sletter en del af et gen?|Deletion
+Hvad kaldes den genetiske variation, der indsætter en del i et gen?|Insertion
+Hvad kaldes den genetiske variation, hvor et DNA-segment vender om?|Inversion
+Hvad kaldes den genetiske variation, der ændrer genets rækkefølge?|Rearrangement
+Hvad kaldes den genetiske variation, der ændrer kromosomets struktur?|Kromosom­afvigelse
+Hvad kaldes den genetiske sygdom, hvor et kromosom mangler?|Monosomi
+Hvad kaldes den genetiske sygdom, hvor et kromosom er for meget?|Trisomi
+Hvilken trisomi forårsager Downs syndrom?|Trisomi 21
+Hvilken trisomi forårsager Edwards syndrom?|Trisomi 18
+Hvilken trisomi forårsager Pataus syndrom?|Trisomi 13
+Hvad kaldes den genetiske sygdom, hvor kun ét kønskromosom findes?|Turners syndrom (45,X)
+Hvad kaldes den genetiske sygdom, hvor et ekstra X-kromosom findes hos drenge?|Klinefelters syndrom (47,XXY)
+Hvad kaldes den genetiske sygdom, hvor en ekstra X-kromosom findes hos drenge?|Klinefelters syndrom
+Hvad kaldes den genetiske sygdom, hvor en ekstra Y-kromosom findes?|Jacob syndrom (47,XYY)
+Hvad kaldes den genetiske sygdom, hvor en ekstra X-kromosom findes hos piger?|Trisomi X (47,XXX)
+Hvad kaldes den yderste del af huden, der beskytter mod UV?|Epidermis
+Hvad kaldes den midterste del af huden, der indeholder bindevæv?|Dermis
+Hvad kaldes den nederste del af huden, der indeholder fedt?|Subcutis
+Hvad kaldes de små kirtler, der producerer sved?|Svedkirtler (eccrine)
+Hvad kaldes de små kirtler, der producerer talg?|Talgkirtler (sebaceous)
+Hvad kaldes den hudfarve, der skyldes melanin?|Hudfarve
+Hvad kaldes den hudtilstand, hvor huden er tør og revnet?|Tør hud (xerosis)
+Hvad kaldes den hudtilstand, hvor huden er rød og klør?|Eksem
+Hvad kaldes den hudtilstand, hvor huden har pletter med skæl?|Psoriasis
+Hvad kaldes den hudtilstand, hvor huden har blærer med væske?|Blærer (vesikler)
+Hvad kaldes den hudtilstand, hvor huden har sår med pus?|Bylder (abscess)
+Hvad kaldes den hudtilstand, hvor huden har ar?|Ar
+Hvad kaldes den hudtilstand, hvor huden har misfarvning?|Hyperpigmentering
+Hvad kaldes den hudtilstand, hvor huden har bleghed?|Hypopigmentering
+Hvad kaldes den hudtilstand, hvor huden har solskader?|Solskader
+Hvad kaldes den hudtilstand, hvor huden har rynker?|Rynker
+Hvad kaldes den hudtilstand, hvor huden har slaphed?|Slap hud
+Hvad kaldes den hudtilstand, hvor huden har fedtethed?|Fedtet hud
+Hvad kaldes den hudtilstand, hvor huden har tørhed?|Tør hud
+Hvad kaldes den hudtilstand, hvor huden har følsomhed?|Følsom hud
+Hvad kaldes den hudtilstand, hvor huden har allergi?|Hud­allergi
+Hvad kaldes den hudtilstand, hvor huden har infektion?|Hud­infektion
+Hvad kaldes den hudtilstand, hvor huden har betændelse?|Hud­betændelse
+Hvad kaldes den hudtilstand, hvor huden har sår?|Hud­sår
+Hvad kaldes den hudtilstand, hvor huden har knopper?|Knopper (papler)
+Hvad kaldes den hudtilstand, hvor huden har bumser?|Akne
+Hvad kaldes den hudtilstand, hvor huden har varicer?|Varicer (åreknuder)
+Hvad kaldes den hudtilstand, hvor huden har åreknuder?|Åreknuder
+Hvad kaldes den hudtilstand, hvor huden har misfarvning efter sol?|Sol­pletter
+Hvad kaldes den hudtilstand, hvor huden har fregner?|Fregner
+Hvad kaldes kroppens energiforbrug i hvile?|Basalstofskifte
+Hvad kaldes energien i mad målt i kcal?|Energiindhold
+Hvad kaldes den proces, hvor glucose nedbrydes til pyruvat?|Glykolyse
+Hvad kaldes den proces, hvor pyruvat omsættes i mitokondrierne?|Citronsyrecyklus
+Hvad kaldes den proces, hvor ilt bruges til at frigøre energi?|Oxidativ fosforylering
+Hvad kaldes den proces, hvor glucose lagres som glykogen?|Glykogenese
+Hvad kaldes den proces, hvor glykogen nedbrydes til glucose?|Glykogenolyse
+Hvad kaldes den proces, hvor fedt nedbrydes til fedtsyrer?|Lipolyse
+Hvad kaldes den proces, hvor fedtsyrer lagres som fedt?|Lipogenese
+Hvad kaldes den proces, hvor proteiner nedbrydes til aminosyrer?|Proteolyse
+Hvad kaldes den proces, hvor aminosyrer omdannes til proteiner?|Protein­syntese
+Hvad kaldes den proces, hvor glucose omdannes til fedt?|De novo lipogenese
+Hvad kaldes den proces, hvor fedt omdannes til energi i mitokondrierne?|Beta­oxidation
+Hvad kaldes den proces, hvor kroppen bruger energi til at holde varme?|Termogenese
+Hvad kaldes den proces, hvor kroppen bruger energi til fordøjelse?|Specifisk dynamisk effekt
+Hvad kaldes den proces, hvor kroppen bruger energi til aktivitet?|Aktivitets­energiforbrug
+Hvad kaldes den proces, hvor kroppen bruger energi til vækst?|Vækst­energiforbrug
+Hvad kaldes den proces, hvor kroppen bruger energi til reparation?|Reparations­energiforbrug
+Hvad kaldes den proces, hvor kroppen bruger energi til immunforsvar?|Immun­energiforbrug
+Hvad kaldes den proces, hvor kroppen bruger energi til nervesystem?|Nerve­energiforbrug
+Hvad kaldes forhøjet kropstemperatur over 38°C?|Feber
+Hvad kaldes kropstemperatur over 40°C?|Høj feber
+Hvad kaldes kropstemperatur under 35°C?|Hypotermi
+Hvad kaldes kropstemperatur over 37°C?|Forhøjet temperatur
+Hvad kaldes den proces, hvor kroppen hæver temperaturen ved infektion?|Pyrogen feber
+Hvad kaldes den proces, hvor kroppen sænker temperaturen ved kulde?|Termoregulation
+Hvad kaldes den proces, hvor kroppen holder temperaturen stabil?|Homeostase
+Hvad kaldes den proces, hvor kroppen reagerer på skade med rødme?|Inflammation
+Hvad kaldes den proces, hvor kroppen reagerer på skade med hævelse?|Ødem
+Hvad kaldes den proces, hvor kroppen reagerer på skade med smerte?|Smerte
+Hvad kaldes den proces, hvor kroppen reagerer på skade med varme?|Varme (inflammation)
+Hvad kaldes den proces, hvor kroppen reagerer på skade med tab af funktion?|Funktions­tab
+Hvad kaldes den proces, hvor kroppen reagerer på skade med pus?|Absces
+Hvad kaldes den proces, hvor kroppen reagerer på skade med sårdannelse?|Sår­dannelse
+Hvad kaldes den proces, hvor kroppen reagerer på skade med arvæv?|Arvæv
+Hvad kaldes den proces, hvor kroppen reagerer på skade med vækst?|Vækst­inflammation
+Hvad kaldes den proces, hvor kroppen reagerer på skade med heling?|Heling
+Hvad kaldes den proces, hvor kroppen reagerer på skade med reparation?|Reparation
+Hvad kaldes den proces, hvor kroppen reagerer på skade med fornyelse?|Fornyelse
+Hvad kaldes den proces, hvor kroppen reagerer på skade med regenerering?|Regenerering
+Hvilken allergi giver nældefeber i huden?|Nældefeber (urticaria)
+Hvilken allergi giver astma­symptomer ved pollen?|Pollenallergi
+Hvilken allergi giver rhinitis ved støv?|Støvallergi
+Hvilken allergi giver astma ved katte­hår?|Katteallergi
+Hvilken allergi giver astma ved hunde­hår?|Hundeallergi
+Hvilken allergi giver mave­symptomer ved mælkeprotein?|Mælkeproteinallergi
+Hvilken allergi giver mave­symptomer ved nødder?|Nøddeallergi
+Hvilken allergi giver mave­symptomer ved jordnødder?|Jordnøddeallergi
+Hvilken allergi giver mave­symptomer ved æg?|Æggeallergi
+Hvilken autoimmun sygdom skyldes gluten­intolerance?|Cøliaki
+Hvilken allergi giver mave­symptomer ved soja?|Sojaallergi
+Hvilken allergi giver mave­symptomer ved fisk?|Fisk­allergi
+Hvad kaldes akut, livstruende allergisk reaktion?|Anafylaksi
+Hvilken mediator frigives ved allergi og udvider blodkarrene?|Histamin
+Hvilken celle frigiver histamin ved allergi?|Mastceller
+Hvilket antistof er forbundet med allergi?|IgE
+Hvilken sygdom skyldes over­aktivt immunforsvar mod eget væv?|Auto­immun sygdom
+Hvilken sygdom skyldes under­aktivt immunforsvar?|Immun­defekt
+Hvilken sygdom skyldes mangel på antistoffer?|Hypogammaglobinæmi
+Hvilken sygdom skyldes mangel på T-celler?|SCID (svær immun­defekt)
+Hvilken sygdom skyldes mangel på B-celler?|Agammaglobinæmi
+Hvilken sygdom skyldes for mange hvide blodlegemer?|Leukæmi
+Hvilken sygdom skyldes for få hvide blodlegemer?|Neutropeni
+Hvilken sygdom skyldes for mange røde blodlegemer?|Polycytæmi
+Hvilken sygdom skyldes for få røde blodlegemer?|Anæmi
+Hvilken sygdom skyldes for mange blodplader?|Trombocyto­se
+Hvilken sygdom skyldes for få blodplader?|Trombocytopeni
+Hvilken sygdom skyldes for lidt fibrinogen?|Hypofibrinogenæmi
+Hvilken sygdom skyldes for meget fibrinogen?|Hyperfibrinogenæmi
+Hvilken sygdom skyldes manglende koagulation?|Hæmofili
+Hvilken sygdom skyldes manglende faktor VIII?|Hæmofili A
+Hvilken sygdom skyldes manglende faktor IX?|Hæmofili B
+Hvilken sygdom rammer børn med feber og udslæt og skyldes virus?|Mæslinger
+Hvilken sygdom rammer børn med feber og hævede kirtler?|Kirtelfever (mononukleose)
+Hvilken sygdom rammer børn med feber og hoste?|Kighoste
+Hvilken sygdom rammer børn med feber og ondt i halsen?|Streptokok­angina
+Hvilken sygdom rammer børn med feber og udslæt i munden?|Mund­sår (herpes)
+Hvilken sygdom rammer børn med feber og vandkopper?|Varicella
+Hvilken sygdom rammer børn med feber og fåresyge?|Mumps
+Hvilken sygdom rammer børn med feber og rubéola?|Rubéola
+Hvilken sygdom rammer børn med feber og polio?|Polio
+Hvilken sygdom rammer børn med feber og difteri?|Difteri
+Hvilken sygdom rammer børn med feber og stivkrampe?|Stivkrampe
+Hvilken sygdom rammer børn med feber og tuberkulose?|Tuberkulose
+Hvilken sygdom rammer børn med feber og lungebetændelse?|Pneumoni
+Hvilken sygdom rammer børn med feber og meningitis?|Meningitis
+Hvilken sygdom rammer børn med feber og encephalitis?|Encephalitis
+Hvilken sygdom rammer børn med feber og gastroenteritis?|Gastroenteritis
+Hvilken sygdom rammer børn med feber og diarré?|Diarré
+Hvilken sygdom rammer børn med feber og opkast?|Opkast
+Hvilken øjensygdom skyldes forhøjet tryk i øjet?|Glaukom (grøn stær)
+Hvilken øjensygdom skyldes grå stær i linsen?|Katarakt (grå stær)
+Hvilken øjensygdom skyldes dårligt syn på nær­afstand?|Lang­synethed (hyperopi)
+Hvilken øjensygdom skyldes dårligt syn på fjern­afstand?|Synsvaghed (myopi)
+Hvilken øjensygdom skyldes forstyrret syn i hornhinden?|Hornhinde­betændelse (keratitis)
+Hvilken øjensygdom skyldes forstyrret syn i nethinden?|Macula­de­generation
+Hvilken øjensygdom skyldes forstyrret syn i synsnerve?|Optisk neuritis
+Hvilken øjensygdom skyldes forstyrret syn i iris?|Iritis
+Hvilken øjensygdom skyldes forstyrret syn i pupil?|Pupill­forstyrrelse
+Hvilken øjensygdom skyldes forstyrret syn i vandkammere?|Vandkammere­forstyrrelse
+Hvilken øjensygdom skyldes forstyrret syn i glasslegeme?|Glasslegeme­blødning
+Hvilken øjensygdom skyldes forstyrret syn i årehinde?|Årehinde­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i øjen­æble?|Øjen­æble­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i øjenlåg?|Øjenlåg­betændelse (blepharitis)
+Hvilken øjensygdom skyldes forstyrret syn i tåre­kanal?|Tåre­kanal­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i tåre­kirtel?|Tåre­kirtel­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i øje­muskel?|Øje­muskel­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i øje­nerve?|Øje­nerve­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i øje­hule?|Øje­hule­betændelse
+Hvilken øjensygdom skyldes forstyrret syn i øje­omgivelse?|Øje­omgivelse­betændelse
+Hvilken øresygdom skyldes betændelse i mellemøret?|Otitis media
+Hvilken øresygdom skyldes betændelse i yderøret?|Otitis externa
+Hvilken øresygdom skyldes betændelse i indre øre?|Labyrinthitis
+Hvilken øresygdom skyldes høretab?|Høre­tab
+Hvilken øresygdom skyldes tinnitus?|Tinnitus (øresum)
+Hvilken øresygdom skyldes svimmelhed?|Vertigo
+Hvilken øresygdom skyldes balanceforstyrrelse?|Balance­forstyrrelse
+Hvilken øresygdom skyldes ørevoks?|Ørevoks (cerumen)
+Hvilken øresygdom skyldes tromme­hinde­brud?|Tromme­hinde­perforation
+Hvilken øresygdom skyldes væske i mellemøret?|Væske i mellemøret (otitis media)
+Hvilken nordisk tradition med varmt vand kaldes sauna?|Sauna
+Hvilken nordisk tradition med motion i naturen kaldes friluftsliv?|Friluftsliv
+Hvilken nordisk fødevare indeholder omega-3 fra fed fisk?|Laks
+Hvilken nordisk fødevare indeholder fiber fra rug?|Rugbrød
+Hvilken nordisk fødevare indeholder calcium fra mejeri?|Mælk
+Hvilken nordisk fødevare indeholder antioxidanter fra bær?|Blåbær
+Hvilken nordisk fødevare indeholder vitamin D fra fed fisk?|Makrel
+Hvilken nordisk fødevare indeholder jern fra kød?|Svinekød
+Hvilken nordisk fødevare indeholder kalium fra kartoffel?|Kartoffel
+Hvilken nordisk fødevare indeholder vitamin C fra hyldebær?|Hyldebær
+Hvilken nordisk fødevare indeholder vitamin K fra grønne blade?|Spinat
+Hvilken nordisk fødevare indeholder folat fra grønne blade?|Spinat
+Hvilken nordisk fødevare indeholder B12 fra kød?|Oksekød
+Hvilken nordisk fødevare indeholder protein fra æg?|Æg
+Hvilken nordisk fødevare indeholder protein fra fisk?|Torsk
+Hvilken nordisk fødevare indeholder protein fra kød?|Kylling
+Hvilken nordisk fødevare indeholder protein fra mejeri?|Ost
+Hvilken nordisk fødevare indeholder kulhydrat fra brød?|Rugbrød
+Hvilken nordisk fødevare indeholder kulhydrat fra kartoffel?|Kartoffel
+Hvilken nordisk fødevare indeholder kulhydrat fra havre?|Havregryn
+Hvilken nordisk fødevare indeholder kulhydrat fra ris?|Ris
+Hvilken nordisk fødevare indeholder fedt fra smør?|Smør
+Hvilken nordisk fødevare indeholder fedt fra ost?|Ost
+Hvilken nordisk fødevare indeholder fedt fra fisk?|Laks
+Hvilken nordisk fødevare indeholder fedt fra nødder?|Nødder
+Hvilken nordisk fødevare indeholder fedt fra olie?|Olivenolie
+Hvilken nordisk fødevare indeholder fedt fra mejeri?|Fløde
+Hvilken nordisk fødevare indeholder fedt fra kød?|Svinekød
+Hvilken nordisk fødevare indeholder fedt fra æg?|Æg
+Hvilken nordisk fødevare indeholder fedt fra fisk?|Makrel
+Hvem beskrev blodets kredsløb i 1628?|William Harvey
+Hvem opdagede røntgenstrålerne i 1895?|Wilhelm Röntgen
+Hvem opdagede penicillinen i 1928?|Alexander Fleming
+Hvem opdagede DNA-strukturen i 1953?|James Watson og Francis Crick
+Hvem opdagede penicillins brug mod bakterier?|Alexander Fleming
+Hvem opdagede insulinets brug i 1922?|Frederick Banting og Charles Best
+Hvem opdagede tuberkulosens årsag i 1882?|Robert Koch
+Hvem opdagede kolerabakterien i 1854?|Filippo Pacini
+Hvem opdagede difteribakterien?|Klebs og Loeffler
+Hvem opdagede polio­virus i 1908?|Karl Landsteiner
+Hvem opdagede hepatitis B-virus?|Baruch Blumberg
+Hvem opdagede HIV-virus i 1983?|Luc Montagnier og Françoise Barré-Sinoussi
+Hvem opdagede koppe­vaccinationen i 1796?|Edward Jenner
+Hvem opdagede tuberkulose­vaccinationen BCG?|Alphonse Calmette og Camille Guérin
+Hvem opdagede poliovaccinen?|Jonas Salk
+Hvad kaldes den del af hjernen, der styrer planlægning?|Frontallappen
+Hvad kaldes den del af hjernen, der styrer hukommelse?|Temporallappen
+Hvad kaldes den del af hjernen, der styrer bevægelse?|Frontallappen
+Hvad kaldes den del af hjernen, der styrer koordination?|Lille­hjerne
+Hvad kaldes den del af hjernen, der styrer balance?|Lille­hjerne
+Hvad kaldes den del af hjernen, der styrer autonom funktion?|Hjerne­stammen
+Hvad kaldes den del af hjernen, der styrer vejrtrækning?|Hjerne­stammen
+Hvad kaldes den del af hjernen, der styrer hjerteslag?|Hjerne­stammen
+Hvad kaldes den del af hjernen, der styrer blodtryk?|Hjerne­stammen
+Hvad kaldes den del af hjernen, der styrer søvn?|Hjerne­stammen
+Hvad kaldes den del af hjernen, der styrer døgnrytme?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer sult?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer tørst?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer temperatur?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer stress?|Hypothalamus
+Hvad kaldes den del af hjernen, der styrer følelser?|Amygdala
+Hvad kaldes den del af hjernen, der styrer belønning?|Nucleus accumbens
+Hvad kaldes den del af hjernen, der styrer smerte?|Thalamus
+Hvad kaldes den del af hjernen, der styrer sansning?|Thalamus
+Hvad kaldes den del af hjernen, der styrer hukommelse?|Hippocampus
+Hvad kaldes den del af hjernen, der styrer læring?|Hippocampus
+Hvad kaldes den del af hjernen, der styrer indlæring?|Hippocampus
+Hvad kaldes den del af hjernen, der styrer frygt?|Amygdala
+Hvad kaldes cellens kraftværk, der producerer ATP?|Mitokondrium
+Hvad kaldes cellens kontrolcenter med DNA?|Cellevold (nucleus)
+Hvad kaldes cellens struktur, der producerer proteiner?|Ribosom
+Hvad kaldes cellens struktur, der folder proteiner?|Golgi­apparatet
+Hvad kaldes cellens struktur, der producerer lipider?|Glatt endoplasmatisk reticulum
+Hvad kaldes cellens struktur, der folder proteiner i ER?|Rough endoplasmatisk reticulum
+Hvad kaldes cellens struktur, der fordøjer gamle dele?|Lysosom
+Hvad kaldes cellens struktur, der indeholder pigment?|Vakuole
+Hvad kaldes cellens struktur, der giver planten stivhed?|Cellevæg (plant)
+Hvad kaldes cellens struktur, der indeholder klorofyl?|Kloroplast
+Hvad kaldes cellens struktur, der indeholder RNA?|Ribosom
+Hvad kaldes cellens struktur, der indeholder DNA?|Cellevold
+Hvad kaldes cellens struktur, der indeholder ATP?|Mitokondrium
+Hvad kaldes cellens struktur, der indeholder proteiner?|Ribosom
+Hvad kaldes cellens struktur, der indeholder lipider?|Glatt ER
+Hvad kaldes cellens struktur, der indeholder enzymer?|Lysosom
+Hvad kaldes blodets røde farvestof?|Hæmoglobin
+Hvad kaldes blodets hvide celler?|Leukocytter
+Hvad kaldes blodets små plader?|Trombocytter
+Hvad kaldes blodets flydende del?|Plasma
+Hvad kaldes blodets koagulations­protein?|Fibrinogen
+Hvad kaldes blodets enzym, der omdanner fibrinogen til fibrin?|Thrombin
+Hvad kaldes blodets protein, der binder ilt?|Hæmoglobin
+Hvad kaldes blodets hæmoglobin, når det binder kuldioxid?|Carbamino­hæmoglobin
+Hvad kaldes blodets protein, der binder fedt?|Lipoproteiner
+Hvad kaldes blodets protein, der binder hormoner?|Transport­proteiner
+Hvilken hjertesygdom skyldes forsnævrede krans­arterier?|Koronar hjertesygdom
+Hvilken hjertesygdom skyldes forhøjet blodtryk i hjertet?|Hjerte­hypertrofi
+Hvilken hjertesygdom skyldes forstyrret rytme?|Arytmie
+Hvilken hjertesygdom skyldes forstyrret forhjerteflimren?|Forhjerteflimren
+Hvilken hjertesygdom skyldes forstyrret ventrikelflimren?|Ventrikelflimren
+Hvilken hjertesygdom skyldes forstyrret AV-blok?|AV-blok
+Hvilken hjertesygdom skyldes forstyrret bundtgren­blok?|Bundtgren­blok
+Hvilken hjertesygdom skyldes forstyrret hjertesvigt?|Hjertesvigt
+Hvilken hjertesygdom skyldes forstyrret hjertetamponade?|Perikardie­tamponade
+Hvilken hjertesygdom skyldes forstyrret perikarditis?|Perikarditis
+Hvilken hjertesygdom skyldes forstyrret endokarditis?|Endokarditis
+Hvilken hjertesygdom skyldes forstyrret myocarditis?|Myocarditis
+Hvilken hjertesygdom skyldes forstyrret aortaan­evrisme?|Aorta­aneurisme
+Hvilken hjertesygdom skyldes forstyrret aortastenos?|Aorta­stenose
+Hvilken hjertesygdom skyldes forstyrret mitralstenos?|Mitral­stenose
+Hvilken hjertesygdom skyldes forstyrret mitralinsufficiens?|Mitral­insufficiens
+Hvilken hjertesygdom skyldes forstyrret aortainsufficiens?|Aorta­insufficiens
+Hvilken hjertesygdom skyldes forstyrret tricuspid­insufficiens?|Trikuspid­insufficiens
+Hvilken hjertesygdom skyldes forstyrret pulmonalstenos?|Pulmonal­stenose
+Hvilken hjertesygdom skyldes forstyrret pulmonalinsufficiens?|Pulmonal­insufficiens
+Hvilken lungesygdom skyldes infektion i alveolerne?|Pneumoni
+Hvilken lungesygdom skyldes kronisk betændelse i bronkierne?|Bronkitis
+Hvilken lungesygdom skyldes kronisk obstruktion i luftvejene?|KOL
+Hvilken lungesygdom skyldes allergisk bronkospasme?|Astma
+Hvilken lungesygdom skyldes væske i lungerne?|Lungeødem
+Hvilken lungesygdom skyldes luft i pleura­rummet?|Pneumothorax
+Hvilken lungesygdom skyldes blod­prop i lunge­arterien?|Lunge­emboli
+Hvilken lungesygdom skyldes betændelse i pleura­hinden?|Pleuritis
+Hvilken lungesygdom skyldes forstørrede alveoler?|Emfysem
+Hvilken lungesygdom skyldes kronisk hoste og slim?|Kronisk bronkitis
+Hvilken lungesygdom skyldes forsnævring af bronkierne?|Bronkospasme
+Hvilken næsesygdom skyldes allergi mod pollen?|Allergisk rhinitis
+Hvilken lungesygdom skyldes allergi mod støv?|Støv­allergi
+Hvilken mavesygdom skyldes betændelse i mavesækken?|Gastritis
+Hvilken mavesygdom skyldes sår i mavesækken?|Mavesår (ulcus ventriculi)
+Hvilken mavesygdom skyldes sår i duodenum?|Duodenalsår (ulcus duodeni)
+Hvilken mavesygdom skyldes betændelse i bugspytkirtlen?|Pankreatitis
+Hvilken mavesygdom skyldes betændelse i galde­blæren?|Cholecystitis
+Hvilken mavesygdom skyldes betændelse i leveren?|Hepatitis
+Hvilken mavesygdom skyldes betændelse i tyndtarmen?|Enteritis
+Hvilken mavesygdom skyldes betændelse i tyktarmen?|Colitis
+Hvilken mavesygdom skyldes betændelse i endetarmen?|Proctitis
+Hvilken mavesygdom skyldes kronisk diarré og betændelse?|Inflammatorisk tarmsygdom
+Hvilken mavesygdom skyldes gluten­intolerance?|Cøliaki
+Hvilken mavesygdom skyldes laktose­intolerance?|Laktose­intolerance
+Hvilken mavesygdom skyldes forstoppelse?|Forstoppelse
+Hvilken mavesygdom skyldes diarré?|Diarré
+Hvilken mavesygdom skyldes opkast?|Kvalme og opkast
+Hvilken mavesygdom skyldes mavesmerter?|Mavesmerter
+Hvilken mavesygdom skyldes oppustethed?|Oppustethed
+Hvilken mavesygdom skyldes sure opstød?|Reflux (GERD)
+Hvilken mavesygdom skyldes forhøjet syre i maven?|Forhøjet mavesyre
+Hvilken mavesygdom skyldes for lav syre i maven?|Lav mavesyre
+Hvilken nyresygdom skyldes betændelse i nyrebækkenet?|Pyelonefritis
+Hvilken nyresygdom skyldes betændelse i blæren?|Cystitis
+Hvilken nyresygdom skyldes sten i urin­vejene?|Nyre­sten
+Hvilken nyresygdom skyldes kronisk nyresvigt?|Kronisk nyresvigt (CKD)
+Hvilken nyresygdom skyldes akut nyresvigt?|Akut nyresvigt (AKI)
+Hvilken nyresygdom skyldes protein i urinen?|Proteinuri
+Hvilken nyresygdom skyldes blod i urinen?|Hæmaturi
+Hvilken nyresygdom skyldes forhøjet kreatinin?|Forhøjet kreatinin
+Hvilken nyresygdom skyldes forhøjet urinstof?|Forhøjet urinstof (urea)
+Hvilken nyresygdom skyldes forhøjet kalium?|Hyperkaliæmi
+Hvilken nyresygdom skyldes for lavt kalium?|Hypokaliæmi
+Hvilken nyresygdom skyldes forhøjet natrium?|Hypernatræmi
+Hvilken nyresygdom skyldes for lavt natrium?|Hyponatræmi
+Hvilken nyresygdom skyldes forhøjet calcium?|Hyperkalcæmi
+Hvilken nyresygdom skyldes for lavt calcium?|Hypokalcæmi
+Hvilken nyresygdom skyldes forhøjet fosfor?|Hyperfosfatæmi
+Hvilken nyresygdom skyldes for lavt fosfor?|Hypofosfatæmi
+Hvilken nyresygdom skyldes forhøjet syre i blodet?|Metabolisk acidose
+Hvilken nyresygdom skyldes for lav syre i blodet?|Metabolisk alkalose
+Hvilken nyresygdom skyldes forhøjet blodsukker i urinen?|Glukosuri
+Hvilken endokrine sygdom skyldes for lidt skjoldbruskkirtelhormon?|Hypothyreose
+Hvilken endokrine sygdom skyldes for meget skjoldbruskkirtelhormon?|Hypertyreose
+Hvilken endokrine sygdom skyldes for lidt insulin?|Diabetes type 1
+Hvilken endokrine sygdom skyldes insulin­resistens?|Diabetes type 2
+Hvilken endokrine sygdom skyldes for meget væksthormon?|Akromegali
+Hvilken endokrine sygdom skyldes for lidt væksthormon?|Væksthormonmangel
+Hvilken endokrine sygdom skyldes for meget cortisol?|Cushings syndrom
+Hvilken endokrine sygdom skyldes for lidt cortisol?|Addisons sygdom
+Hvilken endokrine sygdom skyldes for meget aldosteron?|Conn-syndrom
+Hvilken endokrine sygdom skyldes for lidt aldosteron?|Hypoaldosteronisme
+Hvilken endokrine sygdom skyldes for meget adrenalin?|Pheokromocytom
+Hvilken endokrine sygdom skyldes for lidt adrenalin?|Adrenalinmangel
+Hvilken endokrine sygdom skyldes for meget testosteron?|Hyperandrogenisme
+Hvilken endokrine sygdom skyldes for lidt testosteron?|Hypogonadisme
+Hvilken endokrine sygdom skyldes for meget østrogen?|Hyperøstrogenisme
+Hvilken endokrine sygdom skyldes for lidt østrogen?|Hypoøstrogenisme
+Hvilken endokrine sygdom skyldes for meget progesteron?|Hyperprogesteronisme
+Hvilken endokrine sygdom skyldes for lidt progesteron?|Hypoprogesteronisme
+Hvilken endokrine sygdom skyldes for meget melatonin?|Melatonin­overskud
+Hvilken endokrine sygdom skyldes for lidt melatonin?|Melatoninmangel
+Hvilken endokrine sygdom skyldes for meget PTH?|Hyperparathyreoidisme
+Hvilken endokrine sygdom skyldes for lidt PTH?|Hypoparathyreoidisme
+Hvilken sygdom skyldes for meget calcitonin, der sænker calcium?|Hypokalcæmi
+Hvilken endokrine sygdom skyldes for meget prolaktin?|Hyperprolaktinæmi
+Hvilken endokrine sygdom skyldes for lidt prolaktin?|Hypoprolaktinæmi
+Hvilken endokrine sygdom skyldes for meget oxytocin?|Oxytocin­overskud
+Hvilken endokrine sygdom skyldes for lidt oxytocin?|Oxytocinmangel
+Hvilken endokrine sygdom skyldes for meget ADH?|SIADH (for meget ADH)
+Hvilken endokrine sygdom skyldes for lidt ADH?|Diabetes insipidus
+Hvilket system danner kroppens skelet og beskytter organer?|Skeletsystemet
+Hvad kaldes måling af blodtryk?|Blodtryk­måling
+Hvad kaldes måling af kropstemperatur?|Temperatur­måling
+Hvad kaldes måling af vejrtrækning?|Vejrtræknings­måling
+Hvad kaldes måling af ilt i blodet?|Pulsoxymetri
+Hvad kaldes måling af blodsukker?|Glukosemåling
+Hvad kaldes måling af vægt?|Vægt­måling
+Hvad kaldes måling af højde?|Højde­måling
+Hvad kaldes måling af BMI?|BMI (body mass index)
+Hvad kaldes måling af fedtprocent?|Fedt­procent­måling
+Hvad kaldes måling af muskelmasse?|Muskel­masse­måling
+Hvad kaldes måling af vandprocent?|Vand­procent­måling
+Hvad kaldes måling af syre i blodet?|pH­måling
+Hvad kaldes måling af ilt i blodet?|Oxygen­måling
+Hvad kaldes måling af kuldioxid i blodet?|CO2­måling
+Hvad kaldes måling af natrium i blodet?|Natrium­måling
+Hvad kaldes måling af kalium i blodet?|Kalium­måling
+Hvad kaldes måling af calcium i blodet?|Calcium­måling
+Hvad kaldes måling af jern i blodet?|Jern­måling
+Hvilken bakterie forårsager miltbrand?|Bacillus anthracis
+Hvilken bakterie forårsager campylobacter­diarré hos mennesker?|Campylobacter jejuni
+Hvilken bakterie forårsager shigellose med blodig diarré?|Shigella dysenteriae
+Hvilken bakterie forårsager salmonellose med madforgiftning?|Salmonella enterica
+Hvilken bakterie forårsager legionærsyge i vandforsyninger?|Legionella pneumophila
+Hvilken bakterie forårsager stafylokokkebetændelse med pus?|Staphylococcus aureus
+Hvilken bakterie forårsager streptokokkebetændelse i halsen?|Streptococcus pyogenes
+Hvilken bakterie forårsager urinvejsinfektion fra tarmen?|Escherichia coli
+Hvilken bakterie forårsager tularæmi fra dyr og insekter?|Francisella tularensis
+Hvilken bakterie forårsager brucellose fra husdyr?|Brucella melitensis
+Hvilken virus forårsager vandkopper hos børn i Danmark?|Varicella zoster-virus
+Hvilken virus forårsager mononukleose hos unge voksne?|Epstein-Barr-virus
+Hvilken virus forårsager skoldkopper i barndommen?|Varicella zoster-virus
+Hvilken virus forårsager helvedesild hos voksne?|Varicella zoster-virus
+Hvilken virus forårsager forkølelsessår på læben?|HSV-1
+Hvilken virus forårsager kønsherpes?|HSV-2
+Hvilken virus forårsager hepatitis A fra forurenet mad?|Hepatitis A-virus
+Hvilken virus forårsager hepatitis B fra blod?|Hepatitis B-virus
+Hvilken virus forårsager hepatitis C fra blod?|Hepatitis C-virus
+Hvilken virus forårsager HIV og AIDS?|HIV-1
+Hvilken parasit forårsager malaria med feber hos tropiske rejsende?|Plasmodium falciparum
+Hvilken parasit forårsager skistosomiasis i ferskvand?|Schistosoma haematobium
+Hvilken parasit forårsager giardiasis med diarré og mavekramper?|Giardia lamblia
+Hvilken parasit forårsager toxoplasmose fra katte?|Toxoplasma gondii
+Hvilken orm forårsager børneorm med kløe ved anus?|Enterobius vermicularis
+Hvilken orm forårsager ascariasis med rundorm i tarmen?|Ascaris lumbricoides
+Hvilken orm forårsager trichinose fra svinekød?|Trichinella spiralis
+Hvilken protozo forårsager sovesyge i Afrika?|Trypanosoma brucei
+Hvilken svamp forårsager fodsvamp mellem tæerne?|Trichophyton rubrum
+Hvilken svamp forårsager trøske i munden?|Candida albicans
+Hvilket enzym nedbryder stivelse i spyttet?|Amylase (ptyalin)
+Hvilket enzym nedbryder fedt i tarmen?|Lipase
+Hvilket enzym nedbryder protein i bugspytkirtlen?|Trypsin
+Hvilket enzym nedbryder protein i maven?|Pepsin
+Hvilket vitamin findes i lever og er vigtigt for synet?|Vitamin A
+Hvilket vitamin findes i citrusfrugter og forhindrer skørbug?|Vitamin C
+Hvilket mineral findes i mejeri og er vigtigt for knogler?|Calcium
+Hvilket mineral findes i kød og er vigtigt for ilttransport?|Jern
+Hvilket mineral findes i salt og er vigtigt for skjoldbruskkirtlen?|Jod
+Hvilket mineral findes i banan og er vigtigt for nerver?|Kalium
+Hvilket mineral findes i salt og er vigtigt for væskebalance?|Natrium
+Hvilket mineral findes i østers og er vigtigt for enzymer?|Zink
+Hvilket mineral findes i nødder og er vigtigt for antioxidanter?|Selen
+Hvilket mineral findes i kød og er vigtigt for blodkar?|Kobber
+Hvilket mineral findes i grønne blade og er vigtigt for enzymer?|Mangan
+Hvilket mineral findes i mejeri og er vigtigt for blodets koagulation?|Calcium
+Hvad hedder den pulsåre, der fører blod til armen fra brystet?|Arteria brachialis
+Hvad hedder den pulsåre, der fører blod til benet fra lysken?|Arteria femoralis
+Hvad hedder den pulsåre, der fører blod til hjernen fra halsen?|Arteria carotis interna
+Hvad hedder den pulsåre, der fører blod til tarmen fra aorta?|Arteria mesenterica superior
+Hvad hedder den pulsåre, der fører blod til leveren?|Arteria hepatica
+Hvad hedder den pulsåre, der fører blod til nyren?|Arteria renalis
+Hvad hedder den pulsåre, der fører blod til milten?|Arteria splenica
+Hvad hedder den pulsåre, der fører blod til maven?|Arteria gastrica
+Hvad hedder den pulsåre, der fører blod til bugspytkirtlen?|Arteria pancreatica
+Hvad hedder den pulsåre, der fører blod til skjoldbruskkirtlen?|Arteria thyroidea
+Hvad hedder den pulsåre, der fører blod til hjertemusklen?|Arteria coronaria
+Hvad hedder den pulsåre, der fører blod til lungerne?|Arteria pulmonalis
+Hvad hedder den vene, der fører blod fra benet til hjertet?|Vena femoralis
+Hvad hedder den vene, der fører blod fra armen til hjertet?|Vena brachialis
+Hvad hedder den vene, der fører blod fra overkroppen til hjertet?|Vena cava superior
+Hvad hedder den vene, der fører blod fra underkroppen til hjertet?|Vena cava inferior
+Hvad hedder den vene, der fører blod fra lungerne til hjertet?|Vena pulmonalis
+Hvad hedder den vene, der fører blod fra leveren til hjertet?|Vena portae
+Hvad hedder den vene, der fører blod fra tarmen til leveren?|Vena portae
+Hvad hedder den vene, der fører blod fra hovedet til hjertet?|Vena jugularis
+Hvad hedder den vene, der fører blod fra nakken til hjertet?|Vena jugularis
+Hvad hedder den vene, der fører blod fra hånden til hjertet?|Vena mediana cubiti
+Hvad hedder den vene, der fører blod fra foden til hjertet?|Vena saphena magna
+Hvad hedder den vene, der fører blod fra overarmen til hjertet?|Vena basilica
+Hvad hedder den vene, der fører blod fra underarmen til hjertet?|Vena mediana
+Hvad hedder den vene, der fører blod fra tåen til hjertet?|Vena digitalis
+Hvad hedder den vene, der fører blod fra fingeren til hjertet?|Vena digitalis
+Hvad hedder den vene, der fører blod fra tommelen til hjertet?|Vena digitalis
+Hvad hedder den vene, der fører blod fra lillefingeren til hjertet?|Vena digitalis
+Hvad hedder den vene, der fører blod fra pegefingeren til hjertet?|Vena digitalis
+Hvad hedder den vene, der fører blod fra langfingeren til hjertet?|Vena digitalis
+Hvilket vitamin findes i æggeblomme og er vigtigt for synet?|Vitamin A
+Hvilket vitamin findes i solsikke­kerner og beskytter celler?|Vitamin E
+Hvilket mineral findes i paranødder og er vigtigt for antioxidanter?|Selen
+Hvilket mineral findes i kød og er vigtigt for knogler?|Fosfor
+Hvilket mineral findes i nødder og er vigtigt for muskler?|Magnesium
+Hvilket mineral findes i mejeri og er vigtigt for koagulation?|Calcium
+Hvilket mineral findes i kød og er vigtigt for ilt?|Jern
+Hvilket mineral findes i tang og er vigtigt for stofskifte?|Jod
+Hvilket mineral findes i kartoffel og er vigtigt for nerver?|Kalium
+Hvilket mineral findes i salt og er vigtigt for blodtryk?|Natrium
+Hvilket mineral findes i kød og er vigtigt for enzymer?|Zink
+Hvilket mineral findes i fisk og er vigtigt for antioxidanter?|Selen
+Hvilket mineral findes i lever og er vigtigt for blodkar?|Kobber
+Hvilket mineral findes i havre og er vigtigt for enzymer?|Mangan
+Hvilket mineral findes i mejeri og er vigtigt for muskler?|Magnesium
+Hvilken dansk by huser Danmarks største hospital?|København
+Hvilket år åbnede Danmarks største hospital?|1757
+Hvilken dansk læge modtog Nobelprisen i 1903?|Niels Ryberg Finsen
+Hvilken dansk bakteriolog opfandt Gram-farvningen?|Hans Christian Gram
+Hvilken dansk fysiolog modtog Nobelprisen i 1920?|August Krogh
+Hvilken dansk institution blev grundlagt i 1902?|Statens Serum Institut
+Hvilket nødnummer gælder i hele EU?|112
+Hvilket dansk sundhedstelefonsnummer er 1818?|Sundhedstelefonen
+Hvilket organ producerer galde?|Lever
+Hvilket organ lagrer galde mellem måltiderne?|Galde­blære
+Hvilket organ producerer insulin?|Bugspytkirtlen
+Hvilket organ producerer glukagon?|Bugspytkirtlen
+Hvilket organ filtrerer blodet?|Nyren
+Hvilket organ producerer urin?|Nyren
+Hvilket organ danner blodlegemer hos voksne?|Rød knoglemarv
+Hvilket organ modner T-celler?|Thymus
+Hvilket organ lagrer blod?|Milt
+Hvilket organ producerer melatonin?|Koglekirtlen
+Hvilket organ producerer væksthormon?|Hypofyse
+Hvilket organ producerer testosteron hos mænd?|Testikler
+Hvilket organ producerer østrogen hos kvinder?|Æggestokke
