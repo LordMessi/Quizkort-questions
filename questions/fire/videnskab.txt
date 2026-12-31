@@ -1087,3 +1087,1229 @@ Hvad kaldes den del af matematikken, der handler om ændring, udviklet af Newton
 Hvad hedder den gren af matematikken, der regner med bogstaver for ukendte tal og har arabisk navn?|Algebra
 Hvad kaldes en kugle, der er fladtrykt ved polerne, som Jorden omtrent er?|En ellipsoide (fladtrykt sfæroide)
 Hvilket af Jordens lag ligger mellem skorpen og kernen?|Kappen
+Hvem opdagede grundstoffet Hydrogen i 1766?|Henry Cavendish
+Hvem opdagede grundstoffet Oxygen i 1774?|Carl Wilhelm Scheele
+Hvem opdagede grundstoffet Nitrogen i 1772?|Daniel Rutherford
+Hvad er det kemiske tegn for Zirconium?|Zr
+Hvem opdagede grundstoffet Phosphor i 1669?|Hennig Brand
+Hvem opdagede grundstoffet Sodnatrium i 1807?|Humphry Davy
+Hvem opdagede grundstoffet Bor i 1808?|Joseph Louis Gay-Lussac og Antoine Laurent Lavoisier
+Hvem opdagede grundstoffet Jod i 1811?|Bernard Courtois
+Hvem opdagede grundstoffet Brom i 1826?|Antoine Balard
+Hvem opdagede grundstoffet Lithium i 1817?|Johan August Arfwedson
+Hvem opdagede grundstoffet Fluor i 1886?|Henri Moissan
+Hvem opdagede grundstoffet Germanium i 1886?|Claus Winkler
+Hvem opdagede grundstoffet Gallium i 1875?|Lecoq de Boisbaudran
+Hvem opdagede grundstoffet Scandium i 1879?|Lars Fredrik Nilson
+Hvem opdagede grundstoffet Yttrium i 1794?|Johan Gadolin
+Hvem opdagede grundstoffet Gadolinium i 1880?|J.-C. de Marignac
+Hvem opdagede grundstoffet Terbium i 1843?|Carl Gustaf Mosander
+Hvem opdagede grundstoffet Dysprosium i 1886?|Paul Émile Lecoq de Boisbaudran
+Hvem opdagede grundstoffet Holmium i 1878?|Petter Teodor Cleve
+Hvem opdagede grundstoffet Ytterbium i 1878?|Jean Charles Galissard de Marignac
+Hvem opdagede grundstoffet Lutetium i 1907?|Georges Urbain
+Hvem opdagede grundstoffet Hafnium i 1923?|Dirk Coster og George de Hevesy
+Hvem opdagede grundstoffet Rhenium i 1925?|Ida Noddack, Walter Noddack og Otto Berg
+Hvem opdagede grundstoffet Technetium i 1937?|Carlo Perrier og Emilio Segrè
+Hvem opdagede grundstoffet Astat i 1940?|Alvin Corson og Kenneth Russell MacKenzie
+Hvem opdagede grundstoffet Francium i 1939?|Marguerite Perey
+Hvem opdagede grundstoffet Polonium i 1898 sammen med sin mand?|Maria Skłodowska-Curie
+Hvem opdagede grundstoffet Radon i 1900?|Ernst Dorn
+Hvem opdagede grundstoffet Neon i 1898?|William Ramsay og Morris Travers
+Hvem opdagede grundstoffet Argon i 1894?|William Ramsay og Lord Rayleigh
+Hvem opdagede grundstoffet Helium i 1868?|Norman Lockyer
+Hvem opdagede grundstoffet Zink i 1746?|Andreas Marggraf
+Hvem opdagede grundstoffet Nickel i 1751?|Axel Fredrik Cronstedt
+Hvem opdagede grundstoffet Kobolt i 1735?|Georg Brandt
+Hvem opdagede grundstoffet Selen i 1817?|Jöns Jacob Berzelius
+Hvem opdagede grundstoffet Tellur i 1783?|Franz-Joseph Müller von Reichenstein
+Hvem opdagede grundstoffet Iridium i 1803?|Smithson Tennant
+Hvem opdagede grundstoffet Titanium i 1791?|William Gregor
+Hvem opdagede grundstoffet Vanadium i 1830?|Nils Gabriel Sefström
+Hvem opdagede grundstoffet Krom i 1797?|Louis-Nicolas Vauquelin
+Hvem isolerede grundstoffet Tungsten i 1783?|Juan José og Fausto Elhuyar
+Hvem opdagede grundstoffet Cadmium i 1817?|Hermann Stromeyer
+Hvem opdagede grundstoffet Indium i 1863?|Reich og Heinrich Ludwig Richter
+Hvem opdagede grundstoffet Cæsium i 1860?|Robert Wilhelm Bunsen og Gustav Kirchhoff
+Hvem opdagede grundstoffet Uran i 1789?|Martin Heinrich Klaproth
+Hvem opdagede grundstoffet Protactinium i 1917?|Otto Hahn og Lise Meitner
+Hvem opdagede grundstoffet Neptunium i 1940?|Edwin McMillan og Philip Abelson
+Hvem opdagede grundstoffet Plutonium i 1940?|Glenn Seaborg og kolleger
+Hvor lang er en rotation på Venus cirka?|5832 timer
+Hvor lang er et døgn på Mars cirka?|24 timer og 37 minutter
+Hvor lang er et døgn på Jupiter cirka?|10 timer
+Hvor lang er et døgn på Saturn cirka?|10 timer og 30 minutter
+Hvor lang er et døgn på Uranus cirka?|17 timer
+Hvor lang er et døgn på Neptun cirka?|16 timer
+Hvor lang er en rotation på Merkur cirka?|58,6 jorddage
+Ca. hvor mange astronomiske enheder fra Solen kredser Merkur om?|0,39 AU
+Hvilken planet kredser månen Europa om?|Jupiter
+Hvilken planet kredser månen Titan om?|Saturn
+Hvilken planet kredser månen Triton om?|Neptun
+Hvilken planet kredser månen Ariel om?|Uranus
+Hvilken planet kredser månen Phobos om?|Mars
+Hvilken spektralklasse har stjernen Solen?|G2V
+Hvilken spektralklasse har stjernen Sirius?|A1V
+Hvilken spektralklasse har stjernen Betelgeuse?|M2Iab
+Hvilken spektralklasse har stjernen Rigel?|B8Ia
+Hvilken spektralklasse har stjernen Vega?|A0V
+Hvilken spektralklasse har stjernen Procyon?|F5IV-V
+Hvilken spektralklasse har stjernen Arktur?|K1.5III
+Hvilken spektralklasse har stjernen Capella?|G3III
+Hvilken spektralklasse har stjernen Polaris?|F7Ib
+Hvilken spektralklasse har stjernen Aldebaran?|K5III
+Hvilken spektralklasse har stjernen Antares?|M1.5Ib
+Hvilken spektralklasse har stjernen Spica?|B1III-IV
+Hvilken spektralklasse har stjernen Deneb?|A2Ia
+Hvilken spektralklasse har stjernen Altair?|A7V
+Hvilken spektralklasse har stjernen Regulus?|B8IVn
+Hvad er det latinske navn for stjernebilledet Større Bjørn?|Ursa Major
+Hvad er det latinske navn for stjernebilledet Mindre Bjørn?|Ursa Minor
+Hvad er det latinske navn for stjernebilledet Lyren?|Lyra
+Hvad er det latinske navn for stjernebilledet Casseehovedet?|Cassiopeia
+Hvad er det latinske navn for stjernebilledet Jomfruen?|Virgo
+Hvad er det latinske navn for stjernebilledet Styren?|Aries
+Hvad er det latinske navn for stjernebilledet Tvillingene?|Gemini
+Hvad er det latinske navn for stjernebilledet Kræften?|Cancer
+Hvad er det latinske navn for stjernebilledet Løven?|Leo
+Hvad er det latinske navn for stjernebilledet Vægten?|Libra
+Hvad er det latinske navn for stjernebilledet Skorpionen?|Scorpius
+Hvad er det latinske navn for stjernebilledet Bueskytten?|Sagittarius
+Hvad er det latinske navn for stjernebilledet Stenbukken?|Capricornus
+Hvad er det latinske navn for stjernebilledet Vandmanden?|Aquarius
+Hvad er det latinske navn for stjernebilledet Fiskene?|Pisces
+Hvad er det latinske navn for stjernebilledet Teleskopet?|Telescopium
+Hvad er det latinske navn for stjernebilledet Sekstanten?|Sextans
+Hvad er det latinske navn for stjernebilledet Retiklen?|Reticulum
+Hvad er det latinske navn for stjernebilledet Hvilen?|Lepus
+Hvad er det latinske navn for stjernebilledet Hyrden?|Bootes
+Hvad er det latinske navn for stjernebilledet Hajen?|Cetus
+Hvad er det latinske navn for stjernebilledet Slangen?|Hydra
+Hvad er det latinske navn for stjernebilledet Svømmende Hund?|Canis Major
+Hvad er det latinske navn for stjernebilledet Lille Hund?|Canis Minor
+Hvad er det latinske navn for stjernebilledet Chamæleon?|Chamaeleon
+Hvad er det latinske navn for stjernebilledet Indikerede fugl?|Indus
+Hvad er det latinske navn for stjernebilledet Punken?|Corvus
+Hvad er det latinske navn for stjernebilledet Ræven?|Vulpecula
+Hvem opdagede Pallas i 1802?|Heinrich Wilhelm Olbers
+Hvem opdagede Juno i 1804?|Karl Ludwig Harding
+Hvem opdagede Vesta i 1807?|Heinrich Wilhelm Olbers
+Hvem opdagede Triton i 1846?|William Lassell
+Hvem opdagede Nereid i 1949?|Gerald P. Kuiper
+Hvem opdagede Pluto i 1930?|Claude William Tombaugh
+Hvem opdagede Haumea i 2004?|Michael Brown og kolleger
+Hvem opdagede Eris i 2005?|Michael Brown og kolleger
+Hvilken gennemsnitstemperatur har Merkur cirka?|167 grader C
+Hvilken gennemsnitstemperatur har Venus cirka?|462 grader C
+Hvilken gennemsnitstemperatur har Jorden cirka?|15 grader C i gennemsnit
+Hvilken gennemsnitstemperatur har Mars cirka?|-63 grader C i gennemsnit
+Hvilken gennemsnitstemperatur har Jupiter cirka?|-110 grader C
+Hvilken gennemsnitstemperatur har Saturn cirka?|-140 grader C
+Hvilken gennemsnitstemperatur har Uranus cirka?|-195 grader C
+Hvilken gennemsnitstemperatur har Neptun cirka?|-200 grader C
+Hvad kaldes det fænomen, hvor en partikel kan passere gennem en energibarriere uden klassisk at have energi nok?|Kvantetunneling
+Hvilken fysiker formulerede bølgeligningen for atomets tilstande i 1926?|Erwin Schrödinger
+Hvilken fysiker foreslog i 1924, at identiske partikler med hel spin kunne dele samme kvantetilstand?|Satyendra Nath Bose
+Hvilken fysiker foreslog i 1925, at partikler med halv spin ikke kan besætte nøjagtig samme tilstand?|Enrico Fermi
+Hvad kaldes den statistiske fordeling for partikler med hel spin, opkaldt efter en indisk fysiker?|Bose-Einstein-fordelingen
+Hvad kaldes den statistiske fordeling for partikler med halv spin, opkaldt efter en italiensk fysiker?|Fermi-Dirac-fordelingen
+Hvilken dansk fysiker foreslog i 1913, at elektroner kun kunne optage bestemte baner omkring kernen?|Niels Bohr
+Hvilken fysiker opdagede fotoeffekten i 1887?|Heinrich Hertz
+Hvilken fysiker viste i 1905, at lys må opføre sig som partikler for at forklare fotoeffekten?|Albert Einstein
+Hvilken fysiker opdagede Compton-spredningen i 1923, hvor røntgenstråler ændrer bølgelængde?|Arthur Holly Compton
+Hvilken dansk fysiker opdagede, at et magnetisk kompas afbøjes af elektrisk strøm, i 1820?|Hans Christian Ørsted
+Hvilken fysiker foreslog i 1927, at måling af en partikels position øger usikkerheden i dens fart?|Werner Heisenberg
+Hvad kaldes det princip, der siger, at position og fart ikke kan kendes vilkårligt nøjagtigt samtidig?|Usikkerhedsprincippet
+Hvilken fysiker foreslog i 1900, at sortlegemestråling kun afgives i diskrete energipakker?|Max Planck
+Hvad kaldes de diskrete energipakker, som lys og varmeudstråling kan afgives i?|Kvantum
+Hvilken fysiker opdagede i 1934, at bestrålede atomkerner kan blive radioaktive?|Irène Joliot-Curie
+Hvilken dansk fysiker modtog Nobelprisen i 1975 for arbejdet med atomkernens kollektive bevægelse?|Aage Bohr
+Hvilken dansk-amerikanske fysiker modtog Nobelprisen i 1975 for kerneformmodellen sammen med to danskere?|Ben Mottelson
+Hvad kaldes processen, hvor energi skaber et partikel-antipartikelpar?|Parproduktion
+Hvad kaldes processen, hvor et partikel-antipartikelpar omdannes til energi?|Annihilering
+Hvilken fysiker fremsatte Higgs-feltet i 1964?|Peter Higgs
+Hvad er det kemiske tegn for Niobium?|Nb
+Hvilken fysiker opdagede, at superledere udviser nul resistans under en kritisk temperatur?|Heike Kamerlingh Onnes
+Hvilken temperatur i kelvin opdagede Heike Kamerlingh Onnes, at kviksølv blev superledende ved i 1911?|4,15 kelvin
+Hvad kaldes den fænomen, hvor en superleder driver magnetiske felter ud af sit indre?|Meissner-effekten
+Hvad er det kemiske tegn for Molybdæn?|Mo
+Hvad er det kemiske tegn for Technetium?|Tc
+Hvad er det kemiske tegn for Ruthenium?|Ru
+Hvad er det kemiske tegn for Rhodium?|Rh
+Hvad er det kemiske tegn for Palladium?|Pd
+Hvad kaldes brydning af lys, når det går fra ét medium til et andet med forskellig brydningsindeks?|Refraktion
+Hvilken dansk astronom målte lysets hastighed i 1676 ud fra Io's forsvindinger?|Ole Rømer
+Hvad kaldes det fænomen, hvor lys reflekteres helt ved en grænseflade i stedet for at brydes?|Totalindvendig reflektion
+Hvad er det kemiske tegn for Cadmium?|Cd
+Hvad er det kemiske tegn for Indium?|In
+Hvad kaldes det fænomen, hvor lyset ændrer farve, når det brydes i et prisme?|Dispersion
+Hvad kaldes det fænomen, hvor lyset brydes ved overgang mellem to medier med forskellig brydningsindeks?|Refraktion
+Hvad kaldes det fænomen, hvor to bølger forstærker eller udsletter hinanden ved sammentræf?|Interferens
+Hvad kaldes det fænomen, hvor bølger deles op i deres enkelte bølgelængder ved en gitter?|Diffraktion
+Hvad kaldes det fænomen, hvor en genstand virker større, når den ses gennem en linse med stor brændvidde?|Forstørrelse
+Hvad kaldes det fænomen, hvor en lydtone skifter frekvens, når kilde og lytter bevæger sig i forhold til hinanden?|Dopplereffekten
+Hvad kaldes det fænomen, hvor et genstand ryster kraftigt, når dens egen frekvens matcher en ydre frekvens?|Resonans
+Hvad kaldes det fænomen, hvor en lydbølge rejser hurtigere end lydens hastighed og skaber en stødbølge?|Mach-bølge
+Hvad kaldes det fænomen, hvor en elektrisk strøm afbøjer en kompasnål?|Elektromagnetisme
+Hvad kaldes det fænomen, hvor en ledning ændrer spænding, når den udsættes for et magnetfelt?|Hall-effekten
+Hvad kaldes loven, der angiver retningen for den inducerede strøm?|Lenz' lov
+Hvad kaldes det fænomen, hvor en elektrisk strøm skaber et magnetfelt omkring sig?|Ampères lov
+Hvad kaldes det fænomen, hvor en ladning oplever kraft i et magnetfelt?|Lorentz-kraften
+Hvad kaldes det fænomen, hvor en ledning producerer strøm, når den bevæges gennem et magnetfelt?|Faradays induktionslov
+Hvad kaldes det princip, hvor varme strømmer fra varmt til koldt?|Varmestrømning
+Hvad kaldes det fænomen, hvor energi i et lukket system kan ikke skabes eller ødelægges, kun omdannes?|Bevarelse af energi
+Hvad kaldes det fænomen, hvor entropien i et isoleret system kan kun stige?|Termodynamikkens anden lov
+Hvad kaldes det fænomen, hvor en genstand falder med samme acceleration i tyngdefeltet, uanset masse?|Fri fald
+Hvad kaldes det fænomen, hvor en pendul svinger med en periode, der afhænger af længden?|Pendulens periode
+Hvad kaldes det fænomen, hvor en genstand bevæger sig i en bane omkring en masse?|Keplers love
+Hvad kaldes det fænomen, hvor en genstands fart ændres af en påført kraft?|Newtons anden lov
+Hvad kaldes det fænomen, hvor to genstande tiltrækker hinanden med en kraft proportional med masserne?|Universal gravitation
+Hvad kaldes det fænomen, hvor en genstand modstår ændringer i fart?|Inerti
+Hvad kaldes det fænomen, hvor en genstand trykkes mod en overflade med vægt?|Tyngdekraft
+Hvad kaldes det fænomen, hvor en genstand bevæger sig i en ret linje med konstant fart, medmindre en kraft virker?|Retlinet bevægelse
+Hvad kaldes det fænomen, hvor en genstand falder med accelerationen 9,81 m/s² ved jordoverfladen?|Gravitationsacceleration
+Hvad kaldes det fænomen, hvor en genstandes kinetiske energi afhænger af masse og fart?|Kinetisk energi
+Hvad kaldes det fænomen, hvor en genstands højdeenergi afhænger af masse og højde?|Potentiel energi
+Hvad kaldes bevægelsen i en cirkel med ens fart?|Cirkulær bevægelse
+Hvad kaldes det fænomen, hvor en genstand bevæger sig i en cirkel med acceleration mod centrum?|Centripetalkraft
+Hvad kaldes det fænomen, hvor en genstand bevæger sig i en bane, der er en ellipse om massen?|Keplers første lov
+Hvad kaldes det fænomen, hvor en planets hastighed er størst tæt på Solen?|Keplers anden lov
+Hvad kaldes loven om, at en planets omløbstid afhænger af halvbaneaksens længde?|Keplers tredje lov
+Hvad kaldes det fænomen, hvor hver handling mødes med en lige så stor modhandling?|Newtons tredje lov
+Hvad er det kemiske tegn for Tin?|Sn
+Hvad kaldes det fænomen, hvor en genstand bevæger sig i en cirkel?|Centrifugalbevægelse
+Hvad er det kemiske tegn for Antimon?|Sb
+Hvad kaldes det fænomen, hvor en genstand ændrer fart ved påvirkning af en kraft?|Acceleration
+Hvad kaldes det fænomen, hvor en genstand falder mod Jorden?|Gravitation
+Hvad kaldes det fænomen, hvor en planets omløbstid afhænger af banens størrelse?|Keplers tredje lov
+Hvad er det kemiske tegn for Tellur?|Te
+Hvad er det kemiske tegn for Jod?|I
+Hvad er det kemiske tegn for Xenon?|Xe
+Hvad kaldes det fænomen, hvor en genstand bevæger sig med konstant fart?|Ensformig bevægelse
+Hvad er det kemiske tegn for Cæsium?|Cs
+Hvilken celleorganelle producerer cellens energi ved forbrænding af næringsstoffer?|Mitochondrium
+Hvilken celleorganelle lagrer cellens DNA i kromosomer?|Cellekerne
+Hvilken celleorganelle oversætter mRNA til proteiner?|Ribosom
+Hvilken celleorganelle lagrer og transporterer stoffer i cellen?|Vakuole
+Hvilken celleorganelle producerer proteiner, der skal ud af cellen?|Ru endoplasmatisk reticulum
+Hvilken celleorganelle danner membraner og sekreter i cellen?|Golgi-apparat
+Hvilken celleorganelle lagrer stivelse i planteceller?|Amyloplast
+Hvilken celleorganelle udfører fotosyntese i planteceller?|Kloroplast
+Hvilken celleorganelle lagrer fedt og vand i cellen?|Lipidvakuole
+Hvilken celleorganelle producerer energi ved at nedbryde fedtsyrer?|Peroxisom
+Hvilken struktur i planteceller opretholder formen og beskytter cellen?|Cellvæg
+Hvilken celleorganelle udskiller hormoner og proteiner fra cellen?|Golgi-apparat
+Hvilken celleorganelle danner mikrotubuli i cellen?|Centrosom
+Hvilken celleorganelle lagrer næringsstoffer i dyreceller?|Glykogengranulat
+Hvad er det kemiske tegn for Barium?|Ba
+Hvad er det kemiske tegn for Lantan?|La
+Hvad er det kemiske tegn for Cerium?|Ce
+Hvad er det kemiske tegn for Praseodym?|Pr
+Hvad er det kemiske tegn for Neodym?|Nd
+Hvad er det kemiske tegn for Promethium?|Pm
+Hvad er det kemiske tegn for Samarium?|Sm
+Hvad er det kemiske tegn for Europium?|Eu
+Hvad er det kemiske tegn for Gadolinium?|Gd
+Hvad er det kemiske tegn for Terbium?|Tb
+Hvad er det kemiske tegn for Dysprosium?|Dy
+Hvad er det kemiske tegn for Holmium?|Ho
+Hvad er det kemiske tegn for Erbium?|Er
+Hvad er det kemiske tegn for Thulium?|Tm
+Hvad er det kemiske tegn for Ytterbium?|Yb
+Hvilken græsk matematiker beviste, at der findes uendeligt mange primtal?|Euclid
+Hvilken matematiker formulerede sætningen om retvinklede trekanter, hvor hypotenusens kvadrat er summen af de to andre sider?|Pythagoras
+Hvilken matematiker introducerede i 1500-tallet begrebet imaginære tal i algebraen?|Girolamo Cardano
+Hvilken matematiker formulerede i 1637 koordinatgeometrien?|René Descartes
+Hvilke to matematikere udviklede differential- og integralregning i 1600-tallet?|Isaac Newton og Gottfried Wilhelm Leibniz
+Hvilken matematiker udviklede i 1800-tallet teorien om elliptiske funktioner?|Niels Henrik Abel
+Hvilken matematiker beviste i 1891, at de reelle tal ikke kan tælles, ved diagonalargumentet?|Georg Cantor
+Hvilken fransk matematiker formulerede Fermat's lille sætning og arbejdede med sandsynlighedsteori?|Pierre de Fermat
+Hvilken dansk matematiker opdagede i 1806, at komplekse tal kan repræsenteres som punkter i et plan?|Caspar Wessel
+Hvilken indisk matematiker brugte i 700-tallet tallet nul som ciffer i sit arbejde?|Brahmagupta
+Hvilken arabisk matematiker gav navn til begrebet algoritme efter sit navn?|Al-Khwarizmi
+Hvilken italiensk matematiker formulerede i 1500-tallet løsningen af tredjegradsligninger?|Niccolò Fontana Tartaglia
+Hvilken fransk matematiker udviklede i 1800-tallet teorien om differentialligninger?|Joseph Fourier
+Hvilken britisk matematiker formulerede i 1850'erne en ny logik, der inspirerede datalogien?|George Boole
+Hvilken matematiker formulerede i 1933 grundlaget for moderne sandsynlighedsteori?|Andreij Kolmogorov
+Hvad er det kemiske tegn for Lutetium?|Lu
+Hvilken fransk matematiker introducerede i 1800-tallet begrebet topologi?|Henri Poincaré
+Hvad er det kemiske tegn for Hafnium?|Hf
+Hvad er det kemiske tegn for Tantal?|Ta
+Hvad er det kemiske tegn for Tungsten?|W
+Hvad er det kemiske tegn for Rhenium?|Re
+Hvad er det kemiske tegn for Osmium?|Os
+Hvad er det kemiske tegn for Iridium?|Ir
+Hvad er det kemiske tegn for Platina?|Pt
+Hvad er det kemiske tegn for Kviksølv?|Hg
+Hvad er det kemiske tegn for Thallium?|Tl
+Hvad er det kemiske tegn for Bismuth?|Bi
+Hvad er det kemiske tegn for Polonium?|Po
+Hvad er det kemiske tegn for Astat?|At
+Hvad er den kemiske formel for Vand?|H2O
+Hvad er den kemiske formel for Kuldioxid?|CO2
+Hvad er den kemiske formel for Calciumcarbonat?|CaCO3
+Hvad er den kemiske formel for Metanol?|CH3OH
+Hvad er den kemiske formel for Ethanol?|C2H5OH
+Hvad er den kemiske formel for Saltsyre?|HCl
+Hvad er den kemiske formel for Salpetersyre?|HNO3
+Hvad er den kemiske formel for Natriumhydroxid?|NaOH
+Hvad er den kemiske formel for Eddikesyre?|CH3COOH
+Hvad er den kemiske formel for Glukose?|C6H12O6
+Hvad er den kemiske formel for Benzen?|C6H6
+Hvad er den kemiske formel for Chloroform?|CHCl3
+Hvad er den kemiske formel for Kulmonoxid?|CO
+Hvad er den kemiske formel for Kvælstofdioxid?|NO2
+Hvad er den kemiske formel for Svovldioxid?|SO2
+Hvad er den kemiske formel for Svovltrioxid?|SO3
+Hvad er den kemiske formel for Kaliumklorid?|KCl
+Hvad er den kemiske formel for Hæmatit?|Fe2O3
+Hvad er den kemiske formel for Jern(II)-sulfat?|FeSO4
+Hvad er den kemiske formel for Kobbersulfat?|CuSO4
+Hvad er den kemiske formel for Silvernitrat?|AgNO3
+Hvad er den kemiske formel for Bariumsulfat?|BaSO4
+Hvad er den kemiske formel for Aceton?|CH3COCH3
+Hvad er den kemiske formel for Ethen?|C2H4
+Hvad er den kemiske formel for Propen?|C3H6
+Hvad er den kemiske formel for Hydrogenperoxid?|H2O2
+Hvad er den kemiske formel for Kalsiumklorid?|CaCl2
+Hvad er det kemiske tegn for Radon?|Rn
+Hvad er det kemiske tegn for Francium?|Fr
+Hvad er det kemiske tegn for Radium?|Ra
+Hvad er det kemiske tegn for Actinium?|Ac
+Hvad er det kemiske tegn for Thorium?|Th
+Hvad er det kemiske tegn for Protactinium?|Pa
+Hvad er det kemiske tegn for Uran?|U
+Hvad er det kemiske tegn for Neptunium?|Np
+Hvad er det kemiske tegn for Americium?|Am
+Hvad er det kemiske tegn for Curium?|Cm
+Hvad er det kemiske tegn for Berkelium?|Bk
+Hvad er det kemiske tegn for Californium?|Cf
+Hvad er det kemiske tegn for Einsteinium?|Es
+Hvad er det kemiske tegn for Fermium?|Fm
+Hvad er det kemiske tegn for Mendelevium?|Md
+Hvad er det kemiske tegn for Nobelium?|No
+Hvad er det kemiske tegn for Lawrencium?|Lr
+Hvad er det kemiske tegn for Rutherfordium?|Rf
+Hvad er det kemiske tegn for Dubnium?|Db
+Hvad er det kemiske tegn for Seaborgium?|Sg
+Hvad er det kemiske tegn for Bohrium?|Bh
+Hvad er det kemiske tegn for Hassium?|Hs
+Hvad er det kemiske tegn for Meitnerium?|Mt
+Hvad er det kemiske tegn for Darmstadtium?|Ds
+Hvad er det kemiske tegn for Roentgenium?|Rg
+Hvad er det kemiske tegn for Copernicium?|Cn
+Hvad er det kemiske tegn for Nihonium?|Nh
+Hvad er det kemiske tegn for Flerovium?|Fl
+Hvad er det kemiske tegn for Moscovium?|Mc
+Hvad er det kemiske tegn for Livermorium?|Lv
+Hvad er det kemiske tegn for Tennessine?|Ts
+Hvad er det kemiske tegn for Oganesson?|Og
+Hvilken aminosyre har en-bogstavskoden A?|Alanin
+Hvilken aminosyre har en-bogstavskoden R?|Arginin
+Hvilken aminosyre har en-bogstavskoden N?|Asparagin
+Hvilken aminosyre har en-bogstavskoden D?|Aspartat
+Hvilken aminosyre har en-bogstavskoden C?|Cystein
+Hvilken aminosyre har en-bogstavskoden Q?|Glutamin
+Hvilken aminosyre har en-bogstavskoden E?|Glutamat
+Hvilken aminosyre har en-bogstavskoden G?|Glycin
+Hvilken aminosyre har en-bogstavskoden H?|Histidin
+Hvilken aminosyre har en-bogstavskoden I?|Isoleucin
+Hvilken aminosyre har en-bogstavskoden L?|Leucin
+Hvilken aminosyre har en-bogstavskoden K?|Lysin
+Hvilken aminosyre har en-bogstavskoden M?|Metionin
+Hvilken aminosyre har en-bogstavskoden F?|Fenylalanin
+Hvilken aminosyre har en-bogstavskoden P?|Prolin
+Hvilken aminosyre har en-bogstavskoden S?|Serin
+Hvilken aminosyre har en-bogstavskoden T?|Treonin
+Hvilken aminosyre har en-bogstavskoden W?|Tryptofan
+Hvilken aminosyre har en-bogstavskoden Y?|Tyrosin
+Hvilken aminosyre har en-bogstavskoden V?|Valin
+Hvad er det kemiske tegn for Brint?|H
+Hvad er det kemiske tegn for Helium?|He
+Hvad er det kemiske tegn for Lithium?|Li
+Hvad er det kemiske tegn for Beryllium?|Be
+Hvad er det kemiske tegn for Bor?|B
+Hvad er det kemiske tegn for Kulstof?|C
+Hvad er det kemiske tegn for Stikstof?|N
+Hvad er det kemiske tegn for Ilt?|O
+Hvad er det kemiske tegn for Fluor?|F
+Hvad er det kemiske tegn for Neon?|Ne
+Hvilken amerikanske opfandt en praktisk glødelampe i 1879?|Thomas Edison
+Hvilken amerikanske udviklede den første transistor sammen med Bardeen og Brattain i 1947?|William Shockley
+Hvilken amerikanske byggede det første integrerede kredsløb i 1958?|Jack Kilby
+Hvad er smeltepunktet for Aluminium cirka?|660 grader C
+Hvad er smeltepunktet for Jern cirka?|1538 grader C
+Hvad er smeltepunktet for Kobber cirka?|1085 grader C
+Hvad er smeltepunktet for Zink cirka?|420 grader C
+Hvad er smeltepunktet for Bly cirka?|327 grader C
+Hvad er smeltepunktet for Tin cirka?|232 grader C
+Hvad er smeltepunktet for Guld cirka?|1064 grader C
+Hvad er smeltepunktet for Sølv cirka?|962 grader C
+Hvad er smeltepunktet for Kviksølv cirka?|-39 grader C
+Hvad er smeltepunktet for Platina cirka?|1768 grader C
+Hvad er smeltepunktet for Nickel cirka?|1455 grader C
+Hvad er smeltepunktet for Magnesium cirka?|650 grader C
+Hvad er smeltepunktet for Calcium cirka?|842 grader C
+Hvad er smeltepunktet for Natrium cirka?|98 grader C
+Hvad er smeltepunktet for Kalium cirka?|64 grader C
+Hvad er smeltepunktet for Lithium cirka?|181 grader C
+Hvad er smeltepunktet for Cæsium cirka?|29 grader C
+Hvad er smeltepunktet for Brom cirka?|-7 grader C
+Hvad er smeltepunktet for Jod cirka?|114 grader C
+Hvad er smeltepunktet for Svovl cirka?|115 grader C
+Hvad er smeltepunktet for Fosfor cirka?|44 grader C
+Hvad er smeltepunktet for Silicium cirka?|1414 grader C
+Hvad er smeltepunktet for Titan cirka?|1668 grader C
+Hvad er smeltepunktet for Vanadium cirka?|1910 grader C
+Hvad er smeltepunktet for Krom cirka?|1907 grader C
+Hvad er smeltepunktet for Mangan cirka?|1246 grader C
+Hvad er smeltepunktet for Kobolt cirka?|1495 grader C
+Hvad er smeltepunktet for Tungsten cirka?|3422 grader C
+Hvad er smeltepunktet for Molybdæn cirka?|2623 grader C
+Hvad er smeltepunktet for Uran cirka?|1132 grader C
+Hvad er smeltepunktet for Thorium cirka?|1750 grader C
+Hvad er smeltepunktet for Zirconium cirka?|1855 grader C
+Hvad er smeltepunktet for Niobium cirka?|2477 grader C
+Hvad er smeltepunktet for Tantal cirka?|3017 grader C
+Hvad er smeltepunktet for Hafnium cirka?|2738 grader C
+Hvad er kogepunktet for Brint cirka?|-253 grader C
+Hvad er kogepunktet for Helium cirka?|-269 grader C
+Hvad er kogepunktet for Kvælstofigas cirka?|-196 grader C
+Hvad er kogepunktet for Ilt cirka?|-183 grader C
+Hvad er kogepunktet for Fluor cirka?|-188 grader C
+Hvad er kogepunktet for Klor cirka?|-34 grader C
+Hvad er kogepunktet for Brom cirka?|59 grader C
+Hvad er kogepunktet for Jod cirka?|184 grader C
+Hvad er kogepunktet for Kviksølv cirka?|357 grader C
+Hvad er kogepunktet for Vand cirka?|100 grader C
+Hvad er kogepunktet for Alkohol cirka?|78 grader C
+Hvad er kogepunktet for Aluminium cirka?|2470 grader C
+Hvad er kogepunktet for Jern cirka?|2862 grader C
+Hvad er kogepunktet for Kobber cirka?|2562 grader C
+Hvad er kogepunktet for Zink cirka?|907 grader C
+Hvad er kogepunktet for Bly cirka?|1751 grader C
+Hvad er kogepunktet for Tin cirka?|2602 grader C
+Hvad er kogepunktet for Guld cirka?|2856 grader C
+Hvad er kogepunktet for Sølv cirka?|2212 grader C
+Hvad er kogepunktet for Platina cirka?|3827 grader C
+Hvad er kogepunktet for Nickel cirka?|2913 grader C
+Hvad er kogepunktet for Magnesium cirka?|1090 grader C
+Hvad er kogepunktet for Calcium cirka?|1484 grader C
+Hvad er kogepunktet for Natrium cirka?|883 grader C
+Hvad er kogepunktet for Kalium cirka?|759 grader C
+Hvad er kogepunktet for Lithium cirka?|1342 grader C
+Hvad er kogepunktet for Rubidium cirka?|688 grader C
+Hvad er kogepunktet for Cæsium cirka?|671 grader C
+Hvad er kogepunktet for Tungsten cirka?|5555 grader C
+Hvad er kogepunktet for Molybdæn cirka?|4639 grader C
+Hvad er kogepunktet for Uran cirka?|4131 grader C
+Hvad er kogepunktet for Thorium cirka?|4450 grader C
+Hvad er kogepunktet for Zirconium cirka?|4409 grader C
+Hvad er kogepunktet for Niobium cirka?|4773 grader C
+Hvad er kogepunktet for Tantal cirka?|5731 grader C
+Hvor mange lysår fra Jorden ligger stjernen Sirius cirka?|8,6 lysår
+Hvor mange lysår fra Jorden ligger stjernen Alpha Centauri cirka?|4,4 lysår
+Hvor mange millioner lysår fra Jorden ligger galaksen Andromeda-galaksen cirka?|2,5 millioner lysår
+Hvor mange millioner lysår fra Jorden ligger galaksen Centaurus A cirka?|11 millioner lysår
+Hvor mange millioner lysår fra Jorden ligger galaksen Large Magellanic Cloud cirka?|0,16 millioner lysår
+Hvor mange millioner lysår fra Jorden ligger galaksen Black Eye-galaksen cirka?|12 millioner lysår
+Hvad er værdien af konstanten pi cirka?|3,14159
+Hvad er værdien af konstanten e cirka?|2,71828
+Hvad er værdien af konstanten golden ratio cirka?|1,61803
+Hvad er værdien af konstanten Plancks konstant cirka?|6,626 gange 10 i minus 34 J·s
+Hvad er værdien af konstanten Avogadros tal cirka?|6,022 gange 10 i 23
+Hvad er værdien af konstanten lysets hastighed i vakuum cirka?|299.792.458 m/s
+Hvad er værdien af konstanten gravitationskonstanten cirka?|6,674 gange 10 i minus 11 SI-enheder
+Hvad er værdien af konstanten elementarladingen cirka?|1,602 gange 10 i minus 19 C
+Hvad er værdien af konstanten Bohr-radius cirka?|5,29 gange 10 i minus 11 m
+Hvad er værdien af konstanten protonens masse cirka?|1,673 gange 10 i minus 27 kg
+Hvad er værdien af konstanten elektronens masse cirka?|9,11 gange 10 i minus 31 kg
+Hvad er værdien af konstanten Boltzmanns konstant cirka?|1,381 gange 10 i minus 23 J/K
+Hvad er værdien af konstanten Faradays konstant cirka?|96.485 C/mol
+Hvad er værdien af konstanten gas konstanten cirka?|8,314 J/(mol·K)
+Hvad er værdien af konstanten Stefan-Boltzmanns konstant cirka?|5,67 gange 10 i minus 8 W/(m²·K⁴)
+Hvilken mikroorganisme forårsager sygdommen Tuberkulose?|Mycobacterium tuberculosis
+Hvilken mikroorganisme forårsager sygdommen Kolera?|Vibrio cholerae
+Hvilken mikroorganisme forårsager sygdommen Legionærsyge?|Legionella pneumophila
+Hvilken mikroorganisme forårsager sygdommen Botulisme?|Clostridium botulinum
+Hvilken mikroorganisme forårsager sygdommen Stivkrampe?|Clostridium tetani
+Hvilken mikroorganisme forårsager sygdommen Difterien?|Corynebacterium diphtheriae
+Hvilken mikroorganisme forårsager sygdommen Lungebetændelse?|Streptococcus pneumoniae
+Hvilken mikroorganisme forårsager sygdommen Gonoré?|Neisseria gonorrhoeae
+Hvilken mikroorganisme forårsager sygdommen Syfilis?|Treponema pallidum
+Hvilken diameter har Merkur cirka?|4.879 km
+Hvilken diameter har Venus cirka?|12.104 km
+Hvilken diameter har Jorden cirka?|12.742 km
+Hvilken diameter har Mars cirka?|6.779 km
+Hvilken diameter har Jupiter cirka?|139.820 km
+Hvilken diameter har Saturn cirka?|116.460 km
+Hvilken diameter har Uranus cirka?|50.724 km
+Hvilken diameter har Neptun cirka?|49.244 km
+Hvilken diameter har Pluto cirka?|2.377 km
+Hvilken diameter har Ceres cirka?|940 km
+Hvor stor er massen af Merkur cirka i jordmasser?|0,055 jordmasser
+Hvor stor er massen af Venus cirka i jordmasser?|0,815 jordmasser
+Hvor stor er massen af Mars cirka i jordmasser?|0,107 jordmasser
+Hvor stor er massen af Jupiter cirka i jordmasser?|317,8 jordmasser
+Hvor stor er massen af Saturn cirka i jordmasser?|95,2 jordmasser
+Hvor stor er massen af Uranus cirka i jordmasser?|14,5 jordmasser
+Hvor stor er massen af Neptun cirka i jordmasser?|17,1 jordmasser
+Hvor stor er massen af Pluto cirka i jordmasser?|0,002 jordmasser
+Hvilken diameter har månen Månen cirka?|3.474 km
+Hvilken gruppe i det periodiske system tilhører Lithium?|Alkalimetaller
+Hvilken gruppe i det periodiske system tilhører Beryllium?|Jordalkalimetaller
+Hvilken gruppe i det periodiske system tilhører Fluor?|Halogen
+Hvilken gruppe i det periodiske system tilhører Helium?|Ædelgas
+Hvilken gruppe i det periodiske system tilhører Aluminium?|Post-transitionsmetaller
+Hvilken periode i det periodiske system tilhører Brint?|1
+Hvilken periode i det periodiske system tilhører Natrium?|3
+Hvilken periode i det periodiske system tilhører Kalium?|4
+Hvilken periode i det periodiske system tilhører Rubidium?|5
+I hvilken tilstand findes Brint ved stuetemperatur og normalt tryk?|Gas
+Hvilket mineral er en vigtig malm for Jern?|Hæmatit
+Hvilket mineral er en vigtig malm for Kobber?|Chalcopirit
+Hvilket mineral er en vigtig malm for Bly?|Galena
+Hvilket mineral er en vigtig malm for Sølv?|Argentit
+Hvilket mineral er en vigtig malm for Guld?|Pyrit
+Hvilket mineral er en vigtig malm for Mangan?|Pyrolusit
+Hvilket mineral er en vigtig malm for Tungsten?|Scheelit
+Hvilket mineral er en vigtig malm for Molybdæn?|Molybdænit
+Hvilket mineral er en vigtig malm for Uran?|Pitchblende
+Hvilket mineral er en vigtig malm for Thorium?|Monazit
+Hvilket mineral er en vigtig malm for Zink?|Sphalerit
+Hvilket mineral er en vigtig malm for Tin?|Cassiterit
+Hvilket mineral er en vigtig malm for Nickel?|Pentlandit
+Hvilket mineral er en vigtig malm for Kobolt?|Asbolan
+Hvilket mineral er en vigtig malm for Krom?|Kromit
+Hvilket mineral er en vigtig malm for Vanadium?|Patronit
+Hvilket mineral er en vigtig malm for Titan?|Rutil
+Hvilket mineral er en vigtig malm for Platina?|Platinumholdig malm
+Hvilket mineral er en vigtig malm for Kalium?|Sylvit
+Hvilket mineral er en vigtig malm for Sod?|Halit
+Hvilket mineral er en vigtig malm for Kvælstofigas?|Chili-salpetre
+Hvilket mineral er en vigtig malm for Fosfor?|Apatit
+Hvilket mineral er en vigtig malm for Kulstof?|Anthracit
+Hvilken massefylde har Jern cirka?|7,87 g/cm³
+Hvilken massefylde har Kobber cirka?|8,96 g/cm³
+Hvilken massefylde har Aluminium cirka?|2,70 g/cm³
+Hvilken massefylde har Bly cirka?|11,34 g/cm³
+Hvilken massefylde har Guld cirka?|19,32 g/cm³
+Hvilken massefylde har Sølv cirka?|10,49 g/cm³
+Hvilken massefylde har Platina cirka?|21,45 g/cm³
+Hvilken massefylde har Nickel cirka?|8,91 g/cm³
+Hvilken massefylde har Zink cirka?|7,14 g/cm³
+Hvilken massefylde har Tin cirka?|7,29 g/cm³
+Hvilken massefylde har Magnesium cirka?|1,74 g/cm³
+Hvilken massefylde har Calcium cirka?|1,55 g/cm³
+Hvilken massefylde har Natrium cirka?|0,97 g/cm³
+Hvilken massefylde har Kalium cirka?|0,86 g/cm³
+Hvilken massefylde har Lithium cirka?|0,53 g/cm³
+Hvilken massefylde har Titan cirka?|4,51 g/cm³
+Hvilken massefylde har Vanadium cirka?|6,11 g/cm³
+Hvilken massefylde har Krom cirka?|7,19 g/cm³
+Hvilken massefylde har Mangan cirka?|7,21 g/cm³
+Hvilken massefylde har Kobolt cirka?|8,90 g/cm³
+Hvilken massefylde har Tungsten cirka?|19,25 g/cm³
+Hvilken massefylde har Molybdæn cirka?|10,28 g/cm³
+Hvilken massefylde har Uran cirka?|19,1 g/cm³
+Hvilken massefylde har Thorium cirka?|11,7 g/cm³
+Hvilken massefylde har Zirconium cirka?|6,52 g/cm³
+Hvilken massefylde har Niobium cirka?|8,57 g/cm³
+Hvilken massefylde har Tantal cirka?|16,69 g/cm³
+Hvilken massefylde har Hafnium cirka?|13,31 g/cm³
+Hvilken massefylde har Iridium cirka?|22,56 g/cm³
+Hvilken massefylde har Osmium cirka?|22,59 g/cm³
+Hvilken massefylde har Kviksølv cirka?|13,53 g/cm³
+Hvilken massefylde har Brom cirka?|3,10 g/cm³
+Hvilken massefylde har Jod cirka?|4,93 g/cm³
+Hvilken massefylde har Svovl cirka?|2,07 g/cm³
+Hvilken massefylde har Fosfor cirka?|1,82 g/cm³
+Hvilken massefylde har Silicium cirka?|2,33 g/cm³
+Hvor lang er Merkur's omløbstid om Solen cirka?|88 dage
+Hvilken SI-enhed måler længde?|meter
+Hvilken SI-enhed måler masse?|kilogram
+Hvilken SI-enhed måler temperatur?|kelvin
+Hvilken SI-enhed måler tid?|sekund
+Hvilken SI-enhed måler luminans?|candela
+Hvilken enhed måler lydstyrke?|decibel
+Hvilken SI-enhed måler elektrisk ladning?|coulomb
+Hvilken SI-enhed måler elektrisk strøm?|ampère
+Hvilken SI-enhed måler elektrisk spænding?|volt
+Hvilken SI-enhed måler elektrisk resistans?|ohm
+Hvilken SI-enhed måler elektrisk effekt?|watt
+Hvilken SI-enhed måler tryk?|pascal
+Hvilken SI-enhed måler frekvens?|hertz
+Hvilken SI-enhed måler radioaktivitet?|becquerel
+Hvilken SI-enhed måler dosisækvivalent?|sievert
+Hvilken SI-enhed måler absorberet dosis?|gray
+Hvilken SI-enhed måler magnetisk fluxdensitet?|tesla
+Hvilken SI-enhed måler induktans?|henry
+Hvad er det kemiske tegn for Magnesium?|Mg
+Hvilken SI-enhed måler elektrisk ledningsevne?|siemens
+Hvilket pH har blod cirka?|7,4
+Hvilket pH har mavesyre cirka?|1,5
+Hvilket pH har eddike cirka?|2,5
+Hvilket pH har mælk cirka?|6,5
+Hvilket pH har hud cirka?|5,5
+Hvilket pH har sæbe cirka?|9
+Hvilket pH har ammoniak cirka?|11
+Hvilket pH har blegemiddel cirka?|12
+Hvilket pH har regnvand cirka?|5,6
+Hvilket pH har søvand cirka?|8,1
+Hvad er det kemiske tegn for Aluminium?|Al
+Hvilket pH har urin cirka?|6
+Hvilken tilsyneladende størrelsesklasse har stjernen Sirius?|-1,46
+Hvilken tilsyneladende størrelsesklasse har stjernen Canopus?|-0,74
+Hvilken tilsyneladende størrelsesklasse har stjernen Arktur?|-0,05
+Hvilken tilsyneladende størrelsesklasse har stjernen Vega?|0,03
+Hvilken tilsyneladende størrelsesklasse har stjernen Capella?|0,08
+Hvilken tilsyneladende størrelsesklasse har stjernen Rigel?|0,13
+Hvilken tilsyneladende størrelsesklasse har stjernen Procyon?|0,34
+Hvilken tilsyneladende størrelsesklasse har stjernen Betelgeuse?|0,50
+Hvilken tilsyneladende størrelsesklasse har stjernen Altair?|0,76
+Hvilken tilsyneladende størrelsesklasse har stjernen Aldebaran?|0,86
+Hvilken tilsyneladende størrelsesklasse har stjernen Antares?|1,09
+Hvilken tilsyneladende størrelsesklasse har stjernen Spica?|0,97
+Hvilken tilsyneladende størrelsesklasse har stjernen Polaris?|1,98
+Hvilken tilsyneladende størrelsesklasse har stjernen Regulus?|1,35
+Hvilken tilsyneladende størrelsesklasse har stjernen Denebola?|1,18
+Hvilken tilsyneladende størrelsesklasse har stjernen Algol?|2,09
+Hvilken tilsyneladende størrelsesklasse har stjernen Mizar?|2,23
+Hvilken tilsyneladende størrelsesklasse har stjernen Alnilam?|1,69
+Hvilken tilsyneladende størrelsesklasse har stjernen Alnitak?|1,79
+Hvilken tilsyneladende størrelsesklasse har stjernen Wezen?|1,83
+Hvilken tilsyneladende størrelsesklasse har stjernen Adhara?|1,50
+Hvilken tilsyneladende størrelsesklasse har stjernen Avior?|1,86
+Hvilken tilsyneladende størrelsesklasse har stjernen Alioth?|1,77
+Hvilken tilsyneladende størrelsesklasse har stjernen Alcor?|2,44
+Hvor langt fra Jorden kredser månen Månen cirka?|384.400 km
+Hvor langt fra Jupiter kredser månen Europa cirka?|670.900 km
+Hvor langt fra Saturn kredser månen Titan cirka?|1.221.870 km
+Hvor langt fra Neptun kredser månen Triton cirka?|354.800 km
+Hvor langt fra Uranus kredser månen Ariel cirka?|190.900 km
+Hvor langt fra Mars kredser månen Phobos cirka?|9.376 km
+Hvad er lydets hastighed i luft ved 20 grader C cirka?|343 m/s
+Hvad er lydets hastighed i vand cirka?|1480 m/s
+Hvad er lydets hastighed i stål cirka?|5100 m/s
+Hvad er gravitationsaccelerationen ved jordoverfladen cirka?|9,81 m/s²
+Hvad er lysets hastighed i glas cirka?|200.000.000 m/s cirka
+Hvad er lysets hastighed i vand cirka?|225.000.000 m/s cirka
+Hvilken tysk fysiker modtog Nobelprisen i fysik i 1901 for røntgenstrålerne?|Wilhelm Röntgen
+Hvilken hollandsk fysiker modtog Nobelprisen i fysik i 1902 for elektronteori og Zeeman-effekten?|Hendrik Lorentz
+Hvilken britisk fysiker modtog Nobelprisen i fysik i 1905 for elektronens opdagelse?|J.J. Thomson
+Hvad er det kemiske tegn for Silicium?|Si
+Hvilken tysk fysiker modtog Nobelprisen i fysik i 1921 for fotoelektrisk effekt?|Albert Einstein
+Hvilken polsk-fransk fysiker modtog Nobelprisen i fysik i 1903 for radioaktivitet?|Maria Skłodowska-Curie
+Hvilken polsk fysiker modtog Nobelprisen i fysik i 1903 for radioaktivitet sammen med Pierre Curie?|Marie Skłodowska-Curie
+Hvilken fransk fysiker modtog Nobelprisen i fysik i 1903 for radioaktivitet sammen med Marie Curie?|Pierre Curie
+Hvilken engelsk fysiker modtog Nobelprisen i fysik i 1915 for X-strålediffraktion?|William Henry Bragg
+Hvilken engelsk fysiker modtog Nobelprisen i fysik i 1915 for X-strålediffraktion sammen med sin far?|William Lawrence Bragg
+Hvilken tysk fysiker modtog Nobelprisen i fysik i 1918 for kvanteteori om stråling?|Max Planck
+Hvad kaldes det fænomen, hvor et stof spaltes ved elektrisk strøm?|Elektrolyse
+Hvad kaldes det fænomen, hvor en væske opvarmes til damp og kondenseres igen?|Destillation
+Hvad kaldes det fænomen, hvor en væske filtreres gennem et porøst materiale?|Filtrering
+Hvad kaldes det fænomen, hvor et stof udskilles som krystaller fra en opløsning?|Krystallisation
+Hvad kaldes det fænomen, hvor en væske forvandles til damp ved opvarmning?|Fordampning
+Hvad kaldes det fænomen, hvor damp forvandles tilbage til væske?|Kondensering
+Hvad kaldes det fænomen, hvor et stof opløses i en væske?|Opløsning
+Hvad kaldes det fænomen, hvor to væsker blandes uden at reagere?|Blandning
+Hvad kaldes det fænomen, hvor et stof opvarmes og smelter?|Smeltning
+Hvad kaldes det fænomen, hvor et stof afkøles og størkner?|Størkning
+Hvad kaldes det fænomen, hvor en gas opløses i en væske?|Absorption
+Hvad kaldes det fænomen, hvor et stof spaltes ved varme?|Termisk nedbrydning
+Hvad kaldes det fænomen, hvor et stof spaltes ved lys?|Fotolyse
+Hvad kaldes det fænomen, hvor en kemisk binding brydes ved tilførsel af vand?|Hydrolyse
+Hvad kaldes det fænomen, hvor et stof forbrændes i ilt?|Forbrænding
+Hvad kaldes det fænomen, hvor et stof reagerer med en syre?|Syre-base reaktion
+Hvad kaldes det fænomen, hvor et stof reagerer med en base?|Neutralisation
+Hvad kaldes Messier-objektet M1, en rest efter en supernova i 1054?|Krabbetågen
+Hvad kaldes Messier-objektet M8, en lagunetåge i Sagittarius?|Lagunetågen
+Hvad kaldes Messier-objektet M13, en kuglehop i Herkules?|Herkuleskuglehopen
+Hvad kaldes Messier-objektet M27, en planetarisk tåge?|Hanteltågen
+Hvad kaldes Messier-objektet M31, en spiralgalakse?|Andromedagalaksen
+Hvad kaldes Messier-objektet M42, en stjernetåge i Orion?|Oriontågen
+Hvad kaldes Messier-objektet M45, en åben stjernehop?|Plejaderne
+Hvad kaldes Messier-objektet M57, en planetarisk tåge i Lyra?|Ringnebulen
+Hvad kaldes Messier-objektet M63, en spiralgalakse?|Soltavle-galaksen
+Hvad kaldes Messier-objektet M81, en spiralgalakse?|Bodes galakse
+Hvad kaldes Messier-objektet M82, en uregelmæssig galakse?|Cigargalaksen
+Hvad kaldes Messier-objektet M101, en spiralgalakse?|Vindmøllegalaksen
+Hvad kaldes Messier-objektet M104, en spiralgalakse med støvring?|Sombrero-galaksen
+Hvilken aminosyre har tre-bogstavskoden Ala?|Alanin
+Hvilken aminosyre har tre-bogstavskoden Arg?|Arginin
+Hvilken aminosyre har tre-bogstavskoden Asn?|Asparagin
+Hvilken aminosyre har tre-bogstavskoden Asp?|Aspartat
+Hvilken aminosyre har tre-bogstavskoden Cys?|Cystein
+Hvilken aminosyre har tre-bogstavskoden Gln?|Glutamin
+Hvilken aminosyre har tre-bogstavskoden Glu?|Glutamat
+Hvilken aminosyre har tre-bogstavskoden Gly?|Glycin
+Hvilken aminosyre har tre-bogstavskoden His?|Histidin
+Hvilken aminosyre har tre-bogstavskoden Ile?|Isoleucin
+Hvilken aminosyre har tre-bogstavskoden Leu?|Leucin
+Hvilken aminosyre har tre-bogstavskoden Lys?|Lysin
+Hvilken aminosyre har tre-bogstavskoden Met?|Metionin
+Hvilken aminosyre har tre-bogstavskoden Phe?|Fenylalanin
+Hvilken aminosyre har tre-bogstavskoden Pro?|Prolin
+Hvilken aminosyre har tre-bogstavskoden Ser?|Serin
+Hvilken aminosyre har tre-bogstavskoden Thr?|Treonin
+Hvilken aminosyre har tre-bogstavskoden Trp?|Tryptofan
+Hvilken aminosyre har tre-bogstavskoden Tyr?|Tyrosin
+Hvilken aminosyre har tre-bogstavskoden Val?|Valin
+Hvilket atomnummer har grundstoffet Hydrogen?|1
+Hvilket atomnummer har grundstoffet Helium?|2
+Hvilket atomnummer har grundstoffet Lithium?|3
+Hvilket atomnummer har grundstoffet Beryllium?|4
+Hvilket atomnummer har grundstoffet Bor?|5
+Hvilket atomnummer har grundstoffet Kulstof?|6
+Hvilket atomnummer har grundstoffet Stikstof?|7
+Hvilket atomnummer har grundstoffet Ilt?|8
+Hvilket atomnummer har grundstoffet Fluor?|9
+Hvilket atomnummer har grundstoffet Neon?|10
+Hvilket atomnummer har grundstoffet Natrium?|11
+Hvilket atomnummer har grundstoffet Magnesium?|12
+Hvilket atomnummer har grundstoffet Aluminium?|13
+Hvilket atomnummer har grundstoffet Silicium?|14
+Hvilket atomnummer har grundstoffet Fosfor?|15
+Hvilket atomnummer har grundstoffet Svovl?|16
+Hvilket atomnummer har grundstoffet Klor?|17
+Hvilket atomnummer har grundstoffet Argon?|18
+Hvilket atomnummer har grundstoffet Kalium?|19
+Hvilket atomnummer har grundstoffet Calcium?|20
+Hvilket atomnummer har grundstoffet Scandium?|21
+Hvilket atomnummer har grundstoffet Titan?|22
+Hvilket atomnummer har grundstoffet Vanadium?|23
+Hvilket atomnummer har grundstoffet Krom?|24
+Hvilket atomnummer har grundstoffet Mangan?|25
+Hvilket atomnummer har grundstoffet Jern?|26
+Hvilket atomnummer har grundstoffet Kobolt?|27
+Hvilket atomnummer har grundstoffet Nickel?|28
+Hvilket atomnummer har grundstoffet Kobber?|29
+Hvilket atomnummer har grundstoffet Zink?|30
+Hvilket atomnummer har grundstoffet Gallium?|31
+Hvilket atomnummer har grundstoffet Germanium?|32
+Hvilket atomnummer har grundstoffet Arsen?|33
+Hvilket atomnummer har grundstoffet Selen?|34
+Hvilket atomnummer har grundstoffet Brom?|35
+Hvilket atomnummer har grundstoffet Krypton?|36
+Hvilket atomnummer har grundstoffet Rubidium?|37
+Hvilket atomnummer har grundstoffet Strontium?|38
+Hvilket atomnummer har grundstoffet Yttrium?|39
+Hvilken periode i det periodiske system tilhører Cæsium?|6
+Hvilken periode i det periodiske system tilhører Francium?|7
+Hvilket atomnummer har grundstoffet Zirconium?|40
+Hvilket atomnummer har grundstoffet Niobium?|41
+Hvilket atomnummer har grundstoffet Molybdæn?|42
+Hvilket atomnummer har grundstoffet Technetium?|43
+Hvilket atomnummer har grundstoffet Ruthenium?|44
+Hvilket atomnummer har grundstoffet Rhodium?|45
+Hvilket atomnummer har grundstoffet Palladium?|46
+Hvilket atomnummer har grundstoffet Sølv?|47
+Hvilket atomnummer har grundstoffet Cadmium?|48
+Hvilket atomnummer har grundstoffet Indium?|49
+Hvilket atomnummer har grundstoffet Tin?|50
+Hvilket atomnummer har grundstoffet Antimon?|51
+Hvilket atomnummer har grundstoffet Tellur?|52
+Hvilket atomnummer har grundstoffet Jod?|53
+Hvilket atomnummer har grundstoffet Xenon?|54
+Hvilket atomnummer har grundstoffet Cæsium?|55
+Hvilket atomnummer har grundstoffet Barium?|56
+Hvilket atomnummer har grundstoffet Lantan?|57
+Hvilket atomnummer har grundstoffet Cerium?|58
+Hvilket atomnummer har grundstoffet Praseodym?|59
+Hvilket atomnummer har grundstoffet Neodym?|60
+Hvilket atomnummer har grundstoffet Promethium?|61
+Hvilket atomnummer har grundstoffet Samarium?|62
+Hvilket atomnummer har grundstoffet Europium?|63
+Hvilket atomnummer har grundstoffet Gadolinium?|64
+Hvilket atomnummer har grundstoffet Terbium?|65
+Hvilket atomnummer har grundstoffet Dysprosium?|66
+Hvilket atomnummer har grundstoffet Holmium?|67
+Hvilket atomnummer har grundstoffet Erbium?|68
+Hvilket atomnummer har grundstoffet Thulium?|69
+Hvilket atomnummer har grundstoffet Ytterbium?|70
+Hvilket atomnummer har grundstoffet Lutetium?|71
+Hvilket atomnummer har grundstoffet Hafnium?|72
+Hvilket atomnummer har grundstoffet Tantal?|73
+Hvilket atomnummer har grundstoffet Tungsten?|74
+Hvilket atomnummer har grundstoffet Rhenium?|75
+Hvilket atomnummer har grundstoffet Osmium?|76
+Hvilket atomnummer har grundstoffet Iridium?|77
+Hvilket atomnummer har grundstoffet Platina?|78
+Hvilket atomnummer har grundstoffet Guld?|79
+Hvilket atomnummer har grundstoffet Kviksølv?|80
+Hvilket atomnummer har grundstoffet Thallium?|81
+Hvilket atomnummer har grundstoffet Bly?|82
+Hvilket atomnummer har grundstoffet Bismuth?|83
+Hvilket atomnummer har grundstoffet Polonium?|84
+Hvilket atomnummer har grundstoffet Astat?|85
+Hvilket atomnummer har grundstoffet Radon?|86
+Hvilket atomnummer har grundstoffet Francium?|87
+Hvilket atomnummer har grundstoffet Radium?|88
+Hvilket atomnummer har grundstoffet Actinium?|89
+Hvilket atomnummer har grundstoffet Thorium?|90
+Hvilket atomnummer har grundstoffet Uran?|92
+Hvilket atomnummer har grundstoffet Neptunium?|93
+Hvilket atomnummer har grundstoffet Plutonium?|94
+Hvilket atomnummer har grundstoffet Americium?|95
+Hvilket atomnummer har grundstoffet Curium?|96
+Hvilket atomnummer har grundstoffet Berkelium?|97
+Hvilket atomnummer har grundstoffet Californium?|98
+Hvilket atomnummer har grundstoffet Einsteinium?|99
+Hvilket atomnummer har grundstoffet Fermium?|100
+Hvilket atomnummer har grundstoffet Mendelevium?|101
+Hvilket atomnummer har grundstoffet Nobelium?|102
+Hvilket atomnummer har grundstoffet Lawrencium?|103
+Hvilket atomnummer har grundstoffet Rutherfordium?|104
+Hvilket atomnummer har grundstoffet Dubnium?|105
+Hvilket atomnummer har grundstoffet Seaborgium?|106
+Hvilket atomnummer har grundstoffet Bohrium?|107
+Hvilket atomnummer har grundstoffet Hassium?|108
+Hvilket atomnummer har grundstoffet Meitnerium?|109
+Hvilket atomnummer har grundstoffet Darmstadtium?|110
+Hvilket atomnummer har grundstoffet Roentgenium?|111
+Hvilket atomnummer har grundstoffet Copernicium?|112
+Hvilket atomnummer har grundstoffet Nihonium?|113
+Hvilket atomnummer har grundstoffet Flerovium?|114
+Hvilket atomnummer har grundstoffet Moscovium?|115
+Hvilket atomnummer har grundstoffet Livermorium?|116
+Hvilket atomnummer har grundstoffet Tennessine?|117
+Hvilket atomnummer har grundstoffet Oganesson?|118
+Hvilket atomnummer har grundstoffet Protactinium?|91
+Hvilken massefylde har Rubidium cirka?|1,53 g/cm³
+Hvilken massefylde har Cæsium cirka?|1,87 g/cm³
+Hvilken massefylde har Barium cirka?|3,51 g/cm³
+Hvilken massefylde har Strontium cirka?|2,64 g/cm³
+Hvilken massefylde har Scandium cirka?|2,99 g/cm³
+Hvilken massefylde har Yttrium cirka?|4,47 g/cm³
+Hvilken massefylde har Rhenium cirka?|21,02 g/cm³
+Hvilken massefylde har Gallium cirka?|5,91 g/cm³
+Hvilken massefylde har Germanium cirka?|5,32 g/cm³
+Hvilken massefylde har Arsen cirka?|5,78 g/cm³
+Hvilken massefylde har Selen cirka?|4,81 g/cm³
+Hvilken massefylde har Cadmium cirka?|8,65 g/cm³
+Hvilken massefylde har Indium cirka?|7,31 g/cm³
+Hvilken massefylde har Antimon cirka?|6,70 g/cm³
+Hvilken massefylde har Tellur cirka?|6,24 g/cm³
+Hvilken massefylde har Thallium cirka?|11,85 g/cm³
+Hvilken massefylde har Bismuth cirka?|9,78 g/cm³
+Hvilken massefylde har Polonium cirka?|9,32 g/cm³
+Hvilken massefylde har Technetium cirka?|20,1 g/cm³
+Hvilken massefylde har Ruthenium cirka?|12,45 g/cm³
+Hvilken massefylde har Rhodium cirka?|12,41 g/cm³
+Hvilken massefylde har Palladium cirka?|12,02 g/cm³
+Hvilken massefylde har Cerium cirka?|6,77 g/cm³
+Hvilken massefylde har Neodym cirka?|7,01 g/cm³
+Hvilken massefylde har Europium cirka?|5,24 g/cm³
+Hvilken massefylde har Gadolinium cirka?|7,90 g/cm³
+Hvilken massefylde har Terbium cirka?|8,23 g/cm³
+Hvilken massefylde har Dysprosium cirka?|8,55 g/cm³
+Hvilken massefylde har Holmium cirka?|8,80 g/cm³
+Hvilken massefylde har Erbium cirka?|9,22 g/cm³
+Hvilken massefylde har Ytterbium cirka?|6,97 g/cm³
+Hvilken massefylde har Lutetium cirka?|9,85 g/cm³
+Hvad er smeltepunktet for Barium cirka?|727 grader C
+Hvad er smeltepunktet for Strontium cirka?|769 grader C
+Hvad er smeltepunktet for Scandium cirka?|1541 grader C
+Hvad er smeltepunktet for Yttrium cirka?|1527 grader C
+Hvad er smeltepunktet for Rhenium cirka?|3186 grader C
+Hvad er smeltepunktet for Iridium cirka?|2466 grader C
+Hvad er smeltepunktet for Osmium cirka?|3033 grader C
+Hvad er smeltepunktet for Gallium cirka?|29,8 grader C
+Hvad er smeltepunktet for Germanium cirka?|938 grader C
+Hvad er smeltepunktet for Arsen cirka?|817 grader C
+Hvad er smeltepunktet for Selen cirka?|221 grader C
+Hvad er smeltepunktet for Cadmium cirka?|321 grader C
+Hvad er smeltepunktet for Indium cirka?|156 grader C
+Hvad er smeltepunktet for Antimon cirka?|631 grader C
+Hvad er smeltepunktet for Tellur cirka?|450 grader C
+Hvad er smeltepunktet for Thallium cirka?|303 grader C
+Hvad er smeltepunktet for Bismuth cirka?|271 grader C
+Hvad er smeltepunktet for Polonium cirka?|254 grader C
+Hvad er smeltepunktet for Technetium cirka?|2157 grader C
+Hvad er smeltepunktet for Ruthenium cirka?|2334 grader C
+Hvad er smeltepunktet for Rhodium cirka?|1964 grader C
+Hvad er smeltepunktet for Palladium cirka?|1554 grader C
+Hvad er smeltepunktet for Cerium cirka?|795 grader C
+Hvad er smeltepunktet for Neodym cirka?|1016 grader C
+Hvad er smeltepunktet for Europium cirka?|826 grader C
+Hvad er smeltepunktet for Gadolinium cirka?|1313 grader C
+Hvad er smeltepunktet for Terbium cirka?|1359 grader C
+Hvad er smeltepunktet for Dysprosium cirka?|1412 grader C
+Hvad er smeltepunktet for Holmium cirka?|1474 grader C
+Hvad er smeltepunktet for Erbium cirka?|1529 grader C
+Hvad er smeltepunktet for Thulium cirka?|1545 grader C
+Hvad er smeltepunktet for Ytterbium cirka?|824 grader C
+Hvad er smeltepunktet for Lutetium cirka?|1663 grader C
+Hvad er kogepunktet for Barium cirka?|1850 grader C
+Hvad er kogepunktet for Strontium cirka?|1382 grader C
+Hvad er kogepunktet for Scandium cirka?|2830 grader C
+Hvad er kogepunktet for Yttrium cirka?|3345 grader C
+Hvad er kogepunktet for Rhenium cirka?|5590 grader C
+Hvad er kogepunktet for Iridium cirka?|4428 grader C
+Hvad er kogepunktet for Osmium cirka?|5010 grader C
+Hvad er kogepunktet for Gallium cirka?|2207 grader C
+Hvad er kogepunktet for Germanium cirka?|2890 grader C
+Hvad er kogepunktet for Arsen cirka?|613 grader C
+Hvad er kogepunktet for Selen cirka?|685 grader C
+Hvad er kogepunktet for Cadmium cirka?|767 grader C
+Hvad er kogepunktet for Indium cirka?|2072 grader C
+Hvad er kogepunktet for Antimon cirka?|1587 grader C
+Hvad er kogepunktet for Tellur cirka?|988 grader C
+Hvad er kogepunktet for Thallium cirka?|1473 grader C
+Hvad er kogepunktet for Bismuth cirka?|1564 grader C
+Hvad er kogepunktet for Polonium cirka?|973 grader C
+Hvad er kogepunktet for Technetium cirka?|4265 grader C
+Hvad er kogepunktet for Ruthenium cirka?|3902 grader C
+Hvad er kogepunktet for Rhodium cirka?|3960 grader C
+Hvad er kogepunktet for Palladium cirka?|2963 grader C
+Hvad er kogepunktet for Cerium cirka?|3420 grader C
+Hvad er kogepunktet for Neodym cirka?|3282 grader C
+Hvad er kogepunktet for Europium cirka?|1527 grader C
+Hvad er kogepunktet for Gadolinium cirka?|3243 grader C
+Hvad er kogepunktet for Terbium cirka?|3396 grader C
+Hvad er kogepunktet for Dysprosium cirka?|2567 grader C
+Hvad er kogepunktet for Holmium cirka?|2870 grader C
+Hvad er kogepunktet for Thulium cirka?|1950 grader C
+Hvad er kogepunktet for Ytterbium cirka?|1196 grader C
+Hvad er kogepunktet for Lutetium cirka?|3402 grader C
+Hvilken gruppe i det periodiske system tilhører Arsen?|Metalloider
+Hvilken gruppe i det periodiske system tilhører Lantan?|Lantanider
+Hvilken gruppe i det periodiske system tilhører Actinium?|Actinider
+Hvilket mineral er en vigtig malm for Rubidium?|Lepidolit
+Hvilket mineral er en vigtig malm for Cæsium?|Pollucit
+Hvilket mineral er en vigtig malm for Barium?|Barit
+Hvilket mineral er en vigtig malm for Strontium?|Celestin
+Hvilket mineral er en vigtig malm for Scandium?|Xenotim
+Hvilket mineral er en vigtig malm for Yttrium?|Yttrialit
+Hvilket mineral er en vigtig malm for Zirconium?|Zirkon
+Hvilket mineral er en vigtig malm for Niobium?|Columbite
+Hvilket mineral er en vigtig malm for Iridium?|Platinagruppemetaller
+Hvilket mineral er en vigtig malm for Gallium?|Zinkblende
+Hvilket mineral er en vigtig malm for Arsen?|Realgar
+Hvilket mineral er en vigtig malm for Selen?|Kupferkies
+Hvilket mineral er en vigtig malm for Antimon?|Stibnit
+Hvilket mineral er en vigtig malm for Tellur?|Calaverit
+Hvilket mineral er en vigtig malm for Bismuth?|Bismuthinit
+Hvilket mineral er en vigtig malm for Polonium?|Uranmalm
+Hvad er det kemiske tegn for Fosfor?|P
+Hvad er det kemiske tegn for Svovl?|S
+Hvad er det kemiske tegn for Klor?|Cl
+Hvad er det kemiske tegn for Argon?|Ar
+Hvad er det kemiske tegn for Calcium?|Ca
+Hvad er det kemiske tegn for Scandium?|Sc
+Hvad er det kemiske tegn for Titan?|Ti
+Hvad er det kemiske tegn for Vanadium?|V
+Hvad er det kemiske tegn for Krom?|Cr
+Hvor lang er månen Månen's omløbstid om Jorden cirka?|27,3 dage
+Hvor lang er månen Europa's omløbstid om Jupiter cirka?|3,55 dage
+Hvor lang er månen Titan's omløbstid om Saturn cirka?|15,95 dage
+Hvor lang er månen Triton's omløbstid om Neptun cirka?|5,88 dage
+Hvor lang er månen Ariel's omløbstid om Uranus cirka?|2,52 dage
+Hvor lang er månen Phobos's omløbstid om Mars cirka?|0,32 dage
+Hvilken flukthastighed har Merkur cirka?|4,25 km/s
+Hvilken flukthastighed har Venus cirka?|10,36 km/s
+Hvilken flukthastighed har Jorden cirka?|11,2 km/s
+Hvilken flukthastighed har Mars cirka?|5,03 km/s
+Hvilken flukthastighed har Jupiter cirka?|59,5 km/s
+Hvilken flukthastighed har Saturn cirka?|35,5 km/s
+Hvilken flukthastighed har Uranus cirka?|21,3 km/s
+Hvilken flukthastighed har Neptun cirka?|23,5 km/s
+Hvilken flukthastighed har Månen cirka?|2,38 km/s
+Hvilken flukthastighed har Europa cirka?|2,02 km/s
+Hvilken flukthastighed har Ganymedes cirka?|2,71 km/s
+Hvilken flukthastighed har Callisto cirka?|2,44 km/s
+Hvilken flukthastighed har Io cirka?|2,56 km/s
+Hvilken flukthastighed har Titan cirka?|5,65 km/s
+Hvilken flukthastighed har Rhea cirka?|0,46 km/s
+Hvilken flukthastighed har Dione cirka?|0,43 km/s
+Hvilken flukthastighed har Enceladus cirka?|0,24 km/s
+Hvilken flukthastighed har Triton cirka?|1,44 km/s
+Hvilken flukthastighed har Proteus cirka?|0,20 km/s
+Hvilken flukthastighed har Ariel cirka?|0,58 km/s
+Hvilken flukthastighed har Umbriel cirka?|0,60 km/s
+Hvilken flukthastighed har Titania cirka?|0,78 km/s
+Hvilken flukthastighed har Oberon cirka?|0,85 km/s
+Hvilken flukthastighed har Phobos cirka?|0,011 km/s
+Hvilken flukthastighed har Deimos cirka?|0,009 km/s
+Hvilken flukthastighed har Tethys cirka?|0,38 km/s
+Hvilken overfladetemperatur har stjernen Solen cirka?|5778 K
+Hvilken overfladetemperatur har stjernen Sirius cirka?|9940 K
+Hvilken overfladetemperatur har stjernen Procyon cirka?|6530 K
+Hvilken overfladetemperatur har stjernen Alpha Centauri A cirka?|5780 K
+Hvilken overfladetemperatur har stjernen Barnards stjerne cirka?|3130 K
+Hvilken overfladetemperatur har stjernen Vega cirka?|9602 K
+Hvilken overfladetemperatur har stjernen Capella cirka?|5770 K
+Hvilken overfladetemperatur har stjernen Rigel cirka?|12100 K
+Hvilken overfladetemperatur har stjernen Betelgeuse cirka?|3650 K
+Hvilken overfladetemperatur har stjernen Deneb cirka?|8525 K
+Hvilken overfladetemperatur har stjernen Aldebaran cirka?|3888 K
+Hvilken overfladetemperatur har stjernen Antares cirka?|3660 K
+Hvilken overfladetemperatur har stjernen Spica cirka?|10400 K
+Hvilken overfladetemperatur har stjernen Polaris cirka?|6010 K
+Hvilken overfladetemperatur har stjernen Arktur cirka?|4250 K
+Hvilken overfladetemperatur har stjernen Altair cirka?|7550 K
+Hvilken overfladetemperatur har stjernen Regulus cirka?|7490 K
+Hvilken overfladetemperatur har stjernen Algol cirka?|11000 K
+Hvilken overfladetemperatur har stjernen Denebola cirka?|8000 K
+Hvilken overfladetemperatur har stjernen Alnilam cirka?|29000 K
+Hvilken overfladetemperatur har stjernen Alnitak cirka?|29600 K
+Hvilken overfladetemperatur har stjernen Mintaka cirka?|23000 K
+Hvilken overfladetemperatur har stjernen Canopus cirka?|7350 K
+Hvilken overfladetemperatur har stjernen Adhara cirka?|10200 K
+Hvilken overfladetemperatur har stjernen Wezen cirka?|3750 K
+Hvilken overfladetemperatur har stjernen Alioth cirka?|9500 K
+Hvilken overfladetemperatur har stjernen Alcor cirka?|9200 K
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1850?|285 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1900?|295 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1950?|311 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1960?|317 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1970?|325 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1980?|339 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 1990?|354 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 2000?|369 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 2010?|390 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 2015?|400 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 2020?|414 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 2023?|421 ppm
+Hvilken CO2-koncentration i ppm havde atmosfæren cirka i 2024?|424 ppm
+Hvilken amerikanske udviklede i 1945 den første elektroniske computer ENIAC sammen med John Mauchly?|J. Presper Eckert
+Hvilken britisk matematiker formulerede i 1936 den teoretiske model for en computer, Turing-maskinen?|Alan Turing
+Hvilken overfladetyngde har Merkur cirka i m/s²?|3,7
+Hvilken overfladetyngde har Venus cirka i m/s²?|8,9
+Hvilken overfladetyngde har Jorden cirka i m/s²?|9,81
+Hvilken overfladetyngde har Mars cirka i m/s²?|3,71
+Hvilken overfladetyngde har Jupiter cirka i m/s²?|24,8
+Hvilken overfladetyngde har Saturn cirka i m/s²?|10,4
+Hvilken overfladetyngde har Neptun cirka i m/s²?|11,2
+Hvilken overfladetyngde har Månen cirka i m/s²?|1,62
+Hvilken overfladetyngde har Europa cirka i m/s²?|1,31
+Hvilken overfladetyngde har Ganymedes cirka i m/s²?|1,43
+Hvilken overfladetyngde har Callisto cirka i m/s²?|1,15
+Hvilken overfladetyngde har Io cirka i m/s²?|1,80
+Hvilken overfladetyngde har Titan cirka i m/s²?|1,35
+Hvilken overfladetyngde har Rhea cirka i m/s²?|0,26
+Hvilken overfladetyngde har Dione cirka i m/s²?|0,31
+Hvilken overfladetyngde har Enceladus cirka i m/s²?|0,11
+Hvilken overfladetyngde har Triton cirka i m/s²?|0,78
+Hvilken overfladetyngde har Proteus cirka i m/s²?|0,07
+Hvilken overfladetyngde har Ariel cirka i m/s²?|0,42
+Hvilken overfladetyngde har Titania cirka i m/s²?|0,38
+Hvilken overfladetyngde har Oberon cirka i m/s²?|0,35
+Hvilken overfladetyngde har Phobos cirka i m/s²?|0,005
+Hvilken overfladetyngde har Deimos cirka i m/s²?|0,004
+Hvilken overfladetyngde har Tethys cirka i m/s²?|0,15
+Hvilken radius har stjernen Solen cirka i solradier?|1
+Hvilken radius har stjernen Sirius cirka i solradier?|1,71
+Hvilken radius har stjernen Procyon cirka i solradier?|2,05
+Hvilken radius har stjernen Alpha Centauri A cirka i solradier?|1,10
+Hvilken radius har stjernen Barnards stjerne cirka i solradier?|0,20
+Hvilken radius har stjernen Vega cirka i solradier?|2,36
+Hvilken radius har stjernen Rigel cirka i solradier?|70
+Hvilken radius har stjernen Betelgeuse cirka i solradier?|764
+Hvilken radius har stjernen Deneb cirka i solradier?|203
+Hvilken radius har stjernen Aldebaran cirka i solradier?|44
+Hvilken radius har stjernen Antares cirka i solradier?|887
+Hvilken radius har stjernen Spica cirka i solradier?|7,5
+Hvilken radius har stjernen Polaris cirka i solradier?|38
+Hvilken radius har stjernen Arktur cirka i solradier?|25
+Hvilken radius har stjernen Altair cirka i solradier?|1,61
+Hvilken radius har stjernen Regulus cirka i solradier?|3,1
+Hvilken radius har stjernen Algol cirka i solradier?|4,9
+Hvilken radius har stjernen Denebola cirka i solradier?|1,8
+Hvilken radius har stjernen Alnilam cirka i solradier?|50
+Hvilken radius har stjernen Alnitak cirka i solradier?|22
+Hvilken radius har stjernen Mintaka cirka i solradier?|20
+Hvilken radius har stjernen Canopus cirka i solradier?|71
+Hvilken radius har stjernen Adhara cirka i solradier?|43
+Hvilken radius har stjernen Wezen cirka i solradier?|37
+Hvilken radius har stjernen Avior cirka i solradier?|27
+Hvilken radius har stjernen Alioth cirka i solradier?|2,3
+Hvilken radius har stjernen Alcor cirka i solradier?|1,1
+Hvor mange kromosomer har Chimpanse i en diploid celle?|48
+Hvor mange kromosomer har Hund i en diploid celle?|78
+Hvor mange kromosomer har Kat i en diploid celle?|38
+Hvor mange kromosomer har Husmus i en diploid celle?|40
+Hvor mange kromosomer har Kvæg i en diploid celle?|60
+Hvor mange kromosomer har Hest i en diploid celle?|64
+Hvor mange kromosomer har Får i en diploid celle?|54
+Hvor mange kromosomer har Kanin i en diploid celle?|44
+Hvilken lysstyrke har stjernen Sirius cirka i sollysstyrker?|25,4
+Hvilken lysstyrke har stjernen Procyon cirka i sollysstyrker?|6,9
+Hvilken lysstyrke har stjernen Alpha Centauri A cirka i sollysstyrker?|1,52
+Hvilken lysstyrke har stjernen Barnards stjerne cirka i sollysstyrker?|0,0005
+Hvilken lysstyrke har stjernen Vega cirka i sollysstyrker?|40,1
+Hvilken lysstyrke har stjernen Capella cirka i sollysstyrker?|78,6
+Hvilken lysstyrke har stjernen Rigel cirka i sollysstyrker?|120.000
+Hvilken lysstyrke har stjernen Betelgeuse cirka i sollysstyrker?|180.000
+Hvilken lysstyrke har stjernen Deneb cirka i sollysstyrker?|200.000
+Hvilken lysstyrke har stjernen Aldebaran cirka i sollysstyrker?|425
+Hvilken lysstyrke har stjernen Antares cirka i sollysstyrker?|60.000
+Hvilken lysstyrke har stjernen Spica cirka i sollysstyrker?|2000
+Hvilken lysstyrke har stjernen Polaris cirka i sollysstyrker?|1200
+Hvilken lysstyrke har stjernen Arktur cirka i sollysstyrker?|115
+Hvilken lysstyrke har stjernen Altair cirka i sollysstyrker?|10,7
+Hvilken lysstyrke har stjernen Regulus cirka i sollysstyrker?|119
+Hvilken lysstyrke har stjernen Algol cirka i sollysstyrker?|300
+Hvilken lysstyrke har stjernen Mizar cirka i sollysstyrker?|250
+Hvilken lysstyrke har stjernen Denebola cirka i sollysstyrker?|30
+Hvilken lysstyrke har stjernen Alnilam cirka i sollysstyrker?|390.000
+Hvilken lysstyrke har stjernen Alnitak cirka i sollysstyrker?|110.000
+Hvilken lysstyrke har stjernen Canopus cirka i sollysstyrker?|10.000
+Hvilken lysstyrke har stjernen Adhara cirka i sollysstyrker?|5300
+Hvilken lysstyrke har stjernen Wezen cirka i sollysstyrker?|11.000
+Hvilken lysstyrke har stjernen Avior cirka i sollysstyrker?|6500
+Hvilken lysstyrke har stjernen Alioth cirka i sollysstyrker?|60
+Hvilken lysstyrke har stjernen Alcor cirka i sollysstyrker?|23
+Hvilken atomradius har Brint cirka i pm?|53
+Hvilken atomradius har Helium cirka i pm?|31
+Hvilken atomradius har Lithium cirka i pm?|167
+Hvilken atomradius har Beryllium cirka i pm?|112
+Hvilken atomradius har Bor cirka i pm?|87
+Hvilken atomradius har Kulstof cirka i pm?|67
+Hvilken atomradius har Stikstof cirka i pm?|56
+Hvilken atomradius har Ilt cirka i pm?|48
+Hvilken atomradius har Fluor cirka i pm?|42
+Hvilken atomradius har Neon cirka i pm?|38
+Hvilken atomradius har Natrium cirka i pm?|190
+Hvilken atomradius har Magnesium cirka i pm?|145
+Hvilken atomradius har Aluminium cirka i pm?|118
+Hvilken atomradius har Silicium cirka i pm?|111
+Hvilken atomradius har Fosfor cirka i pm?|100
+Hvilken atomradius har Svovl cirka i pm?|88
+Hvilken atomradius har Klor cirka i pm?|79
+Hvilken atomradius har Argon cirka i pm?|71
+Hvilken atomradius har Kalium cirka i pm?|231
+Hvilken atomradius har Calcium cirka i pm?|174
+Hvilken atomradius har Scandium cirka i pm?|170
+Hvilken atomradius har Titan cirka i pm?|146
+Hvilken atomradius har Vanadium cirka i pm?|134
+Hvilken atomradius har Krom cirka i pm?|122
+Hvilken atomradius har Mangan cirka i pm?|119
+Hvilken atomradius har Jern cirka i pm?|126
+Hvilken atomradius har Kobolt cirka i pm?|125
+Hvilken atomradius har Nickel cirka i pm?|124
+Hvilken atomradius har Kobber cirka i pm?|128
+Hvilken atomradius har Selen cirka i pm?|120
+Hvilken atomradius har Rubidium cirka i pm?|248
+Hvilken atomradius har Strontium cirka i pm?|200
+Hvor dyb er Marianergraven cirka?|10.935 m
+Hvor dyb er Tonga-graven cirka?|10.882 m
+Hvor dyb er Java-graven cirka?|7.725 m
+Hvor dyb er Izu-Ogasawara-graven cirka?|9.810 m
+Hvilken atomradius har Yttrium cirka i pm?|180
+Hvilken atomradius har Zirconium cirka i pm?|160
+Hvilken atomradius har Molybdæn cirka i pm?|139
+Hvilken atomradius har Technetium cirka i pm?|136
+Hvilken atomradius har Palladium cirka i pm?|137
+Hvilken atomradius har Sølv cirka i pm?|144
+Hvilken atomradius har Cadmium cirka i pm?|148
+Hvilken atomradius har Indium cirka i pm?|155
+Hvilken atomradius har Tellur cirka i pm?|140
+Hvilken atomradius har Jod cirka i pm?|133
+Hvilken atomradius har Xenon cirka i pm?|108
+Hvilken atomradius har Cæsium cirka i pm?|265
+Hvilken atomradius har Barium cirka i pm?|217
+Hvilken atomradius har Lantan cirka i pm?|187
+Hvilken atomradius har Cerium cirka i pm?|181
+Hvilken atomradius har Neodym cirka i pm?|178
+Hvilken atomradius har Promethium cirka i pm?|173
+Hvilken atomradius har Samarium cirka i pm?|172
+Hvilken atomradius har Europium cirka i pm?|185
+Hvilken atomradius har Gadolinium cirka i pm?|163
+Hvilken atomradius har Terbium cirka i pm?|161
+Hvilken atomradius har Dysprosium cirka i pm?|158
+Hvilken atomradius har Holmium cirka i pm?|156
+Hvilken atomradius har Thulium cirka i pm?|154
+Hvilken atomradius har Ytterbium cirka i pm?|152
+Hvilken atomradius har Lutetium cirka i pm?|151
+Hvilken atomradius har Polonium cirka i pm?|150
+Hvilken atomradius har Radon cirka i pm?|130
+Hvilken atomradius har Francium cirka i pm?|272
+Hvilken atomradius har Radium cirka i pm?|219
+Hvilken atomradius har Actinium cirka i pm?|186
+Hvilken atomradius har Plutonium cirka i pm?|159
+Hvilken atomradius har Berkelium cirka i pm?|168
+Hvilken atomradius har Fermium cirka i pm?|171
+Hvilken atomradius har Nobelium cirka i pm?|176
+Hvilken atomradius har Rutherfordium cirka i pm?|157
+Hvilken atomradius har Dubnium cirka i pm?|149
+Hvilken atomradius har Seaborgium cirka i pm?|141
+Hvilken atomradius har Darmstadtium cirka i pm?|131
+Hvilken diameter har asteroiden Pallas cirka?|512 km
+Hvilken diameter har asteroiden Juno cirka?|248 km
+Hvilken diameter har asteroiden Vesta cirka?|525 km
+Hvilken diameter har asteroiden Hygiea cirka?|434 km
+Hvilken diameter har asteroiden Interamnia cirka?|320 km
+Hvilken diameter har asteroiden Metis cirka?|200 km
+Hvilken diameter har asteroiden Eunomia cirka?|324 km
+Hvilken diameter har asteroiden Elektra cirka?|190 km
+Hvilken diameter har asteroiden Psyche cirka?|230 km
+Hvad er det kemiske tegn for Mangan?|Mn
+Hvilket grundstof anvendes i batterier til elbiler?|Lithium
+Hvilket grundstof anvendes i termometre i gamle dage?|Kviksølv
+Hvilket grundstof anvendes i smykker og mønter?|Guld
+Hvilket grundstof anvendes i ledertråde i elektriske installationer?|Kobber
+Hvad er det kemiske tegn for Kobolt?|Co
+Hvad er det kemiske tegn for Nickel?|Ni
+Hvad er det kemiske tegn for Kobber?|Cu
+Hvad er det kemiske tegn for Zink?|Zn
+Hvad er det kemiske tegn for Gallium?|Ga
+Hvad er det kemiske tegn for Germanium?|Ge
+Hvad er det kemiske tegn for Arsen?|As
+Hvad er det kemiske tegn for Selen?|Se
+Hvilken elektronegativitet på Pauling-skalaen har Fluor cirka?|4,0
+Hvilken elektronegativitet på Pauling-skalaen har Ilt cirka?|3,4
+Hvilken elektronegativitet på Pauling-skalaen har Stikstof cirka?|3,0
+Hvilken elektronegativitet på Pauling-skalaen har Chlor cirka?|3,2
+Hvilken elektronegativitet på Pauling-skalaen har Jod cirka?|2,7
+Hvilken elektronegativitet på Pauling-skalaen har Kulstof cirka?|2,5
+Hvilken elektronegativitet på Pauling-skalaen har Fosfor cirka?|2,2
+Hvilken elektronegativitet på Pauling-skalaen har Svovl cirka?|2,6
+Hvilken elektronegativitet på Pauling-skalaen har Brint cirka?|2,1
+Hvilken elektronegativitet på Pauling-skalaen har Lithium cirka?|0,98
+Hvilken elektronegativitet på Pauling-skalaen har Natrium cirka?|0,93
+Hvilken elektronegativitet på Pauling-skalaen har Kalium cirka?|0,82
+Hvilken elektronegativitet på Pauling-skalaen har Cæsium cirka?|0,79
+Hvilken elektronegativitet på Pauling-skalaen har Beryllium cirka?|1,57
+Hvilken elektronegativitet på Pauling-skalaen har Magnesium cirka?|1,31
+Hvilken elektronegativitet på Pauling-skalaen har Calcium cirka?|1,0
+Hvilken elektronegativitet på Pauling-skalaen har Barium cirka?|0,89
+Hvilken elektronegativitet på Pauling-skalaen har Aluminium cirka?|1,61
+Hvilken elektronegativitet på Pauling-skalaen har Silicium cirka?|1,9
+Hvilken elektronegativitet på Pauling-skalaen har Jern cirka?|1,83
+Hvilken elektronegativitet på Pauling-skalaen har Kobber cirka?|1,90
+Hvilken elektronegativitet på Pauling-skalaen har Zink cirka?|1,65
+Hvilken elektronegativitet på Pauling-skalaen har Guld cirka?|2,54
+Hvilken elektronegativitet på Pauling-skalaen har Sølv cirka?|1,93
+Hvilken elektronegativitet på Pauling-skalaen har Platina cirka?|2,28
+Hvilken elektronegativitet på Pauling-skalaen har Iridium cirka?|2,20
+Hvilken elektronegativitet på Pauling-skalaen har Tungsten cirka?|2,36
+Hvilken elektronegativitet på Pauling-skalaen har Molybdæn cirka?|2,16
+Hvilken massefylde har Merkur cirka?|5,43 g/cm³
+Hvilken massefylde har Jorden cirka?|5,51 g/cm³
+Hvilken massefylde har Mars cirka?|3,93 g/cm³
+Hvilken massefylde har Jupiter cirka?|1,33 g/cm³
+Hvilken massefylde har Saturn cirka?|0,69 g/cm³
+Hvilken massefylde har Uranus cirka?|1,27 g/cm³
+Hvilken massefylde har Neptun cirka?|1,64 g/cm³
+Hvilken massefylde har Pluto cirka?|1,85 g/cm³
+Hvilken massefylde har Ceres cirka?|2,16 g/cm³
+Hvilken massefylde har månen Månen cirka?|3,34 g/cm³
+Hvem opdagede Europa i 1610?|Galileo Galilei
+Hvem opdagede Titan i 1655?|Christiaan Huygens
+Hvem opdagede Rhea i 1672?|Gottfried Kirch
+Hvem opdagede Enceladus i 1789?|William Herschel
+Hvem opdagede Proteus i 1989?|Voyager 2
+Hvem opdagede Ariel i 1851?|William Lassell
+Hvem opdagede Titania i 1787?|William Herschel
+Hvem opdagede Phobos i 1877?|Asaph Hall
+Hvad kaldes Danmarks tekniske universitet, forkortet?|DTU
+Hvad kaldes Københavns fysikinstitut grundlagt i 1920?|Niels Bohr-instituttet
+Hvad kaldes Det danske vejr- og klimainstitut?|Danmarks Meteorologiske Institut
+Hvad kaldes Bryggeriet Carlsbergs forskningslaboratorium?|Carlsbergs Laboratorium
+Hvilken tysk astronom opdagede planeten Neptun i 1846 ved hjælp af beregninger af Urbain Le Verrier?|Johann Gottfried Galle
+Hvem opdagede 51 Pegasi b i 1995?|Michel Mayor og Didier Queloz
+Hvem opdagede HD 209458 b i 1999?|Tim Brown og kolleger
+Hvem opdagede TrES-1 i 2004?|Charisse Rollin og kolleger
+Hvem opdagede HD 189733 b i 2005?|Michel Mayor og kolleger
+Hvem opdagede XO-1 b i 2006?|John A. Johnson og kolleger
