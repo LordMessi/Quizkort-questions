@@ -36,9 +36,9 @@
    "game": "seks",
    "category": "Natur og videnskab",
    "file": "questions/seks/natur-og-videnskab.txt",
-   "count": 6598,
-   "sha256": "a1df4dc3c6e4ba0848f9ce5c03a5f35c935af55f96aeaf8507638d1e873f6dcf",
-   "updated": "2026-12-31T11:41:41Z"
+   "count": 7787,
+   "sha256": "1c462ee8fe0ce8cacdd7e3fe6efd744beccb8fb147847037980a665268f007ad",
+   "updated": "2026-12-31T20:59:31Z"
   },
   {
    "game": "seks",
@@ -116,9 +116,9 @@
    "game": "fire",
    "category": "Krop og sundhed",
    "file": "questions/fire/krop-og-sundhed.txt",
-   "count": 2024,
-   "sha256": "5009fdbbbaa2f3b1a90c6e81532fa094914e78924a10cd30bd0f8f9d5b629989",
-   "updated": "2026-12-30T11:31:21Z"
+   "count": 3216,
+   "sha256": "853bb4882e151e54a8a34dd76ec9e15efe32a17f3c1713ba989e92b8d4c0b372",
+   "updated": "2026-12-31T20:59:31Z"
   },
   {
    "game": "fire",
