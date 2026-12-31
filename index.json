@@ -12,9 +12,9 @@
    "game": "seks",
    "category": "Underholdning",
    "file": "questions/seks/underholdning.txt",
-   "count": 7167,
-   "sha256": "27d8cf2b6c9f1308c62723a5209f7db1144fa736daf2d31cdfa9cd6b8f3ab251",
-   "updated": "2026-12-31T11:08:43Z"
+   "count": 8260,
+   "sha256": "bb98b9b5d99c745e782c654dda88bbe8fbc00532eae20a48fce7ac5c515bbb41",
+   "updated": "2026-12-31T15:56:29Z"
   },
   {
    "game": "seks",
@@ -68,9 +68,9 @@
    "game": "fire",
    "category": "Film",
    "file": "questions/fire/film.txt",
-   "count": 1145,
-   "sha256": "c30640e1c8257c084d1a7735e2039f484b77154ca811ea7051f91ef66d2a02fa",
-   "updated": "2026-12-29T14:06:10Z"
+   "count": 2251,
+   "sha256": "f2a64d4902402854e9eaf1037fdd0d90a6c9b10cfcfabfa016a69d992e0af9df",
+   "updated": "2026-12-31T15:56:29Z"
   },
   {
    "game": "fire",
