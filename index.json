@@ -20,9 +20,9 @@
    "game": "seks",
    "category": "Historie",
    "file": "questions/seks/historie.txt",
-   "count": 2575,
-   "sha256": "f901129d15e28428ceacc6324aaf61b2f3e623d85e256c1d40677f2db92c9c62",
-   "updated": "2026-12-30T10:15:17Z"
+   "count": 3602,
+   "sha256": "929258d3c1d6c7b83dde057ac6e736e7a65a96812a5549617370cf8a4c1df1eb",
+   "updated": "2026-12-31T16:48:15Z"
   },
   {
    "game": "seks",
@@ -84,9 +84,9 @@
    "game": "fire",
    "category": "Historie",
    "file": "questions/fire/historie.txt",
-   "count": 2407,
-   "sha256": "714517b5a736144419d04f03bb291e0c5ae7dd10d40bf95e54048fe2f3655e50",
-   "updated": "2026-12-30T10:15:17Z"
+   "count": 3436,
+   "sha256": "c6be01da44a720f671753a8665caedc7af68340b065155d508cfe398f7742901",
+   "updated": "2026-12-31T16:48:15Z"
   },
   {
    "game": "fire",
