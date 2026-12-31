@@ -4394,6 +4394,1068 @@ Hvilket dansk sundhedstelefonsnummer er 1818?|Sundhedstelefonen
 Hvilket organ filtrerer blodet?|Nyren
 Hvilket organ producerer urin?|Nyren
 Hvilket organ lagrer blod?|Milt
+Hvor sætter den store muskel, der danner skulderens kuppe, sig fast på overarmsbenet?|Tuberositas deltoidea
+Hvilken muskel på forsiden af overarmen har to hoveder og sætter sig fast på radius' udspring?|Tohovede overarmsmuskel (biceps brachii)
+Hvilken muskel i overarmen ligger dybt under den tohovede muskel og bøjer albuen uden at supinere?|Brachialis-musklen
+Hvor sætter den muskel, der bøjer underarmen og løfter tommelfingeren, sig fast på radius?|Processus styloideus radii
+Hvilken muskel i underarmen sætter sig fast på ærtebenet og danner en senestreng på håndfladesiden?|Palmaris longus
+Fra hvilket udspring på overarmsbenet opstår den muskel, der trækker håndleddet ind mod lillefingersiden?|Epicondylus medialis humeri
+Hvilken muskel på bagsiden af overarmen har tre hoveder og danner en senestreng ved albuehovedet?|Trehovede overarmsmuskel (triceps brachii)
+Hvilken muskel i underarmen pronerer underarmen og opstår på overarmsbenets indre fremspring?|Pronator teres
+Hvilken muskel på forsiden af underarmen trækker hånden ud og op mod tommelfingersiden?|Extensor carpi radialis longus
+Hvor sætter den største baglårsmuskel sig fast på lårbenet?|Tuberositas glutea
+Hvilken ballemuskel sætter sig fast på lårbenets store rulletand og vender hoften udad?|Gluteus medius
+Hvilken lang muskel på ydersiden af låret spænder fascia lata og danner iliotibialbandet?|Tensor fasciae latae
+Hvilken muskelgruppe på forsiden af hoften sætter sig fast på lårbenets lille rulletand?|Iliopsoas
+Hvor starter den længste muskel i kroppen på bækkenbenets forreste øvre fremspring?|Spina iliaca anterior superior
+Hvilken lårmuskel på forsiden har sit udspring ved hoften og danner en del af quadriceps?|Rectus femoris
+Hvilken muskel på baglåret opstår ved sædebenets knude og strækker hoften og bøjer knæet?|Semitendinosus
+Hvilken muskel på baglåret opstår ved sædebenets knude og har to hoveder?|Biceps femoris
+Hvor sætter den tohovede baglårsmuskel sig fast på skinnebenet?|Caput fibulae
+Hvilken muskel bag på leggen har to hoveder og opstår fra lårbenets underkondyler?|Gastrocnemius
+Hvilken muskel bag på leggen ligger dybt under gastrocnemius og opstår fra skinnebenets bagside?|Soleus
+Hvilken muskel på forsiden af skinnebenet løfter fodsålen og sætter sig fast på den første mellemfodsben?|Tibialis anterior
+Hvilken muskel på ydersiden af skinnebenet sætter sig fast på den første mellemfodsben og danner en lang sene under foden?|Fibularis longus
+Hvilken muskel på ydersiden af skinnebenet sætter sig fast på femte mellemfodsben?|Fibularis brevis
+Hvor sætter quadriceps-senen sig fast efter at have dannet knæskallen?|Tuberositas tibiae
+Hvilken muskel på indersiden af låret fører benet indad og adducerer hoften?|Adductor longus
+Hvilken muskel på indersiden af låret danner den indre grænse for lårets led?|Gracilis
+Hvilken muskel i bækkenet løfter og vender hoften udad ved at opstå fra korsbenet?|Piriformis
+Hvilken muskel på forsiden af brystet løfter brystvorten og sætter sig fast på kraveben og øvre ribben?|Pectoralis major
+Hvilken muskel under kravebenet vender hovedet og løfter skulderbladet?|Sternocleidomastoideus
+Hvilken muskel mellem skulderbladene og nakken danner en trekant og vender hovedet?|Trapezius
+Hvilken muskel på bagsiden af maven danner den dybe bugvæg og har fire muskeltværgninger?|Rectus abdominis
+Hvilken muskel på siden af maven danner et lag med fibre i skrå retning opad?|External oblique
+Hvilken muskel på siden af maven ligger dybt under de to skrå mave muskler?|Transversus abdominis
+Hvilken muskel i ryggen danner den store flade muskel, der forbinder skulderbladet med lænd og bækken?|Latissimus dorsi
+Hvilken muskel på indersiden af skulderleddet trækker armen ind og nedad?|Subscapularis
+Hvilken muskel ved skulderleddet eksternrotér­er armen og opstår på skulderbladets laterale rand?|Teres minor
+Hvilken nerve forsyner den tohovede overarmsmuskel og del af brachialis?|Musculocutaneous nerve (nervus musculocutaneus)
+Hvilken nerve forsyner håndryggens muskler og tommelfingerens bagside?|Radial nerve (nervus radialis)
+Hvilken nerve forsyner de fleste håndflademuskler og de tre og en halv laterale fingre?|Median nerve (nervus medianus)
+Hvilken nerve forsyner hypothenarmusklerne og de mediale en og en halv fingre?|Ulnar nerve (nervus ulnaris)
+Hvilken nerve forsyner den store skulderkupemuskel og går gennem armhulen?|Axillary nerve (nervus axillaris)
+Hvilken nerve forsyner supraspinatus og infraspinatus fra plexus brachialis' øvre del?|Suprascapular nerve
+Hvilken nerve løber gennem carpalkanalen og forsyner tommelballen?|Median nerve
+Hvilken nerve dannes af lænderødderne L2-L4 og forsyner quadriceps?|Femoral nerve
+Hvilken nerve er kroppens største og deler sig i tibial- og fibularisgrene under knæet?|Sciatic nerve (nervus ischiadicus)
+Hvilken nerve forsyner baglårsmusklerne og følger ischias frem til knæet?|Tibial nerve (nervus tibialis)
+Hvilken nerve forsyner musklerne på skinnebenets yderside og kan give faldende fod?|Common peroneal nerve (nervus peroneus communis)
+Hvilken nerve forsyner musklerne på fodsålen via dens dybe gren?|Plantar nerve
+Hvilken nerve forsyner mellemgulvet og har rødderne C3-C5?|Phrenic nerve (nervus phrenicus)
+Hvilken vandrende nerve forsyner hjertet, lungerne, maven og tarmene med parasympatiske fibre?|Vagus nerve (nervus vagus)
+Hvilken nerve er den 10. hjernenerve, der går gennem carotiskanalen?|Vagus nerve
+Hvilken nerve dannes af halserødderne C1-C4 og forsyner den store nakkemuskel?|Accessory nerve (nervus accessorius)
+Hvilken gren af trigeminusnerven forsyner templet og øreflappen?|Auriculotemporal nerve
+Hvilken nerve løber gennem canalis carpi og kan blive klemt ved karpaltunnel syndrom?|Median nerve
+Hvilken nerve forsyner den lille finger og den bageste del af hånden?|Ulnar nerve
+Hvilken nerve opstår fra plexus cervicalis og forbinder halshvirvlerne med armplexus?|Ansa cervicalis
+Hvilken nerve forsyner mellemgulvet og får sit navn fra gulvets græske betegnelse?|Phrenic nerve
+Hvilken arterie er den største i kroppen og afgår fra hjertets venstre ventrikel?|Aorta
+Hvilken del af aorta går opad fra venstre ventrikel?|Aorta ascendens
+Hvilken arterie er første gren af aorta buen fra højre?|Truncus brachiocephalicus
+Hvilken arterie er anden gren af aorta buen?|Arteria carotis communis sinistra
+Hvilken arterie er tredje gren af aorta buen?|Arteria subclavia sinistra
+Hvilken arterie forsyner hjernens forreste og laterale dele via internusgrenen?|Arteria carotis interna
+Hvilken arterie forsyner hjernen via hvirvlerne og forbinder sig bagtil i Willis' cirkel?|Arteria vertebralis
+Hvilken arterie løber gennem hvirvlesøjlens tværkanaler fra C6 til C1?|Vertebral artery
+Hvilken arterie forsyner overarmen og deler sig i radial- og ulnararterie ved albuebøjningen?|Arteria brachialis
+Hvilken arterie kan mærkes i håndens anatomiske snuffbox?|Arteria radialis
+Hvilken arterie løber langs underarmens ulnar side og gennem Guyons kanal?|Arteria ulnaris
+Hvilken arterie forsyner låret og går gennem Hunter's kanal?|Arteria femoralis
+Hvilken vene er den største overfladiske vene i benet og løber foran indersiden af knæet?|Vena saphena magna
+Hvilken arterie forsyner nyren og afgår fra aorta på niveauet med L1-L2?|Arteria renalis
+Hvilken arterie forsyner leveren via dens egen gren fra truncus coeliacus?|Arteria hepatica propria
+Hvilken arterie er stammen til maven, milten og leveren?|Truncus coeliacus
+Hvilken arterie forsyner tarmens øvre del fra duodenum til venstre colonflexur?|Arteria mesenterica superior
+Hvilken arterie forsyner tarmens nedre del fra venstre colonflexur til rectum?|Arteria mesenterica inferior
+Hvilken arterie forsyner hjertets forreste væg og septum og afgår fra venstre kransarterie?|Left anterior descending artery
+Hvilken ven dræner blod fra hjernens overflade og munder ud i halspulsåren?|Vena jugularis interna
+Hvilken ven løber foran i halsen og dræner overfladisk blod fra hoved og hals?|Vena jugularis externa
+Hvilken ven løber gennem armhulen og fortsætter som subclavia?|Vena axillaris
+Hvilken ven i hjertet dræner det meste af hjertets eget blod til højre atrium?|Sinus coronarius
+Hvilken arterie opstår fra aorta og forsyner den højre del af hjertet?|Arteria coronaria dextra
+Hvilken arterie opstår fra aorta og forsyner den venstre del af hjertet og venstre atrium?|Arteria coronaria sinistra
+Hvilken arterie løber mellem den venstre lungepilsarterie og aorta og forsyner venstre ventrikels forside?|Left anterior descending artery (arteria descendens anterior)
+Hvilken arterie forsyner hjertets bagvæg og nederste septum fra højre kransarterie?|Posterior descending artery
+Hvilken vene samler blod fra nyren og løber til vena cava inferior?|Vena renalis
+Hvilken stor vene løber foran i bughulen og modtager leverens dræn?|Vena cava inferior
+Hvilken vene løber bagtil i brystet og modtager blod fra hoved, arme og thorax?|Vena cava superior
+Hvilken arterie forsyner ansigtets hud og svælgets ydervæg?|Arteria carotis externa
+Hvilken vene dræner blod fra tarmen til portvenen?|Vena portae
+Hvilken vene er portvenens vigtigste tilførsel fra tarmen?|Vena mesenterica superior
+Hvilken arterie forsyner milten og løber langs mavelinjen?|Arteria splenica
+Hvilken muskel på forsiden af låret adducerer og er den længste adduktor?|Adductor longus
+Hvilken muskelgruppe bag på leggen danner akillessenen til hælbenet?|Triceps surae
+Hvilken sene forbinder de baglårs- og leggmuskler med hælbenet?|Achilles tendon (tendo calcaneus)
+Hvilken muskel på forsiden af skinnebenet strækker tæerne og sætter sig fast på store tå?|Extensor hallucis longus
+Hvilken muskel på forsiden af skinnebenet strækker tæerne og sætter sig fast på alle tæerne?|Extensor digitorum longus
+Hvilken muskel på bagsiden af skinnebenet bøjer tæerne og sætter sig fast på tæerne?|Flexor digitorum longus
+Hvilken muskel på bagsiden af skinnebenet bøjer store tå og sætter sig fast på distale phalanx?|Flexor hallucis longus
+Hvilken muskel på indersiden af håndleddet trækker hånden ind mod lillefingeren?|Flexor carpi ulnaris
+Hvilken muskel på tommelfingersiden af underarmen supinerer og sætter sig fast på radius?|Brachioradialis
+Hvilken muskel på lillefingersiden af håndleddet trækker hånden ud og ned?|Extensor carpi ulnaris
+Hvilken muskel på tommelfingersiden af underarmen supinerer underarmen?|Supinator
+Hvilken muskel på indersiden af underarmen pronerer underarmen?|Pronator quadratus
+Hvilken muskel i lillefingerballen trækker lillefingeren udad?|Abductor digiti minimi
+Hvilken muskel i tommelballen trækker tommelfingeren udad?|Abductor pollicis brevis
+Hvilken muskel i tommelballen bøjer tommelfingeren?|Flexor pollicis brevis
+Hvilken muskel på bagsiden af hånden strækker lillefingeren?|Extensor digiti minimi
+Hvilken muskel i håndfladen forbinder fingrene og forplanter sig mellem fingrene?|Interossei
+Hvilken muskel i håndfladen forbinder fingrene på undersiden?|Lumbricales
+Hvilken koagulationsfaktor omdannes til trombin og kaldes prothrombin?|Faktor II
+Hvilken koagulationsfaktor er fibrinogen og danner fibrinnet i blodpropper?|Faktor I
+Hvilken koagulationsfaktor er calcium og er nødvendig for mange koagulationsreaktioner?|Faktor IV
+Hvilken koagulationsfaktor kaldes Stuart-faktor og aktiverer prothrombin i den fælles vej?|Faktor X
+Hvilken koagulationsfaktor er fibrinstabiliserende og krydsbinder fibrin?|Faktor XIII
+Hvilket protein i blodet binder fibrinogen og er afgørende for normal koagulation?|Von Willebrand-faktor
+Hvilket vitamin er nødvendigt for syntese af koagulationsfaktorerne II, VII, IX og X?|K-vitamin
+Hvilket lægemiddel hæmmer vitamin K-afhængig koagulation og bruges som antikoagulans?|Warfarin
+Hvilket lægemiddel binder antithrombin III og forhindrer koagulation intravenøst?|Heparin
+Hvilket enzym i blodet aktiverer plasminogen til plasmin?|tPA
+Hvilken blodcelletype er den vigtigste celle for den første fase af inflammation og fagocytose?|Neutrofil granulocyt
+Hvilken blodcelletype producerer antistoffer og kaldes B-celle?|Lymfocyt B
+Hvilken blodcelletype koordinerer immunsystemet ved at producere cytokiner?|Lymfocyt T
+Hvilken blodcelletype er den største hvide blodlegeme og omdannes til makrofag?|Monocyt
+Hvilken blodcelletype bekæmper parasitter og allergiske reaktioner med histamin?|Eosinofil granulocyt
+Hvilken blodcelletype frigiver histamin og heparin ved allergiske reaktioner?|Basofil granulocyt
+Hvilken blodcelletype producerer antistoffer og er lille, rund og kerneholdig?|Plasmacelle
+Hvilken blodcelletype lever ca. 120 dage i blodbanen?|Erythrocyt
+Hvilken blodcelletype fragmenteres fra knoglemarvens megakaryocytter og stopper blødninger?|Trombocyt
+Hvilken sygdom skyldes mangel på folsyre og giver megaloblastisk anæmi?|Folatmangelanæmi
+Hvilken sygdom skyldes en mutation i hæmoglobin og giver krummeformede røde blodlegemer?|Seglcelleanæmi
+Hvilken sygdom skyldes nedsat produktion af hæmoglobin-kæder?|Thalassæmi
+Hvilken anæmi skyldes nedbrud af røde blodlegemer?|Hæmolytisk anæmi
+Hvilken sygdom skyldes manglende produktion af blodceller i knoglemarven?|Aplastisk anæmi
+Hvilken blodgruppe-faktor bestemmer Rh-positive eller Rh-negative?|RhD-antigen
+Hvilken mekanisme forklarer, at hæmoglobinets affinitet for ilt falder, når CO2-stigningen sænker pH?|Bohr-effekten
+Hvad kaldes forskydningen af kloridioner ind i røde blodlegemer, når CO2 omdannes til bikarbonat?|Chloride shift
+Hvilket enzym i røde blodlegemer katalyserer omdannelsen af CO2 og vand til bikarbonat?|Carboanhydrase
+Hvilken buffer i blodet består af CO2 og bikarbonat og holder pH tæt på 7,4?|Bicarbonat-bufferen
+Hvilken iltmætning måles med en pulsoksymeter og angiver hæmoglobinets iltmætning?|SpO2
+Hvilket stof i lungerne reducerer overfladespændingen i alveolerne og forhindrer kollaps?|Surfaktant
+Hvilken celtype i lungevævet producerer surfaktant?|Type II pneumocytter
+Hvilken mekanisme forklarer, at mellemgulvet trækker sig sammen ved indånding?|Diafragma-kontraktion
+Hvilken mekanisme forklarer, at lungerne udvides ved indånding?|Negativt thoraxtryk
+Hvilken mekanisme forklarer, at alveolerne holder sig åbne ved udånding?|Surfaktant
+Hvilken kjemisk substans i maven har pH ca. 1,5-2 og aktiverer pepsinogen?|Saltsyre
+Hvilket enzym i bugspytkirtlen nedbryder fedt i tarmene?|Pancreatic lipase
+Hvilket enzym i bugspytkirtlen nedbryder proteiner ved at kløve på den carboxy-terminale side?|Carboxypeptidase
+Hvilket enzym i bugspytkirtlen nedbryder stivelse til maltose i tarmen?|Bugspytkirtel-amylase
+Hvilket enzym i tarmvæggen nedbryder laktose til glukose og galaktose?|Laktase
+Hvilket enzym i tarmvæggen nedbryder sukrose til glukose og fructose?|Sucrase
+Hvilket enzym i duodenum aktiverer trypsinogen til trypsin?|Enterokinase
+Hvilken del af tarmen har fingerlignende fremspring, der øger overfladen for optag?|Villi
+Hvilken del af tarmen har mikroskopiske fremspring på villierne?|Microvilli
+Hvilket organ under leveren lagrer galde mellem måltiderne?|Galdeblæren
+Hvilken type celler i bugspytkirtlen producerer glucagon?|Alfa-celler
+Hvilket organ i bughulen lagrer glykogen og frigiver glukose mellem måltiderne?|Leveren
+Hvilket organ i bughulen producerer urea fra overskydende aminosyrer?|Leveren
+Hvilket hormon fra skjoldbruskkirtlen er den primære inaktive forløber til T3?|Thyroxin (T4)
+Hvilket hormon fra skjoldbruskkirtlen er den aktive form af thyroxin?|Triiodthyronin (T3)
+Hvilket hormon fra hypothalamus stimulerer hypofysens frigivelse af TSH?|TRH
+Hvilket hormon fra binyrebarken har antiinflammatorisk virkning og topper om morgenen?|Cortisol
+Hvilket hormon fra hypofysen stimulerer mælkproduktion?|Prolactin
+Hvilket hormon fra hypothalamus stimulerer frigivelsen af FSH og LH fra hypofysen?|GnRH
+Hvilket hormon fra hypothalamus stimulerer ACTH-frigivelse?|CRH
+Hvilket hormon fra bageste hypofyse øger vandpermeabiliteten i samlerør?|Vasopressin
+Hvilket hormon fra hjertet hæmmer blodkarstimulering og fremmer natriumudskillelse?|ANP
+Hvilket hormon fra hypothalamus øger vandpermeabiliteten i samlerør via aquaporin-2?|ADH
+Hvilket hormon fra biskjoldkirtlerne hæver blodcalcium ved at aktivere osteoklaster?|Parathormon
+Hvilket vitamin aktiveres i leveren og nyren til den aktive form 1,25(OH)2D?|D-vitamin
+Hvilken lov beskriver, at hjertet pumper mere, jo mere det strækker sig under diastole?|Frank-Starling-loven
+Hvilken størrelse er hjertets minutvolumen divideret med hjertefrekvensen?|Slagvolumen
+Hvilken størrelse er produktet af hjertefrekvens og slagvolumen?|Minutvolumen
+Hvilken fraktion af blodet i venstre ventrikel pumper hjertet ud ved hver sammentrækning?|Ejektionsfraktion
+Hvilken hjertemåling ligger normalt på 55-70 % hos en rask voksen?|Ejektionsfraktion
+Hvilken fase i hjertets cyklus kaldes fyldning af ventriklerne?|Diastole
+Hvilken fase i hjertets cyklus kaldes uddrivelse af blod fra ventriklerne?|Systole
+Hvilken lyd i hjertets auskultation skyldes lukning af mitral- og tricuspidalklappen?|Hjertelyd I
+Hvilken lyd i hjertets auskultation skyldes lukning af aorta- og pulmonalklappen?|Hjertelyd II
+Hvilket interval på EKG måler tiden fra P-bølge til QRS-kompleks?|PR-interval
+Hvilket EKG-interval måler tiden fra QRS-kompleksets start til T-bølgens top?|QT-interval
+Hvilken bølge på EKG viser atriernes depolarisation?|P-bølge
+Hvilket kompleks på EKG viser ventriklernes depolarisation?|QRS-kompleks
+Hvilken bølge på EKG viser ventriklernes repolarisation?|T-bølge
+Hvilken klap i hjertet forhindrer regurgitation fra pulmonalis til højre ventrikel?|Pulmonalklappen
+Hvilken klap i hjertet forhindrer regurgitation fra venstre atrium til venstre ventrikel?|Mitralklappen
+Hvilken kraft i kapillærerne driver væske ud i vævet ved den arterielle ende?|Hydrostatisk tryk
+Hvilken kraft i kapillærerne trækker væske tilbage i blodet ved den venøse ende?|Onkotisk tryk
+Hvilket protein i plasma bidrager mest til onkotisk tryk?|Albumin
+Hvilken mekanisme i kroppen forklarer, at væske ophobes i vævet ved lavt albumin?|Ødem
+Hvilken del af nyren indeholder glomeruli og er stedet for primær filtrering?|Nyrebarken (cortex)
+Hvilken del af nyren indeholder Henles sløjfe og vasa recta og koncentrerer urinen?|Nyremarven (medulla)
+Hvilken del af nephronet genoptager ca. 65 % af filtreret natrium?|Proksimale tubulus
+Hvilken del af nephronet koncentrerer urinen via vandreabsorption under ADH?|Samlerør
+Hvilken del af nephronet er stedet for natrium-kalium-udveksling under aldosteron?|Distale tubulus
+Hvilken struktur i nyren indeholder macula densa og juxtaglomerulære celler?|Juxtaglomerulært apparat
+Hvilken sløjfe i nephronet skaber gradienten i nyremarven?|Henles sløjfe
+Hvilken mekanisme i nyren koncentrerer urinen ved hjælp af modstrømsmultiplikator?|Henles sløjfe
+Hvilket hormon øger natriumreabsorption i distale tubuli og samlerør?|Aldosteron
+Hvilket hormon øger blodtrykket ved at indsnævre arterier og fremme natriumretention?|Angiotensin II
+Hvilken mekanisme i nyren regulerer GFR via juxtaglomerulært apparat?|Tubuloglomerulær feedback
+Hvilken størrelse angiver normalt den glomerulære filtrationshastighed hos en voksen?|Ca. 120 ml/min
+Hvilken daglig mængde urin producerer en sund voksen typisk?|Ca. 1-2 liter
+Hvilken tærskel i blodet for glukose begynder nyren at udskille glukose i urinen?|Ca. 10 mmol/L
+Hvilken syre-base-forstyrrelse opstår ved ophobning af syrer og giver dyb, hurtig vejrtrækning?|Metabolisk acidose
+Hvilken syre-base-forstyrrelse opstår ved hyperventilation og giver faldende CO2?|Respiratorisk alkalose
+Hvilken syre-base-forstyrrelse opstår ved hypoventilation og giver stigende CO2?|Respiratorisk acidose
+Hvilken dybe, hurtige vejrtrækning ses ved diabetisk ketoacidose?|Kussmaul-åndedræt
+Hvilket mål for syre-base-status måles med pH under 7,35?|Acidose
+Hvilket mål for syre-base-status måles med pH over 7,45?|Alkalose
+Hvilken del af øjet har den største brydningsevne og kan ændre form ved akkommodation?|Hornhinden
+Hvilken del af nethinden giver det skarpeste syn og er rig på kegler?|Macula
+Hvilken del af øjet er den blinde plet, hvor synsnerven forlader øjet?|Papilla optica
+Hvilken del af øjet indeholder væske, der holder øjets form bag linsen?|Glaskrop
+Hvilken del af øjet indeholder væske foran linsen og er opdelt af iris?|Væskelegeme
+Hvilken del af øjet forsyner nethinden med blod og indeholder pigment?|Khoroid
+Hvilken proces forklarer, at linsen ændrer form for at fokusere på nære og fjerne genstande?|Akkommodation
+Hvilken proces forklarer, at pupillen bliver mindre ved stærkt lys?|Miosis
+Hvilken proces forklarer, at pupillen bliver større ved svagt lys?|Mydriasis
+Hvilken mekanisme forklarer, at keglerne registrerer farver, mens stave registrerer lys i svagt lys?|Fotoreceptor-funktion
+Hvilken mekanisme forklarer, at farvesyn skyldes tre typer kegler med forskellig spektral følsomhed?|Trichromati
+Hvilken øjenfejl skyldes, at billedet dannes foran nethinden og man ser dårligt på afstand?|Myopi
+Hvilken øjenfejl skyldes, at billedet dannes bag nethinden og man ser dårligt på nært hold?|Hyperopi
+Hvilken øjenfejl skyldes, at hornhinden eller linsen er ukorrekt krummende, så billedet sløres i én retning?|Astigmatisme
+Hvilken øjensygdom skyldes forhøjet tryk i øjet og skade på synsnerven?|Glaucoma
+Hvilken øjensygdom rammer macula og er en hyppig årsag til synstab hos ældre?|Aldersrelateret maculadegeneration
+Hvilken øjensygdom ved diabetes skyldes ny karvækst og blødninger i nethinden?|Diabetisk retinopati
+Hvilken kirtel producerer tårer og ligger over det øvre øjenlåg?|Tårekiro
+Hvilken film på hornhinden beskytter mod bakterier og holder den fugtig?|Tårefilm
+Hvilken refleks lukker øjenlågene hurtigt ved truet hornhinde?|Blinkrefleks
+Hvilken refleks forklarer, at begge pupiller indsnævres, når man lyster på det ene øje?|Konsensusrefleks
+Hvilken sygdom skyldes mangel på vitamin A og giver nattesynstab?|Nyctalopi
+Hvilken del af øret omdanner lydbølger til vibrationer i mellemøret?|Trommehinden
+Hvilken del af øret indeholder hammer, ambol og stigbøjle?|Mellemøret
+Hvilken del af øret indeholder væske og hårceller, der omdanner vibrationer til nerveimpulser?|Cochlea
+Hvilken del af øret indeholder tre halvcirkelkanaler og otolitter til balance?|Vestibulum
+Hvilken knogle i mellemøret er den mindste knogle i kroppen?|Stigbøjlen (stapes)
+Hvilken knogle i mellemøret er den mellemste og har en ambolform?|Ambolen (incus)
+Hvilket ben i mellemøret sidder i det ovale vindue og forbindes via ambolen til trommehinden?|Stigbøjlen
+Hvilket organ i cochlea indeholder hårceller og omdanner lyd til nerveimpulser?|Organ of Corti
+Hvilken del af det indre øre indeholder endolymfe og perolymfe?|Cochlea
+Hvilket rør forbinder mellemøret med svælget og regulerer trykket?|Eustachii rør
+Hvilken del af øret indeholder de tre halvcirkelkanaler til rotationsbalance?|Halvcirkelkanalerne
+Hvilken del af øret indeholder utrikulus og sakkulus til lineær acceleration?|Vestibulum
+Hvilken nerve fører hørelse og balance fra øret til hjernen og er den ottende hjernenerve?|Nervus vestibulocochlearis
+Hvilken proces forklarer, at hørelse forringes ved skade på hårceller i cochlea?|Sensorineural høretab
+Hvilken proces forklarer, at hørelse forringes ved vækst i mellemøret?|Ledende høretab
+Hvilken sygdom skyldes væske i mellemøret og giver gentagne infektioner hos børn?|Otitis media
+Hvilken sygdom skyldes betændelse i det ydre øregang og kaldes svømmerøre?|Otitis externa
+Hvilken sygdom skyldes trykforandring i mellemøret og giver smerte ved flyvning?|Barotraume
+Hvilken sygdom skyldes skade på balancenerven og giver svimmelhed?|Vestibulær neuronitis
+Hvilken sygdom skyldes krystaller i halvcirkelkanalerne og giver svimmelhed ved hovedbevægelse?|Benign paroxysmal positionel vertigo
+Hvilken sygdom skyldes forhøjet tryk i det indre øre og giver svimmelhed og tinnitus?|Menières sygdom
+Hvilken mekanisme forklarer, at lydbølger forstærkes af de tre mellemøreknogler?|Impedans-tilpasning
+Hvilken mekanisme forklarer, at hørelse forringes med alderen ved hårcelletab?|Presbyacusis
+Hvilken receptorfamilie registrerer sød smag via T1R2 og T1R3?|Søde smagsreceptorer (T1R2/T1R3)
+Hvilken receptorfamilie registrerer bitter smag via TAS2R-receptorer?|Bittere smagsreceptorer (TAS2R)
+Hvilke kanaler registrerer sur smag via protonfølsomme kanaler?|Protonkanaler (ASIC)
+Hvilken receptorfamilie registrerer umami via T1R1 og T1R3?|Umami-receptorer (T1R1/T1R3)
+Hvilken type smagsløg registrerer sød smag via receptorer for sukker?|Søde smagsløg
+Hvilken type smagsløg registrerer bitter smag via receptorer for alkaloider?|Bittere smagsløg
+Hvilken type smagsløg registrerer salt smag via natriumkanaler?|Salte smagsløg
+Hvilken type smagsløg registrerer umami via glutamatreceptorer?|Umami-smagsløg
+Hvilken del af næsen indeholder lugtreceptorer i det øvre næsehule?|Lugteepitel
+Hvilken nerve fører lugtindtryk fra næsen til hjernen?|Nervus olfactorius
+Hvilken del af hjernen er det første relæ for lugtindtryk?|Lugtelap (bulbus olfactorius)
+Hvilken lugtfyldt hjernestruktur forbinder næsen med amygdala?|Lugtelap
+Hvilken proces forklarer, at lugt forsvinder ved forkølelse?|Hæmmet lugt (anosmi)
+Hvilken proces forklarer, at smag forsvinder ved lugttab?|Smagsforstyrrelse
+Hvilken proces forklarer, at hudens receptorer registrerer berøring?|Berøringsreceptorer
+Hvilken proces forklarer, at hudens receptorer registrerer smerte ved skade?|Nociception
+Hvilken bakterie forårsager halsbetændelse og kan give gigtfeber som komplikation?|Streptococcus pyogenes
+Hvilken bakterie forårsager gonoré og infektion i kønsorganerne?|Neisseria gonorrhoeae
+Hvilken bakterie forårsager syfilis og kan angribe hjernen ved sent stadium?|Treponema pallidum
+Hvilken bakterie forårsager pest og overføres af rotter og lopper?|Yersinia pestis
+Hvilken bakterie forårsager kolera og giver kraftig vandig diarré?|Vibrio cholerae
+Hvilken bakterie forårsager botulisme og producerer et kraftigt neurotoksin?|Clostridium botulinum
+Hvilken bakterie forårsager stivkrampe og producerer tetanustoksin?|Clostridium tetani
+Hvilken bakterie forårsager gasgangræn og producerer gas i vævet?|Clostridium perfringens
+Hvilken bakterie forårsager tyfus og overføres via forurenet vand og mad?|Salmonella typhi
+Hvilken bakterie forårsager clostridium-difficile-infektion og giver vandig diarré efter antibiotika?|Clostridioides difficile
+Hvilken bakterie forårsager yersiniose og giver diarré og mavesmerter?|Yersinia enterocolitica
+Hvilken bakterie forårsager legionærsyge og overføres via forurenet vand?|Legionella pneumophila
+Hvilken bakterie forårsager gonoré og kan give øjenbetændelse hos nyfødte via fødselsforløb?|Neisseria gonorrhoeae
+Hvilket virus forårsager røde hunde og kan give misdannelser hos fosteret?|Rubella virus
+Hvilket virus forårsager vandkopper og giver kløende blærer?|Varicella-zoster-virus
+Hvilket virus forårsager herpes og giver blærer på læberne?|Herpes simplex virus
+Hvilket virus forårsager hepatitis D og kræver hepatitis B som hjælpevirus?|Hepatitis D-virus
+Hvilket virus forårsager mumps og giver hævede spytkirtler?|Parotitisvirus
+Hvilket virus forårsager epidemisk opkast og diarré via forurenet mad og vand?|Norovirus
+Hvilket virus forårsager hyppig diarré hos små børn?|Rotavirus
+Hvilket virus forårsager diarré hos børn og er mindre almindeligt end rotavirus?|Astrovirus
+Hvilket virus forårsager hånd-fod-mund-sygdom hos børn?|Enterovirus
+Hvilken parasit forårsager malaria og overføres af myg?|Plasmodium
+Hvilket virus forårsager Ebola og giver alvorlig blødningssygdom?|Ebola virus
+Hvilket vitamin er fedtopløseligt og er nødvendigt for syn og vækst af slimhinder?|A-vitamin
+Hvilket vitamin er fedtopløseligt og er nødvendigt for calciumoptag i tarmen?|D-vitamin
+Hvilket vitamin er vandløseligt og er nødvendigt for energistofskifte og nervefunktion?|B1-vitamin
+Hvilket vitamin er vandløseligt og er nødvendigt for dannelse af røde blodlegemer og DNA?|Folsyre (B9)
+Hvilket vitamin er vandløseligt og er nødvendigt for kollagensyntese og sårring?|C-vitamin
+Hvilket vitamin er vandløseligt og er nødvendigt for energiomsætning i cellerne?|B3-vitamin
+Hvilket vitamin er vandløseligt og er nødvendigt for energiomsætning og nervesystemet?|B5-vitamin
+Hvilket vitamin er vandløseligt og er nødvendigt for hud og hår?|B7-vitamin (biotin)
+Hvilket vitamin er vandløseligt og er nødvendigt for energiomsætning og stofskifte?|B6-vitamin
+Hvilket mineral er den vigtigste kation i intracellulærvæske og regulerer nerveledning?|Kalium
+Hvilket mineral er den vigtigste kation i ekstracellulærvæske og regulerer vandbalancen?|Natrium
+Hvilket mineral er vigtigt for enzymfunktion og findes i mange proteiner?|Zink
+Hvilket mineral er vigtigt for enzymfunktion og findes i antioxidante enzymer?|Selen
+Hvilket mineral er vigtigt for dannelse af melanin og findes i hud og hår?|Kobber
+Hvilket mineral er vigtigt for dannelse af røde blodlegemer og findes i lever?|Kobolt
+Hvilket vitamin er nødvendigt for jernabsorption i tarmen?|C-vitamin
+Hvem introducerede i 1847 håndvask med klorvand for at reducere barselsfeber?|Ignaz Semmelweis
+Hvem isolerede i 1928 penicillin fra Penicillium notatum?|Alexander Fleming
+Hvem udviklede en oral levende poliovaccination?|Albert Sabin
+Hvem opdagede i 1922 insulinets blodsukker-sænkende virkning?|Frederick Banting
+Hvem beskrev i 1858 den cellulære patologi og læren om at sygdomme opstår i celler?|Rudolf Virchow
+Hvilken videnskabsmand beskrev i 1857 gæringens biologiske natur?|Louis Pasteur
+Hvem opdagede ABO-blodtyperne i 1900-1901?|Karl Landsteiner
+Hvem opdagede i 1940 Rh-faktoren?|Karl Landsteiner
+Hvem dyrkede i 1982 Helicobacter pylori sammen med Robin Warren?|Barry Marshall
+Hvilken sygdom skyldes en ekstra kromosom 21?|Down syndrom
+Hvilken sygdom skyldes en mutation i BRCA1-genet og øger risikoen for brystkræft?|BRCA1-relateret brystkræft
+Hvilken sygdom skyldes en mutation i BRCA2-genet og øger risikoen for æggestokkræft?|BRCA2-relateret kræft
+Hvilken sygdom skyldes en mutation i FMR1-genet og giver intellektuel funktionsnedsættelse?|Fragile X syndrom
+Hvilken sygdom skyldes en mutation i DMD-genet og giver muskeldystrofi hos drenge?|Duchenne muskeldystrofi
+Hvilken sygdom skyldes en mutation i GBA-genet og giver Gaucher sygdom?|Gauchers sygdom
+Hvilken sygdom skyldes en mutation i HEXA-genet og giver neurologisk degeneration?|Tay-Sachs sygdom
+Hvilken thalassæmi skyldes en mutation i HBB-genet?|Beta-thalassæmi
+Hvilken psykisk lidelse karakteriseres af hallucinationer og vrangforestillinger?|Skizofreni
+Hvilken psykisk lidelse karakteriseres af perioder med depression og mani?|Bipolare lidelse
+Hvilken psykisk lidelse karakteriseres af overdreven angst og undgåelse?|Angstlidelse
+Hvilken psykisk lidelse karakteriseres af tvangstanker og tvangshandlinger?|OCD
+Hvilken psykisk lidelse karakteriseres af tilbagevendende mareridt og flashbacks efter traume?|PTSD
+Hvilken psykisk lidelse karakteriseres af pludselige angstanfald med åndenød og hjertebanken?|Paniklidelse
+Hvilken psykisk lidelse karakteriseres af vedvarende tristhed og tab af energi og interesser?|Depression
+Hvilken psykisk lidelse karakteriseres af vedvarende bekymring og urolighed?|Generaliseret angstlidelse
+Hvilken psykisk lidelse karakteriseres af overdreven brug af alkohol?|Alkoholafhængighed
+Hvilken psykisk lidelse karakteriseres af overdreven brug af stoffer?|Stofafhængighed
+Hvilken psykisk lidelse karakteriseres af overdreven spiseadfærd?|Spiseforstyrrelse
+Hvilken psykisk lidelse karakteriseres af overdreven vægtfald?|Anorexia nervosa
+Hvilken hjertesygdom skyldes åreforkalkning i de koronararterier og giver angina pectoris?|Iskæmisk hjertesygdom
+Hvilken hjertesygdom skyldes forhøjet blodtryk over længere tid?|Hypertension
+Hvilken hjertesygdom skyldes lækage af mitralklappen?|Mitralinsufficiens
+Hvilken hjertesygdom skyldes lækage af aortaklappen?|Aorta insufficiens
+Hvilken hjertesygdom skyldes hjertets nedsatte pumpefunktion?|Hjertesvigt
+Hvilken hjertesygdom skyldes hurtig uregelmæssig hjerterytme fra atrierne?|Atrial fibrillation
+Hvilken hjertesygdom skyldes langsom hjerterytme fra sinusknuden?|Sick sinus syndrom
+Hvilken hjertesygdom skyldes blokade i hjertets ledningssystem?|Hjerteblok
+Hvilken hjertesygdom skyldes medfødt defekt i hjertets skillevæg?|Septumdefekt
+Hvilken neurologisk sygdom skyldes blokade af en arterie til hjernen?|Slagtilfælde (stroke)
+Hvilken neurologisk sygdom skyldes blødning i hjernen?|Intracerebral blødning
+Hvilken neurologisk sygdom skyldes inflammation i hjernehinden?|Meningitis
+Hvilken neurologisk sygdom skyldes ophobning af tau-proteiner i hjernen?|Frontotemporal demens
+Hvilken neurologisk sygdom skyldes ophobning af alfa-synuclein i hjernen?|Lewy body demens
+Hvilken endokrin sygdom skyldes for højt stofskifte og giver vægttab og hjertebanken?|Hypertyreose
+Hvilken endokrin sygdom skyldes knuder i skjoldbruskkirtlen?|Struma
+Hvilken endokrin sygdom skyldes betændelse i skjoldbruskkirtlen?|Thyroiditis
+Hvilket syndrom skyldes forhøjet cortisol i lang tid?|Cushings syndrom
+Hvilket syndrom skyldes for lavt cortisol og aldosteron?|Addisons sygdom
+Hvilken endokrin sygdom skyldes forhøjet aldosteron og giver hypertension?|Hyperaldosteronisme
+Hvilken mavesygdom skyldes inflammation i tyndtarmen og giver kronisk diarré?|Crohn sygdom
+Hvilken mavesygdom skyldes inflammation i tyktarmen og giver blodig diarré?|Colitis ulcerosa
+Hvilken mavesygdom skyldes inflammation i maven og giver mavesmerter?|Gastritis
+Hvilken mavesygdom skyldes inflammation i bugspytkirtlen?|Pankreatitis
+Hvilken mavesygdom skyldes inflammation i leveren?|Hepatitis
+Hvilken lungesygdom skyldes vækst af svampe i lungerne?|Pneumocystis pneumonia
+Hvilken lungesygdom skyldes Mycobacterium og giver kronisk hoste?|Tuberkulose
+Hvilken lungesygdom skyldes bronkialkonstriktion ved anafylaksi og giver hvæsende vejrtrækning?|Astma
+Hvilken lungesygdom skyldes ophobning af slim i bronkierne?|Bronkiektasi
+Hvilken lungesygdom skyldes ophobning af væske i pleurahulen?|Pleuravæske
+Hvilken lungesygdom skyldes inflammation i pleurahulen?|Pleuritis
+Hvilken lungesygdom skyldes vækst af kræft i lungerne?|Lungekræft
+Hvilken lungesygdom skyldes ophobning af asbestfibre i lungerne?|Asbestose
+Hvilken knoglesygdom skyldes nedsat knoglemasse og øget risiko for brud?|Osteoporose
+Hvilken knoglesygdom skyldes nedsat knoglemineralisering?|Rickets
+Hvilken knoglesygdom skyldes overproduktion af parathormon og giver brud?|Osteitis fibrosa
+Hvilken ledsygdom skyldes autoimmun inflammation i led og giver smerte og hævelse?|Leddegigt (reumatoid arthritis)
+Hvilken ledsygdom skyldes slid i ledbrusken og giver smerte ved bevægelse?|Artrose
+Hvilken ledsygdom skyldes inflammation i led og giver feber og hævelse?|Septisk artritis
+Hvilken ledsygdom skyldes ophobning af urinsyrekrystaller og rammer ofte store tå?|Gigt (podagra)
+Hvilken muskelsygdom skyldes manglende muskelmasse og svaghed?|Muskelsvind
+Hvilken muskelsygdom skyldes degeneration af motorneuroner?|ALS
+Hvilken muskelsygdom skyldes inflammation i musklerne?|Myositis
+Hvilken muskelsygdom skyldes skade på musklerne ved overbelastning?|Muskelømhed (DOMS)
+Hvilken kræftform opstår i tarmens epitelceller?|Tarmkræft
+Hvilken kræftform opstår i huden og er den mest almindelige?|Basalcellekræft
+Hvilken kræftform opstår i blodets stamceller?|Lukæmi
+Hvilken kræftform opstår i hjernens gliale celler?|Glioma
+Hvilket hormon fra moderkagen signalerer graviditet og måles i urin?|HCG
+Hvilket hormon fra moderkagen hæmmer hypofysens gonadotropiner?|HCG
+Hvilket hormon fra corpus luteum opretholder graviditetens tidlige fase?|Progesteron
+Hvilket hormon fra æggestokkene stimulerer modning af æg?|Østradiol
+Hvilken søvnforstyrrelse skyldes gentagne apnøer og hypopnøer under søvn?|Søvnapnø
+Hvilken søvnforstyrrelse skyldes for tidlig opvågning og dårlig søvnkvalitet?|Insomni
+Hvilken søvnforstyrrelse skyldes overdreven søvnighed i dagtimerne?|Hypersomni
+Hvilken søvnfase er dyb søvn med langsomme hjernebølger?|SWS
+Hvilken søvnfase opstår først og er let søvn med theta-bølger?|N1-søvn
+Hvilken søvnfase er overgangsfase med søvnspindler?|N2-søvn
+Hvilken kerne i hypothalamus er kroppens vigtigste ur for døgnrytmen?|Suprachiasmatiske kerne
+Hvilken søvnforstyrrelse skyldes uovervindelig søvnighed og kataplexi?|Narkolepsi
+Hvilken søvnforstyrrelse skyldes urolige ben om aftenen?|Restless legs syndrom
+Hvilken søvnforstyrrelse skyldes vandring under søvn?|Søvngængeri
+Hvilken søvnforstyrrelse skyldes mareridt i dyb søvn hos børn?|Natskræk
+Hvilken søvnforstyrrelse skyldes døgnrytmeforstyrrelse efter flyvning?|Jetlag
+Hvilken søvnforstyrrelse skyldes døgnrytmeforstyrrelse ved skiftende vagtarbejde?|Shiftarbejds-søvnforstyrrelse
+Hvilken størrelse måler den maksimale iltoptag ved maksimal anstrengelse?|VO2max
+Hvilken mekanisme forklarer, at kroppen producerer laktat ved høj intensitet?|Anaerobt stofskifte
+Hvilken mekanisme forklarer, at kroppen bruger glykogen som brændstof ved høj intensitet?|Glykogenforbrug
+Hvilken mekanisme forklarer, at kroppen bruger fedt som brændstof ved lav intensitet?|Fedtforbrænding
+Hvilken hudlag danner det dybere lag og indeholder blodkar?|Dermis
+Hvilken hudlag danner det underste lag og indeholder fedtvæv?|Subkutis
+Hvilken hudtype har for meget talg og er fedtet?|Fedtet hud
+Hvilken hudtype har for lidt talg og er tør?|Tør hud
+Hvilken hudtype har for meget talg på T-zonen og er blandet?|Blandet hud
+Hvilken hudtype har normal talgproduktion og er afbalanceret?|Normal hud
+Hvilken hudsygdom giver kløende, røde områder hos børn og voksne?|Eksem
+Hvilken hudsygdom giver sølvfarvede skæl på røde plader?|Psoriasis
+Hvilken hudsygdom giver bumser og inflammation i talgkirtlerne?|Akne
+Hvilken hudsygdom giver rød, hævet og varm hud ved bakteriel infektion?|Cellulitis
+Hvilken hudsygdom giver kløende, hævede knuder, der forsvinder og vender tilbage?|Urticaria (nældefeber)
+Hvilken hudsygdom giver kløende blærer og er forbundet med cøliaki?|Dermatitis herpetiformis
+Hvilken hudsygdom giver skælende områder i skæg og hovedbund?|Seborrheic dermatitis
+Hvilken hudsygdom giver kontaktbetændelse ved allergi eller irritation?|Kontaktdermatitis
+Hvilken hudsygdom giver tør, kløende hud hos børn og er arvelig?|Atopisk dermatitis
+Hvilken hudsygdom skyldes svampe i hud og negle?|Tinea
+Hvilken hudsygdom skyldes Sarcoptes scabiei og giver intens kløe?|Skab
+Hvilken tandsygdom skyldes bakteriel nedbrydning af tandemaljen?|Karies
+Hvilken tandsygdom skyldes inflammation i tandkødet og blødning?|Gingivitis
+Hvilken tandsygdom skyldes inflammation i tandkødet og tab af knogle omkring tanden?|Periodontitis
+Hvilken tanddel danner laget under emaljen og indeholder kanaler?|Dentin
+Hvilken tanddel danner roden og forbinder tanden med knoglen?|Cement
+Hvilken bakterie er en vigtig årsag til karies og producerer syre fra sukker?|Streptococcus mutans
+Hvilket mineral i vand og tandpasta styrker emaljen og forhindrer karies?|Fluorid
+Hvilken tandbehandling fjerner nerven og renser rodkanalen?|Rodbehandling
+Hvilken tandbehandling retter tænderne med bøjler?|Ortodonti
+Hvilken tandfejl skyldes forkert bid og tændernes stilling?|Malocclusion
+Hvilken kæbesygdom skyldes smerte og klik i kæbeleddet?|Temporomandibulær lidelse
+Hvilken mundlugt skyldes bakterier på tungen og i tandkødet?|Halitosis
+Hvilken tanddel danner den hårde overflade og består af hydroxyapatit og fluorapatit?|Emalje
+Hvilket nødnummer ringes til i Danmark ved alvorlig sygdom eller ulykke?|112
+Hvilket nummer ringes til Giftlinjen i Danmark?|82 12 12 12
+Hvilket ratio bruges ved hjerteløsning til voksne og børn?|30:2
+Hvilken enhed bruges til hjerteløsning og hvor mange kompressioner pr. minut?|100-120 kompressioner pr. minut
+Hvilken manøvre bruges ved kvælning hos voksne og giver tryk på maven?|Heimlich manøvre
+Hvilket lægemiddel gives ved anafylaksi og injiceres i låret?|Adrenalin
+Hvilken genstand indeholder adrenalin til anafylaksi og kaldes EpiPen?|Adrenalinsprøjte
+Hvilket hormon gives ved bevidstløs hypoglykæmi og hæver blodsukkeret?|Glucagon
+Hvilken førstehjælp gives ved hedeslag og kræver hurtig temperatursænkning af kroppen?|Afkøling
+Hvilken førstehjælp gives ved hypotermi og kræver langsom temperaturstigning af kroppen?|Opvarmning
+Hvilken førstehjælp gives ved forbrændinger og kræver køling i 20 minutter?|Køling med vand
+Hvilken stilling bruges ved chok og løfter benene?|Chokstilling
+Hvilken dybde bruges ved hjertemassage hos voksne?|5-6 cm
+Hvilken frekvens bruges ved hjertemassage hos voksne pr. minut?|100-120
+Hvilken behandling gives ved epileptisk anfald og kræver beskyttelse mod fald?|Sikkerhed ved anfald
+Hvilken behandling gives ved drukning og kræver genoplivning?|HLR
+Hvilken behandling gives ved kvælning hos små børn og kræver tryk på ryggen?|Rygtryk
+Hvilket smertestillende middel virker primært centralt og har antipyretisk virkning?|Paracetamol
+Hvilket smertestillende middel virker via COX-hæmning og har antiinflammatorisk virkning?|Ibuprofen
+Hvilket opioid virker på my-receptorer og bruges ved alvorlig smerte?|Morfin
+Hvilket opioid-antidote bruges ved opioidforgiftning og binder opioidreceptorer?|Naloxon
+Hvilket antibiotikum virker ved at hæmme bakteriens cellevægssyntese?|Penicillin
+Hvilket antibiotikum virker ved at hæmme bakteriens proteinsyntese via 50S?|Erythromycin
+Hvilket lægemiddel sænker kolesterol ved at hæmme HMG-CoA-reduktase?|Statin
+Hvilket lægemiddel ved forhøjet blodtryk hæmmer ACE og reducerer angiotensin II?|ACE-hæmmer
+Hvilket lægemiddel ved forhøjet blodtryk blokerer beta-receptorer?|Beta-blokker
+Hvilket lægemiddel ved forhøjet blodtryk blokerer calciumkanaler?|Calciumkanalblokker
+Hvilket lægemiddel ved forhøjet blodtryk blokerer angiotensin II-receptorer?|ARB
+Hvilken dansk institution producerer vacciner og forsker i infektionssygdomme?|Statens Serum Institut
+Hvilket dansk hospital blev grundlagt i 1757 og flyttede til Riget i 1910?|Rigshospitalet
+Hvilken dansk myndighed fører tilsyn med lægemidler og deres sikkerhed?|Lægemiddelstyrelsen
+Hvilken dansk myndighed fører tilsyn med sundhedsvæsenet og sundhedspolitik?|Sundhedsstyrelsen
+Hvilken dansk instans fører tilsyn med patientklager og patientsikkerhed?|Styrelsen for Patientsikkerhed
+Hvilken nordisk tradition bruger sauna ved temperaturer på 70-90 grader?|Finsk sauna
+Hvilket miljøstof i bygninger kan forårsage lungekræft ved langvarig eksponering?|Asbest
+Hvilket miljøstof i kældre og huse kommer fra jord og øger risikoen for lungekræft?|Radon
+Hvilket miljøstof fra solen beskadiger hudens DNA og øger risikoen for hudkræft?|UV-stråling
+Hvilket miljøstof ved niveau over 85 dB kan forårsage høretab?|Støj
+Hvilket miljøstof i luft fra biludstødning og fabrikker er et kræftfremkaldende stof?|Benzen
+Hvilket tungmetal i gamle malinger og rør kan forårsage forgiftning hos børn?|Bly
+Hvilket tungmetal i fisk og industrielt affald kan forårsage forgiftning?|Kviksølv
+Hvilket miljøstof i udåndingsluft fra forbrænding er farveløst og dødeligt ved indånding?|Kulmonoxid
+Hvilket miljøstof indeholder nikotin og kræftfremkaldende stoffer?|Tobaksrøg
+Hvilket miljøstof kan forårsage levercirrose ved langvarig overforbrug?|Alkohol
+Hvilket giftstof fra mugne nødder kan forårsage forgiftning?|Aflatoxin
+Hvilket miljøstof i drikkevand kan forårsage fluorose ved høje koncentrationer?|Fluorid
+Hvilket miljøstof i luft kan forårsage astma og allergi ved forurening?|Partikler (PM2.5)
+Hvilket miljøstof i luft forårsager høfeber ved allergi?|Pollen
+Hvilket organel i cellen pakker proteiner og sender dem videre til sekretoriske vesikler?|Golgi-apparatet
+Hvilket organel i cellen nedbryder peroxider og indeholder katalase?|Peroxisomer
+Hvilket organel i cellen indeholder ribosomer og ligger i kernen?|Nukleolus
+Hvilken immunforsvaret celle producerer antistoffer efter differentiering fra en B-celle?|B-lymfocyt
+Hvilken immunforsvaret celle koordinerer immunsystemet og kaldes T-celle?|T-lymfocyt
+Hvilken immunforsvaret celle er den vigtigste celle for fagocytose i vævet?|Makrofag
+Hvilken immunforsvaret celle præsenterer antigen for T-celler?|Dendritisk celle
+Hvilken immunforsvaret celle dræber virusinficerede celler uden T-celle-receptor?|NK-celle
+Hvilken immunforsvaret celle husker tidligere infektioner og aktiveres hurtigt?|Hukommelsescelle
+Hvilket antistof er det første, der dannes i en primær immunrespons?|IgM
+Hvilket signalstof frigives af makrofager og forårsager feber og inflammation?|IL-1
+Hvilken halsvirvel er den første og bærer hovedet?|Atlas (C1)
+Hvilken halsvirvel er den anden og har en tandudspring?|Axis (C2)
+Hvilken knogle i rygsøjlen består af fem sammenvoksede virvler?|Sacrum
+Hvilken knogle i rygsøjlen er den lille trekantede knogle under sacrum?|Coccyx
+Hvilken knogle forbinder brystbenet med skulderbladet?|Clavicle (kraveben)
+Hvilken knogle danner skulderbladet og har en torn?|Scapula
+Hvilken knogle i håndleddet danner den proximale række og forbinder radius?|Scaphoid
+Hvilken knogle i håndleddet danner den anden række og forbinder metacarpaler?|Trapezium
+Hvilken knogle i hånden danner mellemhænderne?|Metacarpale
+Hvilken knogle i hånden danner fingrene?|Phalanx
+Hvilken knogle er den største og længste knogle i kroppen?|Femur
+Hvilken knogle i benet ligger på forsiden og bærer knæskallen?|Tibia
+Hvilken knogle i benet ligger på ydersiden og er slank?|Fibula
+Hvilken knogle danner knæskallen?|Patella
+Hvilken knogle i foden danner hælbenet?|Calcaneus
+Hvilken knogle i foden danner mellemfoden og forbinder tæerne?|Metatarsale
+Hvilken knogle i foden danner fodens indre bue og forbinder talus?|Naviculare
+Hvilken knogle i foden danner fodens yderste bue og forbinder fibula?|Cuboid
+Hvilken knogle i foden danner fodens mellemste bue og forbinder talus og kaldes medial kileben?|Cuneiforme mediale
+Hvilket led i skulderen er kroppens mest bevægelige led?|Skulderleddet
+Hvilket led i albuen forbinder humerus med radius og ulna?|Albueleddet
+Hvilket led forbinder underarm med hånd og har carpalkanalen?|Håndleddet
+Hvilket led i hoften er et kugleled og forbinder femur med bækken?|Hofteleddet
+Hvilket led i knæet forbinder femur med tibia og har menisker?|Knæleddet
+Hvilket led i ankelen forbinder tibia og fibula med talus?|Ankelleddet
+Hvilket led i nakken forbinder hovedet med rygsøjlen?|Atlanto-occipitale led
+Hvilket led i rygsøjlen forbinder to virvler og har ledbrusk?|Facetled
+Hvilket led i bækkenet forbinder sacrum med iliacum?|Sacroiliacale led
+Hvilket led i underkæben forbinder mandibula med kraniet?|Kæbeleddet
+Hvilket led i tummelen forbinder metacarpale med phalanx?|Tommelfingerled
+Hvilket led i skulderen forbinder clavicle med scapula?|Acromioclaviculare led
+Hvilket led i skulderen forbinder clavicle med sternum?|Sternoclaviculare led
+Hvilken hjernenerve er lugtnerven og nummer I?|Nervus olfactorius
+Hvilken hjernenerve er synsnerven og nummer II?|Nervus opticus
+Hvilken hjernenerve styrer øjenmusklerne og nummer III?|Nervus oculomotorius
+Hvilken hjernenerve styrer den øvre øjenlågsmuskel og nummer IV?|Nervus trochlearis
+Hvilken hjernenerve styrer den laterale øjenmuskel og nummer VI?|Nervus abducens
+Hvilken hjernenerve fører ansigtsfølelse og nummer V?|Nervus trigeminus
+Hvilken hjernenerve styrer ansigtsmusklerne og nummer VII?|Nervus facialis
+Hvilken hjernenerve fører smagsfølelse fra bagerste tredjedel af tungen og nummer IX?|Nervus glossopharyngeus
+Hvilken hjernenerve er den vandrende nerve og nummer X?|Nervus vagus
+Hvilken hjernenerve styrer sternocleidomastoideus og trapezius og nummer XI?|Nervus accessorius
+Hvilken hjernenerve styrer tungen og nummer XII?|Nervus hypoglossus
+Hvilken hjernenerve er den tiende og forsyner maven?|Nervus vagus
+Hvilken neurotransmitter er kroppens vigtigste exciterende neurotransmitter?|Glutamat
+Hvilken neurotransmitter er kroppens vigtigste hæmmende neurotransmitter?|Glycin
+Hvilken neurotransmitter er forbundet med belønning og motorik?|Dopamin
+Hvilken neurotransmitter er forbundet med søvn og humør?|Serotonin
+Hvilken neurotransmitter er forbundet med stress og kamp-eller-flugt?|Adrenalin
+Hvilken neurotransmitter er forbundet med stress og kamp-eller-flugt og produceres i binyremarven?|Noradrenalin
+Hvilken neurotransmitter er forbundet med hukommelse og læring?|Acetylcholin
+Hvilken neurotransmitter er forbundet med smerte og analgesi?|Endorfin
+Hvilken endogen opioidpeptid er forbundet med smerte og analgesi?|Enkefalin
+Hvilken endogen opioidpeptid er forbundet med smerte og analgesi og er længere end enkefalin?|Dynorfin
+Hvilket peptid virker som endogent opioid og binder my-receptorer?|Endorfin
+Hvilket enzym nedbryder DNA?|DNase
+Hvilket enzym nedbryder RNA?|RNase
+Hvilket enzym nedbryder cellulose hos nogle dyr og svampe?|Cellulase
+Hvilket enzym nedbryder proteiner i tarmene og virker efter trypsin?|Chymotrypsin
+Hvilket enzym nedbryder proteiner i tarmvæggen ved amino-terminale ender?|Aminopeptidase
+Hvilken essentiel aminosyre er en forgrenet aminosyre og findes i kød?|Leucin
+Hvilken essentiel aminosyre er en forgrenet aminosyre og findes i æg?|Isoleucin
+Hvilken essentiel aminosyre er en forgrenet aminosyre og findes i mælk?|Valin
+Hvilken essentiel aminosyre er vigtig for kollagen og findes i kød?|Lysin
+Hvilken essentiel aminosyre indeholder svovl og findes i æg?|Methionin
+Hvilken essentiel aminosyre er forløber for dopamin?|Phenylalanin
+Hvilken essentiel aminosyre indeholder hydroxygruppe og findes i fisk?|Threonin
+Hvilken aminosyre er essentiel og kan ikke dannes i kroppen og kaldes tryptophan?|Tryptofan
+Hvilken essentiel aminosyre indeholder imidazolgruppe?|Histidin
+Hvilken aminosyre er vigtig for urea-cyklus og kaldes semi-essentiel?|Arginin
+Hvilken ikke-essentiel aminosyre dannes fra pyruvat i muskler?|Alanine
+Hvilken ikke-essentiel aminosyre er den mindste og dannes fra serine?|Glycin
+Hvilken ikke-essentiel aminosyre indeholder hydroxygruppe og dannes fra glycin?|Serine
+Hvilken fedtsyre er en omega-3 fedtsyre og findes i fisk?|EPA
+Hvilken omega-3 fedtsyre findes i fed fisk og er vigtig for synet?|DHA
+Hvilken fedtsyre er en omega-3 fedtsyre og findes i planteolier?|ALFA-linolensyre
+Hvilken fedtsyre er en omega-6 fedtsyre og findes i solsikkeolie?|Linolsyre
+Hvilken fedtsyre er en omega-6 fedtsyre og findes i fisk?|Arachidonsyre
+Hvilken fedtsyre er mættet og findes i smør?|Palmitinsyre
+Hvilken fedtsyre er mættet og findes i fedt?|Stearinsyre
+Hvilken fedtsyre er enkeltumættet og findes i olivenolie?|Oleinsyre
+Hvilken graviditetskomplikation skyldes forhøjet blodtryk og protein i urinen?|Præeklampsi
+Hvilken graviditetskomplikation skyldes forhøjet blodtryk og anfald?|Eklampsi
+Hvilken graviditetskomplikation skyldes blødning fra moderkagen?|Placenta abruptio
+Hvilken graviditetskomplikation skyldes for tidlig fødsel før 37 uger?|Prematur fødsel
+Hvilken graviditetskomplikation defineres ved fødselsvægt under 2500 gram?|Lav fødselsvægt
+Hvilken graviditetskomplikation skyldes infektion i livmoderen?|Khorioamnionitis
+Hvilken graviditetskomplikation skyldes blodprop i lungen under graviditet?|Lungeemboli
+Hvilken graviditetskomplikation skyldes forhøjet blodtryk før graviditet?|Kronisk hypertension
+Hvilken motorisk milepæl opnår de fleste børn ved ca. 6 måneder?|Rulle over
+Hvilken anatomisk struktur er bandet fra knæskallen til skinnebenet?|Ligamentum patellae
+Hvilken anatomisk struktur er korsbåndet i knæet fortil?|Ligamentum cruciatum anterius
+Hvilken anatomisk struktur er korsbåndet i knæet bagtil?|Ligamentum cruciatum posterius
+Hvilken anatomisk struktur er halvmånebrusk i knæets indre side?|Meniscus medialis
+Hvilken anatomisk struktur er halvmånebrusk i knæets ydre side?|Meniscus lateralis
+Hvilken anatomisk struktur er bruskleje omkring skulderleddets ledskål?|Labrum glenoidale
+Hvilken anatomisk struktur er fire muskler der stabiliserer skulderleddet?|Rotator cuff
+Hvilken anatomisk struktur er dyb fascia på lårets yderside?|Fascia lata
+Hvilken anatomisk struktur er senefascie på fodsålen?|Fascia plantaris
+Hvilken anatomisk struktur er nerveplexus til armen fra C5-C8 og T1?|Plexus brachialis
+Hvilken anatomisk struktur er nerveplexus til låret fra L1-L4?|Plexus lumbalis
+Hvilken anatomisk struktur er nerveplexus til benet fra L4-S4?|Plexus sacralis
+Hvilken anatomisk struktur er nerveplexus i nakken fra C1-C4?|Plexus cervicalis
+Hvilken anatomisk struktur er åbning i sphenoid til mandibularisnerven?|Foramen ovale
+Hvilken anatomisk struktur er åbning til meningeal arterie?|Foramen spinosum
+Hvilken anatomisk struktur er tunnel i håndleddet for medianusnerven?|Canalis carpi
+Hvilken anatomisk struktur er kanal i lysken for sædstreng og lårarterie?|Canalis inguinalis
+Hvilken anatomisk struktur er kanal i låret for femoral arterie?|Canalis adductorius
+Hvilken anatomisk struktur er embryonalt septum til mellemgulvets dannelse?|Septum transversum
+Hvilken anatomisk struktur er mellemgulvets muskel mellem bryst og bug?|Diaphragma
+Hvilken anatomisk struktur er hjertets ydre hinde?|Pericardium
+Hvilken anatomisk struktur er lungernes ydre hinde?|Pleura
+Hvilken anatomisk struktur er bughulens ydre hinde?|Peritoneum
+Hvilken anatomisk struktur er hjernehindens yderste lag?|Dura mater
+Hvilken anatomisk struktur er hjernehindens inderste lag?|Pia mater
+Hvilken anatomisk struktur er hjernehindens mellemste lag?|Arachnoidea
+Hvilken anatomisk struktur er væskefyldt rum i baghovedet?|Cisterna magna
+Hvilken anatomisk struktur er sideventrikel i hjernen?|Ventriculus lateralis
+Hvilken anatomisk struktur er tredje ventrikel i hjernen?|Ventriculus tertius
+Hvilken anatomisk struktur er fjerde ventrikel i hjernen?|Ventriculus quartus
+Hvilken anatomisk struktur er kanal mellem tredje og fjerde ventrikel?|Aqueductus cerebri
+Hvilken anatomisk struktur er nervetrådsforbindelse mellem hjernehalvdele?|Corpus callosum
+Hvilken anatomisk struktur er langsgående sprække mellem hjernehalvdele?|Fissura longitudinalis cerebri
+Hvilken anatomisk struktur er lillehjernen bagtil i kraniet?|Cerebellum
+Hvilken anatomisk struktur er forlængede marv ved hjernestammen?|Medulla oblongata
+Hvilken anatomisk struktur er bro mellem hjernestamme og lillehjerne?|Pons
+Hvilken anatomisk struktur er midthjerne i hjernestammen?|Mesencephalon
+Hvilken anatomisk struktur er relæstation for sensoriske signaler?|Thalamus
+Hvilken anatomisk struktur er regulerer temperatur og appetit?|Hypothalamus
+Hvilken anatomisk struktur er pinealkirtel der producerer melatonin?|Epiphysis
+Hvilken anatomisk struktur er område for dannelsen af nye erindringer?|Hippocampus
+Hvilken anatomisk struktur er område for motorisk kontrol?|Basal ganglia
+Hvilken anatomisk struktur er område med dopaminproducerende neuroner?|Substantia nigra
+Hvilken anatomisk struktur er område for motorisk læring?|Corpus striatum
+Hvad kaldes korsingen af synsnerves fibre bag øjnene?|Chiasma opticum
+Hvilken anatomisk struktur er åbning for vagus og accessorius nerver?|Foramen jugulare
+Hvilken anatomisk struktur er kanal for halspulsåren i kraniet?|Canalis caroticus
+Hvilken anatomisk struktur er kanal for hypoglossusnerven?|Canalis hypoglossus
+Hvilken anatomisk struktur er fremspring bag øret til muskeltilhæftning?|Processus mastoideus
+Hvilken anatomisk struktur er fremspring på tidsbenet til muskeltilhæftning?|Processus styloideus
+Hvilken anatomisk struktur er fremspring på skinnebenet for quadriceps?|Tuberositas tibiae
+Hvilken anatomisk struktur er indre fremspring på humerus for muskler?|Epicondylus medialis
+Hvilken anatomisk struktur er ydre fremspring på humerus for muskler?|Epicondylus lateralis
+Hvilken anatomisk struktur er bageste øvre fremspring på bækkenet?|Spina iliaca posterior superior
+Hvilken anatomisk struktur er fremspring på femur for gluteus maximus?|Tuberositas glutea
+Hvilken anatomisk struktur er stor rulletand på femur?|Trochanter major
+Hvilken anatomisk struktur er lille rulletand på femur?|Trochanter minor
+Hvilken anatomisk struktur er hovedet på femur i hofteleddet?|Caput femoris
+Hvilken anatomisk struktur er halsen på femur?|Collum femoris
+Hvilken anatomisk struktur er kondyl på femur i knæleddet?|Condylus femoris
+Hvilken anatomisk struktur er flad ansigtsmuskel under huden?|Platys
+Hvilken anatomisk struktur er tyggemuskel på kæben?|Masseter
+Hvilken anatomisk struktur er tidsmuskel på kraniet?|Temporalis
+Hvilken anatomisk struktur er ringmuskel omkring øjet?|Orbicularis oculi
+Hvilken anatomisk struktur er ringmuskel omkring munden?|Orbicularis oris
+Hvilken anatomisk struktur er kindmuskel der løfter munden?|Zygomaticus
+Hvilken anatomisk struktur er kindmuskel der holder mad mod tænderne?|Buccinator
+Hvilken anatomisk struktur er stor rygmuskel der forbinder skulderblad med lænd?|Latissimus dorsi
+Hvilken anatomisk struktur er rygmuskler langs rygsøjlen?|Erector spinae
+Hvilken anatomisk struktur er dybe rygmuskler mellem virvlerne?|Multifidus
+Hvilken anatomisk struktur er en hoftemuskel der bøjer hoften og opstår fra lændevirvlerne?|Psoas major
+Hvilken anatomisk struktur er en hoftemuskel der bøjer hoften og opstår fra bækkenets inderside?|Iliacus
+Hvilken anatomisk struktur er indermuskel på lårets inderside?|Gracilis
+Hvilken anatomisk struktur er den længste muskel i kroppen på lårets forside?|Sartorius
+Hvilken anatomisk struktur er indre del af firehovede knæstrækker?|Vastus medialis
+Hvilken anatomisk struktur er ydre del af firehovede knæstrækker?|Vastus lateralis
+Hvilken anatomisk struktur er dyb del af firehovede knæstrækker?|Vastus intermedius
+Hvilken anatomisk struktur er forreste del af firehovede knæstrækker?|Rectus femoris
+Hvilken anatomisk struktur er en baglårsmuskel ved sædebenet og sætter sig fast på skinnebenets indre kondyl?|Semimembranosus
+Hvilken anatomisk struktur er tohovede baglårsmuskel?|Biceps femoris
+Hvilken anatomisk struktur er tohovede legmuskel bag på leggen?|Gastrocnemius
+Hvilken anatomisk struktur er dyb legmuskel bag på leggen?|Soleus
+Hvilken anatomisk struktur er muskel på bagsiden af skinnebenet?|Tibialis posterior
+Hvilken anatomisk struktur er muskel der strækker tæerne?|Extensor digitorum longus
+Hvilken anatomisk struktur er muskel der trækker tommelfingeren ind?|Adductor pollicis
+Hvilken parasit er stor rundorm i tarmen hos børn?|Ascaris lumbricoides
+Hvilken parasit er trådom, der forårsager kløe omkring endetarmsåbningen?|Enterobius vermicularis
+Hvilken parasit er parasit der forårsager sandflue-båret hudinfektion?|Leishmania
+Hvilken parasit er parasit der kan give alvorlig infektion ved immunsuppression?|Strongyloides stercoralis
+Hvilken parasit er oksebændelorm i tarmen?|Taenia saginata
+Hvilken parasit er svinebændelorm der kan give cysticercose?|Taenia solium
+Hvilken parasit er krogeorm der forårsager jernmangelanæmi?|Ancylostoma duodenale
+Hvilken parasit er krogeorm der overføres via barfodet gang?|Necator americanus
+Hvilken svamp er svamp der forårsager meningitis hos immunsvage?|Cryptococcus neoformans
+Hvilken svamp er svampeinfektion i fødderne kaldet fodsved?|Tinea pedis
+Hvilken svamp er svamp der forårsager ringorm i hud?|Epidermophyton
+Hvilken svamp er svamp der forårsager mukormycose hos immunsvage?|Mucor
+Hvilket virus er virus der forårsager sæsonbetonet influenza og pandemier?|Influenzavirus A
+Hvilket virus er virus der forårsager sæsonbetonet influenza hos mennesker?|Influenzavirus B
+Hvilket virus er virusfamilie der forårsager SARS, MERS og COVID-19?|Coronaviridae
+Hvilket virus er virus der forårsager vandkopper og herpes zoster?|Varicella-zoster virus
+Hvilket virus er virus der forårsager cytomegalieinfektion?|Human cytomegalovirus
+Hvilket virus er virus der forårsager aids og ødelægger CD4-celler?|HIV-1
+Hvilket virus er virus der forårsager aids og er mindre almindelig?|HIV-2
+Hvilket virus er virus der forårsager hepatitis A via forurenet vand?|Hepatitis A virus
+Hvilket virus er virus der forårsager hepatitis B via blod og sex?|Hepatitis B virus
+Hvilket virus er virus der forårsager kronisk hepatitis C via blod?|Hepatitis C virus
+Hvilket virus er virus der kræver hepatitis B som hjælpevirus?|Hepatitis D virus
+Hvilket virus er virus der forårsager rabies og angriber centralnervesystemet?|Rabies virus
+Hvilket virus er virus der forårsager mumps?|Parotitis virus
+Hvilket virus er virus der forårsager denguefeber via myg?|Dengue virus
+Hvilket virus er virus der kan give mikrocefali hos fosteret?|Zika virus
+Hvilken vaccine er vaccine mod tuberkulose givet til børn i nogle lande?|BCG-vaccine
+Hvilken vaccine er kombinationsvaccine mod difteri, tetanus og Hib?|DTaP-IPV-Hib
+Hvilken vaccine er vaccine mod human papillomavirus?|HPV-vaccine
+Hvilken vaccine er vaccine mod Streptococcus pneumoniae?|Pneumokokk vaccine
+Hvilken vaccine er vaccine mod hepatitis B-virus?|Hepatitis B vaccine
+Hvilken vaccine er vaccine mod hepatitis A-virus?|Hepatitis A vaccine
+Hvilken vaccine er en kombinationsvaccine mod mæslinger, fåresyge og røde hunde og kaldes MMR?|MMR vaccine
+Hvilken vaccine er vaccine mod poliovirus?|Polio vaccine
+Hvilken vaccine er vaccine mod rabies efter bid?|Rabies vaccine
+Hvilken vaccine er vaccine mod SARS-CoV-2?|COVID-19 vaccine
+Hvilken vaccine er vaccine mod meningokokk B?|Men B vaccine
+Hvilken vaccine er vaccine mod meningokokk A, C, W og Y?|Men ACWY vaccine
+Hvilken vaccine er vaccine mod tetanus, difteri og kikhoste?|Tdap vaccine
+Hvilken vaccine er vaccine mod vandkopper?|Varicella vaccine
+Hvilken vaccine er vaccine mod rotavirus hos spædbørn?|Rotavirus vaccine
+Hvilken vaccine er en HPV-vaccine og anbefales til unge piger og drenge?|HPV vaccine
+Hvilket syndrom er langt vækst, lange lemmer og aorta-dilatation?|Marfan syndrom
+Hvilket syndrom er overelasticitet i hud og led?|Ehlers-Danlos syndrom
+Hvilket syndrom er en kvindelig kromosomfejl med kort vækst og manglende æggestokfunktion?|Turner syndrom
+Hvilket syndrom er mandlig kromosomfejl med XXY?|Klinefelter syndrom
+Hvilket syndrom er venlig personlighed og hjertesygdom?|Williams syndrom
+Hvilket syndrom er kort vækst og hjertesygdom?|Noonan syndrom
+Hvilket syndrom er overædning og mental retardering?|Prader-Willi syndrom
+Hvilket syndrom er lykke, sproglig forsinkelse og epilepsi?|Angelman syndrom
+Hvilket syndrom er CFTR-mutation med tyk slim i lungerne?|Cystic fibrosis
+Hvilket syndrom er HEX A-mangel og neurologisk degeneration?|Tay-Sachs
+Hvilket syndrom er GBA-mangel og ophobning af glucocerebrosider?|Gauchers sygdom
+Hvilket syndrom er ATP7B-mangel og kobberophobning i leveren?|Wilson disease
+Hvilket syndrom er GLA-mangel og ophobning af globosider?|Fabry disease
+Hvilket syndrom er HTT-mutation og koreatisk bevægelse?|Huntington disease
+Hvilket syndrom er DMD-mangel og muskeldystrofi hos drenge?|Duchenne
+Hvilket syndrom er SMN1-mangel og motorneuron degeneration?|Spinal muskelatrofi
+Hvilket syndrom er ATM-mangel og ataksi?|Ataxia telangiectasia
+Hvilket syndrom er DNA-reparation defekt og kromosombrud?|Fanconi anæmi
+Hvilket syndrom er DNA-reparation defekt og følsomhed over for sol?|Bloom syndrom
+Hvilket syndrom er TP53-mutation og mange kræftformer?|Li-Fraumeni
+Hvilket syndrom er STK11-mutation og tarm polyper?|Peutz-Jeghers
+Hvilket syndrom er TSC-mutation og knuder i hud og hjerne?|Tuberous sclerosis
+Hvilket syndrom er NF1-mutation og café-au-lait pletter?|Neurofibromatosis type 1
+Hvilket syndrom er NF2-mutation og akustisk neurom?|Neurofibromatosis type 2
+Hvilket syndrom er VHL-mutation og hæmangiomer?|von Hippel-Lindau
+Hvilket syndrom er MEN1-mutation og hypofyseknuder?|Multiple endocrine neoplasia type 1
+Hvilket syndrom er MEN2-mutation og medullært thyreoideacancer?|Multiple endocrine neoplasia type 2
+Hvilket syndrom er hypogonadisme og lugttab?|Kallmann syndrom
+Hvilket syndrom er overædning og mental retardering og kaldes efter to forskere?|Prader-Willi
+Hvilket syndrom er bredt næsebro og mental retardering?|Rubinstein-Taybi
+Hvilket syndrom er mental retardering og søvnforstyrrelser?|Smith-Magenis
+Hvilket syndrom er mental retardering og adfærdsmæssige problemer?|Potocki-Shaffer
+Hvilket syndrom er kolesterolbiosyntese defekt?|Smith-Lemli-Opitz
+Hvilken undersøgelse er ultralyd af hjertet?|Ekokardiografi
+Hvilken undersøgelse er computertomografi med røntgen?|CT-skanning
+Hvilken undersøgelse er magnetisk resonans billeddannelse?|MR-skanning
+Hvilken undersøgelse er billeddannelse med elektromagnetiske stråler til knogler?|Røntgen
+Hvilken undersøgelse er prøve af væv til mikroskopi?|Biopsi
+Hvilken undersøgelse er analyse af blodets indhold?|Blodprøve
+Hvilken undersøgelse er test af urin med reagensstrimmel?|Urinstix
+Hvilken undersøgelse er måling af lungefunktion og luftstrøm?|Spirometri
+Hvilken undersøgelse er prøve af fostervand til kromosomanalyse?|Amniocentese
+Hvilken undersøgelse er prøve af moderkage?|Chorionvilli prøve
+Hvilken undersøgelse er dyrkning af blod for bakterier?|Blodkultur
+Hvilken undersøgelse er prøvetagning med nål?|Punktering
+Hvilken undersøgelse er indsættelse af kateter i urinrøret?|Kateterisering
+Hvilken undersøgelse er nyreerstatning ved nyresvigt?|Dialyse
+Hvilken undersøgelse er blodrensning gennem dialysemembran?|Hæmodialyse
+Hvilken undersøgelse er blodrensning gennem bughulen?|Peritoneal dialyse
+Hvilken undersøgelse er mekanisk hjælp til vejrtrækning?|Ventilation
+Hvilken undersøgelse er indsættelse af respirationsrør?|Intubation
+Hvilken undersøgelse er åbning i luftrøret?|Trakeostomi
+Hvad er dansk giftlinje med nummer 82 12 12 12?|Giftlinjen
+Hvad er dansk forening for apoteker?|Danmarks Apotekerforening
+Hvad er dansk fagforening for læger?|Dansk Lægeforening
+Hvad er dansk center for sundhedsviden?|Nationalt Videnscenter
+Hvad er dansk fagforening for fysioterapeuter?|Dansk Selskab for Fysioterapi
+Hvad er Sundhedsstyrelsen på engelsk?|Danish Health Authority
+Hvad er Lægemiddelstyrelsen på engelsk?|Danish Medicines Agency
+Hvad er myndighed for patientsikkerhed?|Danish Patient Safety Authority
+Hvilken dansk fond tilbyder sygeforsikring til danske borgere?|Sygeforsikringen Danmark
+Hvad er dansk sygeforsikring?|Sygeforsikringen Danmark
+Hvilken dansk indkøbsorganisation forsyder sygehuse med lægemidler?|Amgros
+Hvad er dansk region med Rigshospitalet?|Region Hovedstaden
+Hvad er dansk region med Sjælland?|Region Sjælland
+Hvad er dansk region med Syddanmark?|Region Syddanmark
+Hvad er dansk region med Midtjylland?|Region Midtjylland
+Hvad er dansk region med Nordjylland?|Region Nordjylland
+Hvad er dansk hovedstad med Rigshospitalet?|Hovedstaden
+Hvad er dansk hovedstad?|København
+Hvad er universitetshospital i Aarhus?|Aarhus Universitetshospital
+Hvad er universitetshospital i Aalborg?|Aalborg Universitetshospital
+Hvad er universitetshospital i Odense?|Odense Universitetshospital
+Hvilken fysiologisk mekanisme er iltning fremmer CO2-frigivelse fra hæmoglobin?|Haldane-effekten
+Hvilken fysiologisk mekanisme er hjertet pumper mere ved større fyldning?|Frank-Starling-loven
+Hvilken fysiologisk mekanisme er hydrostatisk og onkotisk tryk i kapillærer?|Starling-forcer
+Hvilken fysiologisk mekanisme er kloridindstrøm i røde blodlegemer ved CO2-omdannelse?|Chloride shift
+Hvilken fysiologisk mekanisme er fjerning af støv og bakterier med cilier og slim?|Mucociliary clearance
+Hvilken fysiologisk mekanisme er gradient i nyremarven via Henles sløjfe?|Countercurrent multiplier
+Hvilken fysiologisk mekanisme er regulering af blodtryk via karotis og aorta?|Baroreceptor-refleks
+Hvilken fysiologisk mekanisme er regulering af vejrtrækning via ilt og CO2?|Chemoreceptor-refleks
+Hvilken fysiologisk mekanisme er pH-regulering via lungerne?|Respiratorisk kompensation
+Hvilken fysiologisk mekanisme er pH-regulering via nyrerne?|Metabolisk kompensation
+Hvilken fysiologisk mekanisme er regulering af vandbalancen via ADH og tørst?|Osmoregulation
+Hvilken fysiologisk mekanisme er regulering af kropstemperaturen via sved og vasokonstriktion?|Termoregulation
+Hvilken fysiologisk mekanisme er regulering af blodsukker via insulin og glucagon?|Glukoseregulation
+Hvilken fysiologisk mekanisme er regulering af calcium via PTH, D-vitamin og calcitonin?|Calciumregulering
+Hvilken fysiologisk mekanisme er regulering af natrium via aldosteron og ADH?|Natriumregulering
+Hvilken fysiologisk mekanisme er regulering af kalium via aldosteron?|Kaliumregulering
+Hvilken fysiologisk mekanisme er regulering af jern via hepcidin?|Jernregulering
+Hvilken fysiologisk mekanisme er regulering af fosfat via PTH og FGF23?|Fosfatregulering
+Hvilken regulering forbinder hypothalamus, hypofyse og skjoldbruskkirtel?|Hypothalamus-hypofyse-thyreoidea-aksen
+Hvilken fysiologisk mekanisme er regulering af hormoner via hypothalamus?|Hypothalamus-hypofyse-akse
+Hvilken fysiologisk mekanisme er hormonregulatorisk negativ feedback?|Feedback-hæmning
+Hvilken fysiologisk mekanisme er udvidelse af blodkar?|Vasodilatation
+Hvilken fysiologisk mekanisme er indsnevrning af blodkar?|Vasokonstriktion
+Hvilken fysiologisk mekanisme er linseændring for fokus på nær og fjern?|Akkommodation
+Hvilken fysiologisk mekanisme er hurtig lukning af øjenlågene ved trussel?|Blinkrefleks
+Hvilken fysiologisk mekanisme er pupilindsnævrning ved lys?|Pupillær refleks
+Hvilken fysiologisk mekanisme er balancejustering ved hovedbevægelse?|Vestibulær refleks
+Hvilken fysiologisk mekanisme er kvalme ved irritation i svælget?|Gag-refleks
+Hvilken fysiologisk mekanisme er fjerning af slim og bakterier fra luftvejene?|Hosterefleks
+Hvilken fysiologisk mekanisme er fjerning af irritation fra næsen?|Nyserefleks
+Hvilken fysiologisk mekanisme er ufrivillig respons på stimulus?|Reflex
+Hvilken fysiologisk mekanisme er overførsel af signal mellem neuroner?|Synaps
+Hvilken fysiologisk mekanisme er elektrisk impuls i nerveceller?|Aktionspotentiale
+Hvilken fysiologisk mekanisme er membranpotentiale bliver mere positivt?|Depolarisation
+Hvilken fysiologisk mekanisme er membranpotentiale vender tilbage til hvile?|Repolarisation
+Hvilken fysiologisk mekanisme er membranpotentiale bliver mere negativt?|Hyperpolarisation
+Hvilken fysiologisk mekanisme er periode hvor neuron ikke kan affyre igen?|Refraktær periode
+Hvilken fysiologisk mekanisme er ændring af synapsers styrke ved læring?|Synaptisk plasticitet
+Hvilken proces danner nye erindringer i hippocampus?|Hukommelsesdannelse
+Hvilken fysiologisk mekanisme er forstærket synaps ved læring?|Long-term potentiation
+Hvilken fysiologisk mekanisme er svækket synaps ved glemsel?|Long-term depression
+Hvilken fysiologisk mekanisme er hjernens evne til at omorganisere sig?|Neuroplasticitet
+Hvilken fysiologisk mekanisme er isolering af nervefibre der fremskynder ledning?|Myelin
+Hvilken fysiologisk mekanisme er ledning fra Ranviers knob til knob?|Saltatory conduction
+Hvilken fysiologisk mekanisme er mellemrum mellem myelinsegmenter?|Ranviers knob
+Hvilket lægemiddel er smertestillende og febernedsættende via COX?|Paracetamol
+Hvilket lægemiddel er antibiotikum der hæmmer cellevægssyntese?|Penicillin
+Hvilket lægemiddel er makrolid antibiotikum via 50S?|Erythromycin
+Hvilket lægemiddel er antibiotikum via 30S proteinsyntese?|Tetracyclin
+Hvilket lægemiddel er fluoroquinolon der hæmmer DNA-gyrase?|Ciprofloxacin
+Hvilket lægemiddel er sløjfediuretikum der udskiller natrium?|Furosemid
+Hvilket lægemiddel er tiaziddiuretikum der udskiller natrium?|Hydrochlorothiazid
+Hvilket lægemiddel er antipladehæmmende og smertestillende via COX?|Aspirin
+Hvilket lægemiddel er beta-2 agonist ved astma?|Salbutamol
+Hvilket lægemiddel er inhaleret steroid ved astma?|Fluticason
+Hvilket lægemiddel er H2-blokker der reducerer mavesyre?|Ranitidin
+Hvilket antihistamin mod allergi er ikke-sederende og metaboliseres til en aktiv metabolit?|Loratadin
+Hvilket antihistamin mod allergi er et racemat, der metaboliseres til en enantion?|Cetirizin
+Hvilket glukokortikoid mod inflammation gives ofte som tablet og er en syntetisk analog?|Prednisolon
+Hvilket glukokortikoid til udskiftning er det naturlige cortisol?|Hydrocortison
+Hvilket lægemiddel er skjoldbruskkirtelhormon til udskiftning?|Levothyroxin
+Hvilket statin til kolesterol er det mest anvendte og har høj styrke?|Atorvastatin
+Hvilket statin til kolesterol er et ældre statin med lav-moderat styrke?|Simvastatin
+Hvilket statin til kolesterol er det mest potente statin?|Rosuvastatin
+Hvilket lægemiddel er sulfonlyurea til type 2-diabetes?|Gliclazide
+Hvilket lægemiddel er DPP-4 hæmmer til type 2-diabetes?|Sitagliptin
+Hvilken GLP-1 agonist til type 2-diabetes gives som daglig injektion?|Liraglutide
+Hvilken GLP-1 agonist til type 2-diabetes og vægt gives som ugentlig injektion?|Semaglutide
+Hvilket lægemiddel er SNRI antidepressivum?|Duloxetine
+Hvilket SSRI antidepressivum er førstevalg ved depression og kaldes Zoloft?|Sertraline
+Hvilket SSRI antidepressivum er det ældste SSRI og kaldes Prozac?|Fluoxetine
+Hvilket SSRI antidepressivum er det mest undersøgte SSRI ved børneangst?|Citalopram
+Hvilket antipsykotikum er en atypisk antipsykotikum med partial dopaminagonisme?|Aripiprazol
+Hvilket antipsykotikum er atypisk og øger vægt og blodlipider?|Olanzapine
+Hvilket antipsykotikum er atypisk og bruges ved bipolar mani og depression?|Quetiapine
+Hvilket lægemiddel er antiepileptikum og stabilisator?|Valproat
+Hvilket antiepileptikum bruges ved generaliserede og fokale anfald og inducerer enzymer?|Carbamazepine
+Hvilket antiepileptikum bruges ved epilepsi og bipolar lidelse og har få enzyminteraktioner?|Lamotrigine
+Hvilket antiepileptikum bruges ved epilepsi og neuropatisk smerte og kaldes Keppra?|Levetiracetam
+Hvilken antikonvulsiv mod neuropatisk smerte binder calciumkanaler og bruges ved smertefuld neuropati?|Gabapentin
+Hvilken antikonvulsiv mod neuropatisk smerte er en analog til gabapentin?|Pregabalin
+Hvilket penicillin antibiotikum er ampicillins semisyntetiske analog og dækker Gram-negative?|Amoxicillin
+Hvilket lægemiddel er tetracyclin antibiotikum?|Doxycycline
+Hvilket makrolid antibiotikum har lang halveringstid og bruges ved ørebetændelse hos børn?|Azithromycin
+Hvilket cefalosporin antibiotikum er første generation og bruges ved hudinfektioner?|Cephalexin
+Hvilket makrolid antibiotikum bruges ved Helicobacter og åndedrætsinfektioner?|Clarithromycin
+Hvilket lægemiddel er fluoroquinolon antibiotikum?|Levofloxacin
+Hvilket lægemiddel er glycopeptid antibiotikum mod MRSA?|Vancomycin
+Hvilket lægemiddel er carbapenem antibiotikum?|Meropenem
+Hvilket penicillin antibiotikum er et ureidopenicillin til sygehus og dækker Pseudomonas?|Piperacillin
+Hvilket cefalosporin antibiotikum er anden generation og bruges ved åndedrætsinfektioner?|Cefuroxime
+Hvilket cefalosporin antibiotikum er tredje generation og bruges ved meningitis?|Ceftriaxone
+Hvilket antibiotikum mod urinvejsinfektion bruges kun ved nedre UVI og er et nitro-furanderivat?|Nitrofurantoin
+Hvilket antibiotikum mod urinvejsinfektion er et diaminopyrimidin og bruges ved UVI?|Trimethoprim
+Hvilket lægemiddel er svampemiddel mod candidiasis?|Fluconazole
+Hvilket lægemiddel er svampemiddel mod dermatofytter?|Itraconazole
+Hvilket antivirusmiddel mod herpes er et guanosinanalogon og kaldes Zovirax?|Aciclovir
+Hvilket antivirusmiddel mod herpes er aciclovirs prodrug og gives per os?|Valaciclovir
+Hvilket antivirusmiddel mod influenza hæmmer neuraminidase og gives som kapsel?|Oseltamivir
+Hvilket antiretroviralt lægemiddel mod HIV er en nukleosid reverse transcriptasehæmmer og kaldes Viread?|Tenofovir
+Hvilket antiretroviralt lægemiddel mod HIV er en integrasehæmmer og kaldes Tivicay?|Dolutegravir
+Hvilket antiretroviralt lægemiddel mod HIV er en non-nukleosid reverse transcriptasehæmmer?|Rilpivirine
+Hvilket antiretroviralt lægemiddel mod HIV er en proteasehæmmer og bruges som booster?|Ritonavir
+Hvilket antiretroviralt lægemiddel mod HIV er en integrasehæmmer og kaldes Biktarvy-komponent?|Bictegravir
+Hvilket lægemiddel mod hepatitis C er en NS5A-hæmmer og bruges i kombination med sofosbuvir?|Ledipasvir
+Hvilket lægemiddel mod hepatitis C er en NS5B-polymerasehæmmer og kaldes Sovaldi?|Sofosbuvir
+Hvilket lægemiddel mod hepatitis C er en NS5A-hæmmer og bruges ved genotype 1?|Daclatasvir
+Hvilket næringsstof er opbygning af muskler og enzymer?|Protein
+Hvilket næringsstof er hovedenergikilde for hjernen?|Kulhydrat
+Hvilket næringsstof er energilagring og hormonproduktion?|Fedt
+Hvilket næringsstof er opretholdelse af væske balance?|Vand
+Hvilket næringsstof er syn og slimhinder?|A-vitamin
+Hvilket næringsstof er antioxidant beskytter celler?|E-vitamin
+Hvilket næringsstof er koagulation og knogler?|K-vitamin
+Hvilket næringsstof er energiomsætning og stofskifte?|B2-vitamin
+Hvilket næringsstof er energiomsætning og hud?|B3-vitamin
+Hvilket næringsstof er energiomsætning og stresshormon?|B5-vitamin
+Hvilket næringsstof er energiomsætning og neurotransmittere?|B6-vitamin
+Hvilket næringsstof er dannelse af røde blodlegemer?|B9-vitamin
+Hvilket næringsstof er knogler og muskelfunktion?|Calcium
+Hvilket næringsstof er muskler og nerver?|Magnesium
+Hvilket næringsstof er væske balance og nerveledning?|Kalium
+Hvilket næringsstof er væske balance og blodtryk?|Natrium
+Hvilket næringsstof er syre-base balance og væske?|Klorid
+Hvilket næringsstof er enzymer og immunforsvar?|Zink
+Hvilket næringsstof er antioxidant enzymer?|Selen
+Hvilket næringsstof er melanin og enzymer?|Kobber
+Hvilket næringsstof er skjoldbruskkirtelhormoner?|Jod
+Hvilket næringsstof er B12-vitamin dannelse?|Kobolt
+Hvilket næringsstof er glukoseregulation?|Krom
+Hvilket næringsstof er enzymer i lever?|Molybdæn
+Hvilken madvare indeholder antioxidanter og fiber og findes i blå, rød og sort form?|Bær
+Hvilken madvare indeholder vitaminer og fiber og dyrkes i haven og spises rå?|Grøntsager
+Hvilken madvare indeholder vitaminer og fiber og vokser på træer og buske?|Frugt
+Hvilken madvare indeholder kulhydrater og fiber og males til mel?|Korn
+Hvilken madvaregruppe indeholder calcium og protein og laves af mælk?|Mejeriprodukter
+Hvilken madvare indeholder omega-3 fedtsyrer og protein og lever i vand?|Fisk
+Hvilken madvare indeholder protein og jern og kommer fra dyr?|Kød
+Hvilken madvare indeholder protein og kolesterol og kommer fra høner?|Æg
+Hvilken madvare indeholder fedt og protein og spises som snacks?|Nødder
+Hvilken madvare indeholder fedt og protein og spises ristet?|Frø
+Hvilken olie er enkeltumættet fedt og presses af oliven?|Olivenolie
+Hvilken olie indeholder linolsyre og omega-6 og presses af solsikke?|Solsikkeolie
+Hvilket mejeriprodukt indeholder mættet fedt og A-vitamin og laves af fløde?|Smør
+Hvilket brød er fiber og kulhydrater og laves af rugmel?|Rugbrød
+Hvilken kornvare indeholder fiber og beta-glucan og kaldes havre?|Havregryn
+Hvilken rodfrugt indeholder kulhydrat og C-vitamin?|Kartoffel
+Hvilken kornvare indeholder kulhydrat og energi?|Ris
+Hvilket bagværk indeholder kulhydrat og fiber og bages i ovn?|Brød
+Hvilket mejeriprodukt indeholder calcium og protein og kommer fra ko?|Mælk
+Hvilket fermenteret mejeriprodukt indeholder probiotika og calcium og serveres med frugt?|Yoghurt
+Hvilket fermenteret mejeriprodukt indeholder probiotika og calcium og laves af kornstarter?|Kefir
+Hvilken madvare indeholder antioxidanter og sukker?|Chokolade
+Hvilken drik indeholder koffein og antioxidanter og brygges af bønner?|Kaffe
+Hvilket brygget drikkevare indeholder koffein og kommer fra Camellia sinensis?|Te
+Hvilken drik indeholder antioxidanter og polyphenoler og brygges af Camellia sinensis blade?|Grøn te
+Hvilken drik indeholder antioxidanter og alkohol og laves af druer?|Rødvin
+Hvilken drik indeholder alkohol og kulhydrater og laves af gæret malt?|Øl
+Hvilket næringsstof er essentielt for hydration og væskebalance?|Vand
+Hvilket sødestof er hurtig energi og tomme kalorier og udvindes af rør?|Sukker
+Hvilken hjerneregion er personlighed, planlægning og bevægelse?|Frontallobe
+Hvilken hjerneregion er følesans og rumlig orientering?|Parietallobe
+Hvilken hjerneregion er hørelse og hukommelse?|Temporallobe
+Hvilken hjerneregion er synsbehandling?|Occipitallobe
+Hvilken hjerneregion er smag og selvbevidsthed?|Insula
+Hvilken hjerneregion er lillehjerne og balance?|Cerebellum
+Hvilken hjerneregion er relæ for sensoriske signaler?|Thalamus
+Hvilken hjerneregion er temperatur, appetit og hormoner?|Hypothalamus
+Hvilken hjerneregion er motorisk kontrol og læring?|Basal ganglia
+Hvilken hjerneregion er motorisk og kognitiv kontrol?|Caudate nucleus
+Hvilken hjerneregion er dopaminproducerende neuroner?|Substantia nigra pars compacta
+Hvilken hjerneregion er smerte og angst?|Periaqueductal gray
+Hvilken hjerneregion er serotoninproducerende neuroner?|Raphe nuclei
+Hvilken hjerneregion er noradrenalinproducerende neuroner?|Locus coeruleus
+Hvilken hjerneregion er dopamin og belønning?|Ventral tegmental area
+Hvilken hjerneregion er beslutning og planlægning?|Prefrontal cortex
+Hvilken hjerneregion er frivillige bevægelser?|Motor cortex
+Hvilken hjerneregion er forberedelse af bevægelser?|Premotor cortex
+Hvilken hjerneregion er følesans fra kroppen?|Somatosensorisk cortex
+Hvilken hjerneregion er synsbehandling i occipitallobe?|Visuel cortex
+Hvilken hjerneregion er hørselsbehandling i temporallobe?|Auditory cortex
+Hvilken hjerneregion er sprogsproduktion i frontallobe?|Broca område
+Hvilken hjerneregion er sprogsforståelse i temporallobe?|Wernicke område
+Hvilken hjerneregion er læsning og sprog?|Angular gyrus
+Hvilken hjerneregion er hørelse og sprog?|Superior temporal gyrus
+Hvilken hjerneregion er sprogsproduktion?|Inferior frontal gyrus
+Hvilken hjerneregion er selvbevidsthed og hukommelse?|Precuneus
+Hvilken hjerneregion er hukommelse og opmærksomhed?|Posterior cingulate cortex
+Hvilken hjerneregion er emotion og smerte?|Anterior cingulate cortex
+Hvilken hjerneregion er beslutning og belønning?|Orbitofrontal cortex
+Hvilken hjerneregion er arbejdshukommelse?|Dorsolateral prefrontal cortex
+Hvilken hjerneregion er inhibition og opmærksomhed?|Ventrolateral prefrontal cortex
+Hvilken kirtel er hormonproducerende kirtel under hjernen?|Hypofyse
+Hvilken kirtel er producerer T3 og T4 i halsen?|Skjoldbruskkirtel
+Hvilken kirtel er producerer parathormon i halsen?|Biskjoldkirtel
+Hvilken kirtel er producerer adrenalin og noradrenalin?|Binyremarv
+Hvilken kirtel er producerer insulin og fordøjelsesenzymer?|Bugspytkirtel
+Hvilken kirtel er lymfoid organ i bughulen der fjerner gamle røde blodlegemer?|Milt
+Hvilken kirtel er producerer galde og albumin i bughulen?|Lever
+Hvilken kirtel er producerer spyt i munden?|Spytkirtel
+Hvilken kirtel er producerer sved i huden?|Svedkirtel
+Hvilken kirtel er producerer talg i huden?|Talgkirtel
+Hvilken kirtel er største spytkirtel foran øret?|Parotis
+Hvilken kirtel er spytkirtel under underkæben?|Submandibularis
+Hvilket kar er stor vene der dræner hoved og arme til hjertet?|Vena cava superior
+Hvilket kar er stor vene der dræner bug og ben til hjertet?|Vena cava inferior
+Hvilket kar er arterie til hoved og hals?|Arteria carotis communis
+Hvilket kar er arterie gennem hvirvlesøjlen til hjernen?|Arteria vertebralis
+Hvilket kar er arterie i overarmen?|Arteria brachialis
+Hvilket kar er arterie i underarmen på tommelfingersiden?|Arteria radialis
+Hvilket kar er arterie i underarmen på lillefingersiden?|Arteria ulnaris
+Hvilket kar er arterie i låret?|Arteria femoralis
+Hvilket kar er arterie bag knæet?|Arteria poplitea
+Hvilket kar er arterie på forsiden af skinnebenet?|Arteria tibialis anterior
+Hvilket kar er arterie på bagsiden af skinnebenet?|Arteria tibialis posterior
+Hvilket kar er arterie på ydersiden af skinnebenet?|Arteria peronea
+Hvilket kar er arterie til milten?|Arteria splenica
+Hvilket kar er vene i halsen fra hjernen?|Vena jugularis interna
+Hvilket kar er overfladisk vene i halsen?|Vena jugularis externa
+Hvilket kar er vene i armhulen?|Vena axillaris
+Hvilket kar er vene i overarmen?|Vena brachialis
+Hvilket kar er mindre overfladisk vene i benet?|Vena saphena parva
+Hvilket kar er vene fra leveren til vena cava?|Vena hepatica
+Hvilket kar er stor vene i bækkenet?|Vena iliaca communis
+Hvilket kar er vene i låret?|Vena femoralis
+Hvilket kar er vene bag knæet?|Vena poplitea
+Hvilket kar er arterie til lungerne fra højre ventrikel?|Arteria pulmonalis
+Hvilket kar er stor kransvene i hjertet?|Sinus coronarius
+Hvilket kar er arterie rundt om hjertets spids?|Arteria circumflexa
+Hvilket kar er arterie til venstre ventrikels forside?|Arteria descendens anterior
+Hvilket kar er arterie til hjertets kant?|Arteria marginalis
+Hvilket kar er arterie til hjertets bagside?|Arteria interventricularis posterior
+Hvilket kar er dyb lårarterie?|Arteria profunda femoris
+Hvilket kar er arterie omkring hofteleddet?|Arteria circumflexa femoris medialis
+Hvilket kar er arterie gennem obturatorkanalen?|Arteria obturatoria
+Hvilket kar er arterie i bugvæggen?|Arteria epigastrica inferior
+Hvilket kar er indre arterie i bækkenet?|Arteria iliaca interna
+Hvilket kar er ydre arterie i bækkenet?|Arteria iliaca externa
+Hvilket kar er arterie til korsbenet?|Arteria sacralis mediana
+Hvilket kar er arterie til lænden?|Arteria lumbalis
+Hvilket kar er arterie mellem ribbenene?|Arteria intercostalis
+Hvilket kar er arterie i brystvæggen?|Arteria mammaria interna
+Hvilket kar er en alternativ betegnelse for arteria mammaria interna?|Arteria thoracica interna
+Hvilket kar er arterie til mellemgulv og hjertehinde?|Arteria pericardiophrenica
+Hvilket kar er arterie til mellemgulv og muskler?|Arteria musculophrenica
+Hvilket kar er arterie til rygmuskler?|Arteria thoracodorsalis
+Hvilket kar er arterie til skulderblad?|Arteria scapularis
+Hvilket kar er arterie på nakken?|Arteria transversa colli
+Hvilket kar er arterie op ad nakken?|Arteria cervicalis ascendens
+Hvilket kar er arterie til baghovedet?|Arteria occipitalis
+Hvilket kar er arterie bag øret?|Arteria auricularis posterior
+Hvilket kar er arterie til svælget?|Arteria pharyngea ascendens
+Hvilket kar er arterie til tungen?|Arteria lingualis
+Hvilket kar er arterie til ansigtet?|Arteria facialis
+Hvilket kar er arterie til kæben?|Arteria maxillaris
+Hvilket kar er arterie på tinningbenet?|Arteria temporalis superficialis
+Hvilket kar er arterie til øjet?|Arteria ophthalmica
+Hvilket kar er arterie til nethinden?|Arteria centralis retinae
+Hvilket hormon er hævning af blodsukkeret via bugspytkirtel?|Glucagon
+Hvilket hormon er stressrespons og hjertefrekvens?|Adrenalin
+Hvilket hormon er stress og stofskifte?|Cortisol
+Hvilket hormon er natrium og kalium i nyren?|Aldosteron
+Hvilket hormon er vandbalance via aquaporin-2?|Vasopressin
+Hvilket hormon er vækst via IGF-1?|Væksthormon
+Hvilket hormon er kvindelige kønskarakteristika?|Østradiol
+Hvilket hormon er graviditet og cyklus?|Progesteron
+Hvilket hormon er blodtryk via vasokonstriktion?|Angiotensin II
+Hvilket hormon er hævning af calcium via biskjoldkirtler?|Parathormon
+Hvilket hormon er calciumoptag via tarm?|Vitamin D
+Hvilket hormon er follikelvækst via hypofyse?|FSH
+Hvilket hormon stimulerer væksthormonfrigivelse fra hypofysen?|Growth hormone releasing hormone
+Hvilket hormon stimulerer TSH-frigivelse fra hypofysen?|Thyrotropin releasing hormone
+Hvilket hormon stimulerer ACTH-frigivelse fra hypofysen?|Corticotropin releasing hormone
+Hvilket hormon stimulerer FSH- og LH-frigivelse fra hypofysen?|Gonadotropin releasing hormone
 Hvad kaldes det samliv mellem svamp og alge, der ses som skorper på sten og træer?|Lav
 Hvilket pattedyr har det største hjerte?|Blåhvalen
 Hvad hedder det træ, der kaldes et levende fossil og har vifteformede blade?|Ginkgo (tempeltræet)
